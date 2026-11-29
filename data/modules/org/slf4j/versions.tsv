@@ -3416,6 +3416,7 @@ v0.0.1	named	com.ibm.cloud	drautomation-sdk-examples	2026-01-16T07:36:30Z	2.0.16
 0.19.3	named	io.testomat	java-reporter-core	2026-11-22T13:40:17Z	2.0.9
 7.8.6	named	com.newrelic.agent.android	instrumentation	2026-11-23T14:55:35Z	2.0.4
 7.8.6	named	com.newrelic.agent.android	instrumentation-static	2026-11-23T14:55:35Z	2.0.4
+6.0.3	named	com.liquibase	liquibase-maven-plugin	2026-11-24T16:09:20Z	2.0.20
 2.19.8.0	named	org.opensearch	opensearch-job-scheduler-spi	2026-11-25T00:25:55Z	2.0.17
 1.13.7	named	org.open-metadata	elasticsearch-deps	2026-11-25T09:05:29Z	2.0.4
 1.12.15	named	org.open-metadata	elasticsearch-deps	2026-11-25T12:21:13Z	2.0.4

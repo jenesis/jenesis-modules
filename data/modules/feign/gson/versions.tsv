@@ -33,3 +33,7 @@
 2.31.0	named	com.licensespring	licensespring-license-management-osgi	2026-10-27T08:57:21Z	13.1
 13.18	named	io.github.openfeign	feign-gson	2026-11-10T11:19:54Z	13.18
 14.0-alpha1	named	io.github.openfeign	feign-gson	2026-11-10T12:35:32Z	14.0-alpha1
+2.32.0	named	com.licensespring	licensespring-core-osgi	2026-11-26T09:41:09Z	13.1
+2.32.0	named	com.licensespring	licensespring-floating-client-osgi	2026-11-26T09:41:09Z	13.1
+2.32.0	named	com.licensespring	licensespring-license-client-osgi	2026-11-26T09:41:09Z	13.1
+2.32.0	named	com.licensespring	licensespring-license-management-osgi	2026-11-26T09:41:09Z	13.1

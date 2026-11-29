@@ -2216,6 +2216,7 @@ mavenFixUp	named	com.ibm.cloud	continuous-delivery-examples	2026-03-09T17:03:04Z
 3.0.0	named	software.amazon.glue	jsonschema-kafkaconnect-converter	2026-11-21T02:52:18Z	1.17.1
 2.59.8	named	software.amazon.awssdk	bundle	2026-11-23T22:30:48Z	1.17.1
 2.59.8	named	software.amazon.awssdk	bundle-sdk	2026-11-23T22:30:56Z	1.17.1
+6.0.3	named	com.liquibase.ext.vaults	liquibase-hashicorp-vault	2026-11-24T16:09:20Z	1.23.0
 2.59.9	named	software.amazon.awssdk	bundle-sdk	2026-11-24T21:40:05Z	1.17.1
 2.59.9	named	software.amazon.awssdk	bundle	2026-11-24T21:40:08Z	1.17.1
 2.59.10	named	software.amazon.awssdk	bundle-sdk	2026-11-25T21:40:07Z	1.17.1

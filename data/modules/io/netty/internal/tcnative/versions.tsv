@@ -1064,4 +1064,5 @@
 0.4.17	named	com.salesforce.multicloudj	multicloudj-examples	2026-11-20T23:24:14Z	2.0.75.Final
 7.1.7	named	com.microsoft.azure.kusto	kusto-spark_4.2_2.13	2026-11-23T11:18:03Z	2.0.77.Final
 1.86.0	named	io.grpc	grpc-netty-shaded	2026-11-24T08:00:02Z	2.0.81.Final
+6.0.3	named	com.liquibase.ext	liquibase-commercial-bigquery	2026-11-24T16:09:21Z	2.0.75.Final
 5.5.0	named	org.finos.legend.engine	legend-engine-xt-relationalStore-spanner-jdbc-shaded	2026-11-25T08:54:54Z	2.0.72.Final
