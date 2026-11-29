@@ -27,3 +27,4 @@
 3.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/pro/respawn/flowmvi/savedstate-android/3.2.1/savedstate-android-3.2.1.jar returned status 404
 3.3.0-alpha02			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/pro/respawn/flowmvi/savedstate-android/3.3.0-alpha02/savedstate-android-3.3.0-alpha02.jar returned status 404
 3.3.0-alpha03			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/pro/respawn/flowmvi/savedstate-android/3.3.0-alpha03/savedstate-android-3.3.0-alpha03.jar returned status 404
+3.4.0		2026-11-28T08:47:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/pro/respawn/flowmvi/savedstate-android/3.4.0/savedstate-android-3.4.0.jar returned status 404

@@ -46,3 +46,5 @@
 2.1.0-rc.1		2026-11-11T05:59:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/so/daro/daro-sdk/2.1.0-rc.1/daro-sdk-2.1.0-rc.1.jar returned status 404
 2.1.1		2026-11-19T11:45:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/so/daro/daro-sdk/2.1.1/daro-sdk-2.1.1.jar returned status 404
 2.1.1-rc.1		2026-11-19T11:45:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/so/daro/daro-sdk/2.1.1-rc.1/daro-sdk-2.1.1-rc.1.jar returned status 404
+2.1.2		2026-11-28T08:48:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/so/daro/daro-sdk/2.1.2/daro-sdk-2.1.2.jar returned status 404
+2.1.2-rc.1		2026-11-28T08:48:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/so/daro/daro-sdk/2.1.2-rc.1/daro-sdk-2.1.2-rc.1.jar returned status 404
