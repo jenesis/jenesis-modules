@@ -170,6 +170,7 @@
 18.9.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/intercom/android/intercom-sdk/18.9.4/intercom-sdk-18.9.4.jar returned status 404
 18.9.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/intercom/android/intercom-sdk/18.9.5/intercom-sdk-18.9.5.jar returned status 404
 18.9.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/intercom/android/intercom-sdk/18.9.6/intercom-sdk-18.9.6.jar returned status 404
+19.0.0		2026-11-28T07:18:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/intercom/android/intercom-sdk/19.0.0/intercom-sdk-19.0.0.jar returned status 404
 3.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/intercom/android/intercom-sdk/3.0.0/intercom-sdk-3.0.0.jar returned status 404
 3.0.0-RC1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/intercom/android/intercom-sdk/3.0.0-RC1/intercom-sdk-3.0.0-RC1.jar returned status 404
 3.0.0-RC2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/intercom/android/intercom-sdk/3.0.0-RC2/intercom-sdk-3.0.0-RC2.jar returned status 404

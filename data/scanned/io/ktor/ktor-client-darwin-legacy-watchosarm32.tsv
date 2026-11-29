@@ -119,6 +119,8 @@
 3.3.2	metadata	2025-11-05T11:03:43Z	
 3.3.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-client-darwin-legacy-watchosarm32/3.3.3/ktor-client-darwin-legacy-watchosarm32-3.3.3.jar returned status 404
 3.3.3	metadata	2025-11-26T13:48:16Z	
+3.3.4		2026-11-28T07:22:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-client-darwin-legacy-watchosarm32/3.3.4/ktor-client-darwin-legacy-watchosarm32-3.3.4.jar returned status 404
+3.3.4	metadata	2026-11-28T07:22:26Z	
 3.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-client-darwin-legacy-watchosarm32/3.4.0/ktor-client-darwin-legacy-watchosarm32-3.4.0.jar returned status 404
 3.4.0	metadata	2026-01-22T10:40:24Z	
 3.4.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-client-darwin-legacy-watchosarm32/3.4.1/ktor-client-darwin-legacy-watchosarm32-3.4.1.jar returned status 404
