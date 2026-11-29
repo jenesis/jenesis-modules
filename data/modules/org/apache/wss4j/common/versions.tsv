@@ -36,3 +36,5 @@
 4.0.3	automatic	org.apache.wss4j	wss4j-ws-security-common	2026-11-10T13:50:16Z	
 3.0.7	automatic	org.apache.wss4j	wss4j-ws-security-common	2026-11-10T13:56:13Z	
 2.4.5	automatic	org.apache.wss4j	wss4j-ws-security-common	2026-11-10T14:02:24Z	
+4.0.3-gov4j-1	automatic	org.gov4j.thirdparty.org.apache.wss4j	wss4j-ws-security-common	2026-11-26T15:38:15Z	
+2.4.5-gov4j-1	automatic	org.gov4j.thirdparty.org.apache.wss4j	wss4j-ws-security-common	2026-11-26T15:38:15Z	
