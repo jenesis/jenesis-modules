@@ -499,4 +499,7 @@ interface-v1.0.29	named	io.get-coursier	coursier-util_2.12	2026-09-16T12:03:15Z	
 0.17.6	named	io.github.algomaster99	classfile-fingerprint	2026-11-22T09:20:04Z	1.22.1
 0.128.10	named	ai.askamerica	askamerica-engine	2026-11-23T00:05:32Z	1.23.2
 2.1.1	named	org.scala-sbt	librarymanagement-coursier_3	2026-11-23T05:41:48Z	1.24.1
+0.130.0	named	ai.askamerica	askamerica-engine	2026-11-26T19:09:20Z	1.23.2
+0.131.0	named	ai.askamerica	askamerica-engine	2026-11-27T03:16:34Z	1.23.2
+0.131.1	named	ai.askamerica	askamerica-engine	2026-11-27T06:20:17Z	1.23.2
 10.4.20261127	named	io.github.shafthq	shaft-cli	2026-11-27T11:10:14Z	1.24.1
