@@ -2036,6 +2036,7 @@
 0.128.10	named	io.simpleishard	trino-sharepoint	2026-11-23T00:05:25Z	2.21.5
 0.128.10	named	io.simpleishard	trino-salesforce	2026-11-23T00:05:27Z	2.21.5
 0.128.10	named	io.simpleishard	trino-cloudops	2026-11-23T00:06:10Z	2.21.5
+2.21.9	named	com.fasterxml.jackson.dataformat	jackson-dataformat-yaml	2026-11-24T21:01:07Z	2.21.9
 0.130.0	named	io.simpleishard	trino-sharepoint	2026-11-26T19:09:00Z	2.21.5
 0.130.0	named	io.simpleishard	trino-splunk	2026-11-26T19:09:03Z	2.21.5
 0.130.0	named	io.simpleishard	trino-calcite-base	2026-11-26T19:09:05Z	2.21.5

@@ -788,3 +788,32 @@
 5.3.0-rc.1	linux-x64	2026-11-23T11:40:15Z	
 5.3.0-rc.1	macos-arm64	2026-11-23T11:40:13Z	
 5.3.0-rc.1	windows-x64	2026-11-23T11:40:16Z	
+5.3.0-rc.2		2026-11-28T05:50:59Z	
+5.3.0-rc.2	linux-arm64	2026-11-28T05:51:11Z	
+5.3.0-rc.2	linux-x64	2026-11-28T05:51:12Z	
+5.3.0-rc.2	macos-arm64	2026-11-28T05:51:10Z	
+5.3.0-rc.2	windows-x64	2026-11-28T05:51:13Z	
+5.4.0-experimental-sb-20262311.1		2026-11-28T05:51:02Z	
+5.4.0-experimental-sb-20262311.1	linux-arm64	2026-11-28T05:51:12Z	
+5.4.0-experimental-sb-20262311.1	linux-musl-x64	2026-11-28T05:51:11Z	
+5.4.0-experimental-sb-20262311.1	linux-x64	2026-11-28T05:51:12Z	
+5.4.0-experimental-sb-20262311.1	macos-arm64	2026-11-28T05:51:10Z	
+5.4.0-experimental-sb-20262311.1	windows-x64	2026-11-28T05:51:13Z	
+5.4.0-experimental-sb-20262411.2		2026-11-28T05:51:11Z	
+5.4.0-experimental-sb-20262411.2	linux-arm64	2026-11-28T05:51:15Z	
+5.4.0-experimental-sb-20262411.2	linux-musl-x64	2026-11-28T05:51:16Z	
+5.4.0-experimental-sb-20262411.2	linux-x64	2026-11-28T05:51:22Z	
+5.4.0-experimental-sb-20262411.2	macos-arm64	2026-11-28T05:51:21Z	
+5.4.0-experimental-sb-20262411.2	windows-x64	2026-11-28T05:51:24Z	
+5.4.0-experimental-sb-20262411.3		2026-11-28T05:51:13Z	
+5.4.0-experimental-sb-20262411.3	linux-arm64	2026-11-28T05:51:24Z	
+5.4.0-experimental-sb-20262411.3	linux-musl-x64	2026-11-28T05:51:23Z	
+5.4.0-experimental-sb-20262411.3	linux-x64	2026-11-28T05:51:24Z	
+5.4.0-experimental-sb-20262411.3	macos-arm64	2026-11-28T05:51:22Z	
+5.4.0-experimental-sb-20262411.3	windows-x64	2026-11-28T05:51:26Z	
+5.4.0-experimental-sb-20262411.4		2026-11-28T05:51:23Z	
+5.4.0-experimental-sb-20262411.4	linux-arm64	2026-11-28T05:51:26Z	
+5.4.0-experimental-sb-20262411.4	linux-musl-x64	2026-11-28T05:51:26Z	
+5.4.0-experimental-sb-20262411.4	linux-x64	2026-11-28T05:51:29Z	
+5.4.0-experimental-sb-20262411.4	macos-arm64	2026-11-28T05:51:31Z	
+5.4.0-experimental-sb-20262411.4	windows-x64	2026-11-28T05:51:36Z	

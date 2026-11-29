@@ -503,3 +503,6 @@
 2.0.12	named	org.apache.iotdb	node-commons	2026-11-17T09:49:47Z	1.5.34
 1.8.6	named	com.deltaproto	delta-gerber	2026-11-19T10:06:43Z	1.5.38
 5.0.0	named	de.gematik.test	tiger-httpbin	2026-11-24T15:50:32Z	1.5.38
+1.8.7	named	com.deltaproto	delta-gerber	2026-11-25T14:41:35Z	1.5.38
+1.8.8	named	com.deltaproto	delta-gerber	2026-11-26T13:18:53Z	1.5.38
+1.8.9	named	com.deltaproto	delta-gerber	2026-11-27T19:20:26Z	1.5.38

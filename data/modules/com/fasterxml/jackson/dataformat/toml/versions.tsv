@@ -92,3 +92,4 @@
 0.3	named	io.github.leasegate	gitgate-cli	2026-11-04T03:59:27Z	2.21.2
 0.3	named	io.github.leasegate	sshgate	2026-11-04T03:59:27Z	2.21.2
 2.23.0	named	com.fasterxml.jackson.dataformat	jackson-dataformat-toml	2026-11-08T01:05:22Z	2.23.0
+2.21.9	named	com.fasterxml.jackson.dataformat	jackson-dataformat-toml	2026-11-24T21:01:07Z	2.21.9

@@ -96,6 +96,8 @@
 55			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flowlogix/flowlogix-bom/55/flowlogix-bom-55.jar returned status 404
 56			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flowlogix/flowlogix-bom/56/flowlogix-bom-56.jar returned status 404
 57		2026-11-16T01:20:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flowlogix/flowlogix-bom/57/flowlogix-bom-57.jar returned status 404
+58		2026-11-28T05:54:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flowlogix/flowlogix-bom/58/flowlogix-bom-58.jar returned status 404
+59		2026-11-28T05:54:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flowlogix/flowlogix-bom/59/flowlogix-bom-59.jar returned status 404
 6.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flowlogix/flowlogix-bom/6.0/flowlogix-bom-6.0.jar returned status 404
 6.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flowlogix/flowlogix-bom/6.1/flowlogix-bom-6.1.jar returned status 404
 6.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flowlogix/flowlogix-bom/6.2/flowlogix-bom-6.2.jar returned status 404
@@ -103,6 +105,7 @@
 6.2-M2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flowlogix/flowlogix-bom/6.2-M2/flowlogix-bom-6.2-M2.jar returned status 404
 6.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flowlogix/flowlogix-bom/6.3/flowlogix-bom-6.3.jar returned status 404
 6.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flowlogix/flowlogix-bom/6.4/flowlogix-bom-6.4.jar returned status 404
+60		2026-11-28T05:54:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flowlogix/flowlogix-bom/60/flowlogix-bom-60.jar returned status 404
 7.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flowlogix/flowlogix-bom/7.0/flowlogix-bom-7.0.jar returned status 404
 7.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flowlogix/flowlogix-bom/7.0.1/flowlogix-bom-7.0.1.jar returned status 404
 7.0.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flowlogix/flowlogix-bom/7.0.2/flowlogix-bom-7.0.2.jar returned status 404

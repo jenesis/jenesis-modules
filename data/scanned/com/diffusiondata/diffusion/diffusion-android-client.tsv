@@ -21,6 +21,7 @@
 6.12.0			InvalidModuleDescriptorException: Package org.slf4j missing from ModulePackages class file attribute
 6.12.1			InvalidModuleDescriptorException: Package org.slf4j missing from ModulePackages class file attribute
 6.12.2			InvalidModuleDescriptorException: Package org.slf4j missing from ModulePackages class file attribute
+6.13.0		2026-11-28T05:50:54Z	InvalidModuleDescriptorException: Package org.slf4j missing from ModulePackages class file attribute
 6.8.10		2024-04-12T11:26:46Z	
 6.8.11		2024-05-08T09:07:00Z	
 6.8.9		2023-06-20T14:02:43Z	
