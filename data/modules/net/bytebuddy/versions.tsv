@@ -1647,5 +1647,6 @@ debug.1	named	com.groupcdg.pitest	pitest-kotlin-plugin	2023-03-13T15:01:48Z	1.12
 24.5	named	com.graphql-java	graphql-java-agent	2026-11-13T10:56:43Z	1.17.5
 5.6.15.22-RC	named	org.lucee	hibernate-extension	2026-11-15T16:58:01Z	1.12.18
 1.2.0	named	io.github.maksoud13	agent-module	2026-11-15T20:45:07Z	1.14.18
+5.0.0	named	de.gematik.test	tiger-java-agent	2026-11-24T15:50:32Z	1.18.12-jdk5
 1.2.1	named	io.github.maksoud13	agent-module	2026-11-25T01:16:46Z	1.14.18
 5.6.15.23	named	org.lucee	hibernate-extension	2026-11-26T09:14:55Z	1.12.18

@@ -6,3 +6,4 @@
 5.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/assemblage/fcm-client/5.1.0/fcm-client-5.1.0.jar returned status 404
 5.2.0-beta			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/assemblage/fcm-client/5.2.0-beta/fcm-client-5.2.0-beta.jar returned status 404
 5.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/assemblage/fcm-client/5.2.1/fcm-client-5.2.1.jar returned status 404
+6.2.1		2026-11-28T06:39:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/assemblage/fcm-client/6.2.1/fcm-client-6.2.1.jar returned status 404
