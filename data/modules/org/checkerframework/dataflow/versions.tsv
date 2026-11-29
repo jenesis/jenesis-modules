@@ -320,3 +320,7 @@
 4.3.0	automatic	org.checkerframework	dataflow	2026-10-01T20:21:13Z	
 4.3.1	automatic	org.checkerframework	dataflow	2026-10-08T17:16:48Z	
 4.4.0	automatic	org.checkerframework	dataflow	2026-11-02T19:32:12Z	
+3.55.1-eisop1	automatic	io.github.eisop	dataflow	2026-11-24T13:55:26Z	
+3.55.1-eisop1	automatic	io.github.eisop	dataflow-errorprone	2026-11-24T13:55:27Z	
+3.55.1-eisop1	automatic	io.github.eisop	dataflow-nullaway	2026-11-24T13:55:27Z	
+3.55.1-eisop1	automatic	io.github.eisop	dataflow-shaded	2026-11-24T13:55:27Z	

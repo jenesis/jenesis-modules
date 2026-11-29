@@ -8,3 +8,5 @@
 1.0.6	metadata	2026-11-23T12:33:28Z	
 1.0.7		2026-11-23T12:33:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kratos1996/cottonsheet-iossimulatorarm64/1.0.7/cottonsheet-iossimulatorarm64-1.0.7.jar returned status 404
 1.0.7	metadata	2026-11-23T12:33:28Z	
+1.0.9		2026-11-28T07:08:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kratos1996/cottonsheet-iossimulatorarm64/1.0.9/cottonsheet-iossimulatorarm64-1.0.9.jar returned status 404
+1.0.9	metadata	2026-11-28T07:08:38Z	

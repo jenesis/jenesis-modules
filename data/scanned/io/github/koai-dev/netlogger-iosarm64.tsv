@@ -8,3 +8,5 @@
 1.5.3	metadata	2026-11-09T03:54:41Z	
 1.5.4		2026-11-19T09:44:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/koai-dev/netlogger-iosarm64/1.5.4/netlogger-iosarm64-1.5.4.jar returned status 404
 1.5.4	metadata	2026-11-19T09:44:37Z	
+1.5.5		2026-11-28T07:08:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/koai-dev/netlogger-iosarm64/1.5.5/netlogger-iosarm64-1.5.5.jar returned status 404
+1.5.5	metadata	2026-11-28T07:08:36Z	

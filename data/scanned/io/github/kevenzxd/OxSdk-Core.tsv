@@ -59,6 +59,7 @@
 1.4.0.0-RC02-202604162230			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kevenzxd/OxSdk-Core/1.4.0.0-RC02-202604162230/OxSdk-Core-1.4.0.0-RC02-202604162230.jar returned status 404
 1.4.0.0-RC02-2026041800			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kevenzxd/OxSdk-Core/1.4.0.0-RC02-2026041800/OxSdk-Core-1.4.0.0-RC02-2026041800.jar returned status 404
 1.4.0.0-RC02-202604231130			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kevenzxd/OxSdk-Core/1.4.0.0-RC02-202604231130/OxSdk-Core-1.4.0.0-RC02-202604231130.jar returned status 404
+1.4.1.0		2026-11-28T07:08:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kevenzxd/OxSdk-Core/1.4.1.0/OxSdk-Core-1.4.1.0.jar returned status 404
 1.4.1.0-RC01-202609091600			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kevenzxd/OxSdk-Core/1.4.1.0-RC01-202609091600/OxSdk-Core-1.4.1.0-RC01-202609091600.jar returned status 404
 1.5.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kevenzxd/OxSdk-Core/1.5.0.0/OxSdk-Core-1.5.0.0.jar returned status 404
 1.5.0.0-RC01-202609151700			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kevenzxd/OxSdk-Core/1.5.0.0-RC01-202609151700/OxSdk-Core-1.5.0.0-RC01-202609151700.jar returned status 404
