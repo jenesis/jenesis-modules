@@ -3,3 +3,7 @@
 1.9.41		2026-11-23T10:54:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/detective-linuxarm64/1.9.41/detective-linuxarm64-1.9.41.jar returned status 404
 1.9.42		2026-11-23T10:54:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/detective-linuxarm64/1.9.42/detective-linuxarm64-1.9.42.jar returned status 404
 1.9.43		2026-11-23T10:54:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/detective-linuxarm64/1.9.43/detective-linuxarm64-1.9.43.jar returned status 404
+1.9.44		2026-11-28T05:15:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/detective-linuxarm64/1.9.44/detective-linuxarm64-1.9.44.jar returned status 404
+1.9.45		2026-11-28T05:15:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/detective-linuxarm64/1.9.45/detective-linuxarm64-1.9.45.jar returned status 404
+1.9.46		2026-11-28T05:15:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/detective-linuxarm64/1.9.46/detective-linuxarm64-1.9.46.jar returned status 404
+1.9.47		2026-11-28T05:15:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/detective-linuxarm64/1.9.47/detective-linuxarm64-1.9.47.jar returned status 404

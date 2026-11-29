@@ -3,3 +3,7 @@
 1.9.41		2026-11-23T10:57:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/eks-linuxx64/1.9.41/eks-linuxx64-1.9.41.jar returned status 404
 1.9.42		2026-11-23T10:57:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/eks-linuxx64/1.9.42/eks-linuxx64-1.9.42.jar returned status 404
 1.9.43		2026-11-23T10:57:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/eks-linuxx64/1.9.43/eks-linuxx64-1.9.43.jar returned status 404
+1.9.44		2026-11-28T05:17:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/eks-linuxx64/1.9.44/eks-linuxx64-1.9.44.jar returned status 404
+1.9.45		2026-11-28T05:17:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/eks-linuxx64/1.9.45/eks-linuxx64-1.9.45.jar returned status 404
+1.9.46		2026-11-28T05:18:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/eks-linuxx64/1.9.46/eks-linuxx64-1.9.46.jar returned status 404
+1.9.47		2026-11-28T05:18:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/eks-linuxx64/1.9.47/eks-linuxx64-1.9.47.jar returned status 404

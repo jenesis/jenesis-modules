@@ -3,3 +3,7 @@
 1.9.41		2026-11-23T10:55:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/directoryservice-linuxx64/1.9.41/directoryservice-linuxx64-1.9.41.jar returned status 404
 1.9.42		2026-11-23T10:55:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/directoryservice-linuxx64/1.9.42/directoryservice-linuxx64-1.9.42.jar returned status 404
 1.9.43		2026-11-23T10:55:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/directoryservice-linuxx64/1.9.43/directoryservice-linuxx64-1.9.43.jar returned status 404
+1.9.44		2026-11-28T05:16:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/directoryservice-linuxx64/1.9.44/directoryservice-linuxx64-1.9.44.jar returned status 404
+1.9.45		2026-11-28T05:16:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/directoryservice-linuxx64/1.9.45/directoryservice-linuxx64-1.9.45.jar returned status 404
+1.9.46		2026-11-28T05:16:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/directoryservice-linuxx64/1.9.46/directoryservice-linuxx64-1.9.46.jar returned status 404
+1.9.47		2026-11-28T05:16:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/directoryservice-linuxx64/1.9.47/directoryservice-linuxx64-1.9.47.jar returned status 404
