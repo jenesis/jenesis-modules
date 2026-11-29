@@ -1,0 +1,2 @@
+0.1.0		2026-11-28T05:06:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/florianschuster/distortionwaves/distortion-waves-wasm-js/0.1.0/distortion-waves-wasm-js-0.1.0.jar returned status 404
+0.2.0		2026-11-28T05:06:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/florianschuster/distortionwaves/distortion-waves-wasm-js/0.2.0/distortion-waves-wasm-js-0.2.0.jar returned status 404

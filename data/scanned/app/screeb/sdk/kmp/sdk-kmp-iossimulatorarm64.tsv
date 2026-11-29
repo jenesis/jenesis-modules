@@ -17,3 +17,7 @@
 4.4.3	metadata	2026-09-28T14:22:20Z	
 4.4.4		2026-10-12T15:36:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/screeb/sdk/kmp/sdk-kmp-iossimulatorarm64/4.4.4/sdk-kmp-iossimulatorarm64-4.4.4.jar returned status 404
 4.4.4	metadata	2026-10-12T15:36:24Z	
+4.5.0		2026-11-28T05:06:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/screeb/sdk/kmp/sdk-kmp-iossimulatorarm64/4.5.0/sdk-kmp-iossimulatorarm64-4.5.0.jar returned status 404
+4.5.0	metadata	2026-11-28T05:05:59Z	
+5.0.0		2026-11-28T05:06:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/screeb/sdk/kmp/sdk-kmp-iossimulatorarm64/5.0.0/sdk-kmp-iossimulatorarm64-5.0.0.jar returned status 404
+5.0.0	metadata	2026-11-28T05:06:00Z	
