@@ -236,3 +236,6 @@
 5.26.33	automatic	org.neo4j	antlr-parser-listener-maven-plugin	2026-11-06T12:59:54Z	
 5.26.33	automatic	org.neo4j	cypher-v25-antlr-parser	2026-11-06T12:59:55Z	
 5.26.33	automatic	org.neo4j	cypher-v5-antlr-parser	2026-11-06T12:59:55Z	
+5.26.34	automatic	org.neo4j	antlr-parser-listener-maven-plugin	2026-11-23T15:36:01Z	
+5.26.34	automatic	org.neo4j	cypher-v25-antlr-parser	2026-11-23T15:36:01Z	
+5.26.34	automatic	org.neo4j	cypher-v5-antlr-parser	2026-11-23T15:36:01Z	

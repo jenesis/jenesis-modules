@@ -197,3 +197,5 @@
 98.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/reporters/98.0.0/reporters-98.0.0.jar returned status 404
 99.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/reporters/99.0.0/reporters-99.0.0.jar returned status 404
 99.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/reporters/99.1.0/reporters-99.1.0.jar returned status 404
+99.2.0		2026-11-28T08:42:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/reporters/99.2.0/reporters-99.2.0.jar returned status 404
+99.3.0		2026-11-28T08:42:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/reporters/99.3.0/reporters-99.3.0.jar returned status 404

@@ -249,3 +249,5 @@
 2026.10.2	automatic	org.neo4j	neo4j-cypher-ast-factory-tests	2026-11-06T11:44:45Z	
 5.26.33	automatic	org.neo4j	neo4j-cypher-ast-factory	2026-11-06T12:59:55Z	
 5.26.33	automatic	org.neo4j	neo4j-cypher-ast-factory-tests	2026-11-06T12:59:55Z	
+5.26.34	automatic	org.neo4j	neo4j-cypher-ast-factory	2026-11-23T15:36:01Z	
+5.26.34	automatic	org.neo4j	neo4j-cypher-ast-factory-tests	2026-11-23T15:36:01Z	

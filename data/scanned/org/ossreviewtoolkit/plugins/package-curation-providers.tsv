@@ -197,3 +197,5 @@
 98.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/package-curation-providers/98.0.0/package-curation-providers-98.0.0.jar returned status 404
 99.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/package-curation-providers/99.0.0/package-curation-providers-99.0.0.jar returned status 404
 99.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/package-curation-providers/99.1.0/package-curation-providers-99.1.0.jar returned status 404
+99.2.0		2026-11-28T08:41:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/package-curation-providers/99.2.0/package-curation-providers-99.2.0.jar returned status 404
+99.3.0		2026-11-28T08:41:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/package-curation-providers/99.3.0/package-curation-providers-99.3.0.jar returned status 404

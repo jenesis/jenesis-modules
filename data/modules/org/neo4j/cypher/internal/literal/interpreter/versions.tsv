@@ -209,3 +209,5 @@
 2026.10.2	automatic	org.neo4j	cypher-v5-literal-interpreter	2026-11-06T11:44:44Z	
 5.26.33	automatic	org.neo4j	cypher-literal-interpreter	2026-11-06T12:59:55Z	
 5.26.33	automatic	org.neo4j	cypher-v5-literal-interpreter	2026-11-06T12:59:55Z	
+5.26.34	automatic	org.neo4j	cypher-literal-interpreter	2026-11-23T15:36:01Z	
+5.26.34	automatic	org.neo4j	cypher-v5-literal-interpreter	2026-11-23T15:36:01Z	

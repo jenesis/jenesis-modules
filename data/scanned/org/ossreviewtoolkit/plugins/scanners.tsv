@@ -197,3 +197,5 @@
 98.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/scanners/98.0.0/scanners-98.0.0.jar returned status 404
 99.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/scanners/99.0.0/scanners-99.0.0.jar returned status 404
 99.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/scanners/99.1.0/scanners-99.1.0.jar returned status 404
+99.2.0		2026-11-28T08:42:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/scanners/99.2.0/scanners-99.2.0.jar returned status 404
+99.3.0		2026-11-28T08:42:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/scanners/99.3.0/scanners-99.3.0.jar returned status 404
