@@ -4,3 +4,5 @@
 0.40.2	metadata	2026-01-11T09:39:19Z	
 0.40.3		2026-07-05T11:38:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/orbit/icons-iosarm64/0.40.3/icons-iosarm64-0.40.3.jar returned status 404
 0.40.3	metadata	2026-07-05T11:38:07Z	
+0.40.4		2026-11-28T06:46:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/orbit/icons-iosarm64/0.40.4/icons-iosarm64-0.40.4.jar returned status 404
+0.40.4	metadata	2026-11-28T06:46:55Z	

@@ -28,3 +28,5 @@
 3.7.0		2026-11-19T09:17:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-widget-core-android/3.7.0/rc-widget-core-android-3.7.0.jar returned status 404
 3.8.0		2026-11-19T09:17:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-widget-core-android/3.8.0/rc-widget-core-android-3.8.0.jar returned status 404
 3.9.0		2026-11-23T12:15:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-widget-core-android/3.9.0/rc-widget-core-android-3.9.0.jar returned status 404
+4.0.0		2026-11-28T06:45:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-widget-core-android/4.0.0/rc-widget-core-android-4.0.0.jar returned status 404
+4.1.0		2026-11-28T06:45:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-widget-core-android/4.1.0/rc-widget-core-android-4.1.0.jar returned status 404

@@ -30,3 +30,5 @@
 3.7.0		2026-11-19T09:17:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-widget-wear-android/3.7.0/rc-widget-wear-android-3.7.0.jar returned status 404
 3.8.0		2026-11-19T09:17:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-widget-wear-android/3.8.0/rc-widget-wear-android-3.8.0.jar returned status 404
 3.9.0		2026-11-23T12:15:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-widget-wear-android/3.9.0/rc-widget-wear-android-3.9.0.jar returned status 404
+4.0.0		2026-11-28T06:45:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-widget-wear-android/4.0.0/rc-widget-wear-android-4.0.0.jar returned status 404
+4.1.0		2026-11-28T06:45:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-widget-wear-android/4.1.0/rc-widget-wear-android-4.1.0.jar returned status 404
