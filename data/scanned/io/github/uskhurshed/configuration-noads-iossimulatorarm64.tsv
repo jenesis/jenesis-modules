@@ -6,3 +6,13 @@
 0.51.0	metadata	2026-11-23T12:40:46Z	
 0.51.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/uskhurshed/configuration-noads-iossimulatorarm64/0.51.1/configuration-noads-iossimulatorarm64-0.51.1.jar returned status 404
 0.51.1	metadata	2026-11-23T12:40:46Z	
+0.54.0		2026-11-28T07:16:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/uskhurshed/configuration-noads-iossimulatorarm64/0.54.0/configuration-noads-iossimulatorarm64-0.54.0.jar returned status 404
+0.54.0	metadata	2026-11-28T07:16:53Z	
+0.55.0		2026-11-28T07:16:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/uskhurshed/configuration-noads-iossimulatorarm64/0.55.0/configuration-noads-iossimulatorarm64-0.55.0.jar returned status 404
+0.55.0	metadata	2026-11-28T07:16:54Z	
+0.55.1		2026-11-28T07:16:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/uskhurshed/configuration-noads-iossimulatorarm64/0.55.1/configuration-noads-iossimulatorarm64-0.55.1.jar returned status 404
+0.55.1	metadata	2026-11-28T07:16:54Z	
+0.55.2		2026-11-28T07:16:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/uskhurshed/configuration-noads-iossimulatorarm64/0.55.2/configuration-noads-iossimulatorarm64-0.55.2.jar returned status 404
+0.55.2	metadata	2026-11-28T07:16:54Z	
+0.55.3		2026-11-28T07:16:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/uskhurshed/configuration-noads-iossimulatorarm64/0.55.3/configuration-noads-iossimulatorarm64-0.55.3.jar returned status 404
+0.55.3	metadata	2026-11-28T07:16:54Z	

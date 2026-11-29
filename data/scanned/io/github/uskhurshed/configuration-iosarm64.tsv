@@ -94,6 +94,20 @@
 0.51.0	metadata	2026-11-23T12:40:45Z	
 0.51.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/uskhurshed/configuration-iosarm64/0.51.1/configuration-iosarm64-0.51.1.jar returned status 404
 0.51.1	metadata	2026-11-23T12:40:45Z	
+0.53.0		2026-11-28T07:16:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/uskhurshed/configuration-iosarm64/0.53.0/configuration-iosarm64-0.53.0.jar returned status 404
+0.53.0	metadata	2026-11-28T07:16:49Z	
+0.54.0		2026-11-28T07:16:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/uskhurshed/configuration-iosarm64/0.54.0/configuration-iosarm64-0.54.0.jar returned status 404
+0.54.0	metadata	2026-11-28T07:16:50Z	
+0.55.0		2026-11-28T07:16:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/uskhurshed/configuration-iosarm64/0.55.0/configuration-iosarm64-0.55.0.jar returned status 404
+0.55.0	metadata	2026-11-28T07:16:50Z	
+0.55.1		2026-11-28T07:16:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/uskhurshed/configuration-iosarm64/0.55.1/configuration-iosarm64-0.55.1.jar returned status 404
+0.55.1	metadata	2026-11-28T07:16:50Z	
+0.55.2		2026-11-28T07:16:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/uskhurshed/configuration-iosarm64/0.55.2/configuration-iosarm64-0.55.2.jar returned status 404
+0.55.2	metadata	2026-11-28T07:16:50Z	
+0.55.3		2026-11-28T07:16:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/uskhurshed/configuration-iosarm64/0.55.3/configuration-iosarm64-0.55.3.jar returned status 404
+0.55.3	metadata	2026-11-28T07:16:50Z	
+0.56.0		2026-11-28T07:16:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/uskhurshed/configuration-iosarm64/0.56.0/configuration-iosarm64-0.56.0.jar returned status 404
+0.56.0	metadata	2026-11-28T07:16:50Z	
 0.6.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/uskhurshed/configuration-iosarm64/0.6.0/configuration-iosarm64-0.6.0.jar returned status 404
 0.6.0	metadata	2026-05-04T06:48:17Z	
 0.7.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/uskhurshed/configuration-iosarm64/0.7.0/configuration-iosarm64-0.7.0.jar returned status 404

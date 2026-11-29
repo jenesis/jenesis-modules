@@ -2,3 +2,7 @@
 0.2.0	metadata	2026-09-29T06:21:39Z	
 1.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/shivathapaa/kmpads/ads-bridge-ios-iosx64/1.0.0/ads-bridge-ios-iosx64-1.0.0.jar returned status 404
 1.0.0	metadata	2026-10-12T07:50:53Z	
+2.0.0		2026-11-28T07:12:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/shivathapaa/kmpads/ads-bridge-ios-iosx64/2.0.0/ads-bridge-ios-iosx64-2.0.0.jar returned status 404
+2.0.0	metadata	2026-11-28T07:12:53Z	
+2.0.1		2026-11-28T07:12:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/shivathapaa/kmpads/ads-bridge-ios-iosx64/2.0.1/ads-bridge-ios-iosx64-2.0.1.jar returned status 404
+2.0.1	metadata	2026-11-28T07:12:53Z	
