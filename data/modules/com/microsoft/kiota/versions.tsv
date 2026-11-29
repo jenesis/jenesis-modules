@@ -620,3 +620,11 @@
 1.10.5	automatic	com.microsoft.kiota	microsoft-kiota-serialization-json	2026-11-06T15:21:54Z	
 1.10.5	automatic	com.microsoft.kiota	microsoft-kiota-serialization-multipart	2026-11-06T15:21:54Z	
 1.10.5	automatic	com.microsoft.kiota	microsoft-kiota-serialization-text	2026-11-06T15:21:54Z	
+1.11.0	automatic	com.microsoft.kiota	microsoft-kiota-abstractions	2026-11-26T16:24:33Z	
+1.11.0	automatic	com.microsoft.kiota	microsoft-kiota-authentication-azure	2026-11-26T16:24:33Z	
+1.11.0	automatic	com.microsoft.kiota	microsoft-kiota-bundle	2026-11-26T16:24:33Z	
+1.11.0	automatic	com.microsoft.kiota	microsoft-kiota-serialization-form	2026-11-26T16:24:33Z	
+1.11.0	automatic	com.microsoft.kiota	microsoft-kiota-serialization-multipart	2026-11-26T16:24:33Z	
+1.11.0	automatic	com.microsoft.kiota	microsoft-kiota-http-okHttp	2026-11-26T16:24:34Z	
+1.11.0	automatic	com.microsoft.kiota	microsoft-kiota-serialization-json	2026-11-26T16:24:34Z	
+1.11.0	automatic	com.microsoft.kiota	microsoft-kiota-serialization-text	2026-11-26T16:24:34Z	

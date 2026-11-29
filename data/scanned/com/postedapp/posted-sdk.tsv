@@ -4,3 +4,5 @@
 4.0.0		2026-09-29T12:56:16Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/postedapp/posted-sdk/4.0.0/posted-sdk-4.0.0.jar returned status 404
 4.0.1		2026-11-04T21:22:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/postedapp/posted-sdk/4.0.1/posted-sdk-4.0.1.jar returned status 404
 4.0.2		2026-11-10T12:13:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/postedapp/posted-sdk/4.0.2/posted-sdk-4.0.2.jar returned status 404
+4.1.0		2026-11-28T06:12:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/postedapp/posted-sdk/4.1.0/posted-sdk-4.1.0.jar returned status 404
+4.1.1		2026-11-28T06:12:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/postedapp/posted-sdk/4.1.1/posted-sdk-4.1.1.jar returned status 404
