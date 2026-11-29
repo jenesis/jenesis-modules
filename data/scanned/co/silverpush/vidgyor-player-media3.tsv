@@ -34,3 +34,9 @@
 1.2.0		2026-11-19T07:19:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/co/silverpush/vidgyor-player-media3/1.2.0/vidgyor-player-media3-1.2.0.jar returned status 404
 1.2.0	mobileRelease-javadoc	2026-11-19T07:19:42Z	
 1.2.0	tvRelease-javadoc	2026-11-19T07:19:42Z	
+1.2.1		2026-11-28T05:42:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/co/silverpush/vidgyor-player-media3/1.2.1/vidgyor-player-media3-1.2.1.jar returned status 404
+1.2.1	mobileRelease-javadoc	2026-11-28T05:42:04Z	
+1.2.1	tvRelease-javadoc	2026-11-28T05:42:04Z	
+1.2.2		2026-11-28T05:42:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/co/silverpush/vidgyor-player-media3/1.2.2/vidgyor-player-media3-1.2.2.jar returned status 404
+1.2.2	mobileRelease-javadoc	2026-11-28T05:42:04Z	
+1.2.2	tvRelease-javadoc	2026-11-28T05:42:04Z	
