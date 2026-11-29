@@ -14,6 +14,8 @@
 1.1.0	metadata	2025-10-13T16:42:37Z	
 1.1.0-alpha01			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/teya/epos/finance-domain-iossimulatorarm64/1.1.0-alpha01/finance-domain-iossimulatorarm64-1.1.0-alpha01.jar returned status 404
 1.1.0-alpha01	metadata	2025-10-09T13:09:35Z	
+1.10.0		2026-11-28T06:23:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/teya/epos/finance-domain-iossimulatorarm64/1.10.0/finance-domain-iossimulatorarm64-1.10.0.jar returned status 404
+1.10.0	metadata	2026-11-28T06:23:10Z	
 1.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/teya/epos/finance-domain-iossimulatorarm64/1.2.0/finance-domain-iossimulatorarm64-1.2.0.jar returned status 404
 1.2.0	metadata	2025-10-31T18:04:32Z	
 1.3.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/teya/epos/finance-domain-iossimulatorarm64/1.3.0/finance-domain-iossimulatorarm64-1.3.0.jar returned status 404

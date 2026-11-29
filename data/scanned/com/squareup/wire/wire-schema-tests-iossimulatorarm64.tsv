@@ -130,3 +130,5 @@
 7.2.1	metadata	2026-11-12T11:44:56Z	
 7.2.2		2026-11-19T08:36:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/squareup/wire/wire-schema-tests-iossimulatorarm64/7.2.2/wire-schema-tests-iossimulatorarm64-7.2.2.jar returned status 404
 7.2.2	metadata	2026-11-19T08:36:40Z	
+8.0.0-alpha01		2026-11-28T06:21:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/squareup/wire/wire-schema-tests-iossimulatorarm64/8.0.0-alpha01/wire-schema-tests-iossimulatorarm64-8.0.0-alpha01.jar returned status 404
+8.0.0-alpha01	metadata	2026-11-28T06:21:28Z	

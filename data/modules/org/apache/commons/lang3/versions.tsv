@@ -1592,4 +1592,6 @@ v3.1.1	named	com.equinor.neqsim	neqsim	2025-11-14T16:08:05Z	3.19.0
 3.26.43-1	named	com.ubs-hainer	filebridge-jdbc-driver	2026-11-20T15:40:02Z	3.19.0
 3.26.41-2	named	com.ubs-hainer	filebridge-jdbc-driver	2026-11-20T17:51:57Z	3.19.0
 3.2	named	org.polypheny	polypheny-jdbc-driver	2026-11-21T16:59:48Z	3.18.0
+3.26.39-1	named	com.ubs-hainer	filebridge-jdbc-driver	2026-11-23T16:01:32Z	3.19.0
+3.26.37-1	named	com.ubs-hainer	filebridge-jdbc-driver	2026-11-23T16:01:32Z	3.19.0
 1.30.0	named	no.entur	interface-protoc-plugin	2026-11-24T14:00:20Z	3.22.0
