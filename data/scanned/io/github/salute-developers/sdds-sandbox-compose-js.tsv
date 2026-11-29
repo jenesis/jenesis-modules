@@ -7,3 +7,4 @@
 0.15.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/salute-developers/sdds-sandbox-compose-js/0.15.0/sdds-sandbox-compose-js-0.15.0.jar returned status 404
 0.16.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/salute-developers/sdds-sandbox-compose-js/0.16.0/sdds-sandbox-compose-js-0.16.0.jar returned status 404
 0.17.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/salute-developers/sdds-sandbox-compose-js/0.17.0/sdds-sandbox-compose-js-0.17.0.jar returned status 404
+0.18.0		2026-11-28T07:11:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/salute-developers/sdds-sandbox-compose-js/0.18.0/sdds-sandbox-compose-js-0.18.0.jar returned status 404

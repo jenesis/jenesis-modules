@@ -44,6 +44,7 @@
 0.41.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/salute-developers/plasma-star-ds-compose/0.41.0/plasma-star-ds-compose-0.41.0.jar returned status 404
 0.42.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/salute-developers/plasma-star-ds-compose/0.42.0/plasma-star-ds-compose-0.42.0.jar returned status 404
 0.43.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/salute-developers/plasma-star-ds-compose/0.43.0/plasma-star-ds-compose-0.43.0.jar returned status 404
+0.44.0		2026-11-28T07:11:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/salute-developers/plasma-star-ds-compose/0.44.0/plasma-star-ds-compose-0.44.0.jar returned status 404
 0.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/salute-developers/plasma-star-ds-compose/0.5.0/plasma-star-ds-compose-0.5.0.jar returned status 404
 0.6.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/salute-developers/plasma-star-ds-compose/0.6.0/plasma-star-ds-compose-0.6.0.jar returned status 404
 0.8.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/salute-developers/plasma-star-ds-compose/0.8.0/plasma-star-ds-compose-0.8.0.jar returned status 404

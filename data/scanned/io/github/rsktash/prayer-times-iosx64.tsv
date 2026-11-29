@@ -8,3 +8,5 @@
 0.2.2	metadata	2026-11-23T12:37:18Z	
 0.2.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/rsktash/prayer-times-iosx64/0.2.4/prayer-times-iosx64-0.2.4.jar returned status 404
 0.2.4	metadata	2026-11-23T12:37:18Z	
+0.3.0		2026-11-28T07:11:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/rsktash/prayer-times-iosx64/0.3.0/prayer-times-iosx64-0.3.0.jar returned status 404
+0.3.0	metadata	2026-11-28T07:11:46Z	

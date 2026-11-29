@@ -12,3 +12,10 @@
 7.7	named	io.github.openfeign.querydsl	querydsl-mongodb	2026-09-23T14:36:30Z	1.0.1
 8.0	named	io.github.weir2010	querydsl-jpa	2026-10-13T08:11:12Z	1.0.1
 8.0	named	io.github.weir2010	querydsl-mongodb	2026-10-13T08:11:12Z	1.0.1
+8.0-alpha2	named	io.github.openfeign.fluentq	fluentq-jpa	2026-11-26T16:13:39Z	1.0.1
+8.0-alpha2	named	io.github.openfeign.fluentq	fluentq-mongodb	2026-11-26T16:13:39Z	1.0.1
+7.8	named	io.github.openfeign.querydsl	querydsl-jpa	2026-11-26T16:13:39Z	1.0.1
+7.8	named	io.github.openfeign.querydsl	querydsl-mongodb	2026-11-26T16:13:39Z	1.0.1
+8.0-alpha2	named	io.github.openfeign.querydsl	querydsl-jpa	2026-11-26T16:13:40Z	1.0.1
+8.0-alpha2	named	io.github.openfeign.querydsl	querydsl-mongodb	2026-11-26T16:13:40Z	1.0.1
+7.8.2	named	io.github.openfeign.querydsl	querydsl-jpa	2026-11-26T19:47:58Z	1.0.1
