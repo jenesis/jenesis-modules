@@ -3,3 +3,7 @@
 1.9.41		2026-11-23T10:44:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/apprunner-mingwx64/1.9.41/apprunner-mingwx64-1.9.41.jar returned status 404
 1.9.42		2026-11-23T10:44:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/apprunner-mingwx64/1.9.42/apprunner-mingwx64-1.9.42.jar returned status 404
 1.9.43		2026-11-23T10:44:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/apprunner-mingwx64/1.9.43/apprunner-mingwx64-1.9.43.jar returned status 404
+1.9.44		2026-11-28T05:08:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/apprunner-mingwx64/1.9.44/apprunner-mingwx64-1.9.44.jar returned status 404
+1.9.45		2026-11-28T05:08:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/apprunner-mingwx64/1.9.45/apprunner-mingwx64-1.9.45.jar returned status 404
+1.9.46		2026-11-28T05:08:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/apprunner-mingwx64/1.9.46/apprunner-mingwx64-1.9.46.jar returned status 404
+1.9.47		2026-11-28T05:08:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/apprunner-mingwx64/1.9.47/apprunner-mingwx64-1.9.47.jar returned status 404
