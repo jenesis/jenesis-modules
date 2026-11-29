@@ -21,6 +21,7 @@
 2.1.4	named	org.apache.doris	hive-catalog-shade
 2.1.3	named	org.apache.doris	hive-catalog-shade
 2.1.2	named	org.apache.doris	hive-catalog-shade
+2.1.1	named	org.apache.paimon	paimon-spark4-common_2.13
 2.1.0	named	org.apache.datasketches	datasketches-memory
 2.0.0	named	org.apache.datasketches	datasketches-memory
 1.12.0	named	org.apache.iceberg	iceberg-flink-runtime-1.20

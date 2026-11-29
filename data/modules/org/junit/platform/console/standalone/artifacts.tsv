@@ -14,6 +14,7 @@
 6.0.0-RC1	automatic	org.junit.platform	junit-platform-console-standalone
 6.0.0-M2	automatic	org.junit.platform	junit-platform-console-standalone
 6.0.0-M1	automatic	org.junit.platform	junit-platform-console-standalone
+1.14.5	automatic	org.junit.platform	junit-platform-console-standalone
 1.14.4	automatic	org.junit.platform	junit-platform-console-standalone
 1.14.3	automatic	org.junit.platform	junit-platform-console-standalone
 1.14.2	automatic	org.junit.platform	junit-platform-console-standalone
