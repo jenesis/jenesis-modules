@@ -32,3 +32,5 @@
 0.41.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/team/razz/eva/eva-bom/0.41.0/eva-bom-0.41.0.jar returned status 404
 0.42.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/team/razz/eva/eva-bom/0.42.0/eva-bom-0.42.0.jar returned status 404
 0.43.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/team/razz/eva/eva-bom/0.43.0/eva-bom-0.43.0.jar returned status 404
+0.44.0		2026-11-28T09:00:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/team/razz/eva/eva-bom/0.44.0/eva-bom-0.44.0.jar returned status 404
+0.45.0		2026-11-28T09:00:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/team/razz/eva/eva-bom/0.45.0/eva-bom-0.45.0.jar returned status 404
