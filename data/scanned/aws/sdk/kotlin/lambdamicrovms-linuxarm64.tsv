@@ -3,3 +3,7 @@
 1.9.41		2026-11-23T11:04:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/lambdamicrovms-linuxarm64/1.9.41/lambdamicrovms-linuxarm64-1.9.41.jar returned status 404
 1.9.42		2026-11-23T11:04:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/lambdamicrovms-linuxarm64/1.9.42/lambdamicrovms-linuxarm64-1.9.42.jar returned status 404
 1.9.43		2026-11-23T11:04:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/lambdamicrovms-linuxarm64/1.9.43/lambdamicrovms-linuxarm64-1.9.43.jar returned status 404
+1.9.44		2026-11-28T05:23:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/lambdamicrovms-linuxarm64/1.9.44/lambdamicrovms-linuxarm64-1.9.44.jar returned status 404
+1.9.45		2026-11-28T05:23:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/lambdamicrovms-linuxarm64/1.9.45/lambdamicrovms-linuxarm64-1.9.45.jar returned status 404
+1.9.46		2026-11-28T05:23:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/lambdamicrovms-linuxarm64/1.9.46/lambdamicrovms-linuxarm64-1.9.46.jar returned status 404
+1.9.47		2026-11-28T05:23:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/lambdamicrovms-linuxarm64/1.9.47/lambdamicrovms-linuxarm64-1.9.47.jar returned status 404
