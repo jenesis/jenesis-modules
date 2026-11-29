@@ -48,3 +48,5 @@
 1.57.4		2026-11-23T13:03:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/solibo/oss/sdk-api-task-js/1.57.4/sdk-api-task-js-1.57.4.jar returned status 404
 1.57.5		2026-11-23T13:03:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/solibo/oss/sdk-api-task-js/1.57.5/sdk-api-task-js-1.57.5.jar returned status 404
 1.57.6		2026-11-23T13:03:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/solibo/oss/sdk-api-task-js/1.57.6/sdk-api-task-js-1.57.6.jar returned status 404
+1.58.1		2026-11-28T07:56:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/solibo/oss/sdk-api-task-js/1.58.1/sdk-api-task-js-1.58.1.jar returned status 404
+1.58.2		2026-11-28T07:56:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/solibo/oss/sdk-api-task-js/1.58.2/sdk-api-task-js-1.58.2.jar returned status 404
