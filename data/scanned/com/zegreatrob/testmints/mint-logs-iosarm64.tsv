@@ -130,6 +130,8 @@
 12.7.0	metadata	2026-11-12T22:56:16Z	
 12.7.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/testmints/mint-logs-iosarm64/12.7.1/mint-logs-iosarm64-12.7.1.jar returned status 404
 12.7.1	metadata	2026-11-13T18:55:19Z	
+12.7.10		2026-11-28T06:30:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/testmints/mint-logs-iosarm64/12.7.10/mint-logs-iosarm64-12.7.10.jar returned status 404
+12.7.10	metadata	2026-11-28T06:30:14Z	
 12.7.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/testmints/mint-logs-iosarm64/12.7.2/mint-logs-iosarm64-12.7.2.jar returned status 404
 12.7.2	metadata	2026-11-13T19:11:25Z	
 12.7.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/testmints/mint-logs-iosarm64/12.7.3/mint-logs-iosarm64-12.7.3.jar returned status 404

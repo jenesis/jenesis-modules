@@ -39,3 +39,4 @@
 4.0.0	named	com.solacecoe.connectors	pubsubplus-connector-spark	2026-08-07T14:29:42Z	2.0.78.Final
 4.50.0	named	com.azure.cosmos.spark	azure-cosmos-spark_4-0_2-13	2026-09-22T22:16:13Z	2.0.70.Final
 4.50.0	named	com.azure.cosmos.spark	azure-cosmos-spark_4-1_2-13	2026-09-22T22:16:13Z	2.0.74.Final
+1.0.0	named	com.viveworks.appbase	appbase-config-wizard	2026-11-27T13:30:26Z	2.0.81.Final

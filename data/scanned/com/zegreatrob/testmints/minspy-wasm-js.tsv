@@ -241,6 +241,7 @@
 12.6.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/testmints/minspy-wasm-js/12.6.9/minspy-wasm-js-12.6.9.jar returned status 404
 12.7.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/testmints/minspy-wasm-js/12.7.0/minspy-wasm-js-12.7.0.jar returned status 404
 12.7.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/testmints/minspy-wasm-js/12.7.1/minspy-wasm-js-12.7.1.jar returned status 404
+12.7.10		2026-11-28T06:30:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/testmints/minspy-wasm-js/12.7.10/minspy-wasm-js-12.7.10.jar returned status 404
 12.7.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/testmints/minspy-wasm-js/12.7.2/minspy-wasm-js-12.7.2.jar returned status 404
 12.7.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/testmints/minspy-wasm-js/12.7.3/minspy-wasm-js-12.7.3.jar returned status 404
 12.7.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/testmints/minspy-wasm-js/12.7.4/minspy-wasm-js-12.7.4.jar returned status 404

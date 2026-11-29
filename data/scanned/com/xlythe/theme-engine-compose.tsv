@@ -1,0 +1,2 @@
+3.0.0		2026-11-28T06:28:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/xlythe/theme-engine-compose/3.0.0/theme-engine-compose-3.0.0.jar returned status 404
+3.0.1		2026-11-28T06:28:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/xlythe/theme-engine-compose/3.0.1/theme-engine-compose-3.0.1.jar returned status 404
