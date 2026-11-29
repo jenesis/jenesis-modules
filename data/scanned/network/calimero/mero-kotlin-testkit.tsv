@@ -2,3 +2,6 @@
 1.0.0-rc.33		2026-11-23T13:01:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/network/calimero/mero-kotlin-testkit/1.0.0-rc.33/mero-kotlin-testkit-1.0.0-rc.33.jar returned status 404
 1.0.0-rc.34		2026-11-23T13:01:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/network/calimero/mero-kotlin-testkit/1.0.0-rc.34/mero-kotlin-testkit-1.0.0-rc.34.jar returned status 404
 1.0.0-rc.35		2026-11-23T13:01:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/network/calimero/mero-kotlin-testkit/1.0.0-rc.35/mero-kotlin-testkit-1.0.0-rc.35.jar returned status 404
+1.0.0-rc.36		2026-11-28T07:54:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/network/calimero/mero-kotlin-testkit/1.0.0-rc.36/mero-kotlin-testkit-1.0.0-rc.36.jar returned status 404
+1.0.0-rc.37		2026-11-28T07:54:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/network/calimero/mero-kotlin-testkit/1.0.0-rc.37/mero-kotlin-testkit-1.0.0-rc.37.jar returned status 404
+1.0.0-rc.38		2026-11-28T07:54:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/network/calimero/mero-kotlin-testkit/1.0.0-rc.38/mero-kotlin-testkit-1.0.0-rc.38.jar returned status 404
