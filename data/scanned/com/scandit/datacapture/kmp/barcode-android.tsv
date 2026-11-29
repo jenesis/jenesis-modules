@@ -6,3 +6,4 @@
 8.7.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/scandit/datacapture/kmp/barcode-android/8.7.0/barcode-android-8.7.0.jar returned status 404
 8.7.0-beta.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/scandit/datacapture/kmp/barcode-android/8.7.0-beta.1/barcode-android-8.7.0-beta.1.jar returned status 404
 8.7.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/scandit/datacapture/kmp/barcode-android/8.7.1/barcode-android-8.7.1.jar returned status 404
+8.7.2		2026-11-28T06:16:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/scandit/datacapture/kmp/barcode-android/8.7.2/barcode-android-8.7.2.jar returned status 404
