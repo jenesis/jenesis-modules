@@ -3,3 +3,7 @@
 1.9.41		2026-11-23T11:16:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/s3-linuxarm64/1.9.41/s3-linuxarm64-1.9.41.jar returned status 404
 1.9.42		2026-11-23T11:16:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/s3-linuxarm64/1.9.42/s3-linuxarm64-1.9.42.jar returned status 404
 1.9.43		2026-11-23T11:16:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/s3-linuxarm64/1.9.43/s3-linuxarm64-1.9.43.jar returned status 404
+1.9.44		2026-11-28T05:32:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/s3-linuxarm64/1.9.44/s3-linuxarm64-1.9.44.jar returned status 404
+1.9.45		2026-11-28T05:32:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/s3-linuxarm64/1.9.45/s3-linuxarm64-1.9.45.jar returned status 404
+1.9.46		2026-11-28T05:32:16Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/s3-linuxarm64/1.9.46/s3-linuxarm64-1.9.46.jar returned status 404
+1.9.47		2026-11-28T05:32:16Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/s3-linuxarm64/1.9.47/s3-linuxarm64-1.9.47.jar returned status 404
