@@ -14,3 +14,12 @@
 7.0.0	named	com.smartystreets.api	smartystreets-java-sdk	2026-06-23T18:48:58Z	3.0.4
 7.1.0	named	com.smartystreets.api	smartystreets-java-sdk	2026-06-24T19:58:58Z	3.0.4
 7.2.0	named	com.smartystreets.api	smartystreets-java-sdk	2026-07-08T22:14:27Z	3.0.4
+10.4.0	named	org.telegram	telegrambots-abilities	2026-11-24T00:51:14Z	3.0.3
+10.4.0	named	org.telegram	telegrambots-client	2026-11-24T00:51:14Z	3.0.3
+10.4.0	named	org.telegram	telegrambots-client-jetty-adapter	2026-11-24T00:51:14Z	3.0.3
+10.4.0	named	org.telegram	telegrambots-extensions	2026-11-24T00:51:14Z	3.0.3
+10.4.0	named	org.telegram	telegrambots-longpolling	2026-11-24T00:51:14Z	3.0.3
+10.4.0	named	org.telegram	telegrambots-meta	2026-11-24T00:51:14Z	3.0.3
+10.4.0	named	org.telegram	telegrambots-springboot-webhook-starter	2026-11-24T00:51:14Z	3.0.3
+10.4.0	named	org.telegram	telegrambots-springboot-longpolling-starter	2026-11-24T00:51:15Z	3.0.3
+10.4.0	named	org.telegram	telegrambots-webhook	2026-11-24T00:51:15Z	3.0.3
