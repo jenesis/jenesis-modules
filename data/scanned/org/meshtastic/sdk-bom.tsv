@@ -1,2 +1,4 @@
 0.1.0		2026-07-17T13:36:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/meshtastic/sdk-bom/0.1.0/sdk-bom-0.1.0.jar returned status 404
 0.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/meshtastic/sdk-bom/0.2.0/sdk-bom-0.2.0.jar returned status 404
+0.3.0		2026-11-28T08:31:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/meshtastic/sdk-bom/0.3.0/sdk-bom-0.3.0.jar returned status 404
+0.3.1		2026-11-28T08:31:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/meshtastic/sdk-bom/0.3.1/sdk-bom-0.3.1.jar returned status 404

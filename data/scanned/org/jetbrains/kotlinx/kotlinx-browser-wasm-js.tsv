@@ -4,3 +4,5 @@
 0.3.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlinx/kotlinx-browser-wasm-js/0.3.1/kotlinx-browser-wasm-js-0.3.1.jar returned status 404
 0.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlinx/kotlinx-browser-wasm-js/0.4/kotlinx-browser-wasm-js-0.4.jar returned status 404
 0.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlinx/kotlinx-browser-wasm-js/0.5.0/kotlinx-browser-wasm-js-0.5.0.jar returned status 404
+0.6.0		2026-11-28T08:27:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlinx/kotlinx-browser-wasm-js/0.6.0/kotlinx-browser-wasm-js-0.6.0.jar returned status 404
+0.6.1		2026-11-28T08:27:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlinx/kotlinx-browser-wasm-js/0.6.1/kotlinx-browser-wasm-js-0.6.1.jar returned status 404
