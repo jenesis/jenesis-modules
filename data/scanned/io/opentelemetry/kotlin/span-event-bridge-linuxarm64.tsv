@@ -1,1 +1,2 @@
 0.10.0		2026-11-05T16:22:29Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/opentelemetry/kotlin/span-event-bridge-linuxarm64/0.10.0/span-event-bridge-linuxarm64-0.10.0.jar returned status 404
+0.11.0		2026-11-28T07:34:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/opentelemetry/kotlin/span-event-bridge-linuxarm64/0.11.0/span-event-bridge-linuxarm64-0.11.0.jar returned status 404

@@ -1944,3 +1944,14 @@ io.quarkus.jlink.launcher
 io.quarkus.jlink
 io.quarkus.launcher
 jakarta.annotation
+io.quarkus.dev.spi
+io.quarkus.core
+io.quarkus.commons.classloading
+io.quarkus.changeagent
+io.quarkus.bootstrap.runner
+io.quarkus.arc
+io.qameta.allure.maven
+io.pebbletemplates.spring
+io.pebbletemplates.spring.boot
+io.pebbletemplates
+com.github.benmanes.caffeine
