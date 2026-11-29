@@ -376,3 +376,6 @@
 4.1.140.Final	automatic	io.netty	netty-codec-http	2026-11-02T19:27:10Z	
 4.2.21.Final	named	io.netty	netty-codec-http	2026-11-16T17:39:49Z	4.2.21.Final
 4.1.141.Final	automatic	io.netty	netty-codec-http	2026-11-16T18:24:21Z	
+3.4.0	named	org.apache.tika	tika-fetcher-s3	2026-11-20T11:14:51Z	4.2.21.Final
+3.4.0	named	org.apache.tika	tika-emitter-s3	2026-11-20T11:19:54Z	4.2.21.Final
+3.4.0	named	org.apache.tika	tika-pipes-iterator-s3	2026-11-20T11:23:42Z	4.2.21.Final

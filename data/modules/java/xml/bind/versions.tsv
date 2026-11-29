@@ -1604,4 +1604,10 @@
 1.30.4	named	org.verapdf.apps	gui	2026-11-10T13:00:54Z	
 1.30.4	named	org.verapdf.apps	gui-arlington	2026-11-10T13:00:54Z	
 9.23.0	named	org.icij.extract	extract-cli	2026-11-13T17:06:51Z	
+2.1.1	named	org.apache.paimon	paimon-oss-impl	2026-11-18T08:15:08Z	
+2.1.1	named	org.apache.paimon	paimon-gs-impl	2026-11-18T08:15:27Z	
+2.1.1	named	org.apache.paimon	paimon-gs	2026-11-18T08:15:52Z	
+2.1.1	named	org.apache.paimon	paimon-oss	2026-11-18T08:16:09Z	
+2.1.1	named	org.apache.paimon	paimon-cosn-impl	2026-11-18T08:17:20Z	
+2.1.1	named	org.apache.paimon	paimon-cosn	2026-11-18T08:17:46Z	
 1.0.0-rc.1	named	io.inji.certify	mosip-identity-certify-plugin	2026-11-18T10:45:13Z	

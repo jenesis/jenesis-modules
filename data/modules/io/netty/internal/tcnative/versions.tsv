@@ -1056,6 +1056,10 @@
 1.6.0	named	com.google.cloud.spark.spanner	spark-4.1-spanner	2026-11-18T22:16:00Z	2.0.81.Final
 1.6.0	named	com.google.cloud.spark.spanner	spark-4.2-spanner	2026-11-18T22:16:00Z	2.0.81.Final
 1.3.13	named	ai.chalk	chalk-java-shaded	2026-11-19T21:16:07Z	2.0.81.Final
+3.4.0	named	org.apache.tika	tika-fetcher-gcs	2026-11-20T11:16:09Z	2.0.81.Final
+3.4.0	named	org.apache.tika	tika-emitter-gcs	2026-11-20T11:21:06Z	2.0.81.Final
+3.4.0	named	org.apache.tika	tika-pipes-iterator-gcs	2026-11-20T11:25:33Z	2.0.81.Final
+3.4.0	named	org.apache.tika	tika-grpc	2026-11-20T11:28:35Z	2.0.81.Final
 1.3.14	named	ai.chalk	chalk-java-shaded	2026-11-20T19:38:25Z	2.0.81.Final
 0.4.17	named	com.salesforce.multicloudj	multicloudj-examples	2026-11-20T23:24:14Z	2.0.75.Final
 5.5.0	named	org.finos.legend.engine	legend-engine-xt-relationalStore-spanner-jdbc-shaded	2026-11-25T08:54:54Z	2.0.72.Final

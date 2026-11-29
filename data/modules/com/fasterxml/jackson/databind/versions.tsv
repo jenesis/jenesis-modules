@@ -4626,6 +4626,9 @@ master-rc-daily	named	io.streamnative	pulsar-client-2x-shaded	2023-02-08T12:24:5
 2.3.0	named	io.github.quantumquestx	triviathrone-system-api	2026-11-19T21:30:42Z	2.21.7
 2.3.1	named	io.github.quantumquestx	triviathrone-game-api	2026-11-19T22:30:30Z	2.21.7
 2.3.1	named	io.github.quantumquestx	triviathrone-system-api	2026-11-19T22:30:30Z	2.21.7
+3.4.0	named	org.apache.tika	tika-detector-siegfried	2026-11-20T11:00:35Z	2.23.0
+3.4.0	named	org.apache.tika	tika-detector-magika	2026-11-20T11:00:52Z	2.23.0
+3.4.0	named	org.apache.tika	tika-pipes-reporter-fs-status	2026-11-20T11:27:22Z	2.23.0
 2.3.2	named	io.github.quantumquestx	triviathrone-game-api	2026-11-20T15:16:10Z	2.21.7
 2.3.2	named	io.github.quantumquestx	triviathrone-system-api	2026-11-20T15:16:10Z	2.21.7
 2.3.3	named	io.github.quantumquestx	triviathrone-game-api	2026-11-20T17:51:57Z	2.21.7
