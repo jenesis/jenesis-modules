@@ -13,3 +13,4 @@
 1.0.0-alpha09		2026-11-23T12:27:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/asnaeb/krouter-js/1.0.0-alpha09/krouter-js-1.0.0-alpha09.jar returned status 404
 1.0.0-alpha10		2026-11-23T12:27:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/asnaeb/krouter-js/1.0.0-alpha10/krouter-js-1.0.0-alpha10.jar returned status 404
 1.0.0-alpha11		2026-11-23T12:27:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/asnaeb/krouter-js/1.0.0-alpha11/krouter-js-1.0.0-alpha11.jar returned status 404
+1.0.0-alpha12		2026-11-28T07:03:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/asnaeb/krouter-js/1.0.0-alpha12/krouter-js-1.0.0-alpha12.jar returned status 404
