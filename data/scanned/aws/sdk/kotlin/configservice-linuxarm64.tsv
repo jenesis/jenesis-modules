@@ -3,3 +3,7 @@
 1.9.41		2026-11-23T10:51:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/configservice-linuxarm64/1.9.41/configservice-linuxarm64-1.9.41.jar returned status 404
 1.9.42		2026-11-23T10:51:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/configservice-linuxarm64/1.9.42/configservice-linuxarm64-1.9.42.jar returned status 404
 1.9.43		2026-11-23T10:51:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/configservice-linuxarm64/1.9.43/configservice-linuxarm64-1.9.43.jar returned status 404
+1.9.44		2026-11-28T05:13:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/configservice-linuxarm64/1.9.44/configservice-linuxarm64-1.9.44.jar returned status 404
+1.9.45		2026-11-28T05:13:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/configservice-linuxarm64/1.9.45/configservice-linuxarm64-1.9.45.jar returned status 404
+1.9.46		2026-11-28T05:13:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/configservice-linuxarm64/1.9.46/configservice-linuxarm64-1.9.46.jar returned status 404
+1.9.47		2026-11-28T05:13:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/configservice-linuxarm64/1.9.47/configservice-linuxarm64-1.9.47.jar returned status 404

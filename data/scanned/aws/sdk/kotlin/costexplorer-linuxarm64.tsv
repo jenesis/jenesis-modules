@@ -3,3 +3,7 @@
 1.9.41		2026-11-23T10:53:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/costexplorer-linuxarm64/1.9.41/costexplorer-linuxarm64-1.9.41.jar returned status 404
 1.9.42		2026-11-23T10:53:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/costexplorer-linuxarm64/1.9.42/costexplorer-linuxarm64-1.9.42.jar returned status 404
 1.9.43		2026-11-23T10:53:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/costexplorer-linuxarm64/1.9.43/costexplorer-linuxarm64-1.9.43.jar returned status 404
+1.9.44		2026-11-28T05:14:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/costexplorer-linuxarm64/1.9.44/costexplorer-linuxarm64-1.9.44.jar returned status 404
+1.9.45		2026-11-28T05:14:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/costexplorer-linuxarm64/1.9.45/costexplorer-linuxarm64-1.9.45.jar returned status 404
+1.9.46		2026-11-28T05:14:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/costexplorer-linuxarm64/1.9.46/costexplorer-linuxarm64-1.9.46.jar returned status 404
+1.9.47		2026-11-28T05:14:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/costexplorer-linuxarm64/1.9.47/costexplorer-linuxarm64-1.9.47.jar returned status 404
