@@ -8,3 +8,4 @@
 2.1.5		2026-09-23T08:51:17Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/net/clever-vpn/clever-vpn-android-kit/2.1.5/clever-vpn-android-kit-2.1.5.jar returned status 404
 2.1.6		2026-10-12T15:25:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/net/clever-vpn/clever-vpn-android-kit/2.1.6/clever-vpn-android-kit-2.1.6.jar returned status 404
 2.1.7		2026-10-17T02:36:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/net/clever-vpn/clever-vpn-android-kit/2.1.7/clever-vpn-android-kit-2.1.7.jar returned status 404
+2.1.8		2026-11-28T07:53:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/net/clever-vpn/clever-vpn-android-kit/2.1.8/clever-vpn-android-kit-2.1.8.jar returned status 404

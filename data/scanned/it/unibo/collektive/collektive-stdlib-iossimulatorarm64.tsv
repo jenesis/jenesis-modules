@@ -794,3 +794,7 @@
 29.0.1-dev03+cb604785	metadata	2026-11-19T10:23:48Z	
 30.0.0		2026-11-19T10:23:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/unibo/collektive/collektive-stdlib-iossimulatorarm64/30.0.0/collektive-stdlib-iossimulatorarm64-30.0.0.jar returned status 404
 30.0.0	metadata	2026-11-19T10:23:48Z	
+30.0.1		2026-11-28T07:52:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/unibo/collektive/collektive-stdlib-iossimulatorarm64/30.0.1/collektive-stdlib-iossimulatorarm64-30.0.1.jar returned status 404
+30.0.1	metadata	2026-11-28T07:52:32Z	
+31.0.0		2026-11-28T07:52:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/unibo/collektive/collektive-stdlib-iossimulatorarm64/31.0.0/collektive-stdlib-iossimulatorarm64-31.0.0.jar returned status 404
+31.0.0	metadata	2026-11-28T07:52:32Z	

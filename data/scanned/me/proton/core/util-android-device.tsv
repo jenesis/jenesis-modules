@@ -122,3 +122,4 @@
 36.7.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/core/util-android-device/36.7.1/util-android-device-36.7.1.jar returned status 404
 36.8.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/core/util-android-device/36.8.0/util-android-device-36.8.0.jar returned status 404
 36.8.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/core/util-android-device/36.8.1/util-android-device-36.8.1.jar returned status 404
+37.0.0		2026-11-28T07:53:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/core/util-android-device/37.0.0/util-android-device-37.0.0.jar returned status 404

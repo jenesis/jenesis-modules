@@ -43,3 +43,4 @@
 5.8.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/kr/co/mightymedia/adsyn2/5.8.3/adsyn2-5.8.3.jar returned status 404
 5.8.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/kr/co/mightymedia/adsyn2/5.8.4/adsyn2-5.8.4.jar returned status 404
 5.8.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/kr/co/mightymedia/adsyn2/5.8.5/adsyn2-5.8.5.jar returned status 404
+5.8.6		2026-11-28T07:52:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/kr/co/mightymedia/adsyn2/5.8.6/adsyn2-5.8.6.jar returned status 404

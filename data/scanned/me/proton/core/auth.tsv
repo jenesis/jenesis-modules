@@ -192,6 +192,7 @@
 36.7.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/core/auth/36.7.1/auth-36.7.1.jar returned status 404
 36.8.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/core/auth/36.8.0/auth-36.8.0.jar returned status 404
 36.8.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/core/auth/36.8.1/auth-36.8.1.jar returned status 404
+37.0.0		2026-11-28T07:53:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/core/auth/37.0.0/auth-37.0.0.jar returned status 404
 4.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/core/auth/4.0.0/auth-4.0.0.jar returned status 404
 4.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/core/auth/4.1.0/auth-4.1.0.jar returned status 404
 5.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/core/auth/5.0.0/auth-5.0.0.jar returned status 404

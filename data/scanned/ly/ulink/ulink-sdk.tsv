@@ -18,3 +18,4 @@
 1.2.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ly/ulink/ulink-sdk/1.2.2/ulink-sdk-1.2.2.jar returned status 404
 1.2.3		2026-10-05T09:06:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ly/ulink/ulink-sdk/1.2.3/ulink-sdk-1.2.3.jar returned status 404
 1.2.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ly/ulink/ulink-sdk/1.2.4/ulink-sdk-1.2.4.jar returned status 404
+1.2.5		2026-11-28T07:52:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ly/ulink/ulink-sdk/1.2.5/ulink-sdk-1.2.5.jar returned status 404

@@ -139,6 +139,7 @@
 36.7.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/core/metrics/36.7.1/metrics-36.7.1.jar returned status 404
 36.8.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/core/metrics/36.8.0/metrics-36.8.0.jar returned status 404
 36.8.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/core/metrics/36.8.1/metrics-36.8.1.jar returned status 404
+37.0.0		2026-11-28T07:53:29Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/core/metrics/37.0.0/metrics-37.0.0.jar returned status 404
 7.1.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/core/metrics/7.1.1/metrics-7.1.1.jar returned status 404
 7.1.10			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/core/metrics/7.1.10/metrics-7.1.10.jar returned status 404
 7.1.11			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/core/metrics/7.1.11/metrics-7.1.11.jar returned status 404

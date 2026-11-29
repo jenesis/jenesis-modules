@@ -320,4 +320,5 @@ unspecified	named	dev.robocode.tankroyale	robocode-tankroyale-runner	2026-04-05T
 2.5.0-RC	named	org.jetbrains.kotlin	typescript-export-standalone-embeddable	2026-11-11T08:15:09Z	
 1.13.0	named	org.jetbrains.kotlinx	kotlinx-serialization-core-jvm	2026-11-11T18:45:20Z	
 2.5.0-RC-0.15.0	named	love.forte.plugin.suspend-transform	suspend-transform-plugin-embeddable	2026-11-14T08:24:54Z	
+1.5.0	named	lol.simeon	testify-helper-plugin	2026-11-24T21:01:08Z	
 2.5.0-RC2	named	org.jetbrains.kotlin	typescript-export-standalone-embeddable	2026-11-25T07:50:12Z	
