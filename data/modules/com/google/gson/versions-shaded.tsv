@@ -7366,3 +7366,6 @@
 2.6.1	named	com.aliyun	agentloop20260520	2026-11-23T07:25:12Z	2.11.0
 1.5.0	named	com.aliyun	marketing_event20210101	2026-11-23T08:00:11Z	2.11.0
 4.0.1	named	com.aliyun	saf20190521	2026-11-23T08:55:06Z	2.11.0
+4.0.1	named	io.quarkus	quarkus-grpc-protoc-plugin	2026-11-25T09:05:38Z	2.10
+3.33.5	named	io.quarkus	quarkus-grpc-protoc-plugin	2026-11-25T14:05:35Z	2.10
+3.40.2	named	io.quarkus	quarkus-grpc-protoc-plugin	2026-11-25T14:51:08Z	2.10

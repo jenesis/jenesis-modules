@@ -739,3 +739,9 @@
 2.2.16	named	com.alibaba.polardbx	polardbx-connector-java	2026-11-20T06:24:31Z	3.6.3
 0.128.10	named	io.simpleishard	trino-file	2026-11-23T00:05:31Z	3.6.1
 0.128.10	named	io.simpleishard	govdata	2026-11-23T00:06:27Z	3.6.1
+0.130.0	named	io.simpleishard	govdata	2026-11-26T19:09:14Z	3.6.1
+0.130.0	named	io.simpleishard	trino-file	2026-11-26T19:09:17Z	3.6.1
+0.131.0	named	io.simpleishard	trino-file	2026-11-27T03:16:58Z	3.6.1
+0.131.0	named	io.simpleishard	govdata	2026-11-27T03:17:30Z	3.6.1
+0.131.1	named	io.simpleishard	govdata	2026-11-27T06:20:19Z	3.6.1
+0.131.1	named	io.simpleishard	trino-file	2026-11-27T06:26:32Z	3.6.1
