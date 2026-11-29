@@ -538,3 +538,4 @@
 3.1.0	named	org.apache.seatunnel	connector-google-analytics4	2026-11-14T17:58:52Z	2.38.0
 3.1.0	named	org.apache.seatunnel	connector-google-bigtable	2026-11-14T18:05:20Z	2.26.1
 2.53.0	named	com.google.errorprone	error_prone_annotations	2026-11-18T11:16:18Z	2.53.0
+1.4.4	named	io.okdp	okdp-spark-auth-filter	2026-11-27T15:43:55Z	2.36.0

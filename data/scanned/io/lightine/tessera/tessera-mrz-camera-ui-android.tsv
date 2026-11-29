@@ -3,3 +3,5 @@
 0.5.3			
 0.6.0			
 0.7.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/lightine/tessera/tessera-mrz-camera-ui-android/0.7.0/tessera-mrz-camera-ui-android-0.7.0.jar returned status 404
+1.0.0		2026-11-28T07:30:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/lightine/tessera/tessera-mrz-camera-ui-android/1.0.0/tessera-mrz-camera-ui-android-1.0.0.jar returned status 404
+1.1.0		2026-11-28T07:30:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/lightine/tessera/tessera-mrz-camera-ui-android/1.1.0/tessera-mrz-camera-ui-android-1.1.0.jar returned status 404

@@ -25,3 +25,4 @@
 0.8.5		2026-06-01T14:17:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/livehive/livehive/0.8.5/livehive-0.8.5.jar returned status 404
 0.8.6		2026-06-15T07:19:11Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/livehive/livehive/0.8.6/livehive-0.8.6.jar returned status 404
 0.8.7		2026-06-16T10:25:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/livehive/livehive/0.8.7/livehive-0.8.7.jar returned status 404
+0.8.8		2026-11-28T07:30:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/livehive/livehive/0.8.8/livehive-0.8.8.jar returned status 404

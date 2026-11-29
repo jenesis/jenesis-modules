@@ -68,4 +68,5 @@
 4.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mavsdk/mavsdk-server/4.1.0/mavsdk-server-4.1.0.jar returned status 404
 4.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mavsdk/mavsdk-server/4.2.0/mavsdk-server-4.2.0.jar returned status 404
 4.2.1		2026-11-19T10:10:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mavsdk/mavsdk-server/4.2.1/mavsdk-server-4.2.1.jar returned status 404
+4.3.0		2026-11-28T07:30:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mavsdk/mavsdk-server/4.3.0/mavsdk-server-4.3.0.jar returned status 404
 unspecified			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mavsdk/mavsdk-server/unspecified/mavsdk-server-unspecified.jar returned status 404
