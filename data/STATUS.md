@@ -1,9 +1,9 @@
 # Crawl status
 
-- Updated: 2026-11-29T07:15:12.686461193Z
+- Updated: 2026-11-29T07:15:32.691199215Z
 - Sync mode: INCREMENTAL
-- This run: processed=14337, named=665, automatic=2499, failed=0
-- Throughput: 91 coordinates/sec
+- This run: processed=16385, named=679, automatic=2549, failed=0
+- Throughput: 93 coordinates/sec
 - Current chunk started: 2026-11-29T07:12:36.265172081Z
 - Last applied index chunk: 944
 - Index chain id: `1318453614498`
