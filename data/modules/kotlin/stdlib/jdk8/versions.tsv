@@ -1976,3 +1976,4 @@ wire-hashing	named	io.github.graphdsl	graphdsl-gradle-plugin	2026-09-25T18:21:16
 7.8.6	named	com.newrelic.agent.android	agent-gradle-plugin	2026-11-23T14:55:35Z	
 7.8.6	named	com.newrelic.agent.android	agent-gradle-plugin-static	2026-11-23T14:55:35Z	
 2.5.0-RC2	named	org.jetbrains.kotlin	kotlin-stdlib-jdk8	2026-11-25T07:50:11Z	
+3.10.19	named	com.aliyun.odps	odps-jdbc	2026-11-27T07:30:54Z	

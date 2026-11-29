@@ -1,0 +1,8 @@
+0.2.0-preview.2		2026-11-28T05:42:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/codes/draeger/ktserve-macosarm64/0.2.0-preview.2/ktserve-macosarm64-0.2.0-preview.2.jar returned status 404
+0.2.0-preview.2	metadata	2026-11-28T05:42:08Z	
+0.2.0-preview.3		2026-11-28T05:42:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/codes/draeger/ktserve-macosarm64/0.2.0-preview.3/ktserve-macosarm64-0.2.0-preview.3.jar returned status 404
+0.2.0-preview.3	metadata	2026-11-28T05:42:08Z	
+0.3.0		2026-11-28T05:42:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/codes/draeger/ktserve-macosarm64/0.3.0/ktserve-macosarm64-0.3.0.jar returned status 404
+0.3.0	metadata	2026-11-28T05:42:08Z	
+0.4.0		2026-11-28T05:42:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/codes/draeger/ktserve-macosarm64/0.4.0/ktserve-macosarm64-0.4.0.jar returned status 404
+0.4.0	metadata	2026-11-28T05:42:08Z	

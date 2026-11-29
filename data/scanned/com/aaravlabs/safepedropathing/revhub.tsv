@@ -5,3 +5,4 @@
 0.1.4		2026-09-17T03:46:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/aaravlabs/safepedropathing/revhub/0.1.4/revhub-0.1.4.jar returned status 404
 0.3.01		2026-09-20T01:06:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/aaravlabs/safepedropathing/revhub/0.3.01/revhub-0.3.01.jar returned status 404
 3.0.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/aaravlabs/safepedropathing/revhub/3.0.2/revhub-3.0.2.jar returned status 404
+3.0.2-1		2026-11-28T05:42:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/aaravlabs/safepedropathing/revhub/3.0.2-1/revhub-3.0.2-1.jar returned status 404
