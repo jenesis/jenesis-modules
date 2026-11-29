@@ -10,3 +10,4 @@
 0.5.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/systems/untangle/kiro-android/0.5.1/kiro-android-0.5.1.jar returned status 404
 0.6.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/systems/untangle/kiro-android/0.6.0/kiro-android-0.6.0.jar returned status 404
 0.6.1		2026-11-19T12:03:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/systems/untangle/kiro-android/0.6.1/kiro-android-0.6.1.jar returned status 404
+0.6.2		2026-11-28T09:00:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/systems/untangle/kiro-android/0.6.2/kiro-android-0.6.2.jar returned status 404

@@ -222,4 +222,6 @@
 0.48.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/crt/aws-crt-android/0.48.5/aws-crt-android-0.48.5.jar returned status 404
 0.49.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/crt/aws-crt-android/0.49.0/aws-crt-android-0.49.0.jar returned status 404
 0.50.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/crt/aws-crt-android/0.50.0/aws-crt-android-0.50.0.jar returned status 404
+0.50.1		2026-11-28T08:54:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/crt/aws-crt-android/0.50.1/aws-crt-android-0.50.1.jar returned status 404
+0.50.2		2026-11-28T08:54:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/crt/aws-crt-android/0.50.2/aws-crt-android-0.50.2.jar returned status 404
 null.null.null			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/crt/aws-crt-android/null.null.null/aws-crt-android-null.null.null.jar returned status 404
