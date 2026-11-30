@@ -1,6 +1,6 @@
 # Module ownership drifters
 
-Generated 2026-11-29. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
+Generated 2026-11-30. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
 
 | Category | Unresolved | Resolved via owners.tsv |
 |---|---:|---:|
@@ -476,7 +476,7 @@ com.sun.xml.txw2  [explicit rule: owned by `org.glassfish.jaxb`; 9 other group(s
     + 4 more: org.soot-oss, com.yotpo, cn.lzgabel.jaxb, org.apache.servicemix.bundles
 kotlinx.coroutines.slf4j  [explicit rule: owned by `org.jetbrains`; 5 other group(s) rejected]
   A * org.jetbrains.kotlinx                2023-03..2026-05 1.11.0               |............=======.|
-  ?   io.github.erenalpaslan               2026-08..2026-11 0.4.0                |...................=|
+  ?   io.github.erenalpaslan               2026-08..2026-11 0.4.0                |..................==|
   A   org.jetbrains.intellij.deps.kotlinx  2025-09..2026-09 1.11.0-intellij-1    |.................===|
   R   jp.co.gahojin.thrifty                2025-02..2025-05 4.6.3                |................=...|
   R   io.github.vooft                      2024-09..2025-02 0.5.4                |...............=....|
@@ -490,7 +490,7 @@ kotlinx.coroutines.core.artifact_disambiguating_module  [explicit rule: owned by
   ?   org.jetbrains.intellij.deps.kotlinx  2026-09..2026-09 1.11.0-intellij-1    |...................=|
 imgui.app  [explicit rule: owned by `io.github.spair`; 1 other group(s) rejected]
   ? * io.github.spair                      2022-12..2026-07 1.92.7.1             |...........========.|
-  ?   io.github.lionblazer                 2026-08..2026-08 1.92.5.1             |...................=|
+  ?   io.github.lionblazer                 2026-08..2026-08 1.92.5.1             |..................=.|
 com.sun.tools.xjc  [explicit rule: owned by `org.glassfish.jaxb`; 4 other group(s) rejected]
   A * org.glassfish.jaxb                   2018-07..2019-01 2.3.2                |...==...............|
   ?   gov.nasa.pds                         2026-06..2026-06 3.2.1                |..................=.|
@@ -904,7 +904,7 @@ ch.qos.logback.classic  [fork: keep `ch.qos.logback`, `com.deltaproto` still pub
   R   org.apache.iotdb                     2023-12..2026-11 2.0.12               |.............=======|
     + 98 more: tools.vitruv, org.apache.zookeeper, org.openldes.ldio, org.jboss.pnc.npm-manipulator, org.chenile, org.springframework.cloud, io.smallrye.reactive, io.camunda, org.alfasoftware, ch.exense.step, org.commonjava.atlas, com.salesforce.cantor, (+86 more)
 org.jetbrains.annotations  [fork: keep `org.jetbrains`, `io.split` still publishes the name]
-  A * org.jetbrains                        2018-09..2026-02 26.1.0               |...================.|
+  A * org.jetbrains                        2018-09..2026-02 26.1.0               |...===============..|
   ?   io.split                             2026-06..2026-11 1.0.0-beta4          |..................==|
   ?   net.finmath                          2026-08..2026-11 4.0.4                |...................=|
   R   com.kinetica                         2025-09..2026-11 7.2.3.33             |.................===|
@@ -1634,7 +1634,7 @@ org.apache.commons.configuration2  [fork: keep `org.apache.commons`, `io.github.
   ?   org.wso2.orbit.org.apache.commons    2026-06..2026-06 2.15.1.wso2v1        |..................=.|
   R   org.neo4j.procedure                  2024-04..2026-01 4.4.0.40             |..............====..|
   R   com.databricks.labs                  2025-05..2026-01 0.6.17               |................==..|
-  R   software.amazon.s3tables             2024-12..2025-08 0.1.8                |...............===..|
+  R   software.amazon.s3tables             2024-12..2025-08 0.1.8                |...............==...|
     + 3 more: com.sonatype.central.testing.amazon, org.bidib.com.github.markusbernhardt, consulting.freiheitsgrade.patched
 com.formdev.flatlaf  [fork: keep `com.formdev`, `net.thevpc.nuts.installers` still publishes the name]
   A * com.formdev                          2019-10..2026-11 3.8                  |.....===============|
@@ -1707,7 +1707,7 @@ org.jboss.logging  [fork: keep `org.jboss.logging`, `org.openldes.ldio` still pu
   A * org.jboss.logging                    2018-02..2026-03 3.6.3.Final          |..=================.|
   ?   org.openldes.ldio                    2026-11..2026-11 3.2.2                |...................=|
   R   io.quarkus                           2024-09..2026-10 4.0.0.Beta2          |...............=====|
-  R   org.jboss.ironjacamar                2026-05..2026-08 1.5.28.Final         |..................==|
+  R   org.jboss.ironjacamar                2026-05..2026-08 1.5.28.Final         |..................=.|
   R   io.appform.ranger                    2025-11..2026-08 2.0.0-RC6            |.................==.|
   R   org.tinystruct                       2026-05..2026-08 1.0.9                |..................=.|
     + 5 more: be.vlaanderen.informatievlaanderen.ldes.ldio, io.mvnpm, ch.nerdin, com.abavilla, com.guicedee.services
@@ -2008,7 +2008,7 @@ tools.jackson.dataformat.yaml  [owned by `tools.jackson.dataformat`; 2 other gro
 tools.jackson.databind  [owned by `tools.jackson.core`; 5 other group(s) shade the name]
   A * tools.jackson.core                   2025-03..2026-11 3.1.9                |................====|
   ?   org.telegram                         2026-11..2026-11 10.4.0               |...................=|
-  ?   de.codelix.commandapi                2026-08..2026-08 4.4.0                |...................=|
+  ?   de.codelix.commandapi                2026-08..2026-08 4.4.0                |..................=.|
   R   com.smartystreets.api                2026-01..2026-07 7.2.0                |.................==.|
   R   software.xdev.mockserver             2026-03..2026-03 2.0.4                |..................=.|
   R   io.github.koinsaari                  2025-11..2025-11 0.1.0                |.................=..|
@@ -2056,7 +2056,7 @@ com.fasterxml.jackson.dataformat.smile  [owned by `com.fasterxml.jackson.datafor
   ?   io.deephaven                         2026-10..2026-11 41.12                |...................=|
   ?   org.apache.pinot                     2026-10..2026-10 1.6.0                |...................=|
   R   com.netflix.spectator                2021-10..2025-08 1.8.17               |.........========...|
-  R   io.acryl                             2024-01..2025-06 1.1.0.3rc1           |..............===...|
+  R   io.acryl                             2024-01..2025-06 1.1.0.3rc1           |.............====...|
     + 4 more: org.apache.hudi, org.pipservices, com.hazelcast.jet, io.trino
 com.fasterxml.jackson.dataformat.cbor  [owned by `com.fasterxml.jackson.dataformat`; 23 other group(s) shade the name]
   A * com.fasterxml.jackson.dataformat     2017-10..2026-11 2.21.9               |.===================|
@@ -2289,7 +2289,7 @@ org.apache.jena.base  [owned by `org.apache.jena`; 1 other group(s) shade the na
   ?   com.vaimee                           2026-06..2026-06 4.3.2                |..................=.|
 org.apache.jena.iri3986x  [owned by `org.apache.jena`; 1 other group(s) shade the name]
   ? * org.apache.jena                      2026-01..2026-11 6.3.0                |.................===|
-  ?   be.ugent.idlab.knows                 2026-08..2026-08 1.5.1                |..................==|
+  ?   be.ugent.idlab.knows                 2026-08..2026-08 1.5.1                |..................=.|
 org.apache.arrow.flight.core  [owned by `org.apache.arrow`; 1 other group(s) shade the name]
   ? * org.apache.arrow                     2024-04..2026-11 20.0.0               |..............======|
   ?   io.mishmash.stacks.patches           2026-03..2026-11 19.0.0-mmio.1.4      |..................==|
@@ -2362,7 +2362,7 @@ org.eclipse.jetty.http2.common  [owned by `org.eclipse.jetty.http2`; 1 other gro
   ?   com.yahoo.vespa                      2026-10..2026-10 8.763.13             |...................=|
 org.eclipse.jetty.compression.gzip  [owned by `org.eclipse.jetty.compression`; 1 other group(s) shade the name]
   ? * org.eclipse.jetty.compression        2024-12..2026-11 12.1.15              |...............=====|
-  ?   ch.exense.step                       2026-08..2026-08 3.30.3               |..................==|
+  ?   ch.exense.step                       2026-08..2026-08 3.30.3               |..................=.|
 org.apache.fory.core  [owned by `org.apache.fory`; 0 other group(s) shade the name]
   ? * org.apache.fory                      2025-06..2026-11 1.7.8                |................====|
   ?   org.apache.pinot                     2026-10..2026-10 1.6.0                |...................=|
@@ -3291,7 +3291,7 @@ org.apache.commons.net  [no clear owner; `commons-net` is earliest and most rece
   ?   org.apache.pinot                     2024-03..2024-03 1.1.0                |..............=.....|
   ?   com.jkoolcloud.tnt4j.streams         2023-11..2023-11 2.0.0                |.............=......|
 org.girod.javafx.svgimage  [no clear owner; `se.alipsa` is earliest and most recent]
-  ? * se.alipsa                            2026-01..2026-02 1.5.1                |.................==.|
+  ? * se.alipsa                            2026-01..2026-02 1.5.1                |.................=..|
   ?   com.sparrowwallet                    2026-11..2026-11 1.1                  |...................=|
 org.newsclub.net.unix  [no clear owner; `com.kohlschutter.junixsocket` is earliest and most recent]
   ? * com.kohlschutter.junixsocket         2018-12..2026-08 2.11.1               |....================|
