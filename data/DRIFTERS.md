@@ -1,6 +1,6 @@
 # Module ownership drifters
 
-Generated 2026-12-02. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
+Generated 2026-12-03. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
 
 | Category | Unresolved | Resolved via owners.tsv |
 |---|---:|---:|
@@ -1250,7 +1250,7 @@ com.github.benmanes.caffeine  [fork: keep `com.github.ben-manes.caffeine`, `io.p
   R   org.openprovenance.prov              2024-10..2026-11 2.5.0                |...............=====|
   ?   org.openldes.ldio                    2026-11..2026-11 3.2.2                |...................=|
   R   nl.basjes.parse.useragent            2022-01..2026-10 8.3.0                |..........==========|
-  R   net.wirelabs                         2026-02..2026-08 1.4.6                |..................=.|
+  R   net.wirelabs                         2026-02..2026-08 1.4.6                |.................==.|
     + 17 more: com.janeluo, io.zeebe.redis, org.kill-bill.billing, org.apache.tinkerpop, com.google.errorprone, org.odftoolkit, io.tileverse.pmtiles, org.opengis.cite, nl.goodbytes.xmpp.xep, org.igniterealtime.whack, be.vlaanderen.informatievlaanderen.ldes.ldio, com.aerospike, (+5 more)
 org.hibernate.orm.core  [fork: keep `org.hibernate`, `org.beangle.hibernate` still publishes the name]
   A * org.hibernate                        2018-01..2026-06 5.3.39.Final         |..=================.|
@@ -1337,7 +1337,7 @@ org.bytedeco.opencv.platform  [fork: keep `org.bytedeco`, `io.github.extractpdf4
 net.dv8tion.jda  [fork: keep `net.dv8tion`, `dev.mineking` still publishes the name]
   A * net.dv8tion                          2021-11..2026-09 6.7.0                |.........===========|
   ?   dev.mineking                         2026-11..2026-11 6.7.0-extension      |...................=|
-  R   net.astr4y                           2026-02..2026-05 0.0.4-alpha_DEV      |..................=.|
+  R   net.astr4y                           2026-02..2026-05 0.0.4-alpha_DEV      |.................==.|
 org.apache.bcel  [fork: keep `org.apache.bcel`, `com.github.kwart.jd` still publishes the name]
   A * org.apache.bcel                      2017-09..2026-11 6.14.0               |.===================|
   R   com.github.kwart.jd                  2025-10..2026-11 1.3.0-RC-1           |.................===|
@@ -1623,7 +1623,7 @@ org.snakeyaml.engine.v2  [fork: keep `org.snakeyaml`, `io.github.baokhang83.mnem
   R   dev.dejvokep                         2024-07..2026-10 1.3.8                |..............======|
   R   org.frankframework                   2025-01..2026-10 9.4.5                |...............=====|
   ?   io.btrace                            2026-07..2026-10 0.29.0               |..................==|
-  R   io.github.ethanz0x0                  2025-08..2026-08 2.0.4                |.................==.|
+  R   io.github.ethanz0x0                  2025-08..2026-08 2.0.4                |................===.|
     + 29 more: com.walmartlabs.concord.k8s, com.datadoghq, org.wildfly.glow, org.apache.zeppelin, io.acryl, io.fabric8, io.strimzi, io.github.phompang, eu.koboo, io.dscope.camel, org.workflomics, org.sonarsource.iac, (+17 more)
 io.github.classgraph.vfs  [fork: keep `io.github.classgraph`, `de.redsix` still publishes the name]
   ? * io.github.classgraph                 2026-10..2026-11 6.0.2                |...................=|
@@ -2443,7 +2443,7 @@ org.jgroups  [owned by `org.jgroups`; 1 other group(s) shade the name]
 org.threeten.extra  [owned by `org.threeten`; 5 other group(s) shade the name]
   A * org.threeten                         2018-01..2026-10 1.11.0               |..==================|
   R   org.yupana                           2022-01..2026-10 0.43.2               |..........==========|
-  ?   fr.insee.trevas                      2026-08..2026-09 2.7.2                |...................=|
+  ?   fr.insee.trevas                      2026-08..2026-09 2.7.2                |..................==|
   R   org.apache.orc                       2020-01..2026-07 1.9.9                |......=============.|
   R   org.liquibase.ext                    2023-11..2023-11 4.25.0               |.............=......|
   R   com.netease.arctic                   2022-12..2022-12 0.4.0                |...........=........|
@@ -3202,7 +3202,7 @@ a2a.transport.server.jsonrpc.http.jvm  [no clear owner; `ai.koog` is earliest an
   ?   com.kreoh.kroog                      2026-08..2026-11 1.3.0-beta-kroog.10  |..................==|
   ?   moe.tlaster.koog                     2026-11..2026-11 1.3.0-beta           |...................=|
 com.querydsl.sql.json  [no clear owner; `io.github.openfeign.querydsl` is earliest and most recent]
-  ? * io.github.openfeign.querydsl         2024-08..2026-11 7.8                  |...............=====|
+  ? * io.github.openfeign.querydsl         2024-08..2026-11 7.8                  |..............======|
   ?   io.github.weir2010                   2026-10..2026-10 8.0                  |...................=|
 org.scala.lang.scala3.presentation.compiler  [no clear owner; `org.scala-lang` is earliest and most recent]
   ? * org.scala-lang                       2023-07..2026-11 3.10.2-RC2           |............========|
