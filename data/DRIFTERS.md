@@ -1,6 +1,6 @@
 # Module ownership drifters
 
-Generated 2026-12-03. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
+Generated 2026-12-04. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
 
 | Category | Unresolved | Resolved via owners.tsv |
 |---|---:|---:|
@@ -71,7 +71,7 @@ kotlin.stdlib  [explicit rule: owned by `org.jetbrains.kotlin`; 239 other group(
   R   ca.acendas                           2025-10..2026-11 2.1.1                |.................===|
   ?   dev.otherlode                        2026-11..2026-11 0.1.1                |...................=|
   R   org.virtuslab                        2023-04..2026-11 1.9.0                |............========|
-  ?   zip.trev.trevrpc                     2026-08..2026-11 1.13.0               |...................=|
+  ?   zip.trev.trevrpc                     2026-08..2026-11 1.13.0               |..................==|
   R   net.corda                            2024-07..2026-11 4.13.5               |..............======|
     + 234 more: com.easemob.im, org.pgpainless, org.apache.seatunnel, dev.bmcreations, io.github.ghosthack, com.tidbcloud, org.jetbrains, com.nhncloud.android, de.darkatra.injector, se.liu.research.hefquin, com.airbnb.viaduct, com.bynder, (+222 more)
 scala.library  [explicit rule: owned by `org.scala-lang`; 3 other group(s) rejected]
@@ -849,7 +849,7 @@ bento.fx  [renamed `software.coley` -> `software.coley.bento-fx` (latest 0.16.0)
   ?   software.coley.bento-fx              2026-07..2026-07 0.16.0               |..................=.|
 com.peruncs.odbjca.api  [renamed `com.peruncs.odbjca` -> `com.peruncs` (latest 0.0.2)]
   ? * com.peruncs.odbjca                   2018-11..2018-11 0.0.1                |...=................|
-  ?   com.peruncs                          2018-11..2018-11 0.0.2                |....=...............|
+  ?   com.peruncs                          2018-11..2018-11 0.0.2                |...=................|
 ```
 
 ## fork (290)
@@ -952,7 +952,7 @@ org.graalvm.truffle  [fork: keep `org.graalvm.truffle`, `org.workflomics` still 
   R   io.camunda.connectors.community      2024-11..2026-09 2.3.0                |...............=====|
     + 32 more: ai.mindconnect, ai.looktech, org.helixflo, com.liquibase.ext, com.walmartlabs.concord.k8s, com.walmartlabs.concord, com.walmartlabs.concord.runtime.v1, com.walmartlabs.concord.runtime.v2, io.knish, io.hyperfoil.tools, org.opensearch.migrations.trafficcapture, sh.oso, (+20 more)
 org.yaml.snakeyaml  [fork: keep `org.yaml`, `org.conductoross` still publishes the name]
-  A * org.yaml                             2019-02..2026-08 2.7                  |....================|
+  A * org.yaml                             2019-02..2026-08 2.7                  |....===============.|
   R   org.conductoross                     2026-03..2026-11 3.34.6-rc4           |..................==|
   R   com.sparkutils                       2024-12..2026-11 0.2.2-RC2            |...............=====|
   R   com.nvidia                           2023-04..2026-11 26.10.3              |............========|
@@ -1270,7 +1270,7 @@ org.apache.logging.log4j  [fork: keep `org.apache.logging.log4j`, `org.biojava` 
     + 331 more: dev.mauch, nl.basjes.parse.useragent, com.ibm.galasa, io.github.egonw, org.wordinator, com.alibaba.ververica, io.github.yuku123, io.github.liangqinxin, dk.dma.ais.lib, io.github.beehive-lab, com.alibaba.dts.client, io.kroxylicious, (+319 more)
 com.h2database  [fork: keep `com.h2database`, `io.vidocq.runtime.extensions.module.repackaged` still publishes the name]
   A * com.h2database                       2019-02..2026-09 2.5.252              |....================|
-  ?   io.vidocq.runtime.extensions.module.repackaged 2026-08..2026-11 0.4.0                |...................=|
+  ?   io.vidocq.runtime.extensions.module.repackaged 2026-08..2026-11 0.4.0                |..................==|
   R   ai.platon.pulsar                     2026-01..2026-01 1.4.197              |.................=..|
   R   net.xdob.h2db                        2022-06..2023-02 2.1.1                |..........===.......|
   R   org.lucee                            2023-01..2023-01 2.1.214.0001L        |...........=........|
@@ -2329,7 +2329,7 @@ com.clickhouse.jdbc  [owned by `com.clickhouse`; 4 other group(s) shade the name
   ?   io.github.tridog                     2026-07..2026-07 0.7.3-2              |..................=.|
   R   org.apache.seatunnel                 2023-10..2024-10 1.0.2                |.............===....|
   R   io.kestra.plugin                     2022-04..2023-03 0.6.1                |..........===.......|
-  R   ru.yandex.clickhouse                 2021-12..2021-12 0.3.2                |..........=.........|
+  R   ru.yandex.clickhouse                 2021-12..2021-12 0.3.2                |.........=..........|
 com.microsoft.onnxruntime  [owned by `com.microsoft.onnxruntime`; 1 other group(s) shade the name]
   ? * com.microsoft.onnxruntime            2020-06..2026-11 1.32.0               |.......=============|
   ?   io.github.eduramiba                  2026-06..2026-06 1.26.0               |..................=.|
@@ -3294,7 +3294,7 @@ org.girod.javafx.svgimage  [no clear owner; `se.alipsa` is earliest and most rec
   ? * se.alipsa                            2026-01..2026-02 1.5.1                |.................=..|
   ?   com.sparrowwallet                    2026-11..2026-11 1.1                  |...................=|
 org.newsclub.net.unix  [no clear owner; `com.kohlschutter.junixsocket` is earliest and most recent]
-  ? * com.kohlschutter.junixsocket         2018-12..2026-08 2.11.1               |....================|
+  ? * com.kohlschutter.junixsocket         2018-12..2026-08 2.11.1               |....===============.|
   ?   net.corda                            2025-09..2026-11 4.14.4               |.................===|
   ?   com.sbbsystems.flink                 2026-01..2026-08 3.5.0                |.................==.|
   ?   net.blahajcloud                      2026-06..2026-06 1.0                  |..................=.|
