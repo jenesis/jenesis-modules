@@ -1,6 +1,6 @@
 # Module ownership drifters
 
-Generated 2026-12-04. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
+Generated 2026-12-05. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
 
 | Category | Unresolved | Resolved via owners.tsv |
 |---|---:|---:|
@@ -889,7 +889,7 @@ org.apache.commons.lang3  [fork: keep `org.apache.commons`, `com.sngular` still 
     + 111 more: no.entur, com.ubs-hainer, org.commonjava.atlas, org.polypheny, com.ascentstream.pulsar, de.knightsoft-net, org.apache.paimon, io.swagger.parser.v3, org.apache.seatunnel, com.aliyun.odps, io.github.luo-zhan, io.streamnative, (+99 more)
 com.networknt.schema  [fork: keep `com.networknt`, `xyz.tcheeric` still publishes the name]
   A * com.networknt                        2023-04..2026-11 3.0.9                |............========|
-  ?   xyz.tcheeric                         2026-08..2026-11 2.4.5                |...................=|
+  ?   xyz.tcheeric                         2026-08..2026-11 2.4.5                |..................==|
   ?   io.krabka                            2026-08..2026-11 1.4.3                |..................==|
   ?   org.apache.flink                     2026-10..2026-10 0.4.0                |...................=|
   R   dev.dokimos                          2026-05..2026-05 0.15.0               |..................=.|
@@ -906,7 +906,7 @@ ch.qos.logback.classic  [fork: keep `ch.qos.logback`, `com.deltaproto` still pub
 org.jetbrains.annotations  [fork: keep `org.jetbrains`, `io.split` still publishes the name]
   A * org.jetbrains                        2018-09..2026-02 26.1.0               |...===============..|
   ?   io.split                             2026-06..2026-11 1.0.0-beta4          |..................==|
-  ?   net.finmath                          2026-08..2026-11 4.0.4                |...................=|
+  ?   net.finmath                          2026-08..2026-11 4.0.4                |..................==|
   R   com.kinetica                         2025-09..2026-11 7.2.3.33             |.................===|
   R   com.microsoft.azure.kusto            2025-10..2026-11 7.1.5                |.................===|
   R   com.qcloud.cos                       2024-03..2026-10 1.6.1-xima.2         |..............======|
@@ -1068,7 +1068,7 @@ io.netty.codec.http2  [fork: keep `io.netty`, `io.camunda.connector` still publi
   ?   io.camunda.connector                 2026-06..2026-11 8.7.35               |..................==|
   R   com.applitools                       2026-05..2026-11 5.95.0               |..................==|
   ?   org.openjproxy                       2026-08..2026-11 1.1.0                |..................==|
-  ?   org.opendaylight.gnmi                2026-08..2026-11 2.0.2                |...................=|
+  ?   org.opendaylight.gnmi                2026-08..2026-11 2.0.2                |..................==|
   R   io.etcd                              2025-11..2026-11 0.8.8                |.................===|
     + 15 more: com.spiraldb, org.apache.spark, com.datastrato, org.apache.iceberg, org.apache.gravitino, org.eclipse.ditto, io.github.jdbc-armour, io.github.cstopyak, it.neckar.open, net.xdob.ratly, io.micronaut.testresources, com.exactpro.th2, (+3 more)
 io.netty.transport  [fork: keep `io.netty`, `io.camunda.connector` still publishes the name]
@@ -1331,7 +1331,7 @@ org.bouncycastle.provider  [fork: keep `org.bouncycastle`, `io.gitee.maluole` st
 org.bytedeco.opencv.platform  [fork: keep `org.bytedeco`, `io.github.extractpdf4j` still publishes the name]
   A * org.bytedeco                         2019-04..2026-08 4.14.0-1.5.14        |....===============.|
   R   io.github.extractpdf4j               2025-12..2026-11 2.3.1                |.................===|
-  ?   io.github.mullerhai                  2026-07..2026-09 4.14.0-1.5.14-GA-1.0 |..................==|
+  ?   io.github.mullerhai                  2026-07..2026-09 4.14.0-1.5.14-GA-1.0 |..................=.|
   R   io.github.mehulimukherjee            2025-08..2025-09 0.1.1                |.................=..|
   R   us.ihmc                              2023-06..2023-06 4.7.0-1.5.9          |............=.......|
 net.dv8tion.jda  [fork: keep `net.dv8tion`, `dev.mineking` still publishes the name]
@@ -1425,7 +1425,7 @@ ch.qos.logback.core  [fork: keep `ch.qos.logback`, `org.openmicroscopy` still pu
 org.bytedeco.javacpp.linux.ppc64le  [fork: keep `org.bytedeco`, `org.apache.tika` still publishes the name]
   A * org.bytedeco                         2020-04..2026-08 1.5.14               |......=============.|
   R   org.apache.tika                      2025-01..2026-11 3.4.0                |...............=====|
-  ?   io.github.mullerhai                  2026-07..2026-08 1.5.14-GA-1.0        |..................==|
+  ?   io.github.mullerhai                  2026-07..2026-08 1.5.14-GA-1.0        |..................=.|
 io.opentelemetry.javaagent  [fork: keep `io.opentelemetry.javaagent`, `com.vaadin` still publishes the name]
   A * io.opentelemetry.javaagent           2023-10..2026-11 2.34.0               |.............=======|
   R   com.vaadin                           2024-12..2026-11 3.1.1                |...............=====|
@@ -1612,7 +1612,7 @@ org.slf4j.simple  [fork: keep `org.slf4j`, `com.atomgraph.etl.json` still publis
   ?   de.uniks                             2026-10..2026-11 4.8.1405             |...................=|
   R   io.github.huaweicloud                2023-08..2026-10 1.2.0                |.............=======|
   R   eu.maveniverse.maven.plugins         2024-05..2026-02 0.15.4               |..............=====.|
-  R   io.btrace                            2025-12..2026-02 0.14.0               |.................==.|
+  R   io.btrace                            2025-12..2026-02 0.14.0               |.................=..|
     + 25 more: dev.neovoxel.jarflow, io.github.mario-bezerra, com.vajrapulse, no.elixir, com.mineplex.studio.sdk, se.bjurr.gitchangelog, io.github.eschizoid, cz.o2.proxima, dev.lukebemish, io.github.lizhi404, io.opentelemetry.contrib, io.github.qsy7.java.examples, (+13 more)
 io.matthewnelson.kmp.tor.resource.noexec.tor  [fork: keep `io.matthewnelson.kmp-tor`, `io.github.rodvar.kmp-tor` still publishes the name]
   ? * io.matthewnelson.kmp-tor             2024-11..2026-02 409.5.0              |...............===..|
@@ -1652,14 +1652,14 @@ com.google.guice  [fork: keep `com.google.inject`, `com.guicedee.modules.service
   A * com.google.inject                    2018-02..2023-05 7.0.0                |..===========.......|
   R   com.guicedee.modules.services        2026-04..2026-11 2.5.1                |..................==|
   ?   com.carrotsearch.thirdparty.google.inject 2026-09..2026-09 7.0.1                |...................=|
-  ?   io.airlift                           2026-08..2026-08 10                   |...................=|
+  ?   io.airlift                           2026-08..2026-08 10                   |..................=.|
   R   ru.vyarus.guice.jakarta              2023-04..2023-04 5.1.0-rc.2           |............=.......|
   R   com.guicedee.services                2019-11..2022-02 1.2.2.1-jre17        |.....======.........|
     + 4 more: io.forestframework, ca.stellardrift.guice-backport, com.jwebmp.inject, org.sonatype.sisu
 com.google.guice.extensions.assistedinject  [fork: keep `com.google.inject.extensions`, `com.guicedee.modules.services` still publishes the name]
   A * com.google.inject.extensions         2018-02..2023-05 7.0.0                |..===========.......|
   R   com.guicedee.modules.services        2026-04..2026-11 2.5.1                |..................==|
-  ?   io.airlift                           2026-08..2026-08 10                   |...................=|
+  ?   io.airlift                           2026-08..2026-08 10                   |..................=.|
   R   ru.vyarus.guice.jakarta              2023-04..2023-04 5.1.0-rc.2           |............=.......|
   R   com.guicedee.services                2020-06..2022-02 1.2.2.1-jre17        |.......====.........|
   R   io.forestframework                   2021-06..2021-06 5.0.1.1              |........=...........|
@@ -1667,7 +1667,7 @@ com.google.guice.extensions.assistedinject  [fork: keep `com.google.inject.exten
 com.google.guice.extensions.grapher  [fork: keep `com.google.inject.extensions`, `com.guicedee.modules.services` still publishes the name]
   A * com.google.inject.extensions         2018-02..2023-05 7.0.0                |..===========.......|
   R   com.guicedee.modules.services        2026-04..2026-11 2.5.1                |..................==|
-  ?   io.airlift                           2026-08..2026-08 10                   |...................=|
+  ?   io.airlift                           2026-08..2026-08 10                   |..................=.|
   R   ru.vyarus.guice.jakarta              2023-04..2023-04 5.1.0-rc.2           |............=.......|
   R   com.guicedee.services                2020-07..2022-02 1.2.2.1-jre17        |.......====.........|
   R   io.forestframework                   2021-06..2021-06 5.0.1.1              |........=...........|
@@ -1675,7 +1675,7 @@ com.google.guice.extensions.grapher  [fork: keep `com.google.inject.extensions`,
 com.google.guice.extensions.jmx  [fork: keep `com.google.inject.extensions`, `com.guicedee.modules.services` still publishes the name]
   A * com.google.inject.extensions         2018-02..2023-05 7.0.0                |..===========.......|
   R   com.guicedee.modules.services        2026-04..2026-11 2.5.1                |..................==|
-  ?   io.airlift                           2026-08..2026-08 10                   |...................=|
+  ?   io.airlift                           2026-08..2026-08 10                   |..................=.|
   R   ru.vyarus.guice.jakarta              2023-04..2023-04 5.1.0-rc.2           |............=.......|
   R   com.guicedee.services                2020-07..2022-02 1.2.2.1-jre17        |.......====.........|
   R   io.forestframework                   2021-06..2021-06 5.0.1.1              |........=...........|
@@ -1788,7 +1788,7 @@ org.apache.commons.beanutils2  [fork: keep `org.apache.commons`, `org.onebusaway
 org.bytedeco.javacpp.ios.arm64  [fork: keep `org.bytedeco`, `org.apache.tika` still publishes the name]
   A * org.bytedeco                         2020-04..2026-08 1.5.14               |......=============.|
   R   org.apache.tika                      2025-08..2026-10 3.3.3                |................====|
-  ?   io.github.mullerhai                  2026-07..2026-08 1.5.14-GA-1.0        |..................==|
+  ?   io.github.mullerhai                  2026-07..2026-08 1.5.14-GA-1.0        |..................=.|
 net.bis5.mattermost4j.core  [fork: keep `net.bis5.mattermost4j`, `io.github.ug23` still publishes the name]
   ? * net.bis5.mattermost4j                2020-02..2023-01 1.0.0-beta.1         |......======........|
   ?   io.github.ug23                       2026-10..2026-10 0.25.1               |...................=|
@@ -1842,66 +1842,66 @@ org.bytedeco.pytorch.linux.x86_64  [fork: keep `org.bytedeco`, `io.github.muller
   ?   io.github.mullerhai                  2026-08..2026-09 2.13.0-1.5.14-GA-1.10 |..................==|
 org.bytedeco.cuda.redist.nccl.linux.x86_64  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
   ? * org.bytedeco                         2025-10..2026-08 13.3-9.25-1.5.14     |.................==.|
-  ?   io.github.mullerhai                  2026-08..2026-09 13.3-9.25-1.5.14-GA-1.0 |..................==|
+  ?   io.github.mullerhai                  2026-08..2026-09 13.3-9.25-1.5.14-GA-1.0 |..................=.|
 org.bytedeco.cuda.redist.nccl.windows.x86_64  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
   ? * org.bytedeco                         2025-10..2026-08 13.3-9.25-1.5.14     |.................==.|
-  ?   io.github.mullerhai                  2026-07..2026-09 13.3-9.25-1.5.14-GA-1.0 |..................==|
+  ?   io.github.mullerhai                  2026-07..2026-09 13.3-9.25-1.5.14-GA-1.0 |..................=.|
 org.bytedeco.cuda.redist.nvcomp.linux.x86_64  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
   ? * org.bytedeco                         2025-10..2026-08 13.3-9.25-1.5.14     |.................==.|
-  ?   io.github.mullerhai                  2026-07..2026-09 13.3-9.25-1.5.14-GA-1.0 |..................==|
+  ?   io.github.mullerhai                  2026-07..2026-09 13.3-9.25-1.5.14-GA-1.0 |..................=.|
 org.bytedeco.cuda.redist.nvcomp.windows.x86_64  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
   ? * org.bytedeco                         2025-10..2026-08 13.3-9.25-1.5.14     |.................==.|
-  ?   io.github.mullerhai                  2026-07..2026-09 13.3-9.25-1.5.14-GA-1.0 |..................==|
+  ?   io.github.mullerhai                  2026-07..2026-09 13.3-9.25-1.5.14-GA-1.0 |..................=.|
 org.bytedeco.cpython.platform  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
   A * org.bytedeco                         2019-04..2026-08 3.14.7-1.5.14        |....===============.|
-  ?   io.github.mullerhai                  2026-07..2026-09 3.14.7-1.5.14-GA-1.0 |..................==|
+  ?   io.github.mullerhai                  2026-07..2026-09 3.14.7-1.5.14-GA-1.0 |..................=.|
   R   cn.wangshuyi                         2023-10..2023-10 3.10.2-1.5.7         |.............=......|
 org.bytedeco.cuda.platform.redist  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
   ? * org.bytedeco                         2020-09..2026-08 13.3-9.25-1.5.14     |.......============.|
-  ?   io.github.mullerhai                  2026-07..2026-09 13.3-9.25-1.5.14-GA-1.0 |..................==|
+  ?   io.github.mullerhai                  2026-07..2026-09 13.3-9.25-1.5.14-GA-1.0 |..................=.|
 org.bytedeco.cuda.redist  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
   ? * org.bytedeco                         2025-10..2026-08 13.3-9.25-1.5.14     |.................==.|
-  ?   io.github.mullerhai                  2026-07..2026-09 13.3-9.25-1.5.14-GA-1.0 |..................==|
+  ?   io.github.mullerhai                  2026-07..2026-09 13.3-9.25-1.5.14-GA-1.0 |..................=.|
 org.bytedeco.cuda  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
   A * org.bytedeco                         2019-04..2026-08 13.3-9.25-1.5.14     |....===============.|
-  ?   io.github.mullerhai                  2026-07..2026-09 13.3-9.25-1.5.14-GA-1.0 |..................==|
+  ?   io.github.mullerhai                  2026-07..2026-09 13.3-9.25-1.5.14-GA-1.0 |..................=.|
   R   us.ihmc                              2025-01..2025-01 12.6-9.5-1.5.11-ihmc-2 |...............=....|
 org.bytedeco.cuda.platform  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
   ? * org.bytedeco                         2019-04..2026-08 13.3-9.25-1.5.14     |....===============.|
-  ?   io.github.mullerhai                  2026-07..2026-09 13.3-9.25-1.5.14-GA-1.0 |..................==|
+  ?   io.github.mullerhai                  2026-07..2026-09 13.3-9.25-1.5.14-GA-1.0 |..................=.|
 org.bytedeco.ffmpeg.platform  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
   A * org.bytedeco                         2019-04..2026-08 8.1.2-1.5.14         |....===============.|
-  ?   io.github.mullerhai                  2026-07..2026-09 8.1.2-1.5.14-GA-1.0  |..................==|
+  ?   io.github.mullerhai                  2026-07..2026-09 8.1.2-1.5.14-GA-1.0  |..................=.|
   R   us.ihmc                              2023-06..2023-06 6.0-1.5.9            |............=.......|
 org.bytedeco.ffmpeg  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
   A * org.bytedeco                         2019-04..2026-08 8.1.2-1.5.14         |....===============.|
-  ?   io.github.mullerhai                  2026-07..2026-09 8.1.2-1.5.14-GA-1.0  |..................==|
+  ?   io.github.mullerhai                  2026-07..2026-09 8.1.2-1.5.14-GA-1.0  |..................=.|
   R   us.ihmc                              2023-06..2025-01 7.1-1.5.11-ihmc-2    |............====....|
   R   com.github.javacpp-nogpl             2020-09..2020-09 4.3.1-1.5.4          |.......=............|
 org.bytedeco.cpython  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
   A * org.bytedeco                         2019-04..2026-08 3.14.7-1.5.14        |....===============.|
-  ?   io.github.mullerhai                  2026-07..2026-09 3.14.7-1.5.14-GA-1.0 |..................==|
+  ?   io.github.mullerhai                  2026-07..2026-09 3.14.7-1.5.14-GA-1.0 |..................=.|
   R   us.ihmc                              2025-02..2025-02 3.11.3-1.5.11-ihmc-2 |...............=....|
   R   cn.wangshuyi                         2023-10..2023-10 3.10.13-1.5.7.2      |.............=......|
 org.bytedeco.javacpp.platform  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
   A * org.bytedeco                         2020-04..2026-08 1.5.14               |......=============.|
-  ?   io.github.mullerhai                  2026-07..2026-09 1.5.14-GA-1.0        |..................==|
+  ?   io.github.mullerhai                  2026-07..2026-09 1.5.14-GA-1.0        |..................=.|
   R   org.apache.tika                      2024-07..2024-10 3.0.0                |..............==....|
   R   us.ihmc                              2023-06..2023-06 1.5.9                |............=.......|
 org.bytedeco.openblas.platform  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
   A * org.bytedeco                         2019-04..2026-08 0.3.34-1.5.14        |....===============.|
-  ?   io.github.mullerhai                  2026-07..2026-09 0.3.34-1.5.14-GA-1.0 |..................==|
+  ?   io.github.mullerhai                  2026-07..2026-09 0.3.34-1.5.14-GA-1.0 |..................=.|
   R   us.ihmc                              2023-06..2023-06 0.3.23-1.5.9         |............=.......|
   R   de.uni-mannheim.informatik.dws.melt  2022-06..2022-06 3.3                  |..........=.........|
 org.bytedeco.numpy  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
   ? * org.bytedeco                         2019-04..2026-08 2.5.1-1.5.14         |....===============.|
-  ?   io.github.mullerhai                  2026-07..2026-09 2.5.1-1.5.14-GA-1.0  |..................==|
+  ?   io.github.mullerhai                  2026-07..2026-09 2.5.1-1.5.14-GA-1.0  |..................=.|
 org.bytedeco.numpy.platform  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
   ? * org.bytedeco                         2019-04..2026-08 2.5.1-1.5.14         |....===============.|
-  ?   io.github.mullerhai                  2026-07..2026-09 2.5.1-1.5.14-GA-1.0  |..................==|
+  ?   io.github.mullerhai                  2026-07..2026-09 2.5.1-1.5.14-GA-1.0  |..................=.|
 org.bytedeco.javacpp  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
   A * org.bytedeco                         2019-04..2026-08 1.5.14               |....===============.|
-  ?   io.github.mullerhai                  2026-07..2026-09 1.5.14-GA-1.0        |..................==|
+  ?   io.github.mullerhai                  2026-07..2026-09 1.5.14-GA-1.0        |..................=.|
   R   us.ihmc                              2023-06..2025-01 1.5.11-ihmc-2        |............====....|
   R   ai.polus.utils                       2024-06..2024-06 2.0.7                |..............=.....|
   R   com.github.vinhkhuc                  2023-05..2023-05 0.5                  |............=.......|
@@ -1909,18 +1909,18 @@ org.bytedeco.javacpp  [fork: keep `org.bytedeco`, `io.github.mullerhai` still pu
     + 5 more: cn.langpy, org.flinkextended, org.deeplearning4j, org.nd4j, io.github.carschno
 org.bytedeco.openblas  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
   A * org.bytedeco                         2019-04..2026-08 0.3.34-1.5.14        |....===============.|
-  ?   io.github.mullerhai                  2026-07..2026-09 0.3.34-1.5.14-GA-1.0 |..................==|
+  ?   io.github.mullerhai                  2026-07..2026-09 0.3.34-1.5.14-GA-1.0 |..................=.|
   R   us.ihmc                              2023-06..2025-02 0.3.23-1.5.11-ihmc-2 |............====....|
 org.bytedeco.tensorrt  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
   ? * org.bytedeco                         2019-04..2026-08 11.2-1.5.14          |....===============.|
-  ?   io.github.mullerhai                  2026-08..2026-09 11.2-1.5.14-GA-1.0   |..................==|
+  ?   io.github.mullerhai                  2026-08..2026-09 11.2-1.5.14-GA-1.0   |..................=.|
 org.bytedeco.opencv  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
   A * org.bytedeco                         2019-04..2026-08 4.14.0-1.5.14        |....===============.|
-  ?   io.github.mullerhai                  2026-07..2026-09 4.14.0-1.5.14-GA-1.0 |..................==|
+  ?   io.github.mullerhai                  2026-07..2026-09 4.14.0-1.5.14-GA-1.0 |..................=.|
   R   us.ihmc                              2023-06..2025-02 4.7.0-1.5.11-ihmc-2  |............====....|
 org.bytedeco.tritonserver  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
   ? * org.bytedeco                         2022-02..2026-08 2.71.0-1.5.14        |..........=========.|
-  ?   io.github.mullerhai                  2026-08..2026-09 2.71.0-1.5.14-GA-1.0 |..................==|
+  ?   io.github.mullerhai                  2026-08..2026-09 2.71.0-1.5.14-GA-1.0 |..................=.|
 ```
 
 ## shaded (160)
@@ -2004,7 +2004,7 @@ com.github.luben.zstd_jni  [owned by `com.github.luben`; 23 other group(s) shade
 tools.jackson.dataformat.yaml  [owned by `tools.jackson.dataformat`; 2 other group(s) shade the name]
   A * tools.jackson.dataformat             2025-03..2026-11 3.1.9                |................====|
   ?   com.jordansamhi                      2026-10..2026-10 2.0.0                |...................=|
-  R   de.fraunhofer.sit.sse.flowdroid      2026-02..2026-02 2.15.1               |..................=.|
+  R   de.fraunhofer.sit.sse.flowdroid      2026-02..2026-02 2.15.1               |.................=..|
 tools.jackson.databind  [owned by `tools.jackson.core`; 5 other group(s) shade the name]
   A * tools.jackson.core                   2025-03..2026-11 3.1.9                |................====|
   ?   org.telegram                         2026-11..2026-11 10.4.0               |...................=|
@@ -3208,10 +3208,10 @@ org.scala.lang.scala3.presentation.compiler  [no clear owner; `org.scala-lang` i
   ? * org.scala-lang                       2023-07..2026-11 3.10.2-RC2           |............========|
   ?   dev.propensive                       2026-08..2026-10 3.9.1-dev-p20        |..................==|
 org.scala.lang.scala3.interfaces  [no clear owner; `org.scala-lang` is earliest and most recent]
-  ? * org.scala-lang                       2021-06..2026-11 3.10.2-RC2           |.........===========|
+  ? * org.scala-lang                       2021-06..2026-11 3.10.2-RC2           |........============|
   ?   dev.propensive                       2026-08..2026-10 3.9.1-dev-p20        |..................==|
 org.scala.lang.scala3.library  [no clear owner; `org.scala-lang` is earliest and most recent]
-  ? * org.scala-lang                       2021-06..2026-11 3.10.2-RC2           |.........===========|
+  ? * org.scala-lang                       2021-06..2026-11 3.10.2-RC2           |........============|
   ?   dev.propensive                       2026-08..2026-10 3.9.1-dev-p20        |..................==|
 org.apache.commons.logging  [no clear owner; `org.slf4j` is earliest and most recent]
   ? * org.slf4j                            2017-04..2026-09 2.0.20               |====================|
@@ -3489,20 +3489,20 @@ okhttp  [no clear owner; `build.buf` is earliest and most recent]
   ? * build.buf                            2023-02..2023-09 0.1.10               |............==......|
   ?   com.connectrpc                       2023-09..2026-10 0.10.0               |.............=======|
 org.scala.lang.scala3.compiler  [no clear owner; `org.scala-lang` is earliest and most recent]
-  ? * org.scala-lang                       2021-06..2026-10 3.3.9                |.........===========|
+  ? * org.scala-lang                       2021-06..2026-10 3.3.9                |........============|
   ?   dev.propensive                       2026-08..2026-10 3.9.1-dev-p20        |..................==|
   ?   com.michaelpollmeier                 2022-10..2022-11 3.2.2-RC1-bin-20221101-d84007c-NIGHTLY+1-extensible-repl |...........=........|
 org.scala.lang.scala3.sbt.bridge  [no clear owner; `org.scala-lang` is earliest and most recent]
-  ? * org.scala-lang                       2021-06..2026-10 3.3.9                |.........===========|
+  ? * org.scala-lang                       2021-06..2026-10 3.3.9                |........============|
   ?   dev.propensive                       2026-08..2026-10 3.9.1-dev-p20        |..................==|
 org.scala.lang.scala3.staging  [no clear owner; `org.scala-lang` is earliest and most recent]
-  ? * org.scala-lang                       2021-06..2026-10 3.3.9                |.........===========|
+  ? * org.scala-lang                       2021-06..2026-10 3.3.9                |........============|
   ?   dev.propensive                       2026-08..2026-10 3.9.1-dev-p20        |..................==|
 org.scala.lang.scala3.tasty.inspector  [no clear owner; `org.scala-lang` is earliest and most recent]
-  ? * org.scala-lang                       2021-06..2026-10 3.3.9                |.........===========|
+  ? * org.scala-lang                       2021-06..2026-10 3.3.9                |........============|
   ?   dev.propensive                       2026-08..2026-10 3.9.1-dev-p20        |..................==|
 org.scala.lang.tasty.core  [no clear owner; `org.scala-lang` is earliest and most recent]
-  ? * org.scala-lang                       2021-06..2026-10 3.3.9                |.........===========|
+  ? * org.scala-lang                       2021-06..2026-10 3.3.9                |........============|
   ?   dev.propensive                       2026-08..2026-10 3.9.1-dev-p20        |..................==|
 com.drew.metadata  [no clear owner; `com.github.dalet-oss` is earliest and most recent]
   ? * com.github.dalet-oss                 2024-03..2024-03 0.0.6                |..............=.....|
