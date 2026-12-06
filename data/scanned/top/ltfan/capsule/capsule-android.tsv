@@ -5,3 +5,4 @@
 1.1.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/top/ltfan/capsule/capsule-android/1.1.1/capsule-android-1.1.1.jar returned status 404
 1.1.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/top/ltfan/capsule/capsule-android/1.1.4/capsule-android-1.1.4.jar returned status 404
 1.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/top/ltfan/capsule/capsule-android/1.2.0/capsule-android-1.2.0.jar returned status 404
+1.2.1		2026-12-05T10:26:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/top/ltfan/capsule/capsule-android/1.2.1/capsule-android-1.2.1.jar returned status 404

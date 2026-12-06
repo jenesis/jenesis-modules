@@ -18,3 +18,5 @@
 0.7.6	metadata	2026-11-23T13:50:33Z	
 0.7.7		2026-11-28T09:02:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/us/tractat/kuilt/kuilt-session-iosarm64/0.7.7/kuilt-session-iosarm64-0.7.7.jar returned status 404
 0.7.7	metadata	2026-11-28T09:02:35Z	
+0.7.8		2026-12-05T10:27:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/us/tractat/kuilt/kuilt-session-iosarm64/0.7.8/kuilt-session-iosarm64-0.7.8.jar returned status 404
+0.7.8	metadata	2026-12-05T10:27:42Z	

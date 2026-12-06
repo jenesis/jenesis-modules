@@ -153,3 +153,5 @@
 5.0.2	plain	2026-09-09T15:02:31Z	
 5.0.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/uk/gov/justice/service/laa-crime/crime-commons-classes/5.0.3/crime-commons-classes-5.0.3.jar returned status 404
 5.0.3	plain	2026-09-25T10:29:02Z	
+5.0.4		2026-12-05T10:27:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/uk/gov/justice/service/laa-crime/crime-commons-classes/5.0.4/crime-commons-classes-5.0.4.jar returned status 404
+5.0.4	plain	2026-12-05T10:27:12Z	

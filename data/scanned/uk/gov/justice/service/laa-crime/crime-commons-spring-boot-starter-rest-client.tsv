@@ -103,3 +103,6 @@
 5.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/uk/gov/justice/service/laa-crime/crime-commons-spring-boot-starter-rest-client/5.0.0/crime-commons-spring-boot-starter-rest-client-5.0.0.jar returned status 404
 5.0.0	all	2026-09-01T13:36:06Z	
 5.0.0	plain	2026-09-01T13:36:06Z	
+5.0.1		2026-12-05T10:27:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/uk/gov/justice/service/laa-crime/crime-commons-spring-boot-starter-rest-client/5.0.1/crime-commons-spring-boot-starter-rest-client-5.0.1.jar returned status 404
+5.0.1	all	2026-12-05T10:27:37Z	
+5.0.1	plain	2026-12-05T10:27:12Z	

@@ -24,3 +24,7 @@
 2.1.1	metadata	2026-10-26T10:02:36Z	
 2.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/studio/lunabee/synchronization/synchronization-core-datastore-iossimulatorarm64/2.2.0/synchronization-core-datastore-iossimulatorarm64-2.2.0.jar returned status 404
 2.2.0	metadata	2026-11-19T12:03:11Z	
+2.2.1		2026-12-05T10:25:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/studio/lunabee/synchronization/synchronization-core-datastore-iossimulatorarm64/2.2.1/synchronization-core-datastore-iossimulatorarm64-2.2.1.jar returned status 404
+2.2.1	metadata	2026-12-05T10:25:52Z	
+2.3.0		2026-12-05T10:25:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/studio/lunabee/synchronization/synchronization-core-datastore-iossimulatorarm64/2.3.0/synchronization-core-datastore-iossimulatorarm64-2.3.0.jar returned status 404
+2.3.0	metadata	2026-12-05T10:25:52Z	

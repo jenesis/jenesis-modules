@@ -5,3 +5,4 @@
 0.7.5		2026-11-19T12:05:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/us/tractat/kuilt/kuilt-otel-log4j2-android/0.7.5/kuilt-otel-log4j2-android-0.7.5.jar returned status 404
 0.7.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/us/tractat/kuilt/kuilt-otel-log4j2-android/0.7.6/kuilt-otel-log4j2-android-0.7.6.jar returned status 404
 0.7.7		2026-11-28T09:02:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/us/tractat/kuilt/kuilt-otel-log4j2-android/0.7.7/kuilt-otel-log4j2-android-0.7.7.jar returned status 404
+0.7.8		2026-12-05T10:27:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/us/tractat/kuilt/kuilt-otel-log4j2-android/0.7.8/kuilt-otel-log4j2-android-0.7.8.jar returned status 404
