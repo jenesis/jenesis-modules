@@ -1,2 +1,4 @@
 1.0.0-alpha02		2026-10-30T10:26:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/littlepress/a2ui/compose-runtime-iosarm64/1.0.0-alpha02/compose-runtime-iosarm64-1.0.0-alpha02.jar returned status 404
 1.0.0-alpha02	metadata	2026-10-30T10:26:37Z	
+1.0.0-alpha03		2026-12-05T05:06:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/littlepress/a2ui/compose-runtime-iosarm64/1.0.0-alpha03/compose-runtime-iosarm64-1.0.0-alpha03.jar returned status 404
+1.0.0-alpha03	metadata	2026-12-05T05:06:40Z	

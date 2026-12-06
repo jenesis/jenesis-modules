@@ -13,4 +13,5 @@
 1.2.0-kt16-beta.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/spatius/avatarkit-rtc/1.2.0-kt16-beta.2/avatarkit-rtc-1.2.0-kt16-beta.2.jar returned status 404
 1.2.0-kt16-beta.3		2026-11-19T06:36:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/spatius/avatarkit-rtc/1.2.0-kt16-beta.3/avatarkit-rtc-1.2.0-kt16-beta.3.jar returned status 404
 1.2.0-kt16-beta.4		2026-11-28T05:05:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/spatius/avatarkit-rtc/1.2.0-kt16-beta.4/avatarkit-rtc-1.2.0-kt16-beta.4.jar returned status 404
+1.2.0-kt16-beta.5		2026-12-05T05:07:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/spatius/avatarkit-rtc/1.2.0-kt16-beta.5/avatarkit-rtc-1.2.0-kt16-beta.5.jar returned status 404
 1.2.1		2026-11-28T05:05:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/spatius/avatarkit-rtc/1.2.1/avatarkit-rtc-1.2.1.jar returned status 404
