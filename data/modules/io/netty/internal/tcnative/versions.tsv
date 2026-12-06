@@ -1070,7 +1070,13 @@
 1.20.6	named	org.apache.flink	flink-gs-fs-hadoop	2026-11-26T00:38:45Z	2.0.75.Final
 2.3.1	named	org.apache.flink	flink-gs-fs-hadoop	2026-11-26T08:16:03Z	2.0.75.Final
 2.0.86.Final-21.1	named	org.apache.flink	flink-shaded-netty-tcnative-dynamic	2026-11-26T08:16:23Z	2.0.86.Final
+5.2.1	named	com.google.appengine	runtime-impl-jetty121	2026-11-30T14:44:53Z	2.0.81.Final
+5.2.1	named	com.google.appengine	runtime-impl-jetty12	2026-11-30T14:44:54Z	2.0.81.Final
 5.6.0	named	org.finos.legend.engine	legend-engine-xt-relationalStore-spanner-jdbc-shaded	2026-12-01T09:59:43Z	2.0.72.Final
+4.1.16	named	com.instaclustr	esop-azure	2026-12-01T12:33:42Z	2.0.73.Final
+4.1.16	named	com.instaclustr	esop-gcp	2026-12-01T12:33:43Z	2.0.70.Final
 5.3.2	named	org.finos.legend.engine	legend-engine-xt-relationalStore-spanner-jdbc-shaded	2026-12-01T15:24:27Z	2.0.72.Final
+1.5.2	named	com.graftcode	graftcode-gateway-sdk	2026-12-02T06:54:53Z	2.0.84.Final
 3.0.14	named	io.milvus	milvus-sdk-java	2026-12-02T13:06:16Z	2.0.74.Final
+48.2.1	named	com.google.api-ads	google-ads-shadowjar	2026-12-02T21:43:55Z	2.0.75.Final
 5.5.1	named	org.finos.legend.engine	legend-engine-xt-relationalStore-spanner-jdbc-shaded	2026-12-04T13:50:14Z	2.0.72.Final

@@ -26,4 +26,17 @@
 8.1.2	named	com.ironcorelabs	tenant-security-java	2026-11-18T19:45:38Z	1.0.3
 33.7.2-jre-20.1	named	org.apache.flink	flink-shaded-guava	2026-11-25T21:29:47Z	1.0.3
 33.7.2-jre-21.1	named	org.apache.flink	flink-shaded-guava	2026-11-26T08:16:14Z	1.0.3
+1.20_2.12_2.1.1	named	com.huaweicloud.dws	dws-connector-flink	2026-12-01T08:12:33Z	1.0.3
+1.17_2.12_2.1.1	named	com.huaweicloud.dws	dws-connector-flink	2026-12-01T08:12:33Z	1.0.3
+1.15_2.12_2.1.1	named	com.huaweicloud.dws	dws-connector-flink	2026-12-01T08:12:33Z	1.0.3
+1.12_2.12_2.1.1	named	com.huaweicloud.dws	dws-connector-flink	2026-12-01T08:12:33Z	1.0.3
+2.12_2.1.1	named	com.huaweicloud.dws	dws-connector-flink-sql-1.12	2026-12-01T08:12:33Z	1.0.3
+2.12_2.1.1	named	com.huaweicloud.dws	dws-connector-flink-sql-1.13	2026-12-01T08:12:33Z	1.0.3
+2.12_2.1.1	named	com.huaweicloud.dws	dws-connector-flink-sql-1.15	2026-12-01T08:12:33Z	1.0.3
+2.12_2.1.1	named	com.huaweicloud.dws	dws-connector-flink-sql-1.17	2026-12-01T08:12:33Z	1.0.3
+2.12_2.1.1	named	com.huaweicloud.dws	dws-connector-flink-sql-1.20	2026-12-01T08:12:33Z	1.0.3
+1.13_2.12_2.1.1	named	com.huaweicloud.dws	dws-connector-flink	2026-12-01T08:12:39Z	1.0.3
+4.1.16	named	com.instaclustr	esop-core	2026-12-01T12:33:42Z	1.0.3
+4.1.16	named	com.instaclustr	esop-s3	2026-12-01T12:33:42Z	1.0.3
+1.2.9	named	com.intergral.deep	agent	2026-12-02T14:32:01Z	1.0.3
 3.0.5	named	org.opennms.alec.wrap	org.opennms.alec.wrap.jung	2026-12-03T22:10:41Z	1.0.3

@@ -284,3 +284,4 @@
 11.0.29	named	org.apache.tomcat.embed	tomcat-embed-el	2026-11-09T19:46:38Z	11.0.29
 9.0.124	named	org.apache.tomcat.embed	tomcat-embed-el	2026-11-09T20:59:07Z	9.0.124
 10.1.62	named	org.apache.tomcat.embed	tomcat-embed-el	2026-11-10T14:24:17Z	10.1.62
+9.0.124.0	named	com.heroku	webapp-runner	2026-12-01T12:18:35Z	9.0.124

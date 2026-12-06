@@ -253,3 +253,8 @@
 1.0.0	named	org.hansken.plugin.extraction	client	2026-11-25T14:18:48Z	2.0.74.Final
 1.0.0	named	org.hansken.plugin.extraction	common	2026-11-25T14:18:49Z	2.0.74.Final
 1.0.0	named	org.hansken.plugin.extraction	server	2026-11-25T14:18:49Z	2.0.74.Final
+2.21.1	named	com.google.cloud.bigtable	bigtable-beam-import	2026-11-30T20:50:22Z	2.0.75.Final
+4.0.12	named	com.google.cloud.bigdataoss	gcs-connector	2026-12-03T04:29:36Z	2.0.81.Final
+3.1.24	named	com.google.cloud.bigdataoss	gcs-connector	2026-12-03T05:49:16Z	2.0.81.Final
+3.0.25	named	com.google.cloud.bigdataoss	gcs-connector	2026-12-03T05:49:16Z	2.0.81.Final
+0.144.0	named	com.google.cloud	google-cloud-nio	2026-12-05T01:53:20Z	2.0.81.Final

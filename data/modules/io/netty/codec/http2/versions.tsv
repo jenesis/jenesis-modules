@@ -259,3 +259,5 @@
 1.2.0-M1	named	org.openjproxy	ojp-server	2026-12-01T19:01:16Z	4.2.18.Final
 1.2.0-M2	named	org.openjproxy	ojp-jdbc-driver	2026-12-02T08:26:00Z	4.2.18.Final
 1.2.0-M2	named	org.openjproxy	ojp-server	2026-12-02T08:26:01Z	4.2.18.Final
+0.27.2	named	com.google.cloud.spark	spark-bigquery-with-dependencies_2.13	2026-12-03T17:10:31Z	4.2.19.Final
+0.27.2	named	com.google.cloud.spark	spark-bigquery-with-dependencies_2.12	2026-12-03T17:10:32Z	4.2.19.Final

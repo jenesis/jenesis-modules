@@ -1,2 +1,8 @@
 0.3.0		2026-11-28T05:57:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/illustar0/zzu-iosarm64/0.3.0/zzu-iosarm64-0.3.0.jar returned status 404
 0.3.0	metadata	2026-11-28T05:57:55Z	
+0.4.0		2026-12-05T06:38:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/illustar0/zzu-iosarm64/0.4.0/zzu-iosarm64-0.4.0.jar returned status 404
+0.4.0	metadata	2026-12-05T06:38:48Z	
+0.5.0		2026-12-05T06:38:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/illustar0/zzu-iosarm64/0.5.0/zzu-iosarm64-0.5.0.jar returned status 404
+0.5.0	metadata	2026-12-05T06:38:48Z	
+0.6.0		2026-12-05T06:38:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/illustar0/zzu-iosarm64/0.6.0/zzu-iosarm64-0.6.0.jar returned status 404
+0.6.0	metadata	2026-12-05T06:38:49Z	

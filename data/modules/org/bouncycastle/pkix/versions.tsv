@@ -1227,3 +1227,4 @@ release-4.114.0	named	org.finos.legend.engine	legend-engine-xt-relationalStore-s
 1.87	automatic	org.bouncycastle	bcpkix-jdk15to18	2026-11-12T08:01:09Z	
 1.87	automatic	org.bouncycastle	bcpkix-debug-jdk14	2026-11-12T10:14:59Z	
 1.87	automatic	org.bouncycastle	bcpkix-jdk14	2026-11-12T10:14:59Z	
+1.2.10	named	com.github.toolarium	toolarium-jwebserver	2026-12-03T06:39:55Z	

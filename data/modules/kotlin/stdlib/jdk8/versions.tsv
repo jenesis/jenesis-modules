@@ -1980,3 +1980,4 @@ wire-hashing	named	io.github.graphdsl	graphdsl-gradle-plugin	2026-09-25T18:21:16
 3.10.19	named	com.aliyun.odps	odps-jdbc	2026-11-27T07:30:54Z	
 2.11.0	named	io.github.falllazy	lazychat	2026-12-01T18:32:50Z	
 2.5.0	named	org.jetbrains.kotlin	kotlin-stdlib-jdk8	2026-12-02T08:50:29Z	
+2.7.0	named	com.google.genai	google-genai	2026-12-03T00:40:03Z	
