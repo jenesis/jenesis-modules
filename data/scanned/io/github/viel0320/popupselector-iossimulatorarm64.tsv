@@ -2,3 +2,9 @@
 2.0.2	metadata	2026-08-30T13:14:58Z	
 2.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/viel0320/popupselector-iossimulatorarm64/2.1.0/popupselector-iossimulatorarm64-2.1.0.jar returned status 404
 2.1.0	metadata	2026-09-13T06:51:00Z	
+3.0.0		2026-12-05T08:34:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/viel0320/popupselector-iossimulatorarm64/3.0.0/popupselector-iossimulatorarm64-3.0.0.jar returned status 404
+3.0.0	metadata	2026-12-05T08:34:27Z	
+3.1.0		2026-12-05T08:34:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/viel0320/popupselector-iossimulatorarm64/3.1.0/popupselector-iossimulatorarm64-3.1.0.jar returned status 404
+3.1.0	metadata	2026-12-05T08:34:28Z	
+3.1.1		2026-12-05T08:34:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/viel0320/popupselector-iossimulatorarm64/3.1.1/popupselector-iossimulatorarm64-3.1.1.jar returned status 404
+3.1.1	metadata	2026-12-05T08:34:28Z	

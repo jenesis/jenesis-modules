@@ -30,3 +30,5 @@
 2.7.0		2026-06-02T06:09:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tweener/alarmee-wasm-js/2.7.0/alarmee-wasm-js-2.7.0.jar returned status 404
 2.7.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tweener/alarmee-wasm-js/2.7.1/alarmee-wasm-js-2.7.1.jar returned status 404
 2.7.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tweener/alarmee-wasm-js/2.7.2/alarmee-wasm-js-2.7.2.jar returned status 404
+2.7.3		2026-12-05T08:33:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tweener/alarmee-wasm-js/2.7.3/alarmee-wasm-js-2.7.3.jar returned status 404
+2.8.0		2026-12-05T08:33:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tweener/alarmee-wasm-js/2.8.0/alarmee-wasm-js-2.8.0.jar returned status 404

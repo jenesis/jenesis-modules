@@ -26,3 +26,4 @@
 1.1.1-beta7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/vunder/dotmimsync/dotmimsync-core-android/1.1.1-beta7/dotmimsync-core-android-1.1.1-beta7.jar returned status 404
 1.1.1-beta8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/vunder/dotmimsync/dotmimsync-core-android/1.1.1-beta8/dotmimsync-core-android-1.1.1-beta8.jar returned status 404
 1.1.1-beta9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/vunder/dotmimsync/dotmimsync-core-android/1.1.1-beta9/dotmimsync-core-android-1.1.1-beta9.jar returned status 404
+1.1.2-beta2		2026-12-05T08:34:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/vunder/dotmimsync/dotmimsync-core-android/1.1.2-beta2/dotmimsync-core-android-1.1.2-beta2.jar returned status 404

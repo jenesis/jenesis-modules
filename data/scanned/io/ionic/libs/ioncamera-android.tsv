@@ -3,3 +3,4 @@
 1.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ionic/libs/ioncamera-android/1.0.1/ioncamera-android-1.0.1.jar returned status 404
 1.0.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ionic/libs/ioncamera-android/1.0.2/ioncamera-android-1.0.2.jar returned status 404
 1.0.3		2026-11-28T07:18:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ionic/libs/ioncamera-android/1.0.3/ioncamera-android-1.0.3.jar returned status 404
+1.0.4		2026-12-05T08:36:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ionic/libs/ioncamera-android/1.0.4/ioncamera-android-1.0.4.jar returned status 404

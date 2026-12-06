@@ -26,3 +26,7 @@
 2.7.1	metadata	2026-09-01T11:00:07Z	
 2.7.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tweener/alarmee-push-iosarm64/2.7.2/alarmee-push-iosarm64-2.7.2.jar returned status 404
 2.7.2	metadata	2026-10-24T22:32:05Z	
+2.7.3		2026-12-05T08:33:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tweener/alarmee-push-iosarm64/2.7.3/alarmee-push-iosarm64-2.7.3.jar returned status 404
+2.7.3	metadata	2026-12-05T08:33:46Z	
+2.8.0		2026-12-05T08:33:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tweener/alarmee-push-iosarm64/2.8.0/alarmee-push-iosarm64-2.8.0.jar returned status 404
+2.8.0	metadata	2026-12-05T08:33:46Z	
