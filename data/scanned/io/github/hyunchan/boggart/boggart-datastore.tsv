@@ -1,0 +1,4 @@
+0.6.0		2026-12-05T08:21:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/hyunchan/boggart/boggart-datastore/0.6.0/boggart-datastore-0.6.0.jar returned status 404
+0.7.0		2026-12-05T08:21:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/hyunchan/boggart/boggart-datastore/0.7.0/boggart-datastore-0.7.0.jar returned status 404
+0.8.0		2026-12-05T08:21:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/hyunchan/boggart/boggart-datastore/0.8.0/boggart-datastore-0.8.0.jar returned status 404
+0.9.0		2026-12-05T08:21:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/hyunchan/boggart/boggart-datastore/0.9.0/boggart-datastore-0.9.0.jar returned status 404

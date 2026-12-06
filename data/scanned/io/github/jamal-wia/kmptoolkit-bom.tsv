@@ -15,3 +15,4 @@
 4.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jamal-wia/kmptoolkit-bom/4.0.0/kmptoolkit-bom-4.0.0.jar returned status 404
 5.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jamal-wia/kmptoolkit-bom/5.0.0/kmptoolkit-bom-5.0.0.jar returned status 404
 6.0.0		2026-11-19T09:43:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jamal-wia/kmptoolkit-bom/6.0.0/kmptoolkit-bom-6.0.0.jar returned status 404
+7.0.0		2026-12-05T08:22:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jamal-wia/kmptoolkit-bom/7.0.0/kmptoolkit-bom-7.0.0.jar returned status 404

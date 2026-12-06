@@ -4647,5 +4647,6 @@ master-rc-daily	named	io.streamnative	pulsar-client-2x-shaded	2023-02-08T12:24:5
 2.3.7	named	io.github.quantumquestx	triviathrone-system-api	2026-11-26T19:20:55Z	2.21.8
 2.3.8	named	io.github.quantumquestx	triviathrone-game-api	2026-11-26T20:56:18Z	2.21.8
 2.3.8	named	io.github.quantumquestx	triviathrone-system-api	2026-11-26T20:56:19Z	2.21.8
+1.4.1	named	io.github.jarredhj0214	linesql-cli	2026-11-30T03:06:30Z	2.17.2
 0.4.2	named	io.github.nanofuzz	nanofuzz-runtime	2026-12-01T23:40:55Z	2.18.11
 8.2.4.Final	named	org.wildfly.galleon-plugins	wildfly-galleon-plugins	2026-12-02T10:35:57Z	2.22.4

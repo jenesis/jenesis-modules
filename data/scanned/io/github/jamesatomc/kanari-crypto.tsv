@@ -2,3 +2,6 @@
 0.3.0		2026-09-21T16:38:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jamesatomc/kanari-crypto/0.3.0/kanari-crypto-0.3.0.jar returned status 404
 0.3.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jamesatomc/kanari-crypto/0.3.1/kanari-crypto-0.3.1.jar returned status 404
 0.3.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jamesatomc/kanari-crypto/0.3.2/kanari-crypto-0.3.2.jar returned status 404
+0.3.3		2026-12-05T08:22:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jamesatomc/kanari-crypto/0.3.3/kanari-crypto-0.3.3.jar returned status 404
+0.3.4		2026-12-05T08:22:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jamesatomc/kanari-crypto/0.3.4/kanari-crypto-0.3.4.jar returned status 404
+0.3.5		2026-12-05T08:22:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jamesatomc/kanari-crypto/0.3.5/kanari-crypto-0.3.5.jar returned status 404

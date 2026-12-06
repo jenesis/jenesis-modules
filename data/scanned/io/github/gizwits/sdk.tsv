@@ -36,6 +36,7 @@
 0.5.7-rongwei		2026-08-14T09:21:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk/0.5.7-rongwei/sdk-0.5.7-rongwei.jar returned status 404
 0.5.8-rongwei		2026-08-19T10:17:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk/0.5.8-rongwei/sdk-0.5.8-rongwei.jar returned status 404
 0.6.0-rongwei		2026-11-28T07:06:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk/0.6.0-rongwei/sdk-0.6.0-rongwei.jar returned status 404
+0.6.1-rongwei		2026-12-05T08:20:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk/0.6.1-rongwei/sdk-0.6.1-rongwei.jar returned status 404
 1.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk/1.0.0/sdk-1.0.0.jar returned status 404
 1.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk/1.0.1/sdk-1.0.1.jar returned status 404
 1.0.10			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk/1.0.10/sdk-1.0.10.jar returned status 404
@@ -188,6 +189,10 @@
 1.4.2-bololo			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk/1.4.2-bololo/sdk-1.4.2-bololo.jar returned status 404
 1.4.2-light			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk/1.4.2-light/sdk-1.4.2-light.jar returned status 404
 1.4.20			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk/1.4.20/sdk-1.4.20.jar returned status 404
+1.4.21		2026-12-05T08:20:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk/1.4.21/sdk-1.4.21.jar returned status 404
+1.4.22		2026-12-05T08:20:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk/1.4.22/sdk-1.4.22.jar returned status 404
+1.4.23		2026-12-05T08:20:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk/1.4.23/sdk-1.4.23.jar returned status 404
+1.4.24		2026-12-05T08:20:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk/1.4.24/sdk-1.4.24.jar returned status 404
 1.4.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk/1.4.3/sdk-1.4.3.jar returned status 404
 1.4.3-bololo			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk/1.4.3-bololo/sdk-1.4.3-bololo.jar returned status 404
 1.4.3-light			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk/1.4.3-light/sdk-1.4.3-light.jar returned status 404

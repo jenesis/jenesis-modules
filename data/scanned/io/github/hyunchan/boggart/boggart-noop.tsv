@@ -4,3 +4,7 @@
 0.3.0		2026-11-28T07:06:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/hyunchan/boggart/boggart-noop/0.3.0/boggart-noop-0.3.0.jar returned status 404
 0.4.0		2026-11-28T07:06:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/hyunchan/boggart/boggart-noop/0.4.0/boggart-noop-0.4.0.jar returned status 404
 0.5.0		2026-11-28T07:06:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/hyunchan/boggart/boggart-noop/0.5.0/boggart-noop-0.5.0.jar returned status 404
+0.6.0		2026-12-05T08:21:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/hyunchan/boggart/boggart-noop/0.6.0/boggart-noop-0.6.0.jar returned status 404
+0.7.0		2026-12-05T08:21:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/hyunchan/boggart/boggart-noop/0.7.0/boggart-noop-0.7.0.jar returned status 404
+0.8.0		2026-12-05T08:21:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/hyunchan/boggart/boggart-noop/0.8.0/boggart-noop-0.8.0.jar returned status 404
+0.9.0		2026-12-05T08:21:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/hyunchan/boggart/boggart-noop/0.9.0/boggart-noop-0.9.0.jar returned status 404

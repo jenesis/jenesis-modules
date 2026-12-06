@@ -1,2 +1,6 @@
 0.2.0		2026-11-23T12:33:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kotlinmania/rust-lang-kotlin-iosarm64/0.2.0/rust-lang-kotlin-iosarm64-0.2.0.jar returned status 404
 0.2.0	metadata	2026-11-23T12:33:20Z	
+0.3.0		2026-12-05T08:23:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kotlinmania/rust-lang-kotlin-iosarm64/0.3.0/rust-lang-kotlin-iosarm64-0.3.0.jar returned status 404
+0.3.0	metadata	2026-12-05T08:23:28Z	
+0.3.1		2026-12-05T08:23:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kotlinmania/rust-lang-kotlin-iosarm64/0.3.1/rust-lang-kotlin-iosarm64-0.3.1.jar returned status 404
+0.3.1	metadata	2026-12-05T08:23:28Z	
