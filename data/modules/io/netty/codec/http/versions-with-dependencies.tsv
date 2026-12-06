@@ -202,3 +202,15 @@
 8.6.39	named	io.camunda.connector	connector-aws-sqs	2026-11-26T19:03:10Z	4.2.21.Final
 8.6.39	named	io.camunda.connector	connector-aws-sns	2026-11-26T19:03:13Z	4.2.21.Final
 8.6.39	named	io.camunda.connector	connector-runtime-bundle-saas	2026-11-26T19:03:25Z	4.2.21.Final
+8.6.40	named	io.camunda.connector	connector-aws-eventbridge	2026-11-30T15:05:43Z	4.2.21.Final
+8.6.40	named	io.camunda.connector	connector-aws-sqs	2026-11-30T15:05:43Z	4.2.21.Final
+8.6.40	named	io.camunda.connector	connector-aws-bedrock	2026-11-30T15:05:44Z	4.2.21.Final
+8.6.40	named	io.camunda.connector	connector-aws-lambda	2026-11-30T15:05:44Z	4.2.21.Final
+8.6.40	named	io.camunda.connector	connector-aws-sns	2026-11-30T15:05:44Z	4.2.21.Final
+8.6.40	named	io.camunda.connector	connector-runtime-bundle-saas	2026-11-30T15:05:48Z	4.2.21.Final
+8.6.41	named	io.camunda.connector	connector-aws-bedrock	2026-12-01T13:20:53Z	4.2.21.Final
+8.6.41	named	io.camunda.connector	connector-aws-eventbridge	2026-12-01T13:20:53Z	4.2.21.Final
+8.6.41	named	io.camunda.connector	connector-aws-lambda	2026-12-01T13:20:53Z	4.2.21.Final
+8.6.41	named	io.camunda.connector	connector-aws-sns	2026-12-01T13:20:53Z	4.2.21.Final
+8.6.41	named	io.camunda.connector	connector-aws-sqs	2026-12-01T13:20:53Z	4.2.21.Final
+8.6.41	named	io.camunda.connector	connector-runtime-bundle-saas	2026-12-01T13:20:56Z	4.2.21.Final

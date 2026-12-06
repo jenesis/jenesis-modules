@@ -58,3 +58,11 @@
 8.6.39	named	io.camunda.connector	connector-runtime-application	2026-11-26T19:03:13Z	4.2.21.Final
 8.7.35	named	io.camunda.connector	connector-runtime-application	2026-11-26T19:20:59Z	4.2.21.Final
 8.7.35	named	io.camunda.connector	spring-boot-starter-camunda-connectors	2026-11-26T19:20:59Z	4.2.21.Final
+8.6.40	named	io.camunda.connector	spring-boot-starter-camunda-connectors	2026-11-30T15:05:45Z	4.2.21.Final
+8.6.40	named	io.camunda.connector	connector-runtime-application	2026-11-30T15:05:52Z	4.2.21.Final
+8.7.36	named	io.camunda.connector	connector-runtime-application	2026-11-30T15:11:23Z	4.2.21.Final
+8.7.36	named	io.camunda.connector	spring-boot-starter-camunda-connectors	2026-11-30T15:11:23Z	4.2.21.Final
+8.6.41	named	io.camunda.connector	spring-boot-starter-camunda-connectors	2026-12-01T13:20:55Z	4.2.21.Final
+8.6.41	named	io.camunda.connector	connector-runtime-application	2026-12-01T13:21:02Z	4.2.21.Final
+8.7.37	named	io.camunda.connector	spring-boot-starter-camunda-connectors	2026-12-01T13:32:49Z	4.2.21.Final
+8.7.37	named	io.camunda.connector	connector-runtime-application	2026-12-01T13:32:50Z	4.2.21.Final

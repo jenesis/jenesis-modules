@@ -538,3 +538,7 @@
 8.7.34	named	io.camunda.connector	connector-runtime-bundle	2026-11-23T14:19:37Z	2.0.85.Final
 8.6.39	named	io.camunda.connector	connector-runtime-bundle	2026-11-26T19:03:25Z	2.0.81.Final
 8.7.35	named	io.camunda.connector	connector-runtime-bundle	2026-11-26T19:21:00Z	2.0.85.Final
+8.6.40	named	io.camunda.connector	connector-runtime-bundle	2026-11-30T15:05:48Z	2.0.81.Final
+8.7.36	named	io.camunda.connector	connector-runtime-bundle	2026-11-30T15:11:24Z	2.0.85.Final
+8.6.41	named	io.camunda.connector	connector-runtime-bundle	2026-12-01T13:20:56Z	2.0.81.Final
+8.7.37	named	io.camunda.connector	connector-runtime-bundle	2026-12-01T13:32:50Z	2.0.85.Final

@@ -26,3 +26,5 @@
 2.3.0.1	metadata	2026-10-27T09:47:17Z	
 2.4.0-alpha.1		2026-11-28T06:50:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/arrow-kt/arrow-core-watchosdevicearm64/2.4.0-alpha.1/arrow-core-watchosdevicearm64-2.4.0-alpha.1.jar returned status 404
 2.4.0-alpha.1	metadata	2026-11-28T06:50:14Z	
+2.4.0-alpha.2		2026-12-05T07:59:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/arrow-kt/arrow-core-watchosdevicearm64/2.4.0-alpha.2/arrow-core-watchosdevicearm64-2.4.0-alpha.2.jar returned status 404
+2.4.0-alpha.2	metadata	2026-12-05T07:59:31Z	
