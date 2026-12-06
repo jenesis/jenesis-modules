@@ -1,0 +1,4 @@
+1.37.0		2026-12-05T08:57:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/media/oim/oim-sdk/1.37.0/oim-sdk-1.37.0.jar returned status 404
+1.37.2		2026-12-05T08:57:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/media/oim/oim-sdk/1.37.2/oim-sdk-1.37.2.jar returned status 404
+1.37.3		2026-12-05T08:57:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/media/oim/oim-sdk/1.37.3/oim-sdk-1.37.3.jar returned status 404
+1.37.4		2026-12-05T08:57:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/media/oim/oim-sdk/1.37.4/oim-sdk-1.37.4.jar returned status 404

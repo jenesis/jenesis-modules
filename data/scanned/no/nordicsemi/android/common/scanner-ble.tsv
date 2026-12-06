@@ -12,6 +12,8 @@
 2.12.1	html-docs	2026-11-06T14:45:15Z	
 2.12.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/nordicsemi/android/common/scanner-ble/2.12.2/scanner-ble-2.12.2.jar returned status 404
 2.12.2	html-docs	2026-11-13T19:06:08Z	
+2.12.3		2026-12-05T09:00:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/nordicsemi/android/common/scanner-ble/2.12.3/scanner-ble-2.12.3.jar returned status 404
+2.12.3	html-docs	2026-12-05T09:00:25Z	
 2.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/nordicsemi/android/common/scanner-ble/2.5.0/scanner-ble-2.5.0.jar returned status 404
 2.5.0	html-docs	2025-07-07T15:54:59Z	
 2.5.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/nordicsemi/android/common/scanner-ble/2.5.1/scanner-ble-2.5.1.jar returned status 404

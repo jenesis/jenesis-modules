@@ -30,6 +30,8 @@
 3.5.0	bootable	2026-06-10T22:10:06Z	
 3.5.0-jakarta		2026-06-10T22:21:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/net/bis5/excella/primefaces-excella-exporter-test/3.5.0-jakarta/primefaces-excella-exporter-test-3.5.0-jakarta.jar returned status 404
 3.5.0-jakarta	bootable	2026-06-10T22:21:32Z	
+3.5.1	bootable	2026-12-05T08:57:47Z	
+3.5.1-jakarta	bootable	2026-12-05T08:57:56Z	
 4.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/net/bis5/excella/primefaces-excella-exporter-test/4.0.1/primefaces-excella-exporter-test-4.0.1.jar returned status 404
 4.0.1	bootable	2024-02-09T13:26:13Z	
 4.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/net/bis5/excella/primefaces-excella-exporter-test/4.1.0/primefaces-excella-exporter-test-4.1.0.jar returned status 404
@@ -48,6 +50,8 @@
 4.3.0	bootable	2026-06-10T22:22:04Z	
 4.3.0-jakarta		2026-06-10T22:26:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/net/bis5/excella/primefaces-excella-exporter-test/4.3.0-jakarta/primefaces-excella-exporter-test-4.3.0-jakarta.jar returned status 404
 4.3.0-jakarta	bootable	2026-06-10T22:26:35Z	
+4.3.1	bootable	2026-12-05T08:57:49Z	
+4.3.1-jakarta	bootable	2026-12-05T08:57:46Z	
 5.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/net/bis5/excella/primefaces-excella-exporter-test/5.0.0/primefaces-excella-exporter-test-5.0.0.jar returned status 404
 5.0.0	bootable	2025-01-13T09:24:57Z	
 5.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/net/bis5/excella/primefaces-excella-exporter-test/5.1.0/primefaces-excella-exporter-test-5.1.0.jar returned status 404
@@ -66,6 +70,8 @@
 5.3.0	bootable	2026-06-10T22:27:27Z	
 5.3.0-jakarta		2026-06-10T22:32:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/net/bis5/excella/primefaces-excella-exporter-test/5.3.0-jakarta/primefaces-excella-exporter-test-5.3.0-jakarta.jar returned status 404
 5.3.0-jakarta	bootable	2026-06-10T22:32:22Z	
+5.3.1	bootable	2026-12-05T08:57:51Z	
+5.3.1-jakarta	bootable	2026-12-05T08:57:50Z	
 6.0.0		2025-07-03T21:55:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/net/bis5/excella/primefaces-excella-exporter-test/6.0.0/primefaces-excella-exporter-test-6.0.0.jar returned status 404
 6.0.0	bootable	2025-07-03T21:55:03Z	
 6.1.0		2025-07-16T10:57:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/net/bis5/excella/primefaces-excella-exporter-test/6.1.0/primefaces-excella-exporter-test-6.1.0.jar returned status 404
@@ -88,3 +94,5 @@
 6.3.1	bootable	2026-11-23T13:00:21Z	
 6.3.1-jakarta			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/net/bis5/excella/primefaces-excella-exporter-test/6.3.1-jakarta/primefaces-excella-exporter-test-6.3.1-jakarta.jar returned status 404
 6.3.1-jakarta	bootable	2026-11-23T13:00:21Z	
+6.4.0	bootable	2026-12-05T08:57:54Z	
+6.4.0-jakarta	bootable	2026-12-05T08:57:52Z	

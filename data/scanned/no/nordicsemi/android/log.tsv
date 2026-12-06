@@ -8,3 +8,5 @@
 2.5.0		2024-08-30T14:44:48Z	
 2.6.0		2026-08-12T12:00:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/nordicsemi/android/log/2.6.0/log-2.6.0.jar returned status 404
 2.6.0	html-docs	2026-08-12T12:00:53Z	
+2.6.1		2026-12-05T09:00:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/nordicsemi/android/log/2.6.1/log-2.6.1.jar returned status 404
+2.6.1	html-docs	2026-12-05T09:00:25Z	

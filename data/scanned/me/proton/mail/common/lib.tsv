@@ -495,6 +495,7 @@
 0.169.53		2026-11-28T07:53:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/mail/common/lib/0.169.53/lib-0.169.53.jar returned status 404
 0.169.54		2026-11-28T07:53:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/mail/common/lib/0.169.54/lib-0.169.54.jar returned status 404
 0.169.55		2026-11-28T07:53:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/mail/common/lib/0.169.55/lib-0.169.55.jar returned status 404
+0.169.56		2026-12-05T08:56:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/mail/common/lib/0.169.56/lib-0.169.56.jar returned status 404
 0.169.6		2026-08-05T16:04:16Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/mail/common/lib/0.169.6/lib-0.169.6.jar returned status 404
 0.169.7		2026-08-06T12:33:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/mail/common/lib/0.169.7/lib-0.169.7.jar returned status 404
 0.169.8		2026-08-07T10:58:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/mail/common/lib/0.169.8/lib-0.169.8.jar returned status 404

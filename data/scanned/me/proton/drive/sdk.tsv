@@ -73,6 +73,8 @@
 0.33.0-rust			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/drive/sdk/0.33.0-rust/sdk-0.33.0-rust.jar returned status 404
 0.33.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/drive/sdk/0.33.1/sdk-0.33.1.jar returned status 404
 0.33.1-rust			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/drive/sdk/0.33.1-rust/sdk-0.33.1-rust.jar returned status 404
+0.34.0		2026-12-05T08:56:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/drive/sdk/0.34.0/sdk-0.34.0.jar returned status 404
+0.34.0-rust		2026-12-05T08:56:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/drive/sdk/0.34.0-rust/sdk-0.34.0-rust.jar returned status 404
 0.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/drive/sdk/0.4.0/sdk-0.4.0.jar returned status 404
 0.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/drive/sdk/0.5.0/sdk-0.5.0.jar returned status 404
 0.6.0-alpha.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/drive/sdk/0.6.0-alpha.1/sdk-0.6.0-alpha.1.jar returned status 404

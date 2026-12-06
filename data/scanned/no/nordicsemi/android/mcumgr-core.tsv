@@ -72,3 +72,5 @@
 3.5.0-alpha02	html-docs	2026-11-06T15:21:54Z	
 3.5.0-alpha03			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/nordicsemi/android/mcumgr-core/3.5.0-alpha03/mcumgr-core-3.5.0-alpha03.jar returned status 404
 3.5.0-alpha03	html-docs	2026-11-13T20:15:05Z	
+3.5.0-beta01		2026-12-05T09:00:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/nordicsemi/android/mcumgr-core/3.5.0-beta01/mcumgr-core-3.5.0-beta01.jar returned status 404
+3.5.0-beta01	html-docs	2026-12-05T09:00:27Z	

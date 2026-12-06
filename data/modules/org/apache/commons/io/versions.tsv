@@ -1112,4 +1112,5 @@
 2.3.1	named	org.apache.flink	flink-oss-fs-hadoop	2026-11-26T08:14:40Z	2.15.1
 2.3.1	named	org.apache.flink	flink-azure-fs-hadoop	2026-11-26T08:15:09Z	2.15.1
 0.5	named	org.jboss.pnc.ant-manipulator	ant-manipulation-cli	2026-12-01T11:54:37Z	2.22.0
+1.153.0	named	no.entur	schema2proto-lib	2026-12-02T04:15:08Z	2.22.0
 0.6	named	org.jboss.pnc.ant-manipulator	ant-manipulation-cli	2026-12-02T08:34:49Z	2.22.0
