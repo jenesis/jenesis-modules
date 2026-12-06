@@ -7,3 +7,4 @@
 4.3.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/desertant/eye/4.3.0/eye-4.3.0.jar returned status 404
 5.0.0		2026-11-28T05:03:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/desertant/eye/5.0.0/eye-5.0.0.jar returned status 404
 6.0.0		2026-11-28T05:03:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/desertant/eye/6.0.0/eye-6.0.0.jar returned status 404
+6.0.1		2026-12-05T05:05:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/desertant/eye/6.0.1/eye-6.0.1.jar returned status 404

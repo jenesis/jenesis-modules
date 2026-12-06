@@ -1,0 +1,2 @@
+1.0.0		2026-12-05T05:05:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/aola/chat/1.0.0/chat-1.0.0.jar returned status 404
+1.1.0		2026-12-05T05:05:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/aola/chat/1.1.0/chat-1.1.0.jar returned status 404

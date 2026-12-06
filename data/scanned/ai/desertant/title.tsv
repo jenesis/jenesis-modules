@@ -1,1 +1,2 @@
 6.0.0		2026-11-28T05:03:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/desertant/title/6.0.0/title-6.0.0.jar returned status 404
+6.0.1		2026-12-05T05:05:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/desertant/title/6.0.1/title-6.0.1.jar returned status 404

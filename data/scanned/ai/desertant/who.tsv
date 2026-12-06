@@ -7,3 +7,4 @@
 4.3.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/desertant/who/4.3.0/who-4.3.0.jar returned status 404
 5.0.0		2026-11-28T05:03:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/desertant/who/5.0.0/who-5.0.0.jar returned status 404
 6.0.0		2026-11-28T05:03:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/desertant/who/6.0.0/who-6.0.0.jar returned status 404
+6.0.1		2026-12-05T05:06:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/desertant/who/6.0.1/who-6.0.1.jar returned status 404

@@ -24,3 +24,4 @@
 4.3.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/desertant/core/4.3.0/core-4.3.0.jar returned status 404
 5.0.0		2026-11-28T05:03:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/desertant/core/5.0.0/core-5.0.0.jar returned status 404
 6.0.0		2026-11-28T05:03:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/desertant/core/6.0.0/core-6.0.0.jar returned status 404
+6.0.1		2026-12-05T05:05:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/desertant/core/6.0.1/core-6.0.1.jar returned status 404

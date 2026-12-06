@@ -18,3 +18,4 @@
 4.3.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/desertant/gist/4.3.0/gist-4.3.0.jar returned status 404
 5.0.0		2026-11-28T05:03:44Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/desertant/gist/5.0.0/gist-5.0.0.jar returned status 404
 6.0.0		2026-11-28T05:03:44Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/desertant/gist/6.0.0/gist-6.0.0.jar returned status 404
+6.0.1		2026-12-05T05:05:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/desertant/gist/6.0.1/gist-6.0.1.jar returned status 404

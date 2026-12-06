@@ -50,3 +50,4 @@
 1.1.35-beta			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/adgeist/adgeistkit/1.1.35-beta/adgeistkit-1.1.35-beta.jar returned status 404
 1.1.37		2026-10-12T06:00:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/adgeist/adgeistkit/1.1.37/adgeistkit-1.1.37.jar returned status 404
 1.1.38			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/adgeist/adgeistkit/1.1.38/adgeistkit-1.1.38.jar returned status 404
+1.1.39		2026-12-05T05:05:44Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/adgeist/adgeistkit/1.1.39/adgeistkit-1.1.39.jar returned status 404
