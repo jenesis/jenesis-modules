@@ -26,3 +26,9 @@
 0.202610.3	metadata	2026-10-28T22:42:18Z	
 0.202611.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/maplibre/nativeffi/maplibre-native-ffi-tvosarm64/0.202611.0/maplibre-native-ffi-tvosarm64-0.202611.0.jar returned status 404
 0.202611.0	metadata	2026-11-07T09:59:48Z	
+0.202612.0		2026-12-05T09:42:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/maplibre/nativeffi/maplibre-native-ffi-tvosarm64/0.202612.0/maplibre-native-ffi-tvosarm64-0.202612.0.jar returned status 404
+0.202612.0	metadata	2026-12-05T09:42:57Z	
+0.202612.1		2026-12-05T09:42:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/maplibre/nativeffi/maplibre-native-ffi-tvosarm64/0.202612.1/maplibre-native-ffi-tvosarm64-0.202612.1.jar returned status 404
+0.202612.1	metadata	2026-12-05T09:42:57Z	
+0.202612.2		2026-12-05T09:42:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/maplibre/nativeffi/maplibre-native-ffi-tvosarm64/0.202612.2/maplibre-native-ffi-tvosarm64-0.202612.2.jar returned status 404
+0.202612.2	metadata	2026-12-05T09:42:57Z	

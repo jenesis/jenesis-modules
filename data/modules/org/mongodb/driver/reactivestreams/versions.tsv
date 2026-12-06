@@ -110,3 +110,4 @@
 2.5.0	named	com.guicedee.modules.services	mongodb-driver-reactivestreams	2026-11-02T18:29:48Z	2.5.0
 2.5.1	named	com.guicedee.modules.services	mongodb-driver-reactivestreams	2026-11-08T19:04:47Z	2.5.1
 5.15.0	automatic	org.mongodb	mongodb-driver-reactivestreams	2026-11-19T19:35:10Z	
+5.16.0	automatic	org.mongodb	mongodb-driver-reactivestreams	2026-12-03T21:05:06Z	
