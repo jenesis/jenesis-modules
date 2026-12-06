@@ -290,6 +290,12 @@
 1.0.361		2026-11-28T08:48:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/api/models/all/1.0.361/all-1.0.361.jar returned status 404
 1.0.362		2026-11-28T08:48:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/api/models/all/1.0.362/all-1.0.362.jar returned status 404
 1.0.363		2026-11-28T08:48:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/api/models/all/1.0.363/all-1.0.363.jar returned status 404
+1.0.364		2026-12-05T10:06:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/api/models/all/1.0.364/all-1.0.364.jar returned status 404
+1.0.365		2026-12-05T10:06:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/api/models/all/1.0.365/all-1.0.365.jar returned status 404
+1.0.366		2026-12-05T10:06:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/api/models/all/1.0.366/all-1.0.366.jar returned status 404
+1.0.367		2026-12-05T10:06:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/api/models/all/1.0.367/all-1.0.367.jar returned status 404
+1.0.368		2026-12-05T10:06:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/api/models/all/1.0.368/all-1.0.368.jar returned status 404
+1.0.369		2026-12-05T10:06:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/api/models/all/1.0.369/all-1.0.369.jar returned status 404
 1.0.37			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/api/models/all/1.0.37/all-1.0.37.jar returned status 404
 1.0.38			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/api/models/all/1.0.38/all-1.0.38.jar returned status 404
 1.0.39			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/api/models/all/1.0.39/all-1.0.39.jar returned status 404
