@@ -1449,8 +1449,20 @@
 6.14.37	executable	2026-11-28T06:30:12Z	
 6.14.38		2026-11-28T06:30:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/jsmints/wdiorunner-js/6.14.38/wdiorunner-js-6.14.38.jar returned status 404
 6.14.38	executable	2026-11-28T06:30:12Z	
+6.14.39		2026-12-05T07:30:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/jsmints/wdiorunner-js/6.14.39/wdiorunner-js-6.14.39.jar returned status 404
+6.14.39	executable	2026-12-05T07:30:14Z	
 6.14.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/jsmints/wdiorunner-js/6.14.4/wdiorunner-js-6.14.4.jar returned status 404
 6.14.4	executable	2026-10-25T18:22:48Z	
+6.14.40		2026-12-05T07:30:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/jsmints/wdiorunner-js/6.14.40/wdiorunner-js-6.14.40.jar returned status 404
+6.14.40	executable	2026-12-05T07:30:14Z	
+6.14.41		2026-12-05T07:30:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/jsmints/wdiorunner-js/6.14.41/wdiorunner-js-6.14.41.jar returned status 404
+6.14.41	executable	2026-12-05T07:30:14Z	
+6.14.42		2026-12-05T07:30:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/jsmints/wdiorunner-js/6.14.42/wdiorunner-js-6.14.42.jar returned status 404
+6.14.42	executable	2026-12-05T07:30:14Z	
+6.14.43		2026-12-05T07:30:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/jsmints/wdiorunner-js/6.14.43/wdiorunner-js-6.14.43.jar returned status 404
+6.14.43	executable	2026-12-05T07:30:14Z	
+6.14.44		2026-12-05T07:30:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/jsmints/wdiorunner-js/6.14.44/wdiorunner-js-6.14.44.jar returned status 404
+6.14.44	executable	2026-12-05T07:30:14Z	
 6.14.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/jsmints/wdiorunner-js/6.14.5/wdiorunner-js-6.14.5.jar returned status 404
 6.14.5	executable	2026-10-26T20:35:55Z	
 6.14.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/jsmints/wdiorunner-js/6.14.6/wdiorunner-js-6.14.6.jar returned status 404
