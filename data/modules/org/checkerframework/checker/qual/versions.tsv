@@ -1323,4 +1323,6 @@
 0.2.0	named	org.mpi-sws.jmc	jmc-agent	2026-11-20T23:30:52Z	
 3.55.1-eisop1	named	io.github.eisop	checker-qual	2026-11-24T13:55:26Z	
 2.5.0-RC2	named	org.jetbrains.kotlin	kotlin-build-tools-impl	2026-11-25T07:50:10Z	
+4.5.0	named	org.checkerframework	checker-qual	2026-12-01T18:55:50Z	
+4.5.0	named	org.checkerframework	checker-qual-android	2026-12-01T18:55:50Z	
 2.5.0	named	org.jetbrains.kotlin	kotlin-build-tools-impl	2026-12-02T08:50:27Z	
