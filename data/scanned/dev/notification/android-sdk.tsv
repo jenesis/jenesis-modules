@@ -4,3 +4,5 @@
 0.3.1		2026-11-28T06:43:29Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/notification/android-sdk/0.3.1/android-sdk-0.3.1.jar returned status 404
 0.4.0		2026-11-28T06:43:29Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/notification/android-sdk/0.4.0/android-sdk-0.4.0.jar returned status 404
 0.4.1		2026-11-28T06:43:29Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/notification/android-sdk/0.4.1/android-sdk-0.4.1.jar returned status 404
+0.5.0		2026-12-05T07:44:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/notification/android-sdk/0.5.0/android-sdk-0.5.0.jar returned status 404
+0.6.0		2026-12-05T07:44:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/notification/android-sdk/0.6.0/android-sdk-0.6.0.jar returned status 404

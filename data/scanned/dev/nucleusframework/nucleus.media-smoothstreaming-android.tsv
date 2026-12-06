@@ -1,0 +1,3 @@
+3.0.0		2026-12-05T07:45:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/nucleus.media-smoothstreaming-android/3.0.0/nucleus.media-smoothstreaming-android-3.0.0.jar returned status 404
+3.0.1		2026-12-05T07:45:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/nucleus.media-smoothstreaming-android/3.0.1/nucleus.media-smoothstreaming-android-3.0.1.jar returned status 404
+3.0.2		2026-12-05T07:45:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/nucleus.media-smoothstreaming-android/3.0.2/nucleus.media-smoothstreaming-android-3.0.2.jar returned status 404

@@ -1,3 +1,5 @@
+3.0.0		2026-12-05T07:45:17Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/nucleus.speech-recognition-iosarm64/3.0.0/nucleus.speech-recognition-iosarm64-3.0.0.jar returned status 404
+3.0.0	metadata	2026-12-05T07:45:17Z	
 3.0.0-dev-202610272317		2026-10-27T23:27:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/nucleus.speech-recognition-iosarm64/3.0.0-dev-202610272317/nucleus.speech-recognition-iosarm64-3.0.0-dev-202610272317.jar returned status 404
 3.0.0-dev-202610272317	metadata	2026-10-27T23:27:12Z	
 3.0.0-dev-202610312124		2026-10-31T21:54:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/nucleus.speech-recognition-iosarm64/3.0.0-dev-202610312124/nucleus.speech-recognition-iosarm64-3.0.0-dev-202610312124.jar returned status 404
@@ -20,3 +22,15 @@
 3.0.0-dev-202611211631	metadata	2026-11-23T12:10:03Z	
 3.0.0-dev-202611222143		2026-11-23T12:10:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/nucleus.speech-recognition-iosarm64/3.0.0-dev-202611222143/nucleus.speech-recognition-iosarm64-3.0.0-dev-202611222143.jar returned status 404
 3.0.0-dev-202611222143	metadata	2026-11-23T12:10:03Z	
+3.0.0-dev-202611290526		2026-12-05T07:45:17Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/nucleus.speech-recognition-iosarm64/3.0.0-dev-202611290526/nucleus.speech-recognition-iosarm64-3.0.0-dev-202611290526.jar returned status 404
+3.0.0-dev-202611290526	metadata	2026-12-05T07:45:17Z	
+3.0.0-dev-202611290632		2026-12-05T07:45:17Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/nucleus.speech-recognition-iosarm64/3.0.0-dev-202611290632/nucleus.speech-recognition-iosarm64-3.0.0-dev-202611290632.jar returned status 404
+3.0.0-dev-202611290632	metadata	2026-12-05T07:45:17Z	
+3.0.0-dev-202611291957		2026-12-05T07:45:17Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/nucleus.speech-recognition-iosarm64/3.0.0-dev-202611291957/nucleus.speech-recognition-iosarm64-3.0.0-dev-202611291957.jar returned status 404
+3.0.0-dev-202611291957	metadata	2026-12-05T07:45:17Z	
+3.0.0-dev-202612010056		2026-12-05T07:45:17Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/nucleus.speech-recognition-iosarm64/3.0.0-dev-202612010056/nucleus.speech-recognition-iosarm64-3.0.0-dev-202612010056.jar returned status 404
+3.0.0-dev-202612010056	metadata	2026-12-05T07:45:17Z	
+3.0.1		2026-12-05T07:45:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/nucleus.speech-recognition-iosarm64/3.0.1/nucleus.speech-recognition-iosarm64-3.0.1.jar returned status 404
+3.0.1	metadata	2026-12-05T07:45:17Z	
+3.0.2		2026-12-05T07:45:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/nucleus.speech-recognition-iosarm64/3.0.2/nucleus.speech-recognition-iosarm64-3.0.2.jar returned status 404
+3.0.2	metadata	2026-12-05T07:45:18Z	

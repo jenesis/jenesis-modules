@@ -114,3 +114,5 @@
 0.6.3	metadata	2026-11-14T01:00:51Z	
 0.7.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/kdriver/cdp-tvossimulatorarm64/0.7.0/cdp-tvossimulatorarm64-0.7.0.jar returned status 404
 0.7.0	metadata	2026-11-23T12:09:07Z	
+0.7.1		2026-12-05T07:43:44Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/kdriver/cdp-tvossimulatorarm64/0.7.1/cdp-tvossimulatorarm64-0.7.1.jar returned status 404
+0.7.1	metadata	2026-12-05T07:43:44Z	

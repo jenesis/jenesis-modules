@@ -8,3 +8,4 @@
 1.3.0		2025-10-05T17:33:43Z	
 1.3.1		2025-10-05T20:15:41Z	
 1.3.2		2025-10-05T21:30:45Z	
+1.4.0		2026-12-05T07:43:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/karmakrafts/fluently/fluently-core/1.4.0/fluently-core-1.4.0.jar returned status 404

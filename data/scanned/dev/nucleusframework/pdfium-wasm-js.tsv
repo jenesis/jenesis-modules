@@ -21,3 +21,5 @@
 159.0.8138.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/pdfium-wasm-js/159.0.8138.0/pdfium-wasm-js-159.0.8138.0.jar returned status 404
 159.0.8152.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/pdfium-wasm-js/159.0.8152.0/pdfium-wasm-js-159.0.8152.0.jar returned status 404
 160.0.8165.0		2026-11-19T09:00:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/pdfium-wasm-js/160.0.8165.0/pdfium-wasm-js-160.0.8165.0.jar returned status 404
+160.0.8179.0		2026-12-05T07:45:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/pdfium-wasm-js/160.0.8179.0/pdfium-wasm-js-160.0.8179.0.jar returned status 404
+160.0.8193.0		2026-12-05T07:45:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/pdfium-wasm-js/160.0.8193.0/pdfium-wasm-js-160.0.8193.0.jar returned status 404

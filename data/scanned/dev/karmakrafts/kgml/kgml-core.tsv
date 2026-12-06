@@ -6,3 +6,4 @@
 1.4.0			
 1.4.1			
 1.5.0		2026-10-12T19:26:03Z	
+1.6.0		2026-12-05T07:43:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/karmakrafts/kgml/kgml-core/1.6.0/kgml-core-1.6.0.jar returned status 404
