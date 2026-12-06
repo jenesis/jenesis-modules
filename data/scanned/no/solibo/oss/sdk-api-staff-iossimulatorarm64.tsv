@@ -1,0 +1,6 @@
+1.61.0		2026-12-05T09:02:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/solibo/oss/sdk-api-staff-iossimulatorarm64/1.61.0/sdk-api-staff-iossimulatorarm64-1.61.0.jar returned status 404
+1.61.0	metadata	2026-12-05T09:02:05Z	
+1.61.2		2026-12-05T09:02:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/solibo/oss/sdk-api-staff-iossimulatorarm64/1.61.2/sdk-api-staff-iossimulatorarm64-1.61.2.jar returned status 404
+1.61.2	metadata	2026-12-05T09:02:05Z	
+1.61.3		2026-12-05T09:02:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/solibo/oss/sdk-api-staff-iossimulatorarm64/1.61.3/sdk-api-staff-iossimulatorarm64-1.61.3.jar returned status 404
+1.61.3	metadata	2026-12-05T09:02:05Z	

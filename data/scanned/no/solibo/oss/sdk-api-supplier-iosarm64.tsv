@@ -110,3 +110,21 @@
 1.58.1	metadata	2026-11-28T07:56:43Z	
 1.58.2		2026-11-28T07:56:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/solibo/oss/sdk-api-supplier-iosarm64/1.58.2/sdk-api-supplier-iosarm64-1.58.2.jar returned status 404
 1.58.2	metadata	2026-11-28T07:56:43Z	
+1.58.3		2026-12-05T09:02:11Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/solibo/oss/sdk-api-supplier-iosarm64/1.58.3/sdk-api-supplier-iosarm64-1.58.3.jar returned status 404
+1.58.3	metadata	2026-12-05T09:02:10Z	
+1.58.4		2026-12-05T09:02:11Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/solibo/oss/sdk-api-supplier-iosarm64/1.58.4/sdk-api-supplier-iosarm64-1.58.4.jar returned status 404
+1.58.4	metadata	2026-12-05T09:02:11Z	
+1.59.0		2026-12-05T09:02:11Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/solibo/oss/sdk-api-supplier-iosarm64/1.59.0/sdk-api-supplier-iosarm64-1.59.0.jar returned status 404
+1.59.0	metadata	2026-12-05T09:02:11Z	
+1.59.1		2026-12-05T09:02:11Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/solibo/oss/sdk-api-supplier-iosarm64/1.59.1/sdk-api-supplier-iosarm64-1.59.1.jar returned status 404
+1.59.1	metadata	2026-12-05T09:02:11Z	
+1.60.0		2026-12-05T09:02:11Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/solibo/oss/sdk-api-supplier-iosarm64/1.60.0/sdk-api-supplier-iosarm64-1.60.0.jar returned status 404
+1.60.0	metadata	2026-12-05T09:02:11Z	
+1.60.1		2026-12-05T09:02:11Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/solibo/oss/sdk-api-supplier-iosarm64/1.60.1/sdk-api-supplier-iosarm64-1.60.1.jar returned status 404
+1.60.1	metadata	2026-12-05T09:02:11Z	
+1.61.0		2026-12-05T09:02:11Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/solibo/oss/sdk-api-supplier-iosarm64/1.61.0/sdk-api-supplier-iosarm64-1.61.0.jar returned status 404
+1.61.0	metadata	2026-12-05T09:02:11Z	
+1.61.2		2026-12-05T09:02:11Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/solibo/oss/sdk-api-supplier-iosarm64/1.61.2/sdk-api-supplier-iosarm64-1.61.2.jar returned status 404
+1.61.2	metadata	2026-12-05T09:02:11Z	
+1.61.3		2026-12-05T09:02:11Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/solibo/oss/sdk-api-supplier-iosarm64/1.61.3/sdk-api-supplier-iosarm64-1.61.3.jar returned status 404
+1.61.3	metadata	2026-12-05T09:02:11Z	
