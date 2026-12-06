@@ -16,3 +16,15 @@
 1.9.46	metadata	2026-11-28T05:22:41Z	
 1.9.47		2026-11-28T05:22:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/kafka-macosx64/1.9.47/kafka-macosx64-1.9.47.jar returned status 404
 1.9.47	metadata	2026-11-28T05:22:41Z	
+1.9.48		2026-12-05T05:36:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/kafka-macosx64/1.9.48/kafka-macosx64-1.9.48.jar returned status 404
+1.9.48	metadata	2026-12-05T05:36:20Z	
+1.9.49		2026-12-05T05:36:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/kafka-macosx64/1.9.49/kafka-macosx64-1.9.49.jar returned status 404
+1.9.49	metadata	2026-12-05T05:36:20Z	
+1.9.50		2026-12-05T05:36:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/kafka-macosx64/1.9.50/kafka-macosx64-1.9.50.jar returned status 404
+1.9.50	metadata	2026-12-05T05:36:20Z	
+1.9.51		2026-12-05T05:36:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/kafka-macosx64/1.9.51/kafka-macosx64-1.9.51.jar returned status 404
+1.9.51	metadata	2026-12-05T05:36:20Z	
+1.9.52		2026-12-05T05:36:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/kafka-macosx64/1.9.52/kafka-macosx64-1.9.52.jar returned status 404
+1.9.52	metadata	2026-12-05T05:36:21Z	
+1.9.53		2026-12-05T05:36:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/kafka-macosx64/1.9.53/kafka-macosx64-1.9.53.jar returned status 404
+1.9.53	metadata	2026-12-05T05:36:21Z	
