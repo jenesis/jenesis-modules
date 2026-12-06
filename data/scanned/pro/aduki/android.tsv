@@ -13,3 +13,6 @@
 0.8.1		2026-11-04T12:49:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/pro/aduki/android/0.8.1/android-0.8.1.jar returned status 404
 1.0.0		2026-11-19T11:43:29Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/pro/aduki/android/1.0.0/android-1.0.0.jar returned status 404
 1.0.1		2026-11-19T11:43:29Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/pro/aduki/android/1.0.1/android-1.0.1.jar returned status 404
+1.0.3		2026-12-05T10:04:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/pro/aduki/android/1.0.3/android-1.0.3.jar returned status 404
+1.0.4		2026-12-05T10:04:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/pro/aduki/android/1.0.4/android-1.0.4.jar returned status 404
+1.1.0		2026-12-05T10:04:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/pro/aduki/android/1.1.0/android-1.1.0.jar returned status 404

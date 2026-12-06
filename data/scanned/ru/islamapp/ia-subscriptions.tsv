@@ -5,3 +5,4 @@
 1.0.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ru/islamapp/ia-subscriptions/1.0.6/ia-subscriptions-1.0.6.jar returned status 404
 1.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ru/islamapp/ia-subscriptions/1.1.0/ia-subscriptions-1.1.0.jar returned status 404
 1.1.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ru/islamapp/ia-subscriptions/1.1.1/ia-subscriptions-1.1.1.jar returned status 404
+1.1.2		2026-12-05T10:04:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ru/islamapp/ia-subscriptions/1.1.2/ia-subscriptions-1.1.2.jar returned status 404

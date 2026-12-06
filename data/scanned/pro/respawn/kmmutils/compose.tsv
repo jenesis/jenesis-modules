@@ -6,3 +6,4 @@
 1.5.0		2025-01-05T16:26:33Z	
 1.6.0		2025-06-12T11:09:10Z	
 1.7.0		2025-06-30T11:54:07Z	
+1.7.1		2026-12-05T10:04:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/pro/respawn/kmmutils/compose/1.7.1/compose-1.7.1.jar returned status 404

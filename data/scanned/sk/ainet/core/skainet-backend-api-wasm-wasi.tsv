@@ -50,3 +50,5 @@
 0.63.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-backend-api-wasm-wasi/0.63.0/skainet-backend-api-wasm-wasi-0.63.0.jar returned status 404
 0.64.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-backend-api-wasm-wasi/0.64.0/skainet-backend-api-wasm-wasi-0.64.0.jar returned status 404
 0.65.0		2026-11-23T13:37:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-backend-api-wasm-wasi/0.65.0/skainet-backend-api-wasm-wasi-0.65.0.jar returned status 404
+0.66.0		2026-12-05T10:05:11Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-backend-api-wasm-wasi/0.66.0/skainet-backend-api-wasm-wasi-0.66.0.jar returned status 404
+0.67.0		2026-12-05T10:05:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-backend-api-wasm-wasi/0.67.0/skainet-backend-api-wasm-wasi-0.67.0.jar returned status 404

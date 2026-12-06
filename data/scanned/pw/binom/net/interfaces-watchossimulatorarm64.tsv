@@ -1,2 +1,4 @@
 1.0.0		2026-11-19T11:44:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/pw/binom/net/interfaces-watchossimulatorarm64/1.0.0/interfaces-watchossimulatorarm64-1.0.0.jar returned status 404
 1.0.0	metadata	2026-11-19T11:44:01Z	
+1.0.1		2026-12-05T10:04:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/pw/binom/net/interfaces-watchossimulatorarm64/1.0.1/interfaces-watchossimulatorarm64-1.0.1.jar returned status 404
+1.0.1	metadata	2026-12-05T10:04:08Z	
