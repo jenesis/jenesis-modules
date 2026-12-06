@@ -4,3 +4,5 @@
 1.0.0	metadata	2026-08-23T16:30:12Z	
 1.0.1		2026-08-23T17:00:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/enaium/sysinfo-kmp-macosarm64/1.0.1/sysinfo-kmp-macosarm64-1.0.1.jar returned status 404
 1.0.1	metadata	2026-08-23T17:00:32Z	
+1.0.2-fixed.0.40.5		2026-12-05T06:05:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/enaium/sysinfo-kmp-macosarm64/1.0.2-fixed.0.40.5/sysinfo-kmp-macosarm64-1.0.2-fixed.0.40.5.jar returned status 404
+1.0.2-fixed.0.40.5	metadata	2026-12-05T06:05:48Z	

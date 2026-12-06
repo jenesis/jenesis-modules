@@ -4643,3 +4643,11 @@ net.bytebuddy.agent
 co.elastic.apm.api
 co.astrada.client.testing
 co.astrada.client
+cn.ichinese.open
+cn.buildify.bundle.api
+church.i18n.response.spring.webmvc
+church.i18n.response.spring
+church.i18n.response.model.jackson
+church.i18n.response
+church.i18n.resources.bundles
+church.i18n.processing.exception

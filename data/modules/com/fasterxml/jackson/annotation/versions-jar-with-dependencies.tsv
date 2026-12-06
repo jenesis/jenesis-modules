@@ -5552,6 +5552,7 @@ v1.5.0	named	com.affinidi.tdk	credential.verification.client	2025-05-20T15:54:08
 11.72.1	named	com.silanis.esl	tester	2026-12-01T17:47:19Z	2.21
 9.4.1	named	org.mock-server	mockserver-k8s-webhook	2026-12-01T18:10:43Z	2.23
 7.2.3.34	named	com.kinetica	kinetica-jdbc	2026-12-02T04:15:33Z	2.22
+2.3.1	named	ch.admin.swiyu	didtoolbox	2026-12-02T10:30:06Z	2.22
 7.5.0	named	com.smartystreets.api	smartystreets-java-sdk	2026-12-02T22:44:49Z	2.21
 8.797.12	named	com.yahoo.vespa	config-application-package	2026-12-03T14:04:46Z	2.23
 4.0.1	named	io.orangebeard	java-client	2026-12-03T16:30:19Z	2.22

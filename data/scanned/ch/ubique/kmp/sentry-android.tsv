@@ -6,3 +6,4 @@
 1.0.0-rc05			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/ubique/kmp/sentry-android/1.0.0-rc05/sentry-android-1.0.0-rc05.jar returned status 404
 1.0.0-rc06			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/ubique/kmp/sentry-android/1.0.0-rc06/sentry-android-1.0.0-rc06.jar returned status 404
 1.0.0-rc07			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/ubique/kmp/sentry-android/1.0.0-rc07/sentry-android-1.0.0-rc07.jar returned status 404
+1.0.1		2026-12-05T06:04:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/ubique/kmp/sentry-android/1.0.1/sentry-android-1.0.1.jar returned status 404
