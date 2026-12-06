@@ -7,3 +7,9 @@
 1.9.45		2026-11-28T05:31:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/redshift-mingwx64/1.9.45/redshift-mingwx64-1.9.45.jar returned status 404
 1.9.46		2026-11-28T05:31:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/redshift-mingwx64/1.9.46/redshift-mingwx64-1.9.46.jar returned status 404
 1.9.47		2026-11-28T05:31:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/redshift-mingwx64/1.9.47/redshift-mingwx64-1.9.47.jar returned status 404
+1.9.48		2026-12-05T05:49:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/redshift-mingwx64/1.9.48/redshift-mingwx64-1.9.48.jar returned status 404
+1.9.49		2026-12-05T05:49:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/redshift-mingwx64/1.9.49/redshift-mingwx64-1.9.49.jar returned status 404
+1.9.50		2026-12-05T05:49:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/redshift-mingwx64/1.9.50/redshift-mingwx64-1.9.50.jar returned status 404
+1.9.51		2026-12-05T05:49:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/redshift-mingwx64/1.9.51/redshift-mingwx64-1.9.51.jar returned status 404
+1.9.52		2026-12-05T05:49:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/redshift-mingwx64/1.9.52/redshift-mingwx64-1.9.52.jar returned status 404
+1.9.53		2026-12-05T05:49:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/redshift-mingwx64/1.9.53/redshift-mingwx64-1.9.53.jar returned status 404
