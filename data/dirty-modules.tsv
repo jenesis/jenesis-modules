@@ -4062,3 +4062,7 @@ com.sshtools.common.logger
 com.sshtools.common.publickey.bcfips
 com.sshtools.common.publickey.bc
 com.sshtools.maverick.base
+com.sqlapp.gradle.plugin
+com.sqlapp.core
+com.sqlapp.command
+com.sparrowwallet.hummingbird

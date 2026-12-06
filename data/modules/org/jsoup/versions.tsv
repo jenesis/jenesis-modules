@@ -506,3 +506,4 @@ interface-v1.0.29	named	io.get-coursier	coursier-util_2.12	2026-09-16T12:03:15Z	
 2.1.2	named	org.scala-sbt	librarymanagement-coursier_3	2026-11-30T05:33:02Z	1.24.1
 0.12	named	io.crysknife.ui	crysknife-ui-generator	2026-12-01T21:15:16Z	1.22.2
 1.4.1	named	com.testzombie	testzombie-lib-java	2026-12-03T09:05:35Z	1.23.2
+3.1.0-01	named	com.sonatype.clm	clm-maven-plugin	2026-12-03T15:15:18Z	1.23.2

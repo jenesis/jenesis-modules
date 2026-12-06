@@ -2233,5 +2233,6 @@ mavenFixUp	named	com.ibm.cloud	continuous-delivery-examples	2026-03-09T17:03:04Z
 2.59.15	named	software.amazon.awssdk	bundle-sdk	2026-12-01T18:07:09Z	1.17.1
 2.59.16	named	software.amazon.awssdk	bundle-sdk	2026-12-02T20:09:28Z	1.17.1
 2.59.16	named	software.amazon.awssdk	bundle	2026-12-02T20:09:29Z	1.17.1
+4.0.1	named	com.solacecoe.connectors	pubsubplus-connector-spark	2026-12-04T17:40:59Z	1.17.2
 2.60.0	named	software.amazon.awssdk	bundle-sdk	2026-12-04T23:00:43Z	1.17.1
 2.60.0	named	software.amazon.awssdk	bundle	2026-12-04T23:00:48Z	1.17.1
