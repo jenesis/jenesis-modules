@@ -16,6 +16,8 @@
 1.9.46	metadata	2026-11-28T05:36:13Z	
 1.9.47		2026-11-28T05:36:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/taxsettings-iossimulatorarm64/1.9.47/taxsettings-iossimulatorarm64-1.9.47.jar returned status 404
 1.9.47	metadata	2026-11-28T05:36:13Z	
+1.9.48		2026-12-05T05:57:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/taxsettings-iossimulatorarm64/1.9.48/taxsettings-iossimulatorarm64-1.9.48.jar returned status 404
+1.9.48	metadata	2026-12-05T05:57:36Z	
 1.9.49		2026-12-05T05:57:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/taxsettings-iossimulatorarm64/1.9.49/taxsettings-iossimulatorarm64-1.9.49.jar returned status 404
 1.9.49	metadata	2026-12-05T05:57:36Z	
 1.9.50		2026-12-05T05:57:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/taxsettings-iossimulatorarm64/1.9.50/taxsettings-iossimulatorarm64-1.9.50.jar returned status 404
