@@ -1,3 +1,4 @@
+v2-rev20261107-2.9.2	automatic	com.google.apis	google-api-services-servicecontrol
 v2-rev20261015-2.9.2	automatic	com.google.apis	google-api-services-servicecontrol
 v2-rev20261002-2.9.2	automatic	com.google.apis	google-api-services-servicecontrol
 v2-rev20261002-2.0.0	automatic	com.google.apis	google-api-services-servicecontrol
@@ -46,6 +47,7 @@ v2-rev20200917-1.30.10	automatic	com.google.apis	google-api-services-servicecont
 v2-rev20200911-1.30.10	automatic	com.google.apis	google-api-services-servicecontrol
 v2-rev20200808-1.30.10	automatic	com.google.apis	google-api-services-servicecontrol
 v2-rev20200727-1.30.10	automatic	com.google.apis	google-api-services-servicecontrol
+v1-rev20261107-2.9.2	automatic	com.google.apis	google-api-services-servicecontrol
 v1-rev20261015-2.9.2	automatic	com.google.apis	google-api-services-servicecontrol
 v1-rev20261002-2.9.2	automatic	com.google.apis	google-api-services-servicecontrol
 v1-rev20261002-2.0.0	automatic	com.google.apis	google-api-services-servicecontrol
