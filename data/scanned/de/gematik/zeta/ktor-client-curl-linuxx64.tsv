@@ -14,3 +14,4 @@
 2.0.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/gematik/zeta/ktor-client-curl-linuxx64/2.0.4/ktor-client-curl-linuxx64-2.0.4.jar returned status 404
 2.0.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/gematik/zeta/ktor-client-curl-linuxx64/2.0.6/ktor-client-curl-linuxx64-2.0.6.jar returned status 404
 2.0.8		2026-11-28T06:38:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/gematik/zeta/ktor-client-curl-linuxx64/2.0.8/ktor-client-curl-linuxx64-2.0.8.jar returned status 404
+2.0.9		2026-12-05T07:40:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/gematik/zeta/ktor-client-curl-linuxx64/2.0.9/ktor-client-curl-linuxx64-2.0.9.jar returned status 404

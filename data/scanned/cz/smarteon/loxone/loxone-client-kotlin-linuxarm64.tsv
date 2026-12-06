@@ -23,3 +23,4 @@
 2.1.1		2026-11-28T06:37:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cz/smarteon/loxone/loxone-client-kotlin-linuxarm64/2.1.1/loxone-client-kotlin-linuxarm64-2.1.1.jar returned status 404
 2.2.0		2026-11-28T06:37:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cz/smarteon/loxone/loxone-client-kotlin-linuxarm64/2.2.0/loxone-client-kotlin-linuxarm64-2.2.0.jar returned status 404
 2.3.0		2026-11-28T06:37:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cz/smarteon/loxone/loxone-client-kotlin-linuxarm64/2.3.0/loxone-client-kotlin-linuxarm64-2.3.0.jar returned status 404
+2.3.1		2026-12-05T07:38:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cz/smarteon/loxone/loxone-client-kotlin-linuxarm64/2.3.1/loxone-client-kotlin-linuxarm64-2.3.1.jar returned status 404

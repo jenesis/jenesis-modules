@@ -63,3 +63,4 @@
 0.23.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/community/flock/wirespec/wirespec-bom/0.23.7/wirespec-bom-0.23.7.jar returned status 404
 0.23.8		2026-11-19T08:51:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/community/flock/wirespec/wirespec-bom/0.23.8/wirespec-bom-0.23.8.jar returned status 404
 0.23.9		2026-11-23T12:07:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/community/flock/wirespec/wirespec-bom/0.23.9/wirespec-bom-0.23.9.jar returned status 404
+0.24.0		2026-12-05T07:37:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/community/flock/wirespec/wirespec-bom/0.24.0/wirespec-bom-0.24.0.jar returned status 404

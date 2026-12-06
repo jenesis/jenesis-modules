@@ -18,3 +18,5 @@
 0.8.0	metadata	2025-08-11T16:27:49Z	
 0.8.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/frederikbertling/kosc/core-iosarm64/0.8.1/core-iosarm64-0.8.1.jar returned status 404
 0.8.1	metadata	2025-08-11T17:19:09Z	
+0.8.2		2026-12-05T07:39:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/frederikbertling/kosc/core-iosarm64/0.8.2/core-iosarm64-0.8.2.jar returned status 404
+0.8.2	metadata	2026-12-05T07:39:56Z	

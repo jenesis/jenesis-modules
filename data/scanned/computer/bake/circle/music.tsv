@@ -1,0 +1,2 @@
+0.1.0		2026-12-05T07:37:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/computer/bake/circle/music/0.1.0/music-0.1.0.jar returned status 404
+0.2.0		2026-12-05T07:37:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/computer/bake/circle/music/0.2.0/music-0.2.0.jar returned status 404

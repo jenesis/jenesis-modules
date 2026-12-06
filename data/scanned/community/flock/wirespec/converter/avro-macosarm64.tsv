@@ -158,3 +158,5 @@
 0.23.8	metadata	2026-11-19T08:51:29Z	
 0.23.9		2026-11-23T12:07:16Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/community/flock/wirespec/converter/avro-macosarm64/0.23.9/avro-macosarm64-0.23.9.jar returned status 404
 0.23.9	metadata	2026-11-23T12:07:16Z	
+0.24.0		2026-12-05T07:37:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/community/flock/wirespec/converter/avro-macosarm64/0.24.0/avro-macosarm64-0.24.0.jar returned status 404
+0.24.0	metadata	2026-12-05T07:37:54Z	

@@ -420,6 +420,7 @@
 3.8.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/3.8.7/dependency-bom-3.8.7.jar returned status 404
 3.9.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/3.9.0/dependency-bom-3.9.0.jar returned status 404
 3.9.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/3.9.1/dependency-bom-3.9.1.jar returned status 404
+3.9.10		2026-12-05T07:30:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/3.9.10/dependency-bom-3.9.10.jar returned status 404
 3.9.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/3.9.2/dependency-bom-3.9.2.jar returned status 404
 3.9.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/3.9.3/dependency-bom-3.9.3.jar returned status 404
 3.9.4		2026-11-19T08:45:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/3.9.4/dependency-bom-3.9.4.jar returned status 404
@@ -427,3 +428,4 @@
 3.9.6		2026-11-19T08:45:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/3.9.6/dependency-bom-3.9.6.jar returned status 404
 3.9.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/3.9.7/dependency-bom-3.9.7.jar returned status 404
 3.9.8		2026-11-28T06:30:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/3.9.8/dependency-bom-3.9.8.jar returned status 404
+3.9.9		2026-12-05T07:30:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/3.9.9/dependency-bom-3.9.9.jar returned status 404

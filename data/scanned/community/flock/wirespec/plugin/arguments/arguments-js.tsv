@@ -151,6 +151,7 @@
 0.23.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/community/flock/wirespec/plugin/arguments/arguments-js/0.23.7/arguments-js-0.23.7.jar returned status 404
 0.23.8		2026-11-19T08:51:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/community/flock/wirespec/plugin/arguments/arguments-js/0.23.8/arguments-js-0.23.8.jar returned status 404
 0.23.9		2026-11-23T12:07:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/community/flock/wirespec/plugin/arguments/arguments-js/0.23.9/arguments-js-0.23.9.jar returned status 404
+0.24.0		2026-12-05T07:37:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/community/flock/wirespec/plugin/arguments/arguments-js/0.24.0/arguments-js-0.24.0.jar returned status 404
 0.9.10			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/community/flock/wirespec/plugin/arguments/arguments-js/0.9.10/arguments-js-0.9.10.jar returned status 404
 0.9.15			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/community/flock/wirespec/plugin/arguments/arguments-js/0.9.15/arguments-js-0.9.15.jar returned status 404
 0.9.18			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/community/flock/wirespec/plugin/arguments/arguments-js/0.9.18/arguments-js-0.9.18.jar returned status 404
