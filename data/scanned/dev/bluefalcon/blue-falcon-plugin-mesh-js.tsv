@@ -12,3 +12,4 @@
 3.7.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/bluefalcon/blue-falcon-plugin-mesh-js/3.7.8/blue-falcon-plugin-mesh-js-3.7.8.jar returned status 404
 3.7.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/bluefalcon/blue-falcon-plugin-mesh-js/3.7.9/blue-falcon-plugin-mesh-js-3.7.9.jar returned status 404
 3.8.0		2026-11-28T06:39:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/bluefalcon/blue-falcon-plugin-mesh-js/3.8.0/blue-falcon-plugin-mesh-js-3.8.0.jar returned status 404
+3.8.1		2026-12-05T07:40:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/bluefalcon/blue-falcon-plugin-mesh-js/3.8.1/blue-falcon-plugin-mesh-js-3.8.1.jar returned status 404

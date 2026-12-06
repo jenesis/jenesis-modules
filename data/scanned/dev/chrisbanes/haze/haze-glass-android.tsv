@@ -8,3 +8,4 @@
 2.0.0-rc02			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/chrisbanes/haze/haze-glass-android/2.0.0-rc02/haze-glass-android-2.0.0-rc02.jar returned status 404
 2.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/chrisbanes/haze/haze-glass-android/2.0.1/haze-glass-android-2.0.1.jar returned status 404
 2.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/chrisbanes/haze/haze-glass-android/2.1.0/haze-glass-android-2.1.0.jar returned status 404
+2.2.0		2026-12-05T07:41:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/chrisbanes/haze/haze-glass-android/2.2.0/haze-glass-android-2.2.0.jar returned status 404

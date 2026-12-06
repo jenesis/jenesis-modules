@@ -10,3 +10,5 @@
 1.0.6	metadata	2026-09-24T17:28:45Z	
 1.0.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/brahmkshatriya/hypnoticcanvas/lib-iosarm64/1.0.7/lib-iosarm64-1.0.7.jar returned status 404
 1.0.7	metadata	2026-09-24T19:06:12Z	
+1.0.8		2026-12-05T07:40:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/brahmkshatriya/hypnoticcanvas/lib-iosarm64/1.0.8/lib-iosarm64-1.0.8.jar returned status 404
+1.0.8	metadata	2026-12-05T07:40:40Z	

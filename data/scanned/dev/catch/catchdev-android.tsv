@@ -1,0 +1,4 @@
+0.2.0		2026-12-05T07:41:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/catch/catchdev-android/0.2.0/catchdev-android-0.2.0.jar returned status 404
+0.2.1		2026-12-05T07:41:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/catch/catchdev-android/0.2.1/catchdev-android-0.2.1.jar returned status 404
+0.2.2		2026-12-05T07:41:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/catch/catchdev-android/0.2.2/catchdev-android-0.2.2.jar returned status 404
+0.2.3		2026-12-05T07:41:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/catch/catchdev-android/0.2.3/catchdev-android-0.2.3.jar returned status 404

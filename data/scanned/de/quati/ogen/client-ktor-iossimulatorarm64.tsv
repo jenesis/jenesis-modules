@@ -18,3 +18,7 @@
 0.16.1	metadata	2026-11-07T23:29:47Z	
 0.17.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/quati/ogen/client-ktor-iossimulatorarm64/0.17.0/client-ktor-iossimulatorarm64-0.17.0.jar returned status 404
 0.17.0	metadata	2026-11-11T10:05:32Z	
+0.18.0		2026-12-05T07:40:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/quati/ogen/client-ktor-iossimulatorarm64/0.18.0/client-ktor-iossimulatorarm64-0.18.0.jar returned status 404
+0.18.0	metadata	2026-12-05T07:40:14Z	
+0.19.0		2026-12-05T07:40:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/quati/ogen/client-ktor-iossimulatorarm64/0.19.0/client-ktor-iossimulatorarm64-0.19.0.jar returned status 404
+0.19.0	metadata	2026-12-05T07:40:14Z	
