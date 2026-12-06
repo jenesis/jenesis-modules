@@ -1597,6 +1597,7 @@ v3.1.1	named	com.equinor.neqsim	neqsim	2025-11-14T16:08:05Z	3.19.0
 1.30.0	named	no.entur	interface-protoc-plugin	2026-11-24T14:00:20Z	3.22.0
 6.0.3	named	com.liquibase.ext	liquibase-commercial-cassandra	2026-11-24T16:09:21Z	3.21.0
 3.2.1	named	com.blazemeter.jmeter	jmeter-bzm-http2	2026-11-25T23:37:55Z	3.18.0
+21.1	named	org.apache.flink	flink-shaded-swagger	2026-11-26T08:17:04Z	3.18.0
 3.30.0-Java8	named	com.equinor.neqsim	neqsim	2026-11-26T16:46:46Z	3.20.0
 3.30.0	named	com.equinor.neqsim	neqsim	2026-11-26T17:00:07Z	3.22.0
 8.5.0	named	com.sngular	scs-multiapi-maven-plugin	2026-11-28T01:16:25Z	3.18.0

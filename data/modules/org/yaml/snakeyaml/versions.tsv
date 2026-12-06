@@ -1426,6 +1426,7 @@ ain	named	org.conductoross	conductor-os-persistence-v3	2026-10-27T17:47:33Z	2.6
 0.2.2-RC1	named	com.sparkutils	quality_testshade_3.5.0.oss_3.5_2.12	2026-11-25T21:16:37Z	2.0
 0.2.2-RC1	named	com.sparkutils	quality_testshade_17.3.dbr_4.0_2.13	2026-11-25T22:30:42Z	2.0
 0.2.2-RC1	named	com.sparkutils	quality_testshade_18.3.dbr_4.1_2.13	2026-11-25T22:30:42Z	2.0
+2.3.1	named	org.apache.flink	flink-sql-avro-confluent-registry	2026-11-26T08:26:37Z	2.3
 0.2.2-RC2	named	com.sparkutils	quality_connect_testshade_17.3.dbr_4.0_2.13	2026-11-26T19:28:26Z	2.0
 0.2.2-RC2	named	com.sparkutils	quality_connect_testshade_18.3.dbr_4.1_2.13	2026-11-26T19:28:26Z	2.0
 0.2.2-RC2	named	com.sparkutils	quality_connect_testshade_4.0.0.oss_4.0_2.13	2026-11-26T19:28:26Z	2.0

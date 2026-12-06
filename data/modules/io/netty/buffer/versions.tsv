@@ -290,3 +290,5 @@
 3.4.0	named	org.apache.tika	tika-emitter-solr	2026-11-20T11:20:31Z	4.2.21.Final
 3.4.0	named	org.apache.tika	tika-pipes-iterator-solr	2026-11-20T11:24:56Z	4.2.21.Final
 3.3.0	named	com.buralotech.oss.identifier	buralotech-identifier-micronaut	2026-11-24T16:21:20Z	4.2.21.Final
+4.2.21.Final-21.1	named	org.apache.flink	flink-shaded-netty	2026-11-26T08:16:19Z	4.2.21.Final
+2.3.1	named	org.apache.flink	flink-sql-jdbc-driver-bundle	2026-11-26T08:43:04Z	4.2.6.Final

@@ -379,3 +379,4 @@
 3.4.0	named	org.apache.tika	tika-fetcher-s3	2026-11-20T11:14:51Z	4.2.21.Final
 3.4.0	named	org.apache.tika	tika-emitter-s3	2026-11-20T11:19:54Z	4.2.21.Final
 3.4.0	named	org.apache.tika	tika-pipes-iterator-s3	2026-11-20T11:23:42Z	4.2.21.Final
+2.3.1	named	org.apache.flink	flink-s3-fs-native	2026-11-26T08:14:16Z	4.2.6.Final

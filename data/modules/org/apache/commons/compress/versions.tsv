@@ -1392,3 +1392,4 @@
 2.78.0	named	org.apache.beam	beam-sdks-java-io-messaging-expansion-service	2026-11-13T16:49:31Z	1.26.2
 2.78.0	named	org.apache.beam	beam-sdks-java-io-amazon-web-services2-expansion-service	2026-11-13T17:05:12Z	1.26.2
 2.78.0	named	org.apache.beam	beam-sdks-java-io-debezium-expansion-service	2026-11-13T17:06:05Z	1.26.2
+1.20.6	named	org.apache.flink	flink-sql-avro-confluent-registry	2026-11-26T00:46:33Z	1.26.0

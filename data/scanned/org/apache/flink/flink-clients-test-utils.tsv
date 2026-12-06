@@ -44,6 +44,10 @@
 1.20.5	additional-artifact-jar	2026-06-08T08:46:06Z	
 1.20.5	job-jar	2026-06-08T08:46:03Z	
 1.20.5	job-lib-jar	2026-06-08T08:46:04Z	
+1.20.6		2026-12-05T09:06:36Z	
+1.20.6	additional-artifact-jar	2026-12-05T09:06:36Z	
+1.20.6	job-jar	2026-12-05T09:06:36Z	
+1.20.6	job-lib-jar	2026-12-05T09:06:36Z	
 2.0-preview1		2024-10-11T15:34:44Z	
 2.0-preview1	additional-artifact-jar	2024-10-11T15:34:50Z	
 2.0-preview1	job-jar	2024-10-11T15:34:48Z	
@@ -88,3 +92,7 @@
 2.3.0	additional-artifact-jar	2026-06-14T15:00:54Z	
 2.3.0	job-jar	2026-06-14T15:00:52Z	
 2.3.0	job-lib-jar	2026-06-14T15:00:53Z	
+2.3.1		2026-12-05T09:06:37Z	
+2.3.1	additional-artifact-jar	2026-12-05T09:06:37Z	
+2.3.1	job-jar	2026-12-05T09:06:37Z	
+2.3.1	job-lib-jar	2026-12-05T09:06:37Z	

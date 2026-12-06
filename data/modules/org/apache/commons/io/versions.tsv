@@ -1104,5 +1104,12 @@
 3.0.86	named	io.swagger.codegen.v3	swagger-codegen-cli	2026-11-23T13:46:27Z	2.22.0
 1.151.0	named	no.entur	schema2proto-lib	2026-11-24T04:11:03Z	2.22.0
 1.152.0	named	no.entur	schema2proto-lib	2026-11-24T14:00:21Z	2.22.0
+3.8.8-20.1	named	org.apache.flink	flink-shaded-zookeeper-3	2026-11-25T21:30:36Z	2.17.0
+1.20.6	named	org.apache.flink	flink-table-planner_2.12	2026-11-26T00:26:15Z	2.15.1
+1.20.6	named	org.apache.flink	flink-oss-fs-hadoop	2026-11-26T00:37:24Z	2.15.1
+1.20.6	named	org.apache.flink	flink-azure-fs-hadoop	2026-11-26T00:37:54Z	2.15.1
+2.3.1	named	org.apache.flink	flink-table-planner_2.12	2026-11-26T08:03:43Z	2.15.1
+2.3.1	named	org.apache.flink	flink-oss-fs-hadoop	2026-11-26T08:14:40Z	2.15.1
+2.3.1	named	org.apache.flink	flink-azure-fs-hadoop	2026-11-26T08:15:09Z	2.15.1
 0.5	named	org.jboss.pnc.ant-manipulator	ant-manipulation-cli	2026-12-01T11:54:37Z	2.22.0
 0.6	named	org.jboss.pnc.ant-manipulator	ant-manipulation-cli	2026-12-02T08:34:49Z	2.22.0

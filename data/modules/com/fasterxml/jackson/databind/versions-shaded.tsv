@@ -227,6 +227,8 @@ v0.3.2	named	net.lukemcomber	genetics	2025-10-11T21:43:21Z	2.15.2
 0.5.0-beta-2026-11-14	named	io.youtrackdb	gremlin-driver	2026-11-14T10:29:49Z	2.15.2
 5.3.1	named	org.finos.legend.engine	legend-engine-xt-snowflake-m2mudf-plan-executor	2026-11-15T02:35:07Z	2.21.8
 5.4.0	named	org.finos.legend.engine	legend-engine-xt-snowflake-m2mudf-plan-executor	2026-11-17T22:00:03Z	2.21.8
+3.7.8	named	org.apache.tinkerpop	gremlin-driver	2026-11-23T17:53:32Z	2.18.12
+3.8.3	named	org.apache.tinkerpop	gremlin-driver	2026-11-23T19:11:27Z	2.18.12
 5.5.0	named	org.finos.legend.engine	legend-engine-xt-snowflake-m2mudf-plan-executor	2026-11-25T08:54:55Z	2.21.8
 5.6.0	named	org.finos.legend.engine	legend-engine-xt-snowflake-m2mudf-plan-executor	2026-12-01T09:59:46Z	2.21.8
 5.3.2	named	org.finos.legend.engine	legend-engine-xt-snowflake-m2mudf-plan-executor	2026-12-01T15:24:26Z	2.21.8

@@ -14,3 +14,5 @@
 1.8.0	all	2026-09-24T15:50:29Z	
 1.9.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/apache/polaris/polaris-persistence-nosql-benchmark/1.9.0/polaris-persistence-nosql-benchmark-1.9.0.jar returned status 404
 1.9.0	all	2026-11-11T06:10:12Z	
+1.9.1		2026-12-05T09:09:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/apache/polaris/polaris-persistence-nosql-benchmark/1.9.1/polaris-persistence-nosql-benchmark-1.9.1.jar returned status 404
+1.9.1	all	2026-12-05T09:09:11Z	
