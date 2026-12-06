@@ -10,3 +10,9 @@
 5.4.0	metadata	2026-11-19T09:38:07Z	
 5.5.0		2026-11-19T09:38:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/damian-rafael-lattenero/kap-stream-iossimulatorarm64/5.5.0/kap-stream-iossimulatorarm64-5.5.0.jar returned status 404
 5.5.0	metadata	2026-11-19T09:38:07Z	
+5.6.0		2026-12-05T08:17:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/damian-rafael-lattenero/kap-stream-iossimulatorarm64/5.6.0/kap-stream-iossimulatorarm64-5.6.0.jar returned status 404
+5.6.0	metadata	2026-12-05T08:17:57Z	
+5.7.0		2026-12-05T08:17:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/damian-rafael-lattenero/kap-stream-iossimulatorarm64/5.7.0/kap-stream-iossimulatorarm64-5.7.0.jar returned status 404
+5.7.0	metadata	2026-12-05T08:17:57Z	
+5.8.0		2026-12-05T08:17:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/damian-rafael-lattenero/kap-stream-iossimulatorarm64/5.8.0/kap-stream-iossimulatorarm64-5.8.0.jar returned status 404
+5.8.0	metadata	2026-12-05T08:17:57Z	

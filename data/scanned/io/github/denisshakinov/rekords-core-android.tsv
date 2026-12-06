@@ -3,3 +3,5 @@
 0.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/denisshakinov/rekords-core-android/0.2.0/rekords-core-android-0.2.0.jar returned status 404
 0.3.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/denisshakinov/rekords-core-android/0.3.0/rekords-core-android-0.3.0.jar returned status 404
 0.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/denisshakinov/rekords-core-android/0.4.0/rekords-core-android-0.4.0.jar returned status 404
+0.4.1		2026-12-05T08:18:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/denisshakinov/rekords-core-android/0.4.1/rekords-core-android-0.4.1.jar returned status 404
+0.4.2		2026-12-05T08:18:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/denisshakinov/rekords-core-android/0.4.2/rekords-core-android-0.4.2.jar returned status 404

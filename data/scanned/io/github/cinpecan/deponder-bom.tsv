@@ -2,3 +2,4 @@
 0.6.0		2026-11-19T09:37:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/cinpecan/deponder-bom/0.6.0/deponder-bom-0.6.0.jar returned status 404
 0.6.1		2026-11-28T07:05:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/cinpecan/deponder-bom/0.6.1/deponder-bom-0.6.1.jar returned status 404
 0.7.0		2026-11-28T07:05:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/cinpecan/deponder-bom/0.7.0/deponder-bom-0.7.0.jar returned status 404
+0.7.1		2026-12-05T08:17:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/cinpecan/deponder-bom/0.7.1/deponder-bom-0.7.1.jar returned status 404

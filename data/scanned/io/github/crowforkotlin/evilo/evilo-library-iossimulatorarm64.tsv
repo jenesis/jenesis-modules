@@ -4,3 +4,5 @@
 2.0.0	metadata	2026-11-19T09:37:43Z	
 2.0.1		2026-11-28T07:05:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/crowforkotlin/evilo/evilo-library-iossimulatorarm64/2.0.1/evilo-library-iossimulatorarm64-2.0.1.jar returned status 404
 2.0.1	metadata	2026-11-28T07:05:26Z	
+2.1.0		2026-12-05T08:17:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/crowforkotlin/evilo/evilo-library-iossimulatorarm64/2.1.0/evilo-library-iossimulatorarm64-2.1.0.jar returned status 404
+2.1.0	metadata	2026-12-05T08:17:39Z	

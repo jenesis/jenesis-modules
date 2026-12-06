@@ -6671,3 +6671,5 @@ master-rc-daily	named	io.streamnative	pulsar-functions-runtime-all	2023-02-08T12
 0.1.6	named	io.github.damienmiheev	killbill-monobank-plugin	2026-11-24T12:15:37Z	2.23
 0.1.81	named	org.modeljars	modeljars-cli	2026-11-25T16:26:18Z	2.22
 0.1.82	named	org.modeljars	modeljars-cli	2026-12-02T14:54:41Z	2.22
+0.1.7	named	io.github.damienmiheev	killbill-monobank-plugin	2026-12-02T23:30:05Z	2.23
+0.1.8	named	io.github.damienmiheev	killbill-monobank-plugin	2026-12-04T14:52:50Z	2.23

@@ -72,3 +72,5 @@
 0.7.3	metadata	2026-10-05T22:17:59Z	
 0.8.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/bbasinsk/tuple-iosarm64/0.8.0/tuple-iosarm64-0.8.0.jar returned status 404
 0.8.0	metadata	2026-11-15T03:55:18Z	
+0.8.1		2026-12-05T08:15:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/bbasinsk/tuple-iosarm64/0.8.1/tuple-iosarm64-0.8.1.jar returned status 404
+0.8.1	metadata	2026-12-05T08:15:36Z	

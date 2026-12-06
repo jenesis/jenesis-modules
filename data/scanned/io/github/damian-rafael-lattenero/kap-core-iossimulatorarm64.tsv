@@ -34,3 +34,9 @@
 5.4.0	metadata	2026-11-19T09:37:58Z	
 5.5.0		2026-11-19T09:37:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/damian-rafael-lattenero/kap-core-iossimulatorarm64/5.5.0/kap-core-iossimulatorarm64-5.5.0.jar returned status 404
 5.5.0	metadata	2026-11-19T09:37:58Z	
+5.6.0		2026-12-05T08:17:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/damian-rafael-lattenero/kap-core-iossimulatorarm64/5.6.0/kap-core-iossimulatorarm64-5.6.0.jar returned status 404
+5.6.0	metadata	2026-12-05T08:17:49Z	
+5.7.0		2026-12-05T08:17:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/damian-rafael-lattenero/kap-core-iossimulatorarm64/5.7.0/kap-core-iossimulatorarm64-5.7.0.jar returned status 404
+5.7.0	metadata	2026-12-05T08:17:49Z	
+5.8.0		2026-12-05T08:17:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/damian-rafael-lattenero/kap-core-iossimulatorarm64/5.8.0/kap-core-iossimulatorarm64-5.8.0.jar returned status 404
+5.8.0	metadata	2026-12-05T08:17:49Z	

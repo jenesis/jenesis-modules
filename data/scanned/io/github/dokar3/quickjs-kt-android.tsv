@@ -31,3 +31,6 @@
 1.0.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/dokar3/quickjs-kt-android/1.0.7/quickjs-kt-android-1.0.7.jar returned status 404
 1.0.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/dokar3/quickjs-kt-android/1.0.8/quickjs-kt-android-1.0.8.jar returned status 404
 1.0.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/dokar3/quickjs-kt-android/1.0.9/quickjs-kt-android-1.0.9.jar returned status 404
+1.1.0		2026-12-05T08:19:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/dokar3/quickjs-kt-android/1.1.0/quickjs-kt-android-1.1.0.jar returned status 404
+1.1.1		2026-12-05T08:19:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/dokar3/quickjs-kt-android/1.1.1/quickjs-kt-android-1.1.1.jar returned status 404
+1.1.2		2026-12-05T08:19:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/dokar3/quickjs-kt-android/1.1.2/quickjs-kt-android-1.1.2.jar returned status 404

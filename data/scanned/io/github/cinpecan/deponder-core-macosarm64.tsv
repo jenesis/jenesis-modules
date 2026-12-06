@@ -1,2 +1,4 @@
 0.7.0		2026-11-28T07:05:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/cinpecan/deponder-core-macosarm64/0.7.0/deponder-core-macosarm64-0.7.0.jar returned status 404
 0.7.0	metadata	2026-11-28T07:05:15Z	
+0.7.1		2026-12-05T08:17:11Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/cinpecan/deponder-core-macosarm64/0.7.1/deponder-core-macosarm64-0.7.1.jar returned status 404
+0.7.1	metadata	2026-12-05T08:17:11Z	

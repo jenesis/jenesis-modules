@@ -18,3 +18,6 @@
 5.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/damian-rafael-lattenero/kap-resilience-js/5.2.1/kap-resilience-js-5.2.1.jar returned status 404
 5.4.0		2026-11-19T09:38:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/damian-rafael-lattenero/kap-resilience-js/5.4.0/kap-resilience-js-5.4.0.jar returned status 404
 5.5.0		2026-11-19T09:38:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/damian-rafael-lattenero/kap-resilience-js/5.5.0/kap-resilience-js-5.5.0.jar returned status 404
+5.6.0		2026-12-05T08:17:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/damian-rafael-lattenero/kap-resilience-js/5.6.0/kap-resilience-js-5.6.0.jar returned status 404
+5.7.0		2026-12-05T08:17:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/damian-rafael-lattenero/kap-resilience-js/5.7.0/kap-resilience-js-5.7.0.jar returned status 404
+5.8.0		2026-12-05T08:17:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/damian-rafael-lattenero/kap-resilience-js/5.8.0/kap-resilience-js-5.8.0.jar returned status 404

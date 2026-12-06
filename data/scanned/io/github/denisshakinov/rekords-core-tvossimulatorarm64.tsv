@@ -8,3 +8,7 @@
 0.3.0	metadata	2026-11-08T13:05:04Z	
 0.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/denisshakinov/rekords-core-tvossimulatorarm64/0.4.0/rekords-core-tvossimulatorarm64-0.4.0.jar returned status 404
 0.4.0	metadata	2026-11-11T13:35:12Z	
+0.4.1		2026-12-05T08:18:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/denisshakinov/rekords-core-tvossimulatorarm64/0.4.1/rekords-core-tvossimulatorarm64-0.4.1.jar returned status 404
+0.4.1	metadata	2026-12-05T08:18:27Z	
+0.4.2		2026-12-05T08:18:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/denisshakinov/rekords-core-tvossimulatorarm64/0.4.2/rekords-core-tvossimulatorarm64-0.4.2.jar returned status 404
+0.4.2	metadata	2026-12-05T08:18:28Z	
