@@ -297,4 +297,8 @@ v20240317	named	com.google.javascript	closure-compiler	2024-03-19T00:14:48Z	0.2.
 4.0.0-rc2	named	com.power4j.fist4	fist-jasypt-cli	2026-11-26T16:13:40Z	
 4.1.6	named	io.sapl	sapl-benchmark-sapl4	2026-11-26T16:13:40Z	
 0.12	named	org.treblereel.gwt.json.mapper	processor	2026-11-29T01:25:29Z	
+2.6.0	named	org.jboss.elemento	elemento-router-processor	2026-11-29T13:05:03Z	
+2.6.0	named	org.jboss.elemento	elemento-router-processor-cdi	2026-11-29T13:05:03Z	
+2.6.1	named	org.jboss.elemento	elemento-router-processor	2026-12-03T17:05:16Z	
+2.6.1	named	org.jboss.elemento	elemento-router-processor-cdi	2026-12-03T17:05:16Z	
 0.11.0	named	org.wiremock.extensions	wiremock-state-extension-standalone	2026-12-03T17:05:16Z	

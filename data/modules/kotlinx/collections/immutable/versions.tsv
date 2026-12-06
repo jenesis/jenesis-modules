@@ -23,3 +23,5 @@
 2.5.0-RC	named	org.jetbrains.kotlin	kotlin-power-assert-compiler-plugin-embeddable	2026-11-11T08:15:07Z	0.5.1
 2.5.0-RC2	named	org.jetbrains.kotlin	kotlin-maven-power-assert	2026-11-25T07:50:10Z	0.5.1
 2.5.0-RC2	named	org.jetbrains.kotlin	kotlin-power-assert-compiler-plugin-embeddable	2026-11-25T07:50:11Z	0.5.1
+2.5.0	named	org.jetbrains.kotlin	kotlin-maven-power-assert	2026-12-02T08:50:28Z	0.5.1
+2.5.0	named	org.jetbrains.kotlin	kotlin-power-assert-compiler-plugin-embeddable	2026-12-02T08:50:28Z	0.5.1

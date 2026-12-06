@@ -52,7 +52,11 @@
 1.0.4-RC.4	metadata	2026-10-31T12:30:43Z	
 1.0.4-RC.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/kapunsdk/kapun-dcql-openbadges-iossimulatorarm64/1.0.4-RC.5/kapun-dcql-openbadges-iossimulatorarm64-1.0.4-RC.5.jar returned status 404
 1.0.4-RC.5	metadata	2026-10-31T14:21:01Z	
+1.1.0		2026-12-05T09:37:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/kapunsdk/kapun-dcql-openbadges-iossimulatorarm64/1.1.0/kapun-dcql-openbadges-iossimulatorarm64-1.1.0.jar returned status 404
+1.1.0	metadata	2026-12-05T09:37:59Z	
 1.1.0-RC.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/kapunsdk/kapun-dcql-openbadges-iossimulatorarm64/1.1.0-RC.1/kapun-dcql-openbadges-iossimulatorarm64-1.1.0-RC.1.jar returned status 404
 1.1.0-RC.1	metadata	2026-10-19T07:06:38Z	
 1.1.0-RC.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/kapunsdk/kapun-dcql-openbadges-iossimulatorarm64/1.1.0-RC.2/kapun-dcql-openbadges-iossimulatorarm64-1.1.0-RC.2.jar returned status 404
 1.1.0-RC.2	metadata	2026-11-09T14:44:54Z	
+1.1.0-no-bbs		2026-12-05T09:37:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/kapunsdk/kapun-dcql-openbadges-iossimulatorarm64/1.1.0-no-bbs/kapun-dcql-openbadges-iossimulatorarm64-1.1.0-no-bbs.jar returned status 404
+1.1.0-no-bbs	metadata	2026-12-05T09:37:58Z	

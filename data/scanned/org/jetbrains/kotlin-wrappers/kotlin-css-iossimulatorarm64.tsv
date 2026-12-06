@@ -1590,6 +1590,10 @@
 2026.11.3	metadata	2026-11-23T13:22:41Z	
 2026.11.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlin-wrappers/kotlin-css-iossimulatorarm64/2026.11.4/kotlin-css-iossimulatorarm64-2026.11.4.jar returned status 404
 2026.11.4	metadata	2026-11-23T13:22:41Z	
+2026.11.5		2026-12-05T09:35:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlin-wrappers/kotlin-css-iossimulatorarm64/2026.11.5/kotlin-css-iossimulatorarm64-2026.11.5.jar returned status 404
+2026.11.5	metadata	2026-12-05T09:35:45Z	
+2026.12.0		2026-12-05T09:35:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlin-wrappers/kotlin-css-iossimulatorarm64/2026.12.0/kotlin-css-iossimulatorarm64-2026.12.0.jar returned status 404
+2026.12.0	metadata	2026-12-05T09:35:46Z	
 2026.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlin-wrappers/kotlin-css-iossimulatorarm64/2026.2.0/kotlin-css-iossimulatorarm64-2026.2.0.jar returned status 404
 2026.2.0	metadata	2026-02-01T12:57:34Z	
 2026.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlin-wrappers/kotlin-css-iossimulatorarm64/2026.2.1/kotlin-css-iossimulatorarm64-2026.2.1.jar returned status 404

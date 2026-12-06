@@ -1104,3 +1104,5 @@
 3.0.86	named	io.swagger.codegen.v3	swagger-codegen-cli	2026-11-23T13:46:27Z	2.22.0
 1.151.0	named	no.entur	schema2proto-lib	2026-11-24T04:11:03Z	2.22.0
 1.152.0	named	no.entur	schema2proto-lib	2026-11-24T14:00:21Z	2.22.0
+0.5	named	org.jboss.pnc.ant-manipulator	ant-manipulation-cli	2026-12-01T11:54:37Z	2.22.0
+0.6	named	org.jboss.pnc.ant-manipulator	ant-manipulation-cli	2026-12-02T08:34:49Z	2.22.0

@@ -7569,5 +7569,7 @@ v0.0.22	named	com.grafana	grafana-foundation-sdk	2026-10-29T15:09:56Z	2.19.1
 6.0.3	named	com.liquibase.ext	liquibase-commercial-mongodb	2026-11-24T16:09:20Z	2.22.4
 2.21.9	named	com.fasterxml.jackson.core	jackson-core	2026-11-24T19:55:46Z	2.21.9
 2.2.1.6	named	com.aliyun.lindorm	lindorm-all-client	2026-11-26T08:56:47Z	2.21.9
+1.13.2	named	org.incenp	sssom-cli	2026-11-28T20:16:13Z	2.16.1
+5.11	named	org.jboss.pnc.maven-manipulator	pom-manipulation-ext	2026-12-01T10:39:57Z	2.23.0
 2.10.0.CR1	named	org.wildfly.security	wildfly-elytron	2026-12-01T15:59:54Z	2.21.7
 3.2.13	named	org.wso2.am.microgw	org.wso2.micro.gateway.cli	2026-12-02T06:05:39Z	2.16.2

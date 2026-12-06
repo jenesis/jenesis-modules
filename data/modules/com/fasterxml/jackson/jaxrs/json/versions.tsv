@@ -1322,3 +1322,10 @@ v0.24.1	named	io.kestra	kestra-api-client	2025-10-03T07:53:57Z	2.17.1
 0.9.1-beta.2	named	org.lance	lance-spark-bundle-4.1_2.13	2026-11-24T08:06:17Z	2.17.1
 0.9.1-beta.2	named	org.lance	lance-spark-bundle-4.2_2.13	2026-11-24T08:20:30Z	2.17.1
 2.21.9	named	com.fasterxml.jackson.jaxrs	jackson-jaxrs-json-provider	2026-11-24T21:26:05Z	2.21.9
+0.9.0	named	org.lance	lance-spark-bundle-3.4_2.12	2026-12-02T03:25:29Z	2.17.1
+0.9.0	named	org.lance	lance-spark-bundle-3.4_2.13	2026-12-02T03:25:29Z	2.17.1
+0.9.0	named	org.lance	lance-spark-bundle-3.5_2.13	2026-12-02T03:30:04Z	2.17.1
+0.9.0	named	org.lance	lance-spark-bundle-3.5_2.12	2026-12-02T03:30:05Z	2.17.1
+0.9.0	named	org.lance	lance-spark-bundle-4.0_2.13	2026-12-02T03:30:05Z	2.17.1
+0.9.0	named	org.lance	lance-spark-bundle-4.1_2.13	2026-12-02T03:30:06Z	2.17.1
+0.9.0	named	org.lance	lance-spark-bundle-4.2_2.13	2026-12-02T03:34:51Z	2.17.1

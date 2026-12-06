@@ -1,4 +1,20 @@
+0.202612.0		2026-12-05T09:42:35Z	
+0.202612.0	natives-freebsd-x64	2026-12-05T09:42:35Z	
+0.202612.0	natives-linux-arm64	2026-12-05T09:42:35Z	
+0.202612.0	natives-linux-musl-arm64	2026-12-05T09:42:35Z	
+0.202612.0	natives-linux-musl-riscv64	2026-12-05T09:42:36Z	
+0.202612.0	natives-linux-musl-x64	2026-12-05T09:42:37Z	
+0.202612.0	natives-linux-riscv64	2026-12-05T09:42:37Z	
+0.202612.0	natives-linux-x64	2026-12-05T09:42:37Z	
+0.202612.0	natives-macos-arm64	2026-12-05T09:42:36Z	
+0.202612.0	natives-macos-x64	2026-12-05T09:42:36Z	
+0.202612.0	natives-windows-arm64	2026-12-05T09:42:38Z	
+0.202612.0	natives-windows-mingw-arm64	2026-12-05T09:42:38Z	
+0.202612.0	natives-windows-mingw-x64	2026-12-05T09:42:39Z	
+0.202612.0	natives-windows-x64	2026-12-05T09:42:40Z	
 0.202612.1		2026-12-05T09:42:41Z	
+0.202612.1	natives-freebsd-x64	2026-12-05T09:42:40Z	
+0.202612.1	natives-linux-arm64	2026-12-05T09:42:40Z	
 0.202612.1	natives-linux-musl-arm64	2026-12-05T09:42:40Z	
 0.202612.1	natives-linux-musl-riscv64	2026-12-05T09:42:41Z	
 0.202612.1	natives-linux-musl-x64	2026-12-05T09:42:41Z	
