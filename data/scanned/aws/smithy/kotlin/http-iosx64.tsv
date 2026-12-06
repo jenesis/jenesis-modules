@@ -82,6 +82,8 @@
 1.7.16	metadata	2026-11-10T22:36:30Z	
 1.7.17		2026-11-17T02:16:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/http-iosx64/1.7.17/http-iosx64-1.7.17.jar returned status 404
 1.7.17	metadata	2026-11-17T02:16:46Z	
+1.7.18		2026-12-05T06:00:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/http-iosx64/1.7.18/http-iosx64-1.7.18.jar returned status 404
+1.7.18	metadata	2026-12-05T06:00:37Z	
 1.7.2		2026-07-08T19:14:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/http-iosx64/1.7.2/http-iosx64-1.7.2.jar returned status 404
 1.7.2	metadata	2026-07-08T19:14:58Z	
 1.7.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/http-iosx64/1.7.3/http-iosx64-1.7.3.jar returned status 404

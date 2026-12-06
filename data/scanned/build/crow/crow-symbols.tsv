@@ -1,0 +1,2 @@
+0.1.0		2026-12-05T06:01:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/build/crow/crow-symbols/0.1.0/crow-symbols-0.1.0.jar returned status 404
+0.1.1		2026-12-05T06:01:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/build/crow/crow-symbols/0.1.1/crow-symbols-0.1.1.jar returned status 404
