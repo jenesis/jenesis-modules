@@ -533,6 +533,10 @@
 4.14.7-rn-explicit-close.1	html-docs	2026-09-18T11:34:39Z	
 4.14.7-rn-explicit-close.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/live/ditto/ditto/4.14.7-rn-explicit-close.2/ditto-4.14.7-rn-explicit-close.2.jar returned status 404
 4.14.7-rn-explicit-close.2	html-docs	2026-09-23T19:11:13Z	
+4.14.8-preview-2		2026-12-05T08:54:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/live/ditto/ditto/4.14.8-preview-2/ditto-4.14.8-preview-2.jar returned status 404
+4.14.8-preview-2	html-docs	2026-12-05T08:54:48Z	
+4.14.8-rc.1		2026-12-05T08:54:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/live/ditto/ditto/4.14.8-rc.1/ditto-4.14.8-rc.1.jar returned status 404
+4.14.8-rc.1	html-docs	2026-12-05T08:54:48Z	
 4.15.0-experimental-b6835ba.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/live/ditto/ditto/4.15.0-experimental-b6835ba.0/ditto-4.15.0-experimental-b6835ba.0.jar returned status 404
 4.15.0-experimental-b6835ba.0	html-docs	2025-11-27T11:45:18Z	
 4.15.0-experimental-kotlin17.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/live/ditto/ditto/4.15.0-experimental-kotlin17.1/ditto-4.15.0-experimental-kotlin17.1.jar returned status 404

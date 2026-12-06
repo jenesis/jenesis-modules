@@ -184,6 +184,8 @@
 4.14.7-preview.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/live/ditto/ditto-cpp/4.14.7-preview.1/ditto-cpp-4.14.7-preview.1.jar returned status 404
 4.14.7-preview.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/live/ditto/ditto-cpp/4.14.7-preview.2/ditto-cpp-4.14.7-preview.2.jar returned status 404
 4.14.7-rc.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/live/ditto/ditto-cpp/4.14.7-rc.1/ditto-cpp-4.14.7-rc.1.jar returned status 404
+4.14.8-preview-2		2026-12-05T08:54:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/live/ditto/ditto-cpp/4.14.8-preview-2/ditto-cpp-4.14.8-preview-2.jar returned status 404
+4.14.8-rc.1		2026-12-05T08:54:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/live/ditto/ditto-cpp/4.14.8-rc.1/ditto-cpp-4.14.8-rc.1.jar returned status 404
 4.15.0-experimental-b6835ba.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/live/ditto/ditto-cpp/4.15.0-experimental-b6835ba.0/ditto-cpp-4.15.0-experimental-b6835ba.0.jar returned status 404
 4.15.0-experimental-kotlin17.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/live/ditto/ditto-cpp/4.15.0-experimental-kotlin17.1/ditto-cpp-4.15.0-experimental-kotlin17.1.jar returned status 404
 4.15.0-experimental-rkyv-20251215-1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/live/ditto/ditto-cpp/4.15.0-experimental-rkyv-20251215-1/ditto-cpp-4.15.0-experimental-rkyv-20251215-1.jar returned status 404

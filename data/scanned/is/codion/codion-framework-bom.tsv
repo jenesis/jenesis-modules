@@ -54,3 +54,4 @@
 0.18.93			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/is/codion/codion-framework-bom/0.18.93/codion-framework-bom-0.18.93.jar returned status 404
 0.18.94		2026-11-19T10:22:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/is/codion/codion-framework-bom/0.18.94/codion-framework-bom-0.18.94.jar returned status 404
 0.18.95		2026-11-28T07:50:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/is/codion/codion-framework-bom/0.18.95/codion-framework-bom-0.18.95.jar returned status 404
+0.18.96		2026-12-05T08:53:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/is/codion/codion-framework-bom/0.18.96/codion-framework-bom-0.18.96.jar returned status 404

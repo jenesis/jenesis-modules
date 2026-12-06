@@ -1,3 +1,4 @@
 1.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/split/openfeature/split-openfeature-android/1.0.0/split-openfeature-android-1.0.0.jar returned status 404
 1.0.0-rc1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/split/openfeature/split-openfeature-android/1.0.0-rc1/split-openfeature-android-1.0.0-rc1.jar returned status 404
 1.0.0-rc2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/split/openfeature/split-openfeature-android/1.0.0-rc2/split-openfeature-android-1.0.0-rc2.jar returned status 404
+1.1.0		2026-12-05T08:50:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/split/openfeature/split-openfeature-android/1.1.0/split-openfeature-android-1.1.0.jar returned status 404

@@ -63,6 +63,9 @@
 10.0.0-beta.20		2026-11-28T07:53:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/ahoo/wow/wow-bom/10.0.0-beta.20/wow-bom-10.0.0-beta.20.jar returned status 404
 10.0.0-beta.21		2026-11-28T07:53:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/ahoo/wow/wow-bom/10.0.0-beta.21/wow-bom-10.0.0-beta.21.jar returned status 404
 10.0.0-beta.22		2026-11-28T07:53:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/ahoo/wow/wow-bom/10.0.0-beta.22/wow-bom-10.0.0-beta.22.jar returned status 404
+10.0.0-beta.23		2026-12-05T08:56:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/ahoo/wow/wow-bom/10.0.0-beta.23/wow-bom-10.0.0-beta.23.jar returned status 404
+10.0.0-beta.24		2026-12-05T08:56:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/ahoo/wow/wow-bom/10.0.0-beta.24/wow-bom-10.0.0-beta.24.jar returned status 404
+10.0.0-beta.25		2026-12-05T08:56:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/ahoo/wow/wow-bom/10.0.0-beta.25/wow-bom-10.0.0-beta.25.jar returned status 404
 10.0.0-beta.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/ahoo/wow/wow-bom/10.0.0-beta.3/wow-bom-10.0.0-beta.3.jar returned status 404
 10.0.0-beta.4		2026-11-19T10:26:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/ahoo/wow/wow-bom/10.0.0-beta.4/wow-bom-10.0.0-beta.4.jar returned status 404
 10.0.0-beta.5		2026-11-19T10:26:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/ahoo/wow/wow-bom/10.0.0-beta.5/wow-bom-10.0.0-beta.5.jar returned status 404
