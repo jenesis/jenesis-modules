@@ -8,6 +8,7 @@
 0.9.17		2026-11-09T18:25:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/in/voltkit/voltkit-rtc/0.9.17/voltkit-rtc-0.9.17.jar returned status 404
 0.9.18		2026-11-11T08:27:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/in/voltkit/voltkit-rtc/0.9.18/voltkit-rtc-0.9.18.jar returned status 404
 0.9.19		2026-11-11T17:06:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/in/voltkit/voltkit-rtc/0.9.19/voltkit-rtc-0.9.19.jar returned status 404
+0.9.20		2026-12-05T07:56:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/in/voltkit/voltkit-rtc/0.9.20/voltkit-rtc-0.9.20.jar returned status 404
 0.9.4		2026-10-21T09:16:44Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/in/voltkit/voltkit-rtc/0.9.4/voltkit-rtc-0.9.4.jar returned status 404
 0.9.5		2026-10-21T10:42:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/in/voltkit/voltkit-rtc/0.9.5/voltkit-rtc-0.9.5.jar returned status 404
 0.9.6		2026-10-21T13:53:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/in/voltkit/voltkit-rtc/0.9.6/voltkit-rtc-0.9.6.jar returned status 404

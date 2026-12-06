@@ -176,3 +176,9 @@
 4.0.0	metadata	2026-11-28T06:45:49Z	
 4.1.0		2026-11-28T06:45:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-compose-macosarm64/4.1.0/rc-player-compose-macosarm64-4.1.0.jar returned status 404
 4.1.0	metadata	2026-11-28T06:45:49Z	
+4.3.0		2026-12-05T07:54:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-compose-macosarm64/4.3.0/rc-player-compose-macosarm64-4.3.0.jar returned status 404
+4.3.0	metadata	2026-12-05T07:54:35Z	
+4.5.1		2026-12-05T07:54:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-compose-macosarm64/4.5.1/rc-player-compose-macosarm64-4.5.1.jar returned status 404
+4.5.1	metadata	2026-12-05T07:54:35Z	
+4.5.2		2026-12-05T07:54:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-compose-macosarm64/4.5.2/rc-player-compose-macosarm64-4.5.2.jar returned status 404
+4.5.2	metadata	2026-12-05T07:54:35Z	

@@ -1,3 +1,4 @@
 0.1.0		2026-11-28T06:46:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/fyi/session/sessionfyi-android/0.1.0/sessionfyi-android-0.1.0.jar returned status 404
 0.2.0		2026-11-28T06:46:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/fyi/session/sessionfyi-android/0.2.0/sessionfyi-android-0.2.0.jar returned status 404
 0.2.1		2026-11-28T06:46:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/fyi/session/sessionfyi-android/0.2.1/sessionfyi-android-0.2.1.jar returned status 404
+0.3.0		2026-12-05T07:55:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/fyi/session/sessionfyi-android/0.3.0/sessionfyi-android-0.3.0.jar returned status 404
