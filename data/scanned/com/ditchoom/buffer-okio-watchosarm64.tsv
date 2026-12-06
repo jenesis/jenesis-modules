@@ -84,6 +84,8 @@
 6.30.9	metadata	2026-11-06T23:40:12Z	
 6.31.0		2026-11-16T18:28:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-okio-watchosarm64/6.31.0/buffer-okio-watchosarm64-6.31.0.jar returned status 404
 6.31.0	metadata	2026-11-16T18:28:27Z	
+6.31.1		2026-12-05T06:22:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-okio-watchosarm64/6.31.1/buffer-okio-watchosarm64-6.31.1.jar returned status 404
+6.31.1	metadata	2026-12-05T06:22:12Z	
 6.6.0		2026-07-06T07:08:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-okio-watchosarm64/6.6.0/buffer-okio-watchosarm64-6.6.0.jar returned status 404
 6.6.0	metadata	2026-07-06T07:09:01Z	
 6.6.1		2026-07-06T18:28:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-okio-watchosarm64/6.6.1/buffer-okio-watchosarm64-6.6.1.jar returned status 404

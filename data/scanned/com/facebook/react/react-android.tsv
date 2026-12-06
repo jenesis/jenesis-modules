@@ -835,3 +835,11 @@
 0.89.0-rc.3	debug-sources	2026-11-28T05:53:13Z	
 0.89.0-rc.3	debugOptimized-sources	2026-11-28T05:53:13Z	
 0.89.0-rc.3	release-sources	2026-11-28T05:53:13Z	
+0.89.0-rc.4		2026-12-05T06:24:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/facebook/react/react-android/0.89.0-rc.4/react-android-0.89.0-rc.4.jar returned status 404
+0.89.0-rc.4	debug-sources	2026-12-05T06:24:53Z	
+0.89.0-rc.4	debugOptimized-sources	2026-12-05T06:24:53Z	
+0.89.0-rc.4	release-sources	2026-12-05T06:24:53Z	
+0.89.0-rc.5		2026-12-05T06:24:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/facebook/react/react-android/0.89.0-rc.5/react-android-0.89.0-rc.5.jar returned status 404
+0.89.0-rc.5	debug-sources	2026-12-05T06:24:54Z	
+0.89.0-rc.5	debugOptimized-sources	2026-12-05T06:24:54Z	
+0.89.0-rc.5	release-sources	2026-12-05T06:24:54Z	

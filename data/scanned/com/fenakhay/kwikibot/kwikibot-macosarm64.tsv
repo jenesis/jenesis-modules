@@ -1,2 +1,4 @@
 1.4.0		2026-10-30T09:00:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/fenakhay/kwikibot/kwikibot-macosarm64/1.4.0/kwikibot-macosarm64-1.4.0.jar returned status 404
 1.4.0	metadata	2026-10-30T09:00:27Z	
+1.5.0		2026-12-05T06:26:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/fenakhay/kwikibot/kwikibot-macosarm64/1.5.0/kwikibot-macosarm64-1.5.0.jar returned status 404
+1.5.0	metadata	2026-12-05T06:26:26Z	

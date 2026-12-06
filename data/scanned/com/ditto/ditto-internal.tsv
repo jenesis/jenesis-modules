@@ -151,12 +151,17 @@
 5.3.0-experimental-internal-npmjs.1			
 5.3.0-experimental-internal-npmjs.2		2026-11-19T07:45:41Z	
 5.3.0-experimental-internal-npmjs.3			
+5.3.0-experimental-musl.1		2026-12-05T06:23:15Z	
 5.3.0-experimental-rn-spm.1		2026-11-19T07:45:41Z	
 5.3.0-experimental-xcode263.3			
 5.3.0-preview.1			
 5.3.0-rc.1			
 5.3.0-rc.2		2026-11-28T05:52:06Z	
+5.3.0-rc.3		2026-12-05T06:23:15Z	
+5.3.0-rc.4		2026-12-05T06:23:15Z	
+5.4.0-dev-weekly.20261129.3410		2026-12-05T06:23:15Z	
 5.4.0-experimental-sb-20262311.1		2026-11-28T05:52:06Z	
 5.4.0-experimental-sb-20262411.2		2026-11-28T05:52:06Z	
 5.4.0-experimental-sb-20262411.3		2026-11-28T05:52:07Z	
 5.4.0-experimental-sb-20262411.4		2026-11-28T05:52:07Z	
+5.4.0-small-wasm-test		2026-12-05T06:23:15Z	
