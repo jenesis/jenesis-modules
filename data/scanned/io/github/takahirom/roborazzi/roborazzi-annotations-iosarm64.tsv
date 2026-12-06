@@ -18,3 +18,7 @@
 1.78.0	metadata	2026-11-08T07:44:48Z	
 1.79.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/takahirom/roborazzi/roborazzi-annotations-iosarm64/1.79.0/roborazzi-annotations-iosarm64-1.79.0.jar returned status 404
 1.79.0	metadata	2026-11-12T08:08:00Z	
+1.80.0		2026-12-05T08:32:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/takahirom/roborazzi/roborazzi-annotations-iosarm64/1.80.0/roborazzi-annotations-iosarm64-1.80.0.jar returned status 404
+1.80.0	metadata	2026-12-05T08:32:21Z	
+1.81.0		2026-12-05T08:32:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/takahirom/roborazzi/roborazzi-annotations-iosarm64/1.81.0/roborazzi-annotations-iosarm64-1.81.0.jar returned status 404
+1.81.0	metadata	2026-12-05T08:32:21Z	

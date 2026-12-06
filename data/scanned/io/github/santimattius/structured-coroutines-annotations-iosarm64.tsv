@@ -44,3 +44,5 @@
 1.2.0-ALPHA04	metadata	2026-10-26T20:12:22Z	
 1.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/santimattius/structured-coroutines-annotations-iosarm64/1.2.1/structured-coroutines-annotations-iosarm64-1.2.1.jar returned status 404
 1.2.1	metadata	2026-10-30T19:42:00Z	
+1.2.2		2026-12-05T08:30:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/santimattius/structured-coroutines-annotations-iosarm64/1.2.2/structured-coroutines-annotations-iosarm64-1.2.2.jar returned status 404
+1.2.2	metadata	2026-12-05T08:30:04Z	

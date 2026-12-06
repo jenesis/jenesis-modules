@@ -20,6 +20,8 @@
 0.8.0	metadata	2026-06-19T19:25:28Z	
 0.8.1		2026-06-19T22:56:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/thomaskioko/gradle/plugins/codegen-annotations-iossimulatorarm64/0.8.1/codegen-annotations-iossimulatorarm64-0.8.1.jar returned status 404
 0.8.1	metadata	2026-06-19T22:56:53Z	
+0.8.10		2026-12-05T08:33:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/thomaskioko/gradle/plugins/codegen-annotations-iossimulatorarm64/0.8.10/codegen-annotations-iossimulatorarm64-0.8.10.jar returned status 404
+0.8.10	metadata	2026-12-05T08:33:15Z	
 0.8.2		2026-06-20T14:38:11Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/thomaskioko/gradle/plugins/codegen-annotations-iossimulatorarm64/0.8.2/codegen-annotations-iossimulatorarm64-0.8.2.jar returned status 404
 0.8.2	metadata	2026-06-20T14:38:11Z	
 0.8.3		2026-06-27T11:13:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/thomaskioko/gradle/plugins/codegen-annotations-iossimulatorarm64/0.8.3/codegen-annotations-iossimulatorarm64-0.8.3.jar returned status 404

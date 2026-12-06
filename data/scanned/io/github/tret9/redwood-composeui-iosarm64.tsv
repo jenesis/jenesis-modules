@@ -54,6 +54,8 @@
 0.20.0-composelive-hermes-0.17	metadata	2026-10-29T13:07:48Z	
 0.20.0-composelive-hermes-0.2		2026-08-18T16:17:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/redwood-composeui-iosarm64/0.20.0-composelive-hermes-0.2/redwood-composeui-iosarm64-0.20.0-composelive-hermes-0.2.jar returned status 404
 0.20.0-composelive-hermes-0.2	metadata	2026-08-18T16:16:56Z	
+0.20.0-composelive-hermes-0.20		2026-12-05T08:33:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/redwood-composeui-iosarm64/0.20.0-composelive-hermes-0.20/redwood-composeui-iosarm64-0.20.0-composelive-hermes-0.20.jar returned status 404
+0.20.0-composelive-hermes-0.20	metadata	2026-12-05T08:33:22Z	
 0.20.0-composelive-hermes-0.3		2026-08-19T08:50:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/redwood-composeui-iosarm64/0.20.0-composelive-hermes-0.3/redwood-composeui-iosarm64-0.20.0-composelive-hermes-0.3.jar returned status 404
 0.20.0-composelive-hermes-0.3	metadata	2026-08-19T08:50:11Z	
 0.20.0-composelive-hermes-0.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/redwood-composeui-iosarm64/0.20.0-composelive-hermes-0.4/redwood-composeui-iosarm64-0.20.0-composelive-hermes-0.4.jar returned status 404
