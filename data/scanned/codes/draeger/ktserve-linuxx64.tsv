@@ -2,3 +2,5 @@
 0.2.0-preview.3		2026-11-28T05:42:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/codes/draeger/ktserve-linuxx64/0.2.0-preview.3/ktserve-linuxx64-0.2.0-preview.3.jar returned status 404
 0.3.0		2026-11-28T05:42:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/codes/draeger/ktserve-linuxx64/0.3.0/ktserve-linuxx64-0.3.0.jar returned status 404
 0.4.0		2026-11-28T05:42:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/codes/draeger/ktserve-linuxx64/0.4.0/ktserve-linuxx64-0.4.0.jar returned status 404
+0.5.0-preview.1		2026-12-05T06:08:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/codes/draeger/ktserve-linuxx64/0.5.0-preview.1/ktserve-linuxx64-0.5.0-preview.1.jar returned status 404
+0.5.0-preview.2		2026-12-05T06:08:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/codes/draeger/ktserve-linuxx64/0.5.0-preview.2/ktserve-linuxx64-0.5.0-preview.2.jar returned status 404

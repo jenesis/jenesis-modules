@@ -1,3 +1,5 @@
 1.0.0		2026-11-23T11:28:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/co/juricloud/orbit-android/1.0.0/orbit-android-1.0.0.jar returned status 404
 1.0.1		2026-11-23T11:28:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/co/juricloud/orbit-android/1.0.1/orbit-android-1.0.1.jar returned status 404
 1.0.2		2026-11-23T11:28:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/co/juricloud/orbit-android/1.0.2/orbit-android-1.0.2.jar returned status 404
+1.0.3		2026-12-05T06:08:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/co/juricloud/orbit-android/1.0.3/orbit-android-1.0.3.jar returned status 404
+1.1.0		2026-12-05T06:08:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/co/juricloud/orbit-android/1.1.0/orbit-android-1.1.0.jar returned status 404

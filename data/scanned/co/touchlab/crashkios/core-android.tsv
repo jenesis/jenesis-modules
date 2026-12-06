@@ -10,3 +10,4 @@
 0.8.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/co/touchlab/crashkios/core-android/0.8.5/core-android-0.8.5.jar returned status 404
 0.8.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/co/touchlab/crashkios/core-android/0.8.6/core-android-0.8.6.jar returned status 404
 0.9.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/co/touchlab/crashkios/core-android/0.9.0/core-android-0.9.0.jar returned status 404
+1.0.0-beta1		2026-12-05T06:08:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/co/touchlab/crashkios/core-android/1.0.0-beta1/core-android-1.0.0-beta1.jar returned status 404

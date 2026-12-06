@@ -117,3 +117,4 @@
 5.0.0		2026-11-16T08:53:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/adevinta/spark/spark/5.0.0/spark-5.0.0.jar returned status 404
 5.0.1		2026-11-16T11:26:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/adevinta/spark/spark/5.0.1/spark-5.0.1.jar returned status 404
 5.1.0		2026-11-28T05:42:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/adevinta/spark/spark/5.1.0/spark-5.1.0.jar returned status 404
+5.2.0		2026-12-05T06:09:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/adevinta/spark/spark/5.2.0/spark-5.2.0.jar returned status 404

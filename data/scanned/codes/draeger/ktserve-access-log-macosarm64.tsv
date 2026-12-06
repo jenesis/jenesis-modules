@@ -1,0 +1,4 @@
+0.5.0-preview.1		2026-12-05T06:08:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/codes/draeger/ktserve-access-log-macosarm64/0.5.0-preview.1/ktserve-access-log-macosarm64-0.5.0-preview.1.jar returned status 404
+0.5.0-preview.1	metadata	2026-12-05T06:08:45Z	
+0.5.0-preview.2		2026-12-05T06:08:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/codes/draeger/ktserve-access-log-macosarm64/0.5.0-preview.2/ktserve-access-log-macosarm64-0.5.0-preview.2.jar returned status 404
+0.5.0-preview.2	metadata	2026-12-05T06:08:46Z	

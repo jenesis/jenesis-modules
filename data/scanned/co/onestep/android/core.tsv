@@ -143,3 +143,4 @@
 2.3.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/co/onestep/android/core/2.3.1/core-2.3.1.jar returned status 404
 2.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/co/onestep/android/core/2.4.0/core-2.4.0.jar returned status 404
 2.4.1		2026-11-16T11:26:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/co/onestep/android/core/2.4.1/core-2.4.1.jar returned status 404
+2.4.4		2026-12-05T06:08:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/co/onestep/android/core/2.4.4/core-2.4.4.jar returned status 404
