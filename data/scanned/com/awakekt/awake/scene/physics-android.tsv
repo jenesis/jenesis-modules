@@ -94,4 +94,7 @@
 0.8.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/scene/physics-android/0.8.4/physics-android-0.8.4.jar returned status 404
 0.8.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/scene/physics-android/0.8.5/physics-android-0.8.5.jar returned status 404
 0.8.6		2026-10-12T12:31:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/scene/physics-android/0.8.6/physics-android-0.8.6.jar returned status 404
+0.87.5		2026-12-05T06:15:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/scene/physics-android/0.87.5/physics-android-0.87.5.jar returned status 404
+0.87.6		2026-12-05T06:15:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/scene/physics-android/0.87.6/physics-android-0.87.6.jar returned status 404
+0.88.0		2026-12-05T06:15:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/scene/physics-android/0.88.0/physics-android-0.88.0.jar returned status 404
 0.9.0		2026-10-12T21:56:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/scene/physics-android/0.9.0/physics-android-0.9.0.jar returned status 404

@@ -117,3 +117,4 @@ v1.5.0	named	com.liumapp.jks.core	jks-core	2020-06-09T06:18:31Z
 0.6.0	named	com.bandwidth.sdk	numbers	2024-12-04T22:12:17Z	
 2.1.0	named	com.jcabi	jcabi-http	2025-11-23T11:54:21Z	1.17.8
 1.9.0	named	com.jcabi	jcabi-matchers	2026-05-02T07:13:44Z	1.17.8
+13.0.3	named	com.atlassian.bamboo	bamboo-specs-java-agent	2026-12-02T12:25:09Z	1.18.11-jdk5

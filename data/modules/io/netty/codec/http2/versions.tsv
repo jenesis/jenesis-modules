@@ -255,10 +255,14 @@
 5.93.2	named	com.applitools	eyes-sdk-core-java5	2026-11-23T08:05:40Z	4.2.17.Final
 5.94.0	named	com.applitools	eyes-sdk-core-java5	2026-11-26T06:55:42Z	4.2.17.Final
 5.95.0	named	com.applitools	eyes-sdk-core-java5	2026-11-26T19:03:07Z	4.2.17.Final
+5.95.1	named	com.applitools	eyes-sdk-core-java5	2026-11-29T14:25:54Z	4.2.17.Final
+5.95.2	named	com.applitools	eyes-sdk-core-java5	2026-12-01T11:54:34Z	4.2.17.Final
 1.2.0-M1	named	org.openjproxy	ojp-jdbc-driver	2026-12-01T19:01:15Z	4.2.18.Final
 1.2.0-M1	named	org.openjproxy	ojp-server	2026-12-01T19:01:16Z	4.2.18.Final
 1.2.0-M2	named	org.openjproxy	ojp-jdbc-driver	2026-12-02T08:26:00Z	4.2.18.Final
 1.2.0-M2	named	org.openjproxy	ojp-server	2026-12-02T08:26:01Z	4.2.18.Final
 experimental-1.13.1	named	com.datastrato	iceberg-aws-bundle	2026-12-02T13:06:18Z	4.2.18.Final
+5.96.0	named	com.applitools	eyes-sdk-core-java5	2026-12-03T15:03:11Z	4.2.17.Final
 0.27.2	named	com.google.cloud.spark	spark-bigquery-with-dependencies_2.13	2026-12-03T17:10:31Z	4.2.19.Final
 0.27.2	named	com.google.cloud.spark	spark-bigquery-with-dependencies_2.12	2026-12-03T17:10:32Z	4.2.19.Final
+5.96.1	named	com.applitools	eyes-sdk-core-java5	2026-12-03T20:35:20Z	4.2.17.Final

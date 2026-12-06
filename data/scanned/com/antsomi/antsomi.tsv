@@ -81,4 +81,6 @@
 1.1.79			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/antsomi/antsomi/1.1.79/antsomi-1.1.79.jar returned status 404
 1.1.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/antsomi/antsomi/1.1.8/antsomi-1.1.8.jar returned status 404
 1.1.80			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/antsomi/antsomi/1.1.80/antsomi-1.1.80.jar returned status 404
+1.1.81		2026-12-05T06:11:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/antsomi/antsomi/1.1.81/antsomi-1.1.81.jar returned status 404
+1.1.82		2026-12-05T06:11:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/antsomi/antsomi/1.1.82/antsomi-1.1.82.jar returned status 404
 1.1.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/antsomi/antsomi/1.1.9/antsomi-1.1.9.jar returned status 404
