@@ -6,3 +6,7 @@
 1.8.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/revnix/revnix-android/1.8.0/revnix-android-1.8.0.jar returned status 404
 1.9.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/revnix/revnix-android/1.9.0/revnix-android-1.9.0.jar returned status 404
 2.0.0		2026-11-28T07:37:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/revnix/revnix-android/2.0.0/revnix-android-2.0.0.jar returned status 404
+2.0.1		2026-12-05T08:47:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/revnix/revnix-android/2.0.1/revnix-android-2.0.1.jar returned status 404
+2.0.2		2026-12-05T08:47:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/revnix/revnix-android/2.0.2/revnix-android-2.0.2.jar returned status 404
+2.3.0		2026-12-05T08:47:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/revnix/revnix-android/2.3.0/revnix-android-2.3.0.jar returned status 404
+2.3.1		2026-12-05T08:47:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/revnix/revnix-android/2.3.1/revnix-android-2.3.1.jar returned status 404

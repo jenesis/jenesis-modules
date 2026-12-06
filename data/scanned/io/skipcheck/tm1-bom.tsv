@@ -2,3 +2,6 @@
 0.1.1		2026-11-28T07:47:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/skipcheck/tm1-bom/0.1.1/tm1-bom-0.1.1.jar returned status 404
 0.2.0		2026-11-28T07:47:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/skipcheck/tm1-bom/0.2.0/tm1-bom-0.2.0.jar returned status 404
 0.3.0		2026-11-28T07:47:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/skipcheck/tm1-bom/0.3.0/tm1-bom-0.3.0.jar returned status 404
+0.3.1		2026-12-05T08:48:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/skipcheck/tm1-bom/0.3.1/tm1-bom-0.3.1.jar returned status 404
+0.3.2		2026-12-05T08:48:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/skipcheck/tm1-bom/0.3.2/tm1-bom-0.3.2.jar returned status 404
+0.3.3		2026-12-05T08:48:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/skipcheck/tm1-bom/0.3.3/tm1-bom-0.3.3.jar returned status 404
