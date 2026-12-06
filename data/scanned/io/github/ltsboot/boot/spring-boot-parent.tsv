@@ -1,0 +1,2 @@
+2.7.18.1		2026-12-05T08:24:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ltsboot/boot/spring-boot-parent/2.7.18.1/spring-boot-parent-2.7.18.1.jar returned status 404
+2.7.18.2		2026-12-05T08:24:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ltsboot/boot/spring-boot-parent/2.7.18.2/spring-boot-parent-2.7.18.2.jar returned status 404

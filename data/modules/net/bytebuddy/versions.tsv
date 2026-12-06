@@ -1651,3 +1651,4 @@ debug.1	named	com.groupcdg.pitest	pitest-kotlin-plugin	2023-03-13T15:01:48Z	1.12
 1.2.1	named	io.github.maksoud13	agent-module	2026-11-25T01:16:46Z	1.14.18
 5.6.15.23	named	org.lucee	hibernate-extension	2026-11-26T09:14:55Z	1.12.18
 5.6.15.24-RC	named	org.lucee	hibernate-extension	2026-11-28T09:20:08Z	1.12.18
+1.2.2	named	io.github.maksoud13	agent-module	2026-12-01T18:50:32Z	1.14.18
