@@ -40,3 +40,7 @@
 1.6.0-RC04	metadata	2026-09-07T21:40:06Z	
 1.7.0-rc01			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/kroegerama/openapi-kmp-gen/companion-iosarm64/1.7.0-rc01/companion-iosarm64-1.7.0-rc01.jar returned status 404
 1.7.0-rc01	metadata	2026-10-04T20:01:07Z	
+1.7.0-rc02		2026-12-05T06:44:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/kroegerama/openapi-kmp-gen/companion-iosarm64/1.7.0-rc02/companion-iosarm64-1.7.0-rc02.jar returned status 404
+1.7.0-rc02	metadata	2026-12-05T06:44:40Z	
+1.7.0-rc03		2026-12-05T06:44:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/kroegerama/openapi-kmp-gen/companion-iosarm64/1.7.0-rc03/companion-iosarm64-1.7.0-rc03.jar returned status 404
+1.7.0-rc03	metadata	2026-12-05T06:44:40Z	

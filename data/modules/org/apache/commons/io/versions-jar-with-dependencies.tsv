@@ -120,3 +120,4 @@
 7.2.0-1711	named	com.github.cafdataprocessing.workers.languagedetection	language-detection-cld2	2026-10-20T19:11:57Z	2.22.0
 2.4.3	named	io.openliberty.tools	liberty-langserver-lemminx	2026-10-29T18:43:12Z	2.20.0
 2.4.4	named	io.openliberty.tools	liberty-langserver-lemminx	2026-11-12T07:14:39Z	2.20.0
+2.1.1	named	com.mifiel	mifiel-api-client	2026-12-03T16:39:57Z	2.14.0

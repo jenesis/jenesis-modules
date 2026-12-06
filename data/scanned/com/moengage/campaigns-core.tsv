@@ -14,3 +14,4 @@
 2.2.0		2026-08-12T08:38:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/moengage/campaigns-core/2.2.0/campaigns-core-2.2.0.jar returned status 404
 2.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/moengage/campaigns-core/2.2.1/campaigns-core-2.2.1.jar returned status 404
 2.3.0		2026-11-16T06:44:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/moengage/campaigns-core/2.3.0/campaigns-core-2.3.0.jar returned status 404
+2.3.1		2026-12-05T06:52:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/moengage/campaigns-core/2.3.1/campaigns-core-2.3.1.jar returned status 404

@@ -18,3 +18,5 @@
 2.5.1	metadata	2026-11-28T06:00:12Z	
 2.5.2		2026-11-28T06:00:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/llamatik/core-iosx64/2.5.2/core-iosx64-2.5.2.jar returned status 404
 2.5.2	metadata	2026-11-28T06:00:14Z	
+2.6.0		2026-12-05T06:46:17Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/llamatik/core-iosx64/2.6.0/core-iosx64-2.6.0.jar returned status 404
+2.6.0	metadata	2026-12-05T06:46:17Z	

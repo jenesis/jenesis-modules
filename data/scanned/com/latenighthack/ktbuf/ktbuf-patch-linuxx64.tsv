@@ -3,3 +3,4 @@
 1.1.15			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/latenighthack/ktbuf/ktbuf-patch-linuxx64/1.1.15/ktbuf-patch-linuxx64-1.1.15.jar returned status 404
 1.1.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/latenighthack/ktbuf/ktbuf-patch-linuxx64/1.1.2/ktbuf-patch-linuxx64-1.1.2.jar returned status 404
 1.2.0		2026-11-28T05:58:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/latenighthack/ktbuf/ktbuf-patch-linuxx64/1.2.0/ktbuf-patch-linuxx64-1.2.0.jar returned status 404
+1.3.0		2026-12-05T06:45:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/latenighthack/ktbuf/ktbuf-patch-linuxx64/1.3.0/ktbuf-patch-linuxx64-1.3.0.jar returned status 404
