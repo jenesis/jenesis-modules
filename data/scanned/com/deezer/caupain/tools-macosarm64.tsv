@@ -1,0 +1,4 @@
+1.11.1		2026-12-05T06:21:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/deezer/caupain/tools-macosarm64/1.11.1/tools-macosarm64-1.11.1.jar returned status 404
+1.11.1	metadata	2026-12-05T06:21:43Z	
+1.11.2		2026-12-05T06:21:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/deezer/caupain/tools-macosarm64/1.11.2/tools-macosarm64-1.11.2.jar returned status 404
+1.11.2	metadata	2026-12-05T06:21:43Z	

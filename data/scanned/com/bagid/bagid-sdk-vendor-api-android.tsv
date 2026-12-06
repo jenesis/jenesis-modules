@@ -1,1 +1,2 @@
 3.0.1		2026-11-23T11:35:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/bagid/bagid-sdk-vendor-api-android/3.0.1/bagid-sdk-vendor-api-android-3.0.1.jar returned status 404
+3.0.3		2026-12-05T06:15:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/bagid/bagid-sdk-vendor-api-android/3.0.3/bagid-sdk-vendor-api-android-3.0.3.jar returned status 404

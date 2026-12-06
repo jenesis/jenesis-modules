@@ -38,5 +38,6 @@
 1.13_2.12_2.1.1	named	com.huaweicloud.dws	dws-connector-flink	2026-12-01T08:12:39Z	1.0.3
 4.1.16	named	com.instaclustr	esop-core	2026-12-01T12:33:42Z	1.0.3
 4.1.16	named	com.instaclustr	esop-s3	2026-12-01T12:33:42Z	1.0.3
+experimental-1.13.1	named	com.datastrato	iceberg-bundled-guava	2026-12-02T13:06:16Z	1.0.3
 1.2.9	named	com.intergral.deep	agent	2026-12-02T14:32:01Z	1.0.3
 3.0.5	named	org.opennms.alec.wrap	org.opennms.alec.wrap.jung	2026-12-03T22:10:41Z	1.0.3
