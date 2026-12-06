@@ -102,3 +102,17 @@
 1.6.3	metadata	2026-07-17T11:09:27Z	
 1.7.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ntqqrev/acidify-core-macosarm64/1.7.0/acidify-core-macosarm64-1.7.0.jar returned status 404
 1.7.0	metadata	2026-11-02T03:59:53Z	
+1.7.1		2026-12-05T09:49:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ntqqrev/acidify-core-macosarm64/1.7.1/acidify-core-macosarm64-1.7.1.jar returned status 404
+1.7.1	metadata	2026-12-05T09:49:26Z	
+1.7.2		2026-12-05T09:49:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ntqqrev/acidify-core-macosarm64/1.7.2/acidify-core-macosarm64-1.7.2.jar returned status 404
+1.7.2	metadata	2026-12-05T09:49:27Z	
+1.7.3		2026-12-05T09:49:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ntqqrev/acidify-core-macosarm64/1.7.3/acidify-core-macosarm64-1.7.3.jar returned status 404
+1.7.3	metadata	2026-12-05T09:49:27Z	
+1.8.0		2026-12-05T09:49:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ntqqrev/acidify-core-macosarm64/1.8.0/acidify-core-macosarm64-1.8.0.jar returned status 404
+1.8.0	metadata	2026-12-05T09:49:27Z	
+1.8.1		2026-12-05T09:49:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ntqqrev/acidify-core-macosarm64/1.8.1/acidify-core-macosarm64-1.8.1.jar returned status 404
+1.8.1	metadata	2026-12-05T09:49:27Z	
+1.8.2		2026-12-05T09:49:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ntqqrev/acidify-core-macosarm64/1.8.2/acidify-core-macosarm64-1.8.2.jar returned status 404
+1.8.2	metadata	2026-12-05T09:49:28Z	
+1.8.3		2026-12-05T09:49:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ntqqrev/acidify-core-macosarm64/1.8.3/acidify-core-macosarm64-1.8.3.jar returned status 404
+1.8.3	metadata	2026-12-05T09:49:28Z	

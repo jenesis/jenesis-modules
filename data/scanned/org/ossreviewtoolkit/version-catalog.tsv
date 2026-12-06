@@ -1,3 +1,4 @@
+100.0.0		2026-12-05T09:51:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/version-catalog/100.0.0/version-catalog-100.0.0.jar returned status 404
 61.2.0		2025-06-26T07:30:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/version-catalog/61.2.0/version-catalog-61.2.0.jar returned status 404
 61.3.0		2025-06-26T11:50:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/version-catalog/61.3.0/version-catalog-61.3.0.jar returned status 404
 62.0.0		2025-07-03T07:36:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/version-catalog/62.0.0/version-catalog-62.0.0.jar returned status 404

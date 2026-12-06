@@ -1,6 +1,7 @@
 1.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/reporters/1.0.1/reporters-1.0.1.jar returned status 404
 1.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/reporters/1.1.0/reporters-1.1.0.jar returned status 404
 10.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/reporters/10.0.0/reporters-10.0.0.jar returned status 404
+100.0.0		2026-12-05T09:51:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/reporters/100.0.0/reporters-100.0.0.jar returned status 404
 11.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/reporters/11.0.0/reporters-11.0.0.jar returned status 404
 12.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/reporters/12.0.0/reporters-12.0.0.jar returned status 404
 13.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/reporters/13.0.0/reporters-13.0.0.jar returned status 404

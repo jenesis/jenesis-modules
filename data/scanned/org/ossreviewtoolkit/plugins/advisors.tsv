@@ -1,4 +1,5 @@
 10.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/advisors/10.0.0/advisors-10.0.0.jar returned status 404
+100.0.0		2026-12-05T09:51:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/advisors/100.0.0/advisors-100.0.0.jar returned status 404
 11.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/advisors/11.0.0/advisors-11.0.0.jar returned status 404
 12.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/advisors/12.0.0/advisors-12.0.0.jar returned status 404
 13.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ossreviewtoolkit/plugins/advisors/13.0.0/advisors-13.0.0.jar returned status 404

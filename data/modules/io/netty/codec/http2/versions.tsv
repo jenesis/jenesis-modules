@@ -255,3 +255,7 @@
 5.93.2	named	com.applitools	eyes-sdk-core-java5	2026-11-23T08:05:40Z	4.2.17.Final
 5.94.0	named	com.applitools	eyes-sdk-core-java5	2026-11-26T06:55:42Z	4.2.17.Final
 5.95.0	named	com.applitools	eyes-sdk-core-java5	2026-11-26T19:03:07Z	4.2.17.Final
+1.2.0-M1	named	org.openjproxy	ojp-jdbc-driver	2026-12-01T19:01:15Z	4.2.18.Final
+1.2.0-M1	named	org.openjproxy	ojp-server	2026-12-01T19:01:16Z	4.2.18.Final
+1.2.0-M2	named	org.openjproxy	ojp-jdbc-driver	2026-12-02T08:26:00Z	4.2.18.Final
+1.2.0-M2	named	org.openjproxy	ojp-server	2026-12-02T08:26:01Z	4.2.18.Final
