@@ -100,6 +100,8 @@
 0.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/juspay/airborne/0.5.0/airborne-0.5.0.jar returned status 404
 0.50.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/juspay/airborne/0.50.0/airborne-0.50.0.jar returned status 404
 0.51.0		2026-11-19T09:59:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/juspay/airborne/0.51.0/airborne-0.51.0.jar returned status 404
+0.51.1		2026-12-05T08:38:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/juspay/airborne/0.51.1/airborne-0.51.1.jar returned status 404
+0.51.2		2026-12-05T08:38:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/juspay/airborne/0.51.2/airborne-0.51.2.jar returned status 404
 0.6.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/juspay/airborne/0.6.0/airborne-0.6.0.jar returned status 404
 0.7.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/juspay/airborne/0.7.0/airborne-0.7.0.jar returned status 404
 0.7.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/juspay/airborne/0.7.1/airborne-0.7.1.jar returned status 404

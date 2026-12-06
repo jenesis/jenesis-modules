@@ -5544,4 +5544,8 @@ v1.5.0	named	com.affinidi.tdk	credential.verification.client	2025-05-20T15:54:08
 1.1.0	named	com.deployagram	deployagram-kafka-interceptors	2026-11-23T22:45:48Z	2.14.2
 5.12.1	named	net.masterthought	cucumber-sandwich	2026-11-25T22:44:01Z	2.22
 11.72.0	named	com.silanis.esl	esl-java-sdk	2026-11-27T03:05:04Z	2.21
+2.2.0	named	io.orqueio.bpm	orqueio-engine-rest	2026-12-01T06:40:59Z	2.20
 9.4.1	named	org.mock-server	mockserver-k8s-webhook	2026-12-01T18:10:43Z	2.23
+4.0.1	named	io.orangebeard	java-client	2026-12-03T16:30:19Z	2.22
+1.2	named	io.orangebeard	burp-extension	2026-12-03T20:50:51Z	2.22
+3.0.3	named	io.orangebeard	fitnesse-toolchain-listener	2026-12-03T20:50:51Z	2.22

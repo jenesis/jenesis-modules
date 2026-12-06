@@ -30,6 +30,7 @@
 0.117.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/peekandpoke/kraft/addons-pdfjs-js/0.117.0/addons-pdfjs-js-0.117.0.jar returned status 404
 0.118.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/peekandpoke/kraft/addons-pdfjs-js/0.118.0/addons-pdfjs-js-0.118.0.jar returned status 404
 0.119.0		2026-11-28T07:34:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/peekandpoke/kraft/addons-pdfjs-js/0.119.0/addons-pdfjs-js-0.119.0.jar returned status 404
+0.120.0		2026-12-05T08:43:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/peekandpoke/kraft/addons-pdfjs-js/0.120.0/addons-pdfjs-js-0.120.0.jar returned status 404
 0.16.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/peekandpoke/kraft/addons-pdfjs-js/0.16.3/addons-pdfjs-js-0.16.3.jar returned status 404
 0.16.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/peekandpoke/kraft/addons-pdfjs-js/0.16.4/addons-pdfjs-js-0.16.4.jar returned status 404
 0.16.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/peekandpoke/kraft/addons-pdfjs-js/0.16.5/addons-pdfjs-js-0.16.5.jar returned status 404

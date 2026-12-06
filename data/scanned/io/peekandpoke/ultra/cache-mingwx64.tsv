@@ -15,3 +15,4 @@
 0.117.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/peekandpoke/ultra/cache-mingwx64/0.117.0/cache-mingwx64-0.117.0.jar returned status 404
 0.118.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/peekandpoke/ultra/cache-mingwx64/0.118.0/cache-mingwx64-0.118.0.jar returned status 404
 0.119.0		2026-11-28T07:34:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/peekandpoke/ultra/cache-mingwx64/0.119.0/cache-mingwx64-0.119.0.jar returned status 404
+0.120.0		2026-12-05T08:43:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/peekandpoke/ultra/cache-mingwx64/0.120.0/cache-mingwx64-0.120.0.jar returned status 404

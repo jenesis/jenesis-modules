@@ -5,6 +5,11 @@
 0.4.11		2026-11-28T07:31:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/openbone/openbone-android/0.4.11/openbone-android-0.4.11.jar returned status 404
 0.4.12		2026-11-28T07:31:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/openbone/openbone-android/0.4.12/openbone-android-0.4.12.jar returned status 404
 0.4.13		2026-11-28T07:31:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/openbone/openbone-android/0.4.13/openbone-android-0.4.13.jar returned status 404
+0.4.14		2026-12-05T08:42:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/openbone/openbone-android/0.4.14/openbone-android-0.4.14.jar returned status 404
+0.4.15		2026-12-05T08:42:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/openbone/openbone-android/0.4.15/openbone-android-0.4.15.jar returned status 404
+0.4.16		2026-12-05T08:42:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/openbone/openbone-android/0.4.16/openbone-android-0.4.16.jar returned status 404
+0.4.17		2026-12-05T08:42:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/openbone/openbone-android/0.4.17/openbone-android-0.4.17.jar returned status 404
+0.4.18		2026-12-05T08:42:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/openbone/openbone-android/0.4.18/openbone-android-0.4.18.jar returned status 404
 0.4.2		2026-11-12T08:55:11Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/openbone/openbone-android/0.4.2/openbone-android-0.4.2.jar returned status 404
 0.4.3		2026-11-13T15:16:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/openbone/openbone-android/0.4.3/openbone-android-0.4.3.jar returned status 404
 0.4.4		2026-11-19T10:12:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/openbone/openbone-android/0.4.4/openbone-android-0.4.4.jar returned status 404
