@@ -14,3 +14,4 @@
 1.1.3		2026-06-22T15:30:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/monkopedia/ksrpc/ksrpc-introspection-wasm-js/1.1.3/ksrpc-introspection-wasm-js-1.1.3.jar returned status 404
 1.1.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/monkopedia/ksrpc/ksrpc-introspection-wasm-js/1.1.4/ksrpc-introspection-wasm-js-1.1.4.jar returned status 404
 1.1.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/monkopedia/ksrpc/ksrpc-introspection-wasm-js/1.1.5/ksrpc-introspection-wasm-js-1.1.5.jar returned status 404
+1.1.7		2026-12-05T06:52:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/monkopedia/ksrpc/ksrpc-introspection-wasm-js/1.1.7/ksrpc-introspection-wasm-js-1.1.7.jar returned status 404
