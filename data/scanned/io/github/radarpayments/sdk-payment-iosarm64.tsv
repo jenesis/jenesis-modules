@@ -6,3 +6,7 @@
 4.0.0-beta.3	metadata	2026-11-11T16:45:05Z	
 4.0.0-beta.4		2026-11-11T20:14:17Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/radarpayments/sdk-payment-iosarm64/4.0.0-beta.4/sdk-payment-iosarm64-4.0.0-beta.4.jar returned status 404
 4.0.0-beta.4	metadata	2026-11-11T20:14:17Z	
+4.0.0-beta.5		2026-12-05T08:28:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/radarpayments/sdk-payment-iosarm64/4.0.0-beta.5/sdk-payment-iosarm64-4.0.0-beta.5.jar returned status 404
+4.0.0-beta.5	metadata	2026-12-05T08:28:53Z	
+4.0.0-beta.6		2026-12-05T08:28:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/radarpayments/sdk-payment-iosarm64/4.0.0-beta.6/sdk-payment-iosarm64-4.0.0-beta.6.jar returned status 404
+4.0.0-beta.6	metadata	2026-12-05T08:28:53Z	

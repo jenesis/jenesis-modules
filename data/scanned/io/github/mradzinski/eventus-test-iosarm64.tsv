@@ -1,2 +1,4 @@
+1.0.0		2026-12-05T08:26:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mradzinski/eventus-test-iosarm64/1.0.0/eventus-test-iosarm64-1.0.0.jar returned status 404
+1.0.0	metadata	2026-12-05T08:26:40Z	
 1.0.0-rc03		2026-11-28T07:10:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mradzinski/eventus-test-iosarm64/1.0.0-rc03/eventus-test-iosarm64-1.0.0-rc03.jar returned status 404
 1.0.0-rc03	metadata	2026-11-28T07:10:25Z	
