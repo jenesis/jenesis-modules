@@ -1607,3 +1607,4 @@ v3.1.1	named	com.equinor.neqsim	neqsim	2025-11-14T16:08:05Z	3.19.0
 0.12	named	io.crysknife.ui	crysknife-ui-websocket-generator	2026-12-01T21:15:16Z	3.19.0
 8.6.0	named	com.sngular	scs-multiapi-maven-plugin	2026-12-01T23:07:50Z	3.18.0
 3.3	named	org.polypheny	polypheny-jdbc-driver	2026-12-02T11:00:35Z	3.18.0
+4.0.0-rc4	named	com.power4j.fist4	fist-jasypt-cli	2026-12-03T04:25:01Z	3.21.0

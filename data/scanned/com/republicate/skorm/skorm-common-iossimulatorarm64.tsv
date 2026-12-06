@@ -48,6 +48,8 @@
 0.33	metadata	2026-11-11T17:55:50Z	
 0.34			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/republicate/skorm/skorm-common-iossimulatorarm64/0.34/skorm-common-iossimulatorarm64-0.34.jar returned status 404
 0.34	metadata	2026-11-14T10:55:20Z	
+0.35		2026-12-05T07:13:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/republicate/skorm/skorm-common-iossimulatorarm64/0.35/skorm-common-iossimulatorarm64-0.35.jar returned status 404
+0.35	metadata	2026-12-05T07:13:27Z	
 0.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/republicate/skorm/skorm-common-iossimulatorarm64/0.4/skorm-common-iossimulatorarm64-0.4.jar returned status 404
 0.4	metadata	2025-07-08T01:11:38Z	
 0.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/republicate/skorm/skorm-common-iossimulatorarm64/0.5/skorm-common-iossimulatorarm64-0.5.jar returned status 404

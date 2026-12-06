@@ -64,3 +64,5 @@
 4.2.0	metadata	2026-11-19T08:30:04Z	
 4.2.1		2026-11-28T06:14:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/revenuecat/purchases/purchases-kmp-kn-core-iosx64/4.2.1/purchases-kmp-kn-core-iosx64-4.2.1.jar returned status 404
 4.2.1	metadata	2026-11-28T06:14:52Z	
+4.3.0		2026-12-05T07:13:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/revenuecat/purchases/purchases-kmp-kn-core-iosx64/4.3.0/purchases-kmp-kn-core-iosx64-4.3.0.jar returned status 404
+4.3.0	metadata	2026-12-05T07:13:40Z	

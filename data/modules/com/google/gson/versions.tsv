@@ -5427,3 +5427,4 @@ ml-2.1.2	named	io.mapsmessaging	jms_selector_parser	2026-10-18T23:25:42Z	2.14.0
 12.5.0.88532	named	org.sonarsource.sonarlint.core	sonarlint-java-client-dependencies	2026-12-03T15:42:42Z	2.15.0
 12.5.0.88532	named	org.sonarsource.sonarlint.core	sonarlint-java-client-osgi	2026-12-03T15:42:42Z	2.15.0
 2.2.0.1	named	com.tencent.polaris	polaris-all	2026-12-04T08:40:21Z	2.9.0
+0.0.23-alpha	named	com.pinterest.v5.sdk	pinterest-java-sdk	2026-12-04T19:25:10Z	2.10.1
