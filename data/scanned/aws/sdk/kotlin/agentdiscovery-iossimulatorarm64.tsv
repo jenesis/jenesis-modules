@@ -10,3 +10,15 @@
 1.9.46	metadata	2026-11-28T05:07:06Z	
 1.9.47		2026-11-28T05:07:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/agentdiscovery-iossimulatorarm64/1.9.47/agentdiscovery-iossimulatorarm64-1.9.47.jar returned status 404
 1.9.47	metadata	2026-11-28T05:07:06Z	
+1.9.48		2026-12-05T05:11:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/agentdiscovery-iossimulatorarm64/1.9.48/agentdiscovery-iossimulatorarm64-1.9.48.jar returned status 404
+1.9.48	metadata	2026-12-05T05:11:05Z	
+1.9.49		2026-12-05T05:11:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/agentdiscovery-iossimulatorarm64/1.9.49/agentdiscovery-iossimulatorarm64-1.9.49.jar returned status 404
+1.9.49	metadata	2026-12-05T05:11:05Z	
+1.9.50		2026-12-05T05:11:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/agentdiscovery-iossimulatorarm64/1.9.50/agentdiscovery-iossimulatorarm64-1.9.50.jar returned status 404
+1.9.50	metadata	2026-12-05T05:11:05Z	
+1.9.51		2026-12-05T05:11:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/agentdiscovery-iossimulatorarm64/1.9.51/agentdiscovery-iossimulatorarm64-1.9.51.jar returned status 404
+1.9.51	metadata	2026-12-05T05:11:06Z	
+1.9.52		2026-12-05T05:11:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/agentdiscovery-iossimulatorarm64/1.9.52/agentdiscovery-iossimulatorarm64-1.9.52.jar returned status 404
+1.9.52	metadata	2026-12-05T05:11:06Z	
+1.9.53		2026-12-05T05:11:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/agentdiscovery-iossimulatorarm64/1.9.53/agentdiscovery-iossimulatorarm64-1.9.53.jar returned status 404
+1.9.53	metadata	2026-12-05T05:11:06Z	
