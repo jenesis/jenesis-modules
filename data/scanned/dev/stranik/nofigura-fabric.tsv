@@ -16,6 +16,8 @@
 0.1.6.12-26.3	fabric-mc	2026-11-08T18:56:23Z	
 0.1.6.13-26.3		2026-11-14T21:29:44Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/stranik/nofigura-fabric/0.1.6.13-26.3/nofigura-fabric-0.1.6.13-26.3.jar returned status 404
 0.1.6.13-26.3	fabric-mc	2026-11-14T21:29:44Z	
+0.1.6.14-26.3		2026-12-05T07:46:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/stranik/nofigura-fabric/0.1.6.14-26.3/nofigura-fabric-0.1.6.14-26.3.jar returned status 404
+0.1.6.14-26.3	fabric-mc	2026-12-05T07:46:34Z	
 0.1.6.9-1.21.11		2026-10-24T23:02:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/stranik/nofigura-fabric/0.1.6.9-1.21.11/nofigura-fabric-0.1.6.9-1.21.11.jar returned status 404
 0.1.6.9-1.21.11	fabric-mc	2026-10-24T23:02:28Z	
 0.1.6.9-26.1		2026-10-24T23:02:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/stranik/nofigura-fabric/0.1.6.9-26.1/nofigura-fabric-0.1.6.9-26.1.jar returned status 404

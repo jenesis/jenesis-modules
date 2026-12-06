@@ -323,6 +323,9 @@ unspecified	named	dev.robocode.tankroyale	robocode-tankroyale-runner	2026-04-05T
 1.5.0	named	lol.simeon	testify-helper-plugin	2026-11-24T21:01:08Z	
 2.5.0-RC2	named	org.jetbrains.kotlin	typescript-export-standalone-embeddable	2026-11-25T07:50:12Z	
 2.0.0	named	lol.simeon	testify-helper-plugin	2026-11-30T12:33:17Z	
+1.5.0	named	dev.robocode.tankroyale	robocode-tankroyale-booter	2026-12-01T21:42:15Z	
+1.5.0	named	dev.robocode.tankroyale	robocode-tankroyale-recorder	2026-12-01T21:42:15Z	
+1.5.0	named	dev.robocode.tankroyale	robocode-tankroyale-runner	2026-12-01T21:42:15Z	
 2.5.0-RC2-0.15.0	named	love.forte.plugin.suspend-transform	suspend-transform-plugin-embeddable	2026-12-02T07:55:43Z	
 2.5.0	named	org.jetbrains.kotlin	typescript-export-standalone-embeddable	2026-12-02T08:50:30Z	
 2.5.0-0.15.0	named	love.forte.plugin.suspend-transform	suspend-transform-plugin-embeddable	2026-12-03T06:09:46Z	
