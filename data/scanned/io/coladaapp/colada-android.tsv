@@ -1,3 +1,4 @@
 0.1.1		2026-08-15T17:14:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/coladaapp/colada-android/0.1.1/colada-android-0.1.1.jar returned status 404
 0.2.0		2026-08-19T15:15:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/coladaapp/colada-android/0.2.0/colada-android-0.2.0.jar returned status 404
 0.2.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/coladaapp/colada-android/0.2.2/colada-android-0.2.2.jar returned status 404
+0.3.0		2026-12-05T08:09:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/coladaapp/colada-android/0.3.0/colada-android-0.3.0.jar returned status 404

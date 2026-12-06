@@ -14,3 +14,4 @@
 2.3.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/alexzhirkevich/compottie-core-android/2.3.1/compottie-core-android-2.3.1.jar returned status 404
 2.3.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/alexzhirkevich/compottie-core-android/2.3.2/compottie-core-android-2.3.2.jar returned status 404
 2.3.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/alexzhirkevich/compottie-core-android/2.3.3/compottie-core-android-2.3.3.jar returned status 404
+2.4.0		2026-12-05T08:14:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/alexzhirkevich/compottie-core-android/2.4.0/compottie-core-android-2.4.0.jar returned status 404

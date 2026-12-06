@@ -19,3 +19,4 @@
 8.3.0.4.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/cloudx/adapter-pangle/8.3.0.4.1/adapter-pangle-8.3.0.4.1.jar returned status 404
 8.3.0.4.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/cloudx/adapter-pangle/8.3.0.4.2/adapter-pangle-8.3.0.4.2.jar returned status 404
 8.4.0.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/cloudx/adapter-pangle/8.4.0.5.0/adapter-pangle-8.4.0.5.0.jar returned status 404
+8.4.0.6.0		2026-12-05T08:09:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/cloudx/adapter-pangle/8.4.0.6.0/adapter-pangle-8.4.0.6.0.jar returned status 404

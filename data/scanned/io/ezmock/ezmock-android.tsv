@@ -2,3 +2,4 @@
 1.0.0		2026-11-19T09:32:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ezmock/ezmock-android/1.0.0/ezmock-android-1.0.0.jar returned status 404
 1.0.0-rc.1		2026-11-19T09:32:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ezmock/ezmock-android/1.0.0-rc.1/ezmock-android-1.0.0-rc.1.jar returned status 404
 1.1.0		2026-11-19T09:32:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ezmock/ezmock-android/1.1.0/ezmock-android-1.1.0.jar returned status 404
+1.1.1		2026-12-05T08:11:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ezmock/ezmock-android/1.1.1/ezmock-android-1.1.1.jar returned status 404

@@ -91,6 +91,7 @@
 41.10			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/deephaven/deephaven-bom/41.10/deephaven-bom-41.10.jar returned status 404
 41.11			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/deephaven/deephaven-bom/41.11/deephaven-bom-41.11.jar returned status 404
 41.12		2026-11-19T09:32:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/deephaven/deephaven-bom/41.12/deephaven-bom-41.12.jar returned status 404
+41.13		2026-12-05T08:10:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/deephaven/deephaven-bom/41.13/deephaven-bom-41.13.jar returned status 404
 41.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/deephaven/deephaven-bom/41.2/deephaven-bom-41.2.jar returned status 404
 41.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/deephaven/deephaven-bom/41.3/deephaven-bom-41.3.jar returned status 404
 41.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/deephaven/deephaven-bom/41.4/deephaven-bom-41.4.jar returned status 404
@@ -101,6 +102,7 @@
 41.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/deephaven/deephaven-bom/41.9/deephaven-bom-41.9.jar returned status 404
 42.0		2026-06-26T20:56:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/deephaven/deephaven-bom/42.0/deephaven-bom-42.0.jar returned status 404
 42.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/deephaven/deephaven-bom/42.1/deephaven-bom-42.1.jar returned status 404
+42.10		2026-12-05T08:10:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/deephaven/deephaven-bom/42.10/deephaven-bom-42.10.jar returned status 404
 42.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/deephaven/deephaven-bom/42.2/deephaven-bom-42.2.jar returned status 404
 42.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/deephaven/deephaven-bom/42.3/deephaven-bom-42.3.jar returned status 404
 42.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/deephaven/deephaven-bom/42.4/deephaven-bom-42.4.jar returned status 404
@@ -110,3 +112,4 @@
 42.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/deephaven/deephaven-bom/42.8/deephaven-bom-42.8.jar returned status 404
 42.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/deephaven/deephaven-bom/42.9/deephaven-bom-42.9.jar returned status 404
 43.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/deephaven/deephaven-bom/43.0/deephaven-bom-43.0.jar returned status 404
+43.1		2026-12-05T08:10:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/deephaven/deephaven-bom/43.1/deephaven-bom-43.1.jar returned status 404

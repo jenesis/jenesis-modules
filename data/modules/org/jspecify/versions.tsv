@@ -299,6 +299,8 @@ v20240317	named	com.google.javascript	closure-compiler	2024-03-19T00:14:48Z	0.2.
 0.12	named	org.treblereel.gwt.json.mapper	processor	2026-11-29T01:25:29Z	
 2.6.0	named	org.jboss.elemento	elemento-router-processor	2026-11-29T13:05:03Z	
 2.6.0	named	org.jboss.elemento	elemento-router-processor-cdi	2026-11-29T13:05:03Z	
+0.12	named	io.crysknife	crysknife-processor	2026-12-01T21:15:15Z	
+0.12	named	io.crysknife.ui	crysknife-ui-databinding-generator	2026-12-01T21:15:15Z	
 2.6.1	named	org.jboss.elemento	elemento-router-processor	2026-12-03T17:05:16Z	
 2.6.1	named	org.jboss.elemento	elemento-router-processor-cdi	2026-12-03T17:05:16Z	
 0.11.0	named	org.wiremock.extensions	wiremock-state-extension-standalone	2026-12-03T17:05:16Z	
