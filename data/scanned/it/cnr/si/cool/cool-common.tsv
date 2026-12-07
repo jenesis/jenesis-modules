@@ -138,5 +138,7 @@
 4.0.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/cnr/si/cool/cool-common/4.0.7/cool-common-4.0.7.jar returned status 404
 4.0.70		2026-09-23T09:36:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/cnr/si/cool/cool-common/4.0.70/cool-common-4.0.70.jar returned status 404
 4.0.71			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/cnr/si/cool/cool-common/4.0.71/cool-common-4.0.71.jar returned status 404
+4.0.72			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/cnr/si/cool/cool-common/4.0.72/cool-common-4.0.72.jar returned status 404
+4.0.73			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/cnr/si/cool/cool-common/4.0.73/cool-common-4.0.73.jar returned status 404
 4.0.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/cnr/si/cool/cool-common/4.0.8/cool-common-4.0.8.jar returned status 404
 4.0.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/cnr/si/cool/cool-common/4.0.9/cool-common-4.0.9.jar returned status 404

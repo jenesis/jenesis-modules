@@ -7589,3 +7589,4 @@ v0.0.22	named	com.grafana	grafana-foundation-sdk	2026-10-29T15:09:56Z	2.19.1
 5.11	named	org.jboss.pnc.maven-manipulator	pom-manipulation-ext	2026-12-01T10:39:57Z	2.23.0
 2.10.0.CR1	named	org.wildfly.security	wildfly-elytron	2026-12-01T15:59:54Z	2.21.7
 3.2.13	named	org.wso2.am.microgw	org.wso2.micro.gateway.cli	2026-12-02T06:05:39Z	2.16.2
+6.3.0	named	org.evomaster	evomaster-client-java-controller	2026-12-06T21:05:23Z	2.14.3

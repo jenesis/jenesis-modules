@@ -100,6 +100,8 @@
 1.7.22	metadata	2026-11-12T05:55:14Z	
 1.7.23		2026-11-28T06:47:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/koin-iosarm64/1.7.23/koin-iosarm64-1.7.23.jar returned status 404
 1.7.23	metadata	2026-11-28T06:47:04Z	
+1.7.24			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/koin-iosarm64/1.7.24/koin-iosarm64-1.7.24.jar returned status 404
+1.7.25			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/koin-iosarm64/1.7.25/koin-iosarm64-1.7.25.jar returned status 404
 1.7.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/koin-iosarm64/1.7.3/koin-iosarm64-1.7.3.jar returned status 404
 1.7.3	metadata	2025-12-30T15:39:27Z	
 1.7.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/koin-iosarm64/1.7.4/koin-iosarm64-1.7.4.jar returned status 404

@@ -120,6 +120,7 @@
 2.0.0.Beta3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/wildfly/security/wildfly-elytron-parent/2.0.0.Beta3/wildfly-elytron-parent-2.0.0.Beta3.jar returned status 404
 2.0.0.Final			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/wildfly/security/wildfly-elytron-parent/2.0.0.Final/wildfly-elytron-parent-2.0.0.Final.jar returned status 404
 2.1.0.Final			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/wildfly/security/wildfly-elytron-parent/2.1.0.Final/wildfly-elytron-parent-2.1.0.Final.jar returned status 404
+2.10.0.CR1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/wildfly/security/wildfly-elytron-parent/2.10.0.CR1/wildfly-elytron-parent-2.10.0.CR1.jar returned status 404
 2.2.0.Final			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/wildfly/security/wildfly-elytron-parent/2.2.0.Final/wildfly-elytron-parent-2.2.0.Final.jar returned status 404
 2.2.1.Final			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/wildfly/security/wildfly-elytron-parent/2.2.1.Final/wildfly-elytron-parent-2.2.1.Final.jar returned status 404
 2.2.10.Final			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/wildfly/security/wildfly-elytron-parent/2.2.10.Final/wildfly-elytron-parent-2.2.10.Final.jar returned status 404

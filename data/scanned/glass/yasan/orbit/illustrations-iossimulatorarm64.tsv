@@ -6,3 +6,4 @@
 0.40.3	metadata	2026-07-05T11:38:07Z	
 0.40.4		2026-11-28T06:46:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/orbit/illustrations-iossimulatorarm64/0.40.4/illustrations-iossimulatorarm64-0.40.4.jar returned status 404
 0.40.4	metadata	2026-11-28T06:46:56Z	
+0.40.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/orbit/illustrations-iossimulatorarm64/0.40.5/illustrations-iossimulatorarm64-0.40.5.jar returned status 404

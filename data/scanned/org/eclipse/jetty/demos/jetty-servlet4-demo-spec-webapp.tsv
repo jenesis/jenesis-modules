@@ -43,6 +43,7 @@
 12.1.15			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/jetty/demos/jetty-servlet4-demo-spec-webapp/12.1.15/jetty-servlet4-demo-spec-webapp-12.1.15.jar returned status 404
 12.1.15	config	2026-11-09T23:16:59Z	
 12.1.15	webbundle-ee8	2026-11-09T23:16:59Z	
+12.1.16			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/jetty/demos/jetty-servlet4-demo-spec-webapp/12.1.16/jetty-servlet4-demo-spec-webapp-12.1.16.jar returned status 404
 12.1.16	config	2026-12-05T09:23:02Z	
 12.1.16	webbundle-ee8	2026-12-05T09:23:02Z	
 12.1.2		2025-10-07T23:34:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/jetty/demos/jetty-servlet4-demo-spec-webapp/12.1.2/jetty-servlet4-demo-spec-webapp-12.1.2.jar returned status 404

@@ -60,6 +60,8 @@
 1.7.21			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/core-android/1.7.21/core-android-1.7.21.jar returned status 404
 1.7.22			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/core-android/1.7.22/core-android-1.7.22.jar returned status 404
 1.7.23		2026-11-28T06:47:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/core-android/1.7.23/core-android-1.7.23.jar returned status 404
+1.7.24			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/core-android/1.7.24/core-android-1.7.24.jar returned status 404
+1.7.25			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/core-android/1.7.25/core-android-1.7.25.jar returned status 404
 1.7.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/core-android/1.7.3/core-android-1.7.3.jar returned status 404
 1.7.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/core-android/1.7.4/core-android-1.7.4.jar returned status 404
 1.7.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/core-android/1.7.5/core-android-1.7.5.jar returned status 404

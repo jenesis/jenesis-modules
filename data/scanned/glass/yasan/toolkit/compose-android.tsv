@@ -66,6 +66,8 @@
 1.7.21			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/compose-android/1.7.21/compose-android-1.7.21.jar returned status 404
 1.7.22			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/compose-android/1.7.22/compose-android-1.7.22.jar returned status 404
 1.7.23		2026-11-28T06:47:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/compose-android/1.7.23/compose-android-1.7.23.jar returned status 404
+1.7.24			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/compose-android/1.7.24/compose-android-1.7.24.jar returned status 404
+1.7.25			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/compose-android/1.7.25/compose-android-1.7.25.jar returned status 404
 1.7.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/compose-android/1.7.3/compose-android-1.7.3.jar returned status 404
 1.7.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/compose-android/1.7.4/compose-android-1.7.4.jar returned status 404
 1.7.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/compose-android/1.7.5/compose-android-1.7.5.jar returned status 404

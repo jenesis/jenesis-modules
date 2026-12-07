@@ -71,6 +71,7 @@
 3.8.13		2026-09-01T16:38:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/ditto/ditto-edge/3.8.13/ditto-edge-3.8.13.jar returned status 404
 3.8.14			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/ditto/ditto-edge/3.8.14/ditto-edge-3.8.14.jar returned status 404
 3.8.15			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/ditto/ditto-edge/3.8.15/ditto-edge-3.8.15.jar returned status 404
+3.8.16			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/ditto/ditto-edge/3.8.16/ditto-edge-3.8.16.jar returned status 404
 3.8.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/ditto/ditto-edge/3.8.2/ditto-edge-3.8.2.jar returned status 404
 3.8.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/ditto/ditto-edge/3.8.3/ditto-edge-3.8.3.jar returned status 404
 3.8.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/ditto/ditto-edge/3.8.4/ditto-edge-3.8.4.jar returned status 404
@@ -87,6 +88,8 @@
 3.9.0-M5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/ditto/ditto-edge/3.9.0-M5/ditto-edge-3.9.0-M5.jar returned status 404
 3.9.0-M6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/ditto/ditto-edge/3.9.0-M6/ditto-edge-3.9.0-M6.jar returned status 404
 3.9.1		2026-05-21T14:35:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/ditto/ditto-edge/3.9.1/ditto-edge-3.9.1.jar returned status 404
+3.9.10			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/ditto/ditto-edge/3.9.10/ditto-edge-3.9.10.jar returned status 404
+3.9.11			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/ditto/ditto-edge/3.9.11/ditto-edge-3.9.11.jar returned status 404
 3.9.2		2026-06-12T08:29:16Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/ditto/ditto-edge/3.9.2/ditto-edge-3.9.2.jar returned status 404
 3.9.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/ditto/ditto-edge/3.9.3/ditto-edge-3.9.3.jar returned status 404
 3.9.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/ditto/ditto-edge/3.9.4/ditto-edge-3.9.4.jar returned status 404
