@@ -1,20 +1,20 @@
 # Module ownership drifters
 
-Generated 2026-12-06. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
+Generated 2026-12-07. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
 
 | Category | Unresolved | Resolved via owners.tsv |
 |---|---:|---:|
 | explicit-rules | 178 | 567 |
-| republisher | 7 | 12 |
-| migration | 66 | 684 |
-| fork | 279 | 259 |
-| shaded | 176 | 1215 |
+| republisher | 6 | 12 |
+| migration | 67 | 684 |
+| fork | 277 | 259 |
+| shaded | 178 | 1215 |
 | tld-dropped | 17 | 69 |
 | two-segments | 68 | 0 |
 | unclassified | 358 | 81 |
 | **total** | **1149** | **2887** |
 
-The table covers all **4036** multi-owner modules (of **43092** modules scanned).
+The table covers all **4036** multi-owner modules (of **43113** modules scanned).
 
 Timeline axis spans 2017-01 .. 2026-12 (today). Per group: decision `A`=allowed `R`=rejected `?`=undecided, `*`=current owner, then the publication range, latest version, and a `=` activity bar across the axis.
 
@@ -37,6 +37,14 @@ Hand-curated overrides: a module matching an explicit rule is assigned to a fixe
 | 1 | `ru.tinkoff.kora.experimental` | `ru.tinkoff.kora.experimental, io.koraframework` |
 
 ```
+kotlin.stdlib  [explicit rule: owned by `org.jetbrains.kotlin`; 239 other group(s) rejected]
+  A * org.jetbrains.kotlin                 2019-01..2026-12 2.5.0                |....================|
+  ?   se.liu.research.hefquin              2026-08..2026-12 0.0.15               |..................==|
+  R   com.rudderstack.sdk.java.analytics   2023-01..2026-12 3.1.8                |...........=========|
+  ?   zip.trev.trevrpc                     2026-08..2026-12 1.14.1               |..................==|
+  R   dev.robocode.tankroyale              2026-01..2026-12 1.5.0                |.................===|
+  R   ca.acendas                           2025-10..2026-11 2.1.1                |.................===|
+    + 234 more: dev.otherlode, org.virtuslab, net.corda, com.easemob.im, org.pgpainless, org.apache.seatunnel, dev.bmcreations, io.github.ghosthack, com.tidbcloud, org.jetbrains, com.nhncloud.android, de.darkatra.injector, (+222 more)
 com.google.common  [explicit rule: owned by `com.google.guava`; 89 other group(s) rejected]
   A * com.google.guava                     2017-07..2026-11 33.8.0-android       |.===================|
   ?   com.google.cloud                     2026-11..2026-12 3.54.0               |...................=|
@@ -52,7 +60,7 @@ com.google.gson  [explicit rule: owned by `com.google.code.gson`; 552 other grou
   R   com.tencent.polaris                  2022-09..2026-12 2.2.0.1              |...........=========|
   ?   com.ayvacs                           2026-12..2026-12 1.2.2                |...................=|
   R   org.sonarsource.sonarlint.core       2022-04..2026-12 12.5.0.88532         |..........==========|
-    + 547 more: org.sonarsource.dotnet, io.github.carstenartur, io.github.lambdatest, io.logz.logback, io.logz.sender, org.apache.doris, com.adobe.aem.guides, org.sonarsource.java, org.apache.flink, io.quarkus, br.com.smartverse, hu.icellmobilsoft.coffee, (+535 more)
+    + 547 more: org.sonarsource.dotnet, io.github.carstenartur, io.github.lambdatest, io.logz.logback, io.logz.sender, org.apache.doris, com.adobe.aem.guides, org.sonarsource.java, org.apache.flink, io.quarkus, org.biojava, br.com.smartverse, (+535 more)
 org.objectweb.asm  [explicit rule: owned by `org.ow2.asm`; 171 other group(s) rejected]
   A * org.ow2.asm                          2017-07..2026-10 9.11.1               |.===================|
   R   org.teavm                            2023-03..2026-12 0.17.1               |............========|
@@ -93,17 +101,9 @@ org.objectweb.asm.util  [explicit rule: owned by `org.ow2.asm`; 21 other group(s
   ?   com.javasolver                       2026-11..2026-11 3.0.0                |...................=|
   ?   org.wso2.orbit.org.openjdk.nashorn   2026-09..2026-09 15.7.0.wso2v1        |...................=|
     + 16 more: io.jactl, com.vmlens, com.webforj, io.joynr.tools.generator, io.joern, com.rookout, io.btrace, com.codacy, org.soot-oss, org.activecomponents.jadex, com.github.luxlang, org.geneweaver, (+4 more)
-kotlin.stdlib  [explicit rule: owned by `org.jetbrains.kotlin`; 239 other group(s) rejected]
-  A * org.jetbrains.kotlin                 2019-01..2026-12 2.5.0                |....================|
-  R   com.rudderstack.sdk.java.analytics   2023-01..2026-12 3.1.8                |...........=========|
-  ?   zip.trev.trevrpc                     2026-08..2026-12 1.14.1               |..................==|
-  R   dev.robocode.tankroyale              2026-01..2026-12 1.5.0                |.................===|
-  R   ca.acendas                           2025-10..2026-11 2.1.1                |.................===|
-  ?   dev.otherlode                        2026-11..2026-11 0.1.1                |...................=|
-    + 234 more: org.virtuslab, net.corda, com.easemob.im, org.pgpainless, org.apache.seatunnel, dev.bmcreations, io.github.ghosthack, com.tidbcloud, org.jetbrains, com.nhncloud.android, de.darkatra.injector, se.liu.research.hefquin, (+222 more)
 com.google.common.util.concurrent.internal  [explicit rule: owned by `com.google.guava`; 21 other group(s) rejected]
   A * com.google.guava                     2023-10..2025-03 1.0.3                |.............====...|
-  ?   org.opennms.alec.wrap                2026-09..2026-12 3.0.5                |...................=|
+  ?   org.opennms.alec.wrap                2026-09..2026-12 3.0.5                |..................==|
   ?   com.intergral.deep                   2026-12..2026-12 1.2.9                |...................=|
   ?   com.datastrato                       2026-09..2026-12 experimental-1.13.1  |...................=|
   ?   io.github.seogineer                  2026-10..2026-12 4.16.0               |...................=|
@@ -893,7 +893,7 @@ com.sun.tools.xjc  [explicit rule: owned by `org.glassfish.jaxb`; 4 other group(
   R   com.github.shynixn                   2019-02..2019-02 1.0                  |....=...............|
 ```
 
-## republisher (7)
+## republisher (6)
 
 Earliest owner is foreign to the module name while a natural-namespace owner is also present (shaded / repackaged jars).
 
@@ -905,7 +905,6 @@ Earliest owner is foreign to the module name while a natural-namespace owner is 
 | count | current owner | new owner(s) |
 |---:|---|---|
 | 1 | `com.github.ppodgorsek.email` | `org.apache.commons` |
-| 1 | `com.sun.activation` | `jakarta.activation` |
 | 1 | `com.sun.mail` | `jakarta.mail` |
 | 1 | `io.github.pustike` | `org.apache.commons` |
 | 1 | `io.github.shafthq` | `io.qameta.allure` |
@@ -924,14 +923,6 @@ com.sun.xml.bind  [republished by `org.glassfish.jaxb` (still active); belongs t
   R   int.esa.ccsds.mo                     2025-08..2026-08 14.2                 |................===.|
   ?   com.checkmarx                        2026-06..2026-06 2026.2.32            |..................=.|
     + 33 more: com.sun.xml.bind, com.exasol, com.intuit.quickbooks-online, com.google.tsunami, io.github.azagniotov, com.liferay, org.opengis.cite, org.duracloud, edu.iris.dmc, br.com.swconsultoria, one.gfw, org.xtce, (+21 more)
-jakarta.activation  [republished by `com.sun.activation` (still active); belongs to `jakarta.activation`]
-  R * com.sun.activation                   2018-11..2021-02 2.0.1                |...======...........|
-  R   org.uma.jmetal                       2025-12..2026-12 8.0.1                |.................===|
-  R   com.cognite.spark.datasource         2022-01..2026-12 3.26.1252            |..........==========|
-  R   com.github.xeroapi                   2025-06..2026-12 19.0.0               |................====|
-  R   org.tinystruct                       2025-09..2026-11 1.1.13               |.................===|
-  R   com.eed3si9n                         2025-04..2026-11 0.9.8                |................====|
-    + 40 more: com.newrelic.labs, com.typesafe.play, org.playframework, net.anotheria, org.kill-bill.billing, com.helger.schematron, org.takes, jakarta.activation, org.hpccsystems, ch.exense.step, io.github.dimabarbul, org.opengis.cite, (+28 more)
 org.apache.commons.csv  [republished by `io.github.pustike` (still active); belongs to `org.apache.commons`]
   ? * io.github.pustike                    2019-01..2019-07 1.7.0                |....==..............|
   ?   org.sonarsource.scanner.engine       2026-05..2026-11 13.23.0.7057         |..................==|
@@ -946,7 +937,7 @@ org.apache.commons.mail  [republished by `com.github.ppodgorsek.email` (still ac
   ?   io.prophecy                          2024-08..2026-09 4.0.0-ml-9.6.0       |...............=====|
   ?   org.apache.commons                   2023-12..2023-12 1.6.0                |.............=......|
 jakarta.mail  [republished by `com.sun.mail` (still active); belongs to `jakarta.mail`]
-  R * com.sun.mail                         2018-11..2025-07 2.0.2                |....=============...|
+  R * com.sun.mail                         2018-11..2025-07 2.0.2                |...==============...|
   ?   com.uchicom                          2026-11..2026-11 0.2.2                |...................=|
   ?   org.tinystruct                       2026-08..2026-09 1.7.32               |..................==|
   R   io.github.noeltoy                    2024-10..2026-08 1.2                  |...............====.|
@@ -958,7 +949,7 @@ com.univapay.api  [republished by `io.sdks` (still active); belongs to `com.univ
   ?   com.univapay                         2026-08..2026-09 1.2.3                |..................==|
 ```
 
-## migration (66)
+## migration (67)
 
 The publishing groupId handed off over time (a rename or a relocation), so both coordinates are kept.
 
@@ -985,6 +976,32 @@ The publishing groupId handed off over time (a rename or a relocation), so both 
 | 1 | `com.peruncs.odbjca` | `com.peruncs.odbjca, com.peruncs` |
 
 ```
+io.ekbatan.graalvm  [renamed `io.github.zyraz-io` -> `io.github.ekbatan-io` (latest 1.2.0)]
+  ? * io.github.zyraz-io                   2026-05..2026-08 1.0.0                |..................=.|
+  ?   io.github.ekbatan-io                 2026-08..2026-12 1.2.0                |..................==|
+jakarta.activation  [relocated `com.sun.activation` -> `jakarta.activation` (latest 2.2.0-M3)]
+  R * com.sun.activation                   2018-11..2021-02 2.0.1                |...======...........|
+  A   jakarta.activation                   2018-11..2026-12 2.2.0-M3             |...=================|
+  R   com.eed3si9n                         2025-04..2026-12 0.9.9                |................====|
+  R   org.uma.jmetal                       2025-12..2026-12 8.0.1                |.................===|
+  R   com.cognite.spark.datasource         2022-01..2026-12 3.26.1252            |..........==========|
+  R   com.github.xeroapi                   2025-06..2026-12 19.0.0               |................====|
+    + 40 more: org.tinystruct, com.newrelic.labs, com.typesafe.play, org.playframework, net.anotheria, org.kill-bill.billing, com.helger.schematron, org.takes, org.hpccsystems, ch.exense.step, io.github.dimabarbul, org.opengis.cite, (+28 more)
+io.akki.core  [renamed `io.github.octofleet` -> `io.github.wordyarc` (latest 0.4.4)]
+  ? * io.github.octofleet                  2026-09..2026-09 0.1.0                |...................=|
+  ?   io.github.wordyarc                   2026-09..2026-12 0.4.4                |...................=|
+io.akki.test  [renamed `io.github.octofleet` -> `io.github.wordyarc` (latest 0.4.4)]
+  ? * io.github.octofleet                  2026-09..2026-09 0.1.0                |...................=|
+  ?   io.github.wordyarc                   2026-09..2026-12 0.4.4                |...................=|
+io.akki.coroutines  [renamed `io.github.octofleet` -> `io.github.wordyarc` (latest 0.4.4)]
+  ? * io.github.octofleet                  2026-09..2026-09 0.1.0                |...................=|
+  ?   io.github.wordyarc                   2026-09..2026-12 0.4.4                |...................=|
+io.akki.slf4j  [renamed `io.github.octofleet` -> `io.github.wordyarc` (latest 0.4.4)]
+  ? * io.github.octofleet                  2026-09..2026-09 0.1.0                |...................=|
+  ?   io.github.wordyarc                   2026-09..2026-12 0.4.4                |...................=|
+io.akki.test.coroutines  [renamed `io.github.octofleet` -> `io.github.wordyarc` (latest 0.4.4)]
+  ? * io.github.octofleet                  2026-09..2026-09 0.1.0                |...................=|
+  ?   io.github.wordyarc                   2026-09..2026-12 0.4.4                |...................=|
 io.github.humbleui.skija.macos.arm64  [renamed `io.github.humbleui.skija` -> `io.github.humbleui` (latest 0.145.0)]
   A * io.github.humbleui.skija             2021-11..2021-11 0.96.0               |.........=..........|
   A   io.github.humbleui                   2021-12..2026-12 0.145.0              |.........===========|
@@ -1001,21 +1018,6 @@ org.eclipse.yasson  [renamed `org.eclipse` -> `org.eclipse.yasson` (latest 1.0.1
   A * org.eclipse                          2017-06..2024-07 3.0.4                |.==============.....|
   ?   org.eclipse.yasson                   2026-07..2026-12 1.0.12               |..................==|
   R   com.charlyghislain.keycloak          2022-08..2022-08 19.0.1               |...........=........|
-io.akki.core  [renamed `io.github.octofleet` -> `io.github.wordyarc` (latest 0.4.3)]
-  ? * io.github.octofleet                  2026-09..2026-09 0.1.0                |...................=|
-  ?   io.github.wordyarc                   2026-09..2026-12 0.4.3                |...................=|
-io.akki.coroutines  [renamed `io.github.octofleet` -> `io.github.wordyarc` (latest 0.4.3)]
-  ? * io.github.octofleet                  2026-09..2026-09 0.1.0                |...................=|
-  ?   io.github.wordyarc                   2026-09..2026-12 0.4.3                |...................=|
-io.akki.slf4j  [renamed `io.github.octofleet` -> `io.github.wordyarc` (latest 0.4.3)]
-  ? * io.github.octofleet                  2026-09..2026-09 0.1.0                |...................=|
-  ?   io.github.wordyarc                   2026-09..2026-12 0.4.3                |...................=|
-io.akki.test  [renamed `io.github.octofleet` -> `io.github.wordyarc` (latest 0.4.3)]
-  ? * io.github.octofleet                  2026-09..2026-09 0.1.0                |...................=|
-  ?   io.github.wordyarc                   2026-09..2026-12 0.4.3                |...................=|
-io.akki.test.coroutines  [renamed `io.github.octofleet` -> `io.github.wordyarc` (latest 0.4.3)]
-  ? * io.github.octofleet                  2026-09..2026-09 0.1.0                |...................=|
-  ?   io.github.wordyarc                   2026-09..2026-12 0.4.3                |...................=|
 io.smallrye.common.annotation  [renamed `io.smallrye.common` -> `io.smallrye.reactive` (latest 4.1.2)]
   A * io.smallrye.common                   2022-05..2026-11 2.22.1               |..........==========|
   ?   io.smallrye.reactive                 2026-11..2026-12 4.1.2                |...................=|
@@ -1166,9 +1168,6 @@ com.rainccup.jwkt  [renamed `com.rainccup` -> `com.rainccup.jwkt` (latest 0.1.0)
 com.rainccup.jwkt.spring  [renamed `com.rainccup` -> `com.rainccup.jwkt` (latest 0.1.0)]
   ? * com.rainccup                         2026-11..2026-11 0.1.0                |...................=|
   ?   com.rainccup.jwkt                    2026-11..2026-11 0.1.0                |...................=|
-io.ekbatan.graalvm  [renamed `io.github.zyraz-io` -> `io.github.ekbatan-io` (latest 1.1.3)]
-  ? * io.github.zyraz-io                   2026-05..2026-08 1.0.0                |..................=.|
-  ?   io.github.ekbatan-io                 2026-08..2026-11 1.1.3                |..................==|
 org.apache.wicket.metrics  [renamed `org.apache.wicket.experimental.wicket9` -> `org.apache.wicket.experimental.wicket11` (latest 11.0.0)]
   A * org.apache.wicket.experimental.wicket9 2019-04..2026-10 0.37                 |....================|
   ?   org.apache.wicket.experimental.wicket11 2026-11..2026-11 11.0.0               |...................=|
@@ -1227,7 +1226,7 @@ com.peruncs.odbjca.api  [renamed `com.peruncs.odbjca` -> `com.peruncs` (latest 0
   ?   com.peruncs                          2018-11..2018-11 0.0.2                |...=................|
 ```
 
-## fork (279)
+## fork (277)
 
 A cross-org coordinate publishes the same name while the original owner is still active.
 
@@ -1235,17 +1234,61 @@ A cross-org coordinate publishes the same name while the original owner is still
 - The earliest publisher is itself a credible owner: it owns the module namespace, or is the closest groupId to it.
 - Keep the original owner; reject the fork.
 
-_Showing the 200 most recently active of 279. For the full list, emit the SetOwners file: `-Djenesis.crawler.drift.emit=fork`._
+_Showing the 200 most recently active of 277. For the full list, emit the SetOwners file: `-Djenesis.crawler.drift.emit=fork`._
 
 ```
-org.slf4j  [fork: keep `org.slf4j`, `io.github.davidarthurcole.daetekt` still publishes the name]
+com.fasterxml.jackson.core  [fork: keep `com.fasterxml.jackson.core`, `org.evomaster` still publishes the name]
+  A * com.fasterxml.jackson.core           2017-09..2026-11 2.21.9               |.===================|
+  R   org.evomaster                        2024-04..2026-12 6.3.0                |..............======|
+  R   com.google.cloud.bigdataoss          2021-11..2026-12 hadoop3-2.2.36       |.........===========|
+  R   com.treasuredata                     2024-05..2026-12 1.3.0                |..............======|
+  R   org.wso2.am.microgw                  2022-08..2026-12 3.2.13               |...........=========|
+  R   org.wildfly.security                 2022-07..2026-12 2.10.0.CR1           |...........=========|
+    + 416 more: com.algolia, org.jboss.pnc.maven-manipulator, io.orqueio.spin, io.deephaven, org.incenp, com.aliyun.lindorm, org.apache.flink, com.liquibase.ext, org.eximeebpms.spin, tech.streamfusion, org.cibseven.spin, org.operaton.spin, (+404 more)
+org.jsoup  [fork: keep `org.jsoup`, `io.get-coursier` still publishes the name]
+  A * org.jsoup                            2018-04..2026-11 1.24.1               |..==================|
+  R   io.get-coursier                      2024-02..2026-12 2.1.16               |..............======|
+  R   com.sonatype.clm                     2026-04..2026-12 3.1.0-01             |..................==|
+  ?   com.testzombie                       2026-09..2026-12 1.4.1                |...................=|
+  ?   io.crysknife.ui                      2026-08..2026-12 0.12                 |..................==|
+  ?   dev.jbang                            2026-11..2026-11 0.144.0              |...................=|
+    + 51 more: org.scala-sbt, io.github.shafthq, ai.askamerica, io.github.algomaster99, org.apache.tika, software.amazon.jdbc, io.yupiik.maven, com.github.tsantalis, io.github.cmu-phil, org.jetbrains.dokka, org.graylog2, org.jboss.pnc.ant-manipulator, (+39 more)
+com.fasterxml.jackson.databind  [fork: keep `com.fasterxml.jackson.core`, `com.icegreen` still publishes the name]
+  A * com.fasterxml.jackson.core           2017-09..2026-11 2.21.9               |.===================|
+  R   com.icegreen                         2023-11..2026-12 2.1.17               |.............=======|
+  ?   io.youtrackdb                        2026-10..2026-12 0.5.0-beta-2026-12-05 |...................=|
+  ?   io.github.memran                     2026-12..2026-12 1.0.0                |...................=|
+  ?   org.finos.legend.engine              2026-10..2026-12 5.5.1                |...................=|
+  ?   org.wildfly.galleon-plugins          2026-09..2026-12 8.2.4.Final          |...................=|
+    + 490 more: io.github.nanofuzz, cz.bliksoft.java, io.github.jarredhj0214, io.github.quantumquestx, com.debugbundle, com.oceanbase, org.apache.tinkerpop, org.apache.tika, org.jboss.galleon, uk.co.spudsoft, org.kendar.llm, org.apache.seatunnel, (+478 more)
+org.slf4j  [fork: keep `org.slf4j`, `io.github.tomas-samek` still publishes the name]
   A * org.slf4j                            2017-04..2026-09 2.0.20               |====================|
+  ?   io.github.tomas-samek                2026-10..2026-12 0.8.1                |...................=|
+  ?   com.github.oshi                      2026-11..2026-12 7.8.2                |...................=|
   ?   io.github.davidarthurcole.daetekt    2026-11..2026-12 2.1.1-dae.2.5.0      |...................=|
   ?   com.axondatabase                     2026-09..2026-12 1.0.4                |..................==|
   R   org.craftercms.mariaDB4j             2024-04..2026-12 3.4.0.0              |..............======|
-  ?   dev.jdogo                            2026-12..2026-12 2.4.1                |...................=|
-  R   org.eclipse.jetty.ee9                2023-02..2026-12 12.0.42              |............========|
-    + 343 more: org.eclipse.jetty.ee8, org.eclipse.jetty.ee10, com.launchdarkly, org.wildfly.core, enterprises.iwakura, io.github.martinhickson, com.helger.phoxtrot, com.github.nhenneaux.jersey.jetty.http2, com.databricks, com.sportradar.livedata.sdk, com.google.cloud.bigtable, com.google.appengine, (+331 more)
+    + 343 more: dev.jdogo, org.eclipse.jetty.ee9, org.eclipse.jetty.ee8, org.eclipse.jetty.ee10, com.launchdarkly, org.wildfly.core, enterprises.iwakura, io.github.martinhickson, com.helger.phoxtrot, com.github.nhenneaux.jersey.jetty.http2, com.databricks, com.sportradar.livedata.sdk, (+331 more)
+org.apache.xmlgraphics.fop.core  [fork: keep `org.apache.xmlgraphics`, `org.docx4j` still publishes the name]
+  ? * org.apache.xmlgraphics               2024-10..2026-10 2.12                 |...............=====|
+  ?   org.docx4j                           2026-09..2026-12 2.12-docx4j.3        |...................=|
+org.apache.xmlgraphics.fop  [fork: keep `org.apache.xmlgraphics`, `org.docx4j` still publishes the name]
+  ? * org.apache.xmlgraphics               2024-10..2026-10 2.12                 |...............=====|
+  ?   org.docx4j                           2026-09..2026-12 2.12-docx4j.3        |...................=|
+org.apache.xmlgraphics.fop.events  [fork: keep `org.apache.xmlgraphics`, `org.docx4j` still publishes the name]
+  ? * org.apache.xmlgraphics               2024-10..2026-10 2.12                 |...............=====|
+  ?   org.docx4j                           2026-09..2026-12 2.12-docx4j.3        |...................=|
+org.apache.xmlgraphics.fop.util  [fork: keep `org.apache.xmlgraphics`, `org.docx4j` still publishes the name]
+  ? * org.apache.xmlgraphics               2024-10..2026-10 2.12                 |...............=====|
+  ?   org.docx4j                           2026-09..2026-12 2.12-docx4j.3        |...................=|
+org.graalvm.js  [fork: keep `org.graalvm.js`, `io.youtrackdb` still publishes the name]
+  A * org.graalvm.js                       2018-10..2026-11 25.6.5.1             |...=================|
+  ?   io.youtrackdb                        2026-10..2026-12 0.5.0-beta-2026-12-05 |...................=|
+  R   org.hl7.fhir.publisher               2025-02..2026-12 3.0.9                |................====|
+  R   de.caluga                            2026-01..2026-11 6.3.17               |.................===|
+  R   io.vertx                             2026-05..2026-11 5.2.3                |..................==|
+  R   ca.ibodrov.concord                   2023-10..2026-10 2.0.6                |.............=======|
+    + 15 more: lat.sofis.biobpm, com.walmartlabs.concord.runtime.v2, com.walmartlabs.concord, com.walmartlabs.concord.k8s, com.walmartlabs.concord.runtime.v1, org.cibseven.bpm, dev.ybrig.ck8s.cli, org.noear, io.hyperfoil.tools, com.soartech, io.github.neofreko, org.graphwalker, (+3 more)
 io.netty.internal.tcnative  [fork: keep `io.netty`, `com.google.cloud` still publishes the name]
   A * io.netty                             2021-10..2026-11 2.0.86.Final         |.........===========|
   R   com.google.cloud                     2025-06..2026-12 2.51.0               |................====|
@@ -1262,14 +1305,6 @@ org.jspecify  [fork: keep `org.jspecify`, `com.snowflake` still publishes the na
   R   org.jboss.elemento                   2025-10..2026-12 2.6.1                |.................===|
   R   org.wiremock.extensions              2025-02..2026-12 0.11.0               |................====|
     + 74 more: dev.zacsweers.metro, io.crysknife, io.crysknife.ui, tech.ytsaurus.flyt.connectors.ytsaurus, org.treblereel.gwt.json.mapper, io.github.openfeign.querydsl, com.power4j.fist4, io.sapl, io.github.openfeign.fluentq, org.souther-lang, io.camunda, com.vertispan.tsdefs, (+62 more)
-com.fasterxml.jackson.databind  [fork: keep `com.fasterxml.jackson.core`, `io.github.memran` still publishes the name]
-  A * com.fasterxml.jackson.core           2017-09..2026-11 2.21.9               |.===================|
-  ?   io.github.memran                     2026-12..2026-12 1.0.0                |...................=|
-  ?   org.finos.legend.engine              2026-10..2026-12 5.5.1                |...................=|
-  ?   org.wildfly.galleon-plugins          2026-09..2026-12 8.2.4.Final          |...................=|
-  ?   io.github.nanofuzz                   2026-10..2026-12 0.4.2                |...................=|
-  R   com.icegreen                         2023-11..2026-12 2.1.16               |.............=======|
-    + 490 more: cz.bliksoft.java, io.github.jarredhj0214, io.github.quantumquestx, com.debugbundle, com.oceanbase, org.apache.tinkerpop, org.apache.tika, org.jboss.galleon, uk.co.spudsoft, org.kendar.llm, org.apache.seatunnel, io.youtrackdb, (+478 more)
 com.carrotsearch.hppc  [fork: keep `com.carrotsearch`, `org.teavm` still publishes the name]
   A * com.carrotsearch                     2020-12..2026-11 0.13.0               |.......=============|
   R   org.teavm                            2024-12..2026-12 0.17.1               |...............=====|
@@ -1325,7 +1360,7 @@ org.graalvm.truffle  [fork: keep `org.graalvm.truffle`, `io.camunda.connectors.c
   A * org.graalvm.truffle                  2018-10..2026-11 25.6.5.1             |...=================|
   R   io.camunda.connectors.community      2024-11..2026-12 2.3.1                |...............=====|
   ?   org.workflomics                      2026-11..2026-11 2.7.0                |...................=|
-  ?   ai.ravenroot                         2026-09..2026-11 0.9.0-alpha.1        |...................=|
+  ?   ai.ravenroot                         2026-09..2026-11 0.9.0-alpha.1        |..................==|
   ?   cn.itrondi.plugin                    2026-10..2026-10 23.1.6-ap2           |...................=|
   R   com.arcadedb                         2025-12..2026-10 26.10.1              |.................===|
     + 32 more: ai.mindconnect, ai.looktech, org.helixflo, com.liquibase.ext, com.walmartlabs.concord.k8s, com.walmartlabs.concord, com.walmartlabs.concord.runtime.v1, com.walmartlabs.concord.runtime.v2, io.knish, io.hyperfoil.tools, org.opensearch.migrations.trafficcapture, sh.oso, (+20 more)
@@ -1369,14 +1404,6 @@ ch.randelshofer.fastdoubleparser  [fork: keep `ch.randelshofer`, `org.jruby` sti
   R   com.clickzetta                       2024-08..2026-07 2.0.1                |...............====.|
   R   software.amazon.smithy.java          2026-05..2026-06 1.4.0                |..................=.|
     + 33 more: io.github.solven-eu.pepper, org.metafacture, org.jetbrains.kotlinx.dataframe, com.cjbooms, io.github.cmu-phil, io.github.hkarthik7, io.kestra.plugin, io.trino, org.apache.arrow, com.databricks, org.sonarsource.text, org.openrewrite, (+21 more)
-org.jsoup  [fork: keep `org.jsoup`, `com.sonatype.clm` still publishes the name]
-  A * org.jsoup                            2018-04..2026-11 1.24.1               |..==================|
-  R   com.sonatype.clm                     2026-04..2026-12 3.1.0-01             |..................==|
-  ?   com.testzombie                       2026-09..2026-12 1.4.1                |...................=|
-  ?   io.crysknife.ui                      2026-08..2026-12 0.12                 |..................==|
-  ?   dev.jbang                            2026-11..2026-11 0.144.0              |...................=|
-  R   org.scala-sbt                        2024-12..2026-11 2.1.2                |...............=====|
-    + 51 more: io.github.shafthq, ai.askamerica, io.github.algomaster99, org.apache.tika, software.amazon.jdbc, io.get-coursier, io.yupiik.maven, com.github.tsantalis, io.github.cmu-phil, org.jetbrains.dokka, org.graylog2, org.jboss.pnc.ant-manipulator, (+39 more)
 org.apache.commons.lang3  [fork: keep `org.apache.commons`, `org.finos.timebase-ce` still publishes the name]
   A * org.apache.commons                   2017-06..2026-11 3.22.0               |.===================|
   ?   org.finos.timebase-ce                2026-12..2026-12 6.2.36               |...................=|
@@ -1408,14 +1435,6 @@ org.yaml.snakeyaml  [fork: keep `org.yaml`, `org.conductoross` still publishes t
 org.bytedeco.lz4  [fork: keep `org.bytedeco`, `com.aliyun.odps` still publishes the name]
   ? * org.bytedeco                         2021-11..2022-10 1.9.4-1.5.8          |.........===........|
   ?   com.aliyun.odps                      2026-12..2026-12 3.10.20              |...................=|
-com.fasterxml.jackson.core  [fork: keep `com.fasterxml.jackson.core`, `com.google.cloud.bigdataoss` still publishes the name]
-  A * com.fasterxml.jackson.core           2017-09..2026-11 2.21.9               |.===================|
-  R   com.google.cloud.bigdataoss          2021-11..2026-12 hadoop3-2.2.36       |.........===========|
-  R   com.treasuredata                     2024-05..2026-12 1.3.0                |..............======|
-  R   org.wso2.am.microgw                  2022-08..2026-12 3.2.13               |...........=========|
-  R   org.wildfly.security                 2022-07..2026-12 2.10.0.CR1           |...........=========|
-  R   com.algolia                          2023-08..2026-12 4.50.1               |.............=======|
-    + 416 more: org.jboss.pnc.maven-manipulator, io.orqueio.spin, io.deephaven, org.incenp, com.aliyun.lindorm, org.apache.flink, com.liquibase.ext, org.eximeebpms.spin, tech.streamfusion, org.cibseven.spin, org.operaton.spin, com.plivo, (+404 more)
 org.bouncycastle.pkix  [fork: keep `org.bouncycastle`, `com.github.toolarium` still publishes the name]
   A * org.bouncycastle                     2018-07..2026-11 1.87                 |...=================|
   R   com.github.toolarium                 2023-12..2026-12 1.2.10               |.............=======|
@@ -1451,14 +1470,6 @@ io.vertx.core  [fork: keep `io.vertx`, `org.pipelineframework` still publishes t
   ?   io.dekorate                          2026-09..2026-09 5.0.0                |...................=|
   ?   io.fabric8                           2026-09..2026-09 8.0.0                |...................=|
     + 4 more: io.etcd, io.sirix, io.github.crac.io.vertx, one.gfw
-org.graalvm.js  [fork: keep `org.graalvm.js`, `org.hl7.fhir.publisher` still publishes the name]
-  A * org.graalvm.js                       2018-10..2026-11 25.6.5.1             |...=================|
-  R   org.hl7.fhir.publisher               2025-02..2026-12 3.0.9                |................====|
-  R   de.caluga                            2026-01..2026-11 6.3.17               |.................===|
-  ?   io.youtrackdb                        2026-10..2026-11 0.5.0-beta-2026-11-14 |...................=|
-  R   io.vertx                             2026-05..2026-11 5.2.3                |..................==|
-  R   ca.ibodrov.concord                   2023-10..2026-10 2.0.6                |.............=======|
-    + 15 more: lat.sofis.biobpm, com.walmartlabs.concord.runtime.v2, com.walmartlabs.concord, com.walmartlabs.concord.k8s, com.walmartlabs.concord.runtime.v1, org.cibseven.bpm, dev.ybrig.ck8s.cli, org.noear, io.hyperfoil.tools, com.soartech, io.github.neofreko, org.graphwalker, (+3 more)
 codes.rafael.asmjdkbridge  [fork: keep `codes.rafael.asmjdkbridge`, `co.hyperprobe` still publishes the name]
   ? * codes.rafael.asmjdkbridge            2025-01..2026-10 0.0.14               |...............=====|
   ?   co.hyperprobe                        2026-07..2026-12 1.2.34               |..................==|
@@ -1680,18 +1691,6 @@ com.networknt.schema  [fork: keep `com.networknt`, `xyz.tcheeric` still publishe
   R   dev.dokimos                          2026-05..2026-05 0.15.0               |..................=.|
   R   io.github.jdbcx                      2026-01..2026-05 1.1.1                |.................==.|
     + 8 more: com.intuit.isl, org.wiremock, org.sonarsource.text, org.wiremock.extensions, com.github.nagyesta.abort-mission.reports, org.wiremock.integrations, xyz.block, com.github.tomakehurst
-org.apache.xmlgraphics.fop  [fork: keep `org.apache.xmlgraphics`, `org.docx4j` still publishes the name]
-  ? * org.apache.xmlgraphics               2024-10..2026-10 2.12                 |...............=====|
-  ?   org.docx4j                           2026-09..2026-11 2.12-docx4j.2        |...................=|
-org.apache.xmlgraphics.fop.core  [fork: keep `org.apache.xmlgraphics`, `org.docx4j` still publishes the name]
-  ? * org.apache.xmlgraphics               2024-10..2026-10 2.12                 |...............=====|
-  ?   org.docx4j                           2026-09..2026-11 2.12-docx4j.2        |...................=|
-org.apache.xmlgraphics.fop.events  [fork: keep `org.apache.xmlgraphics`, `org.docx4j` still publishes the name]
-  ? * org.apache.xmlgraphics               2024-10..2026-10 2.12                 |...............=====|
-  ?   org.docx4j                           2026-09..2026-11 2.12-docx4j.2        |...................=|
-org.apache.xmlgraphics.fop.util  [fork: keep `org.apache.xmlgraphics`, `org.docx4j` still publishes the name]
-  ? * org.apache.xmlgraphics               2024-10..2026-10 2.12                 |...............=====|
-  ?   org.docx4j                           2026-09..2026-11 2.12-docx4j.2        |...................=|
 com.fasterxml.jackson.dataformat.yaml  [fork: keep `com.fasterxml.jackson.dataformat`, `io.simpleishard` still publishes the name]
   A * com.fasterxml.jackson.dataformat     2017-10..2026-11 2.21.9               |.===================|
   ?   io.simpleishard                      2026-07..2026-11 0.131.1              |..................==|
@@ -1849,7 +1848,7 @@ org.bytedeco.opencv.platform  [fork: keep `org.bytedeco`, `io.github.extractpdf4
   A * org.bytedeco                         2019-04..2026-08 4.14.0-1.5.14        |....===============.|
   R   io.github.extractpdf4j               2025-12..2026-11 2.3.1                |.................===|
   ?   io.github.mullerhai                  2026-07..2026-09 4.14.0-1.5.14-GA-1.0 |..................=.|
-  R   io.github.mehulimukherjee            2025-08..2025-09 0.1.1                |.................=..|
+  R   io.github.mehulimukherjee            2025-08..2025-09 0.1.1                |................==..|
   R   us.ihmc                              2023-06..2023-06 4.7.0-1.5.9          |............=.......|
 net.dv8tion.jda  [fork: keep `net.dv8tion`, `dev.mineking` still publishes the name]
   A * net.dv8tion                          2021-11..2026-09 6.7.0                |.........===========|
@@ -1953,11 +1952,6 @@ com.github.javaparser.symbolsolver.core  [fork: keep `com.github.javaparser`, `o
   R   org.mvel.javaparser                  2026-02..2026-11 3.25.5-mvel3-2       |.................===|
   ?   org.key-project.proofjava            2026-06..2026-07 3.28.0-K13.6         |..................=.|
   R   io.joern                             2022-06..2022-06 3.24.3-SL3           |..........=.........|
-org.bouncycastle.lts.prov  [fork: keep `org.bouncycastle`, `org.apache.seatunnel` still publishes the name]
-  A * org.bouncycastle                     2023-06..2026-09 2.73.13              |............========|
-  ?   org.apache.seatunnel                 2026-09..2026-11 3.1.0                |...................=|
-  R   org.brylex                           2026-05..2026-05 0.2                  |..................=.|
-  R   io.kestra.plugin                     2025-06..2025-08 0.24.0               |................=...|
 org.codehaus.janino  [fork: keep `org.codehaus.janino`, `io.github.janino-lts` still publishes the name]
   ? * org.codehaus.janino                  2023-07..2024-02 3.1.12               |............===.....|
   ?   io.github.janino-lts                 2026-10..2026-11 3.1.21               |...................=|
@@ -2031,7 +2025,7 @@ com.google.guice.extensions.assistedinject  [fork: keep `com.google.inject.exten
   R   com.guicedee.modules.services        2026-04..2026-11 2.5.1                |..................==|
   ?   io.airlift                           2026-08..2026-08 10                   |..................=.|
   R   ru.vyarus.guice.jakarta              2023-04..2023-04 5.1.0-rc.2           |............=.......|
-  R   com.guicedee.services                2020-06..2022-02 1.2.2.1-jre17        |.......====.........|
+  R   com.guicedee.services                2020-06..2022-02 1.2.2.1-jre17        |......=====.........|
   R   io.forestframework                   2021-06..2021-06 5.0.1.1              |........=...........|
     + 4 more: ca.stellardrift.guice-backport.extensions, com.guicedee.services.extensions, com.jwebmp.inject.extensions, org.sonatype.sisu.inject
 com.google.guice.extensions.grapher  [fork: keep `com.google.inject.extensions`, `com.guicedee.modules.services` still publishes the name]
@@ -2110,10 +2104,6 @@ com.thoughtworks.qdox  [fork: keep `com.thoughtworks.qdox`, `com.github.shalousu
   A * com.thoughtworks.qdox                2017-08..2024-11 2.2.0                |.===============....|
   ?   com.github.shalousun                 2026-10..2026-10 2.2.0                |...................=|
   R   com.ly.smart-doc                     2024-01..2024-01 2.0.3.4              |.............=......|
-org.codehaus.plexus.interpolation  [fork: keep `org.codehaus.plexus`, `org.pipelineframework` still publishes the name]
-  A * org.codehaus.plexus                  2025-11..2026-08 1.30.0               |.................==.|
-  ?   org.pipelineframework                2026-10..2026-10 26.10.1              |...................=|
-  R   me.chrissw-r1                        2025-11..2025-12 1.2.5                |.................=..|
 org.update4j  [fork: keep `org.update4j`, `de.rpgframework` still publishes the name]
   A * org.update4j                         2018-06..2022-02 1.5.9                |...========.........|
   ?   de.rpgframework                      2026-10..2026-10 2.0.0                |...................=|
@@ -2157,13 +2147,13 @@ com.dlsc.atlantafx.themes  [fork: keep `com.dlsc.atlantafx`, `io.xpipe` still pu
   ?   io.xpipe                             2026-09..2026-09 1.9.1                |...................=|
 org.hsqldb  [fork: keep `org.hsqldb`, `io.synclite` still publishes the name]
   A * org.hsqldb                           2021-04..2024-11 2.7.4                |........========....|
-  ?   io.synclite                          2026-07..2026-09 1.1.0                |..................==|
+  ?   io.synclite                          2026-07..2026-09 1.1.0                |..................=.|
   R   com.github.massamany                 2025-08..2025-09 1.2.3                |.................=..|
   ?   ch.zizka.csvcruncher                 2021-11..2023-09 2.7.0                |.........=====......|
   R   org.lucee                            2023-06..2023-06 2.7.2.jdk11          |............=.......|
 org.bytedeco.pytorch  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
   ? * org.bytedeco                         2021-08..2026-08 2.13.0-1.5.14        |.........==========.|
-  ?   io.github.mullerhai                  2026-07..2026-09 2.13.0-1.5.14-GA-1.10 |..................==|
+  ?   io.github.mullerhai                  2026-07..2026-09 2.13.0-1.5.14-GA-1.10 |..................=.|
 org.bytedeco.cuda.redist.cublas  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
   ? * org.bytedeco                         2025-10..2026-08 13.3-9.25-1.5.14     |.................==.|
   ?   io.github.mullerhai                  2026-08..2026-09 13.3-9.25-1.5.14-GA-1.0 |..................=.|
@@ -2302,9 +2292,15 @@ org.bytedeco.cuda.redist.cublas.windows.x86_64  [fork: keep `org.bytedeco`, `io.
 org.bytedeco.cuda.redist.linux.arm64  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
   ? * org.bytedeco                         2025-10..2026-08 13.3-9.25-1.5.14     |.................==.|
   ?   io.github.mullerhai                  2026-07..2026-08 13.3-9.25-1.5.14-GA-1.0 |..................=.|
+org.bytedeco.cuda.redist.linux.x86_64  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
+  ? * org.bytedeco                         2025-10..2026-08 13.3-9.25-1.5.14     |.................==.|
+  ?   io.github.mullerhai                  2026-07..2026-08 13.3-9.25-1.5.14-GA-1.0 |..................=.|
+org.bytedeco.cuda.redist.windows.x86_64  [fork: keep `org.bytedeco`, `io.github.mullerhai` still publishes the name]
+  ? * org.bytedeco                         2025-10..2026-08 13.3-9.25-1.5.14     |.................==.|
+  ?   io.github.mullerhai                  2026-07..2026-08 13.3-9.25-1.5.14-GA-1.0 |..................=.|
 ```
 
-## shaded (176)
+## shaded (178)
 
 The natural-namespace owner is the earliest and most-recent publisher; every other group merely shades or bundles the name. Resolution is unchanged; this just records the decision so the module drops off the report.
 
@@ -2331,6 +2327,19 @@ The natural-namespace owner is the earliest and most-recent publisher; every oth
 | 1 | `org.opendaylight.mdsal` | `org.opendaylight.mdsal, org.opendaylight.netconf` |
 
 ```
+org.bouncycastle.lts.prov  [owned by `org.bouncycastle`; 3 other group(s) shade the name]
+  A * org.bouncycastle                     2023-06..2026-12 2.73.14              |............========|
+  ?   org.apache.seatunnel                 2026-09..2026-11 3.1.0                |...................=|
+  R   org.brylex                           2026-05..2026-05 0.2                  |..................=.|
+  R   io.kestra.plugin                     2025-06..2025-08 0.24.0               |................=...|
+org.mockbukkit.mockbukkit  [owned by `org.mockbukkit.mockbukkit`; 2 other group(s) shade the name]
+  A * org.mockbukkit.mockbukkit            2024-11..2026-12 4.131.0              |...............=====|
+  ?   com.620cloud.server                  2026-08..2026-11 26.3-52              |..................==|
+  R   com.mineplex.studio                  2024-11..2026-02 1.21.11-R0.1-43      |...............====.|
+org.codehaus.plexus.interpolation  [owned by `org.codehaus.plexus`; 2 other group(s) shade the name]
+  A * org.codehaus.plexus                  2025-11..2026-12 1.30.1               |.................===|
+  ?   org.pipelineframework                2026-10..2026-10 26.10.1              |...................=|
+  R   me.chrissw-r1                        2025-11..2025-12 1.2.5                |.................=..|
 com.azure.http.netty  [owned by `com.azure`; 1 other group(s) shade the name]
   ? * com.azure                            2019-11..2026-12 1.18.0               |.....===============|
   ?   io.lakefs                            2026-06..2026-11 0.26.0               |..................==|
@@ -2342,10 +2351,6 @@ org.teavm.jso  [owned by `org.teavm`; 2 other group(s) shade the name]
   A * org.teavm                            2022-04..2026-12 0.17.1               |..........==========|
   ?   io.github.jarrunner.teavm            2026-10..2026-12 0.17.0-jr.1          |...................=|
   R   com.fermyon                          2022-09..2023-02 0.2.8                |...........==.......|
-org.mockbukkit.mockbukkit  [owned by `org.mockbukkit.mockbukkit`; 2 other group(s) shade the name]
-  A * org.mockbukkit.mockbukkit            2024-11..2026-12 4.130.1              |...............=====|
-  ?   com.620cloud.server                  2026-08..2026-11 26.3-52              |..................==|
-  R   com.mineplex.studio                  2024-11..2026-02 1.21.11-R0.1-43      |...............====.|
 io.github.classgraph  [owned by `io.github.classgraph`; 73 other group(s) shade the name]
   A * io.github.classgraph                 2018-08..2026-12 4.8.201              |...=================|
   ?   eu.europa.ted.eforms                 2026-09..2026-11 0.14.0               |...................=|
@@ -2802,7 +2807,7 @@ org.apache.arrow.vector  [owned by `org.apache.arrow`; 3 other group(s) shade th
   ?   io.mishmash.stacks.patches           2026-03..2026-11 19.0.0-mmio.1.4      |..................==|
   ?   io.indextables                       2026-07..2026-07 0.6.0-rc2_spark_4.1.2 |..................=.|
   A   org.apache.pinot                     2025-09..2025-09 1.4.0                |.................=..|
-  R   com.salesforce.datacloud             2025-05..2025-08 0.34.0               |................==..|
+  R   com.salesforce.datacloud             2025-05..2025-08 0.34.0               |................=...|
 org.apache.arrow.memory.unsafe  [owned by `org.apache.arrow`; 1 other group(s) shade the name]
   ? * org.apache.arrow                     2024-04..2026-11 20.0.0               |..............======|
   ?   io.mishmash.stacks.patches           2026-03..2026-11 19.0.0-mmio.1.4      |..................==|
@@ -3331,6 +3336,25 @@ Multiple publishers with no natural-namespace owner present: a genuine collision
 _Showing the 200 most recently active of 358. For the full list, emit the SetOwners file: `-Djenesis.crawler.drift.emit=unclassified`._
 
 ```
+jcef  [no clear owner; `me.friwi` is earliest and most recent]
+  ? * me.friwi                             2021-12..2026-09 jcef-17e805a+cef-152.0.6+g708dc14+chromium-152.0.7977.83 |.........===========|
+  ?   org.daviante.kromium                 2026-12..2026-12 1.0.1.150-b21        |...................=|
+  ?   dev.daviante                         2026-09..2026-09 3.0.150-b11          |...................=|
+  ?   io.github.trethore                   2026-02..2026-08 jcef-3d0026d+cef-146.0.10+g8219561+chromium-146.0.7680.179 |..................=.|
+org.apache.commons.io  [no clear owner; `commons-io` is earliest and most recent]
+  ? * commons-io                           2017-10..2026-04 2.22.0               |.==================.|
+  ?   io.youtrackdb                        2026-10..2026-12 0.5.0-beta-2026-12-05 |...................=|
+  ?   io.boxlang                           2024-09..2026-12 1.20.0               |...............=====|
+  ?   com.mifiel                           2026-08..2026-12 2.1.1                |..................==|
+  ?   org.jboss.pnc.ant-manipulator        2026-12..2026-12 0.6                  |...................=|
+  ?   no.entur                             2024-03..2026-12 1.153.0              |..............======|
+    + 104 more: org.apache.flink, io.swagger.codegen.v3, com.enioka.jqm, org.apache.tika, com.jfrog, org.datakurator, org.apache.seatunnel, io.openliberty.tools, org.ysb33r.gradle, com.networknt, io.github.dawnuu, com.github.cafdataprocessing.workers.languagedetection, (+92 more)
+bus.spring  [no clear owner; `io.github.rassafel` is earliest and most recent]
+  ? * io.github.rassafel                   2026-04..2026-04 0.0.4                |..................=.|
+  ?   org.miaixz                           2026-08..2026-12 8.8.51               |..................==|
+bus.starter  [no clear owner; `org.miaixz` is earliest and most recent]
+  ? * org.miaixz                           2025-05..2026-12 8.8.51               |................====|
+  ?   io.github.rassafel                   2025-07..2025-07 0.0.1                |................=...|
 org.apache.commons.codec  [no clear owner; `commons-codec` is earliest and most recent]
   ? * commons-codec                        2017-10..2026-10 1.23.0               |.===================|
   ?   software.amazon.awssdk               2024-07..2026-12 2.60.0               |..............======|
@@ -3339,28 +3363,15 @@ org.apache.commons.codec  [no clear owner; `commons-codec` is earliest and most 
   ?   cn.ctyun                             2025-10..2026-12 2.0.2                |.................===|
   ?   com.liquibase.ext.vaults             2026-06..2026-11 6.0.3                |..................==|
     + 82 more: software.amazon.glue, org.apache.tika, org.wso2.orbit.org.opensaml, com.mirakl, com.clickhouse.spark, org.operaton.bpm.extension, org.apache.pinot, de.knightsoft-net, io.gitlab.cupofcode, org.apache.jackrabbit, com.alibaba.ververica, edu.stanford.protege, (+70 more)
-jcef  [no clear owner; `me.friwi` is earliest and most recent]
-  ? * me.friwi                             2021-12..2026-09 jcef-17e805a+cef-152.0.6+g708dc14+chromium-152.0.7977.83 |.........===========|
-  ?   org.daviante.kromium                 2026-12..2026-12 1.0.0.150-b21        |...................=|
-  ?   dev.daviante                         2026-09..2026-09 3.0.150-b11          |...................=|
-  ?   io.github.trethore                   2026-02..2026-08 jcef-3d0026d+cef-146.0.10+g8219561+chromium-146.0.7680.179 |..................=.|
 VirtualizedFX  [no clear owner; `io.github.palexdev` is earliest and most recent]
   ? * io.github.palexdev                   2022-03..2026-12 25.5.2               |..........==========|
   ?   org.glavo.materialfx                 2022-04..2022-04 11.2.6               |..........=.........|
-org.apache.commons.io  [no clear owner; `commons-io` is earliest and most recent]
-  ? * commons-io                           2017-10..2026-04 2.22.0               |.==================.|
-  ?   io.boxlang                           2024-09..2026-12 1.20.0               |...............=====|
-  ?   com.mifiel                           2026-08..2026-12 2.1.1                |..................==|
-  ?   org.jboss.pnc.ant-manipulator        2026-12..2026-12 0.6                  |...................=|
-  ?   no.entur                             2024-03..2026-12 1.153.0              |..............======|
-  ?   org.apache.flink                     2024-06..2026-11 2.3.1                |..............======|
-    + 104 more: io.swagger.codegen.v3, com.enioka.jqm, org.apache.tika, com.jfrog, org.datakurator, org.apache.seatunnel, io.youtrackdb, io.openliberty.tools, org.ysb33r.gradle, com.networknt, io.github.dawnuu, com.github.cafdataprocessing.workers.languagedetection, (+92 more)
 jdplus.sdmx.base.api  [no clear owner; `com.github.nbbrd.jdplus-sdmx` is earliest and most recent]
   ? * com.github.nbbrd.jdplus-sdmx         2023-06..2026-09 3.5.0                |............=======.|
   ?   eu.europa.ec.joinup.sat              2026-12..2026-12 3.10.0               |...................=|
 java.ws.rs  [no clear owner; `javax.ws.rs` is earliest and most recent]
   ? * javax.ws.rs                          2017-06..2018-08 2.1.1                |.===................|
-  ?   org.opennms.alec                     2026-09..2026-12 3.0.5                |...................=|
+  ?   org.opennms.alec                     2026-09..2026-12 3.0.5                |..................==|
   ?   org.jboss.pnc.build-agent            2021-07..2026-10 4.0.0                |.........===========|
   ?   org.apache.opennlp                   2020-07..2026-06 1.9.5                |.......============.|
   ?   org.apache.hadoop                    2026-03..2026-03 3.5.0                |..................=.|
@@ -3386,7 +3397,7 @@ org.dnsjava  [no clear owner; `dnsjava` is earliest and most recent]
   ?   org.apache.paimon                    2026-04..2026-11 2.1.1                |..................==|
     + 22 more: org.apache.beam, com.testingbot, org.apache.pinot, ai.askamerica, com.helger.peppol.mcp, org.apache.fluss, org.apache.knox, org.apache.hbase, org.apache.avro, io.jikkou, ai.platon.gora, org.apache.phoenix, (+10 more)
 org.apache.commons.beanutils  [no clear owner; `com.guicedee.services` is earliest and most recent]
-  ? * com.guicedee.services                2020-06..2022-02 1.2.2.1-jre17        |.......====.........|
+  ? * com.guicedee.services                2020-06..2022-02 1.2.2.1-jre17        |......=====.........|
   ?   org.wildfly                          2025-06..2026-12 42.0.1.Final         |................====|
   ?   com.guicedee.modules.services        2026-04..2026-11 2.5.1                |..................==|
   ?   io.github.stoyank7                   2026-06..2026-06 1.0.2                |..................=.|
@@ -3919,12 +3930,6 @@ net.jbock.compiler  [no clear owner; `com.github.h908714124` is earliest and mos
 net.jbock  [no clear owner; `com.github.h908714124` is earliest and most recent]
   ? * com.github.h908714124                2017-10..2021-05 4.4                  |.========...........|
   ?   io.github.jbock-java                 2021-06..2026-11 6.3                  |........============|
-bus.starter  [no clear owner; `org.miaixz` is earliest and most recent]
-  ? * org.miaixz                           2025-05..2026-11 8.8.50               |................====|
-  ?   io.github.rassafel                   2025-07..2025-07 0.0.1                |................=...|
-bus.spring  [no clear owner; `io.github.rassafel` is earliest and most recent]
-  ? * io.github.rassafel                   2026-04..2026-04 0.0.4                |..................=.|
-  ?   org.miaixz                           2026-08..2026-11 8.8.50               |..................==|
 jakarta.messaging  [no clear owner; `jakarta.jms` is earliest and most recent]
   ? * jakarta.jms                          2022-03..2022-03 3.1.0                |..........=.........|
   ?   org.openldes.ldio                    2026-11..2026-11 3.2.2                |...................=|

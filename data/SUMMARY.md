@@ -4,7 +4,7 @@
 > _Java-native config, everything the JDK provides built in, with `module-info.java` treated as a feature, not an afterthought._
 
 _Index timestamp: 2026-12-05 11:37:11 UTC_  
-_Current chunk started: 2026-12-06 07:19:58 UTC_  
+_Current chunk started: 2026-12-07 16:11:14 UTC_  
 _Index chain id: `1318453614498`_  
 _Last applied index chunk: 946_  
 
@@ -20,14 +20,14 @@ Catalogue-wide counts. Unless a section is explicitly labelled as "audit" or "hi
 
 | Metric | Value |
 |---|---:|
-| Total artifacts scanned | 19 679 755 |
-| Non-module artifacts | 17 521 749 |
+| Total artifacts scanned | 19 685 798 |
+| Non-module artifacts | 17 527 094 |
 | Modular artifacts | 1 793 244 |
 | Total automatic modules | 1 395 165 |
 | Total named modules | 398 079 |
 | Total named modules with module-info version | 301 685 |
 | Distinct Maven artifacts | 737 865 |
-| Distinct module names | 46 856 |
+| Distinct module names | 46 877 |
 | Distinct automatic modules | 25 083 |
 | Distinct named modules | 20 180 |
 | Distinct named modules with module-info version | 14 875 |
@@ -146,9 +146,9 @@ Activity in the 7-day window ending at the **most recent tracked publication** (
 
 | Metric | Total | Named | Automatic |
 |---|---:|---:|---:|
-| Modules with a publication | 4 598 | 1 517 | 3 081 |
-| New version rows | 9 158 | 2 012 | 7 146 |
-| Non-modular artifacts | 55 134 | - | - |
+| Modules with a publication | 4 104 | 1 433 | 2 671 |
+| New version rows | 8 477 | 1 835 | 6 642 |
+| Non-modular artifacts | 37 252 | - | - |
 
 ## Monthly publications by type (last 12 months)
 
@@ -166,8 +166,8 @@ Per-month counts of **distinct entities** that published in the month. `Named`/`
 | 2026-08 | `█`&nbsp;4 173 (5.4%) | `▓▓`&nbsp;6 688 (8.6%) | `░░░░░░░░░░░░░░░░░░░░░░`&nbsp;66 733 (86.0%) |
 | 2026-09 | `█`&nbsp;3 866 (10.6%) | `▓▓`&nbsp;6 679 (18.4%) | `░░░░░░░░`&nbsp;25 827 (71.0%) |
 | 2026-10 | `█`&nbsp;4 275 (10.2%) | `▓▓▓`&nbsp;7 940 (18.9%) | `░░░░░░░░░░`&nbsp;29 725 (70.9%) |
-| 2026-11 | `█`&nbsp;3 972 (5.8%) | `▓▓▓`&nbsp;7 753 (11.3%) | `░░░░░░░░░░░░░░░░░░░`&nbsp;57 100 (83.0%) |
-| 2026-12 | `█`&nbsp;1 298 (3.1%) | `▓`&nbsp;2 492 (6.0%) | `░░░░░░░░░░░░░`&nbsp;38 018 (90.9%) |
+| 2026-11 | `█`&nbsp;3 972 (5.8%) | `▓▓▓`&nbsp;7 753 (11.3%) | `░░░░░░░░░░░░░░░░░░░`&nbsp;57 098 (83.0%) |
+| 2026-12 | `█`&nbsp;1 298 (3.1%) | `▓`&nbsp;2 492 (6.0%) | `░░░░░░░░░░░░`&nbsp;37 553 (90.8%) |
 
 ## Naming patterns
 
@@ -201,9 +201,9 @@ Recorded permanent failures across every scanned coordinate. Variable bits of we
 
 | Metric | Value |
 |---|---:|
-| Total failed coordinates | 4 282 424 |
-| Incorrectly indexed (mis-stamped 404s) | 4 278 422 |
-| Genuine artifact errors | 4 002 |
+| Total failed coordinates | 4 296 740 |
+| Incorrectly indexed (mis-stamped 404s) | 4 292 726 |
+| Genuine artifact errors | 4 014 |
 
 ### Top 25 genuine error messages
 
@@ -211,7 +211,7 @@ Excludes the mis-stamped-404 class broken out above, so the genuine artifact err
 
 | Error message | Count |
 |---|---:|
-| `InvalidModuleDescriptorException: Unsupported major.minor version <VERSION>` | 1 769 |
+| `InvalidModuleDescriptorException: Unsupported major.minor version <VERSION>` | 1 781 |
 | `IllegalArgumentException: End of central directory record not found in supplied tail buffer` | 594 |
 | `InvalidModuleDescriptorException: Package <PACKAGE> missing from ModulePackages class file attribute` | 543 |
 | `IllegalArgumentException: Illegal character in path at index <INDEX>: <PATH>` | 330 |
