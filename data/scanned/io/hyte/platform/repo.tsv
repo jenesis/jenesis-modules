@@ -58,3 +58,4 @@
 4.4.8.hyte-26100			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/hyte/platform/repo/4.4.8.hyte-26100/repo-4.4.8.hyte-26100.jar returned status 404
 4.4.8.hyte-26101			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/hyte/platform/repo/4.4.8.hyte-26101/repo-4.4.8.hyte-26101.jar returned status 404
 4.4.8.hyte-26150			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/hyte/platform/repo/4.4.8.hyte-26150/repo-4.4.8.hyte-26150.jar returned status 404
+4.5.0.hyte-26491			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/hyte/platform/repo/4.5.0.hyte-26491/repo-4.5.0.hyte-26491.jar returned status 404

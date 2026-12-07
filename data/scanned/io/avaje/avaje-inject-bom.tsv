@@ -26,3 +26,4 @@
 12.7-RC1		2026-07-02T23:02:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/avaje/avaje-inject-bom/12.7-RC1/avaje-inject-bom-12.7-RC1.jar returned status 404
 12.7-RC2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/avaje/avaje-inject-bom/12.7-RC2/avaje-inject-bom-12.7-RC2.jar returned status 404
 12.7-javax			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/avaje/avaje-inject-bom/12.7-javax/avaje-inject-bom-12.7-javax.jar returned status 404
+12.8-RC1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/avaje/avaje-inject-bom/12.8-RC1/avaje-inject-bom-12.8-RC1.jar returned status 404

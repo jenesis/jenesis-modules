@@ -25,3 +25,4 @@
 1.6.1		2022-09-04T08:55:57Z	
 1.6.1	all	2022-09-04T08:56:04Z	
 1.9.0-RC1		2024-02-28T14:44:36Z	
+2.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/jumpco/open/kfsm/2.0.0/kfsm-2.0.0.jar returned status 404

@@ -73,3 +73,5 @@
 88			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/code/code-quarkus-web-deps-locker/88/code-quarkus-web-deps-locker-88.jar returned status 404
 89			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/code/code-quarkus-web-deps-locker/89/code-quarkus-web-deps-locker-89.jar returned status 404
 90			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/code/code-quarkus-web-deps-locker/90/code-quarkus-web-deps-locker-90.jar returned status 404
+91			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/code/code-quarkus-web-deps-locker/91/code-quarkus-web-deps-locker-91.jar returned status 404
+92			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/code/code-quarkus-web-deps-locker/92/code-quarkus-web-deps-locker-92.jar returned status 404

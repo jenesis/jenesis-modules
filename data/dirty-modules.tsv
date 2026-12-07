@@ -468,3 +468,6 @@ com.dreaminhex.hexdb.jdbc
 emon
 io.xlate.staedi
 org.jsoup
+io.grpc.benchmarks
+org.apache.commons.io
+org.graalvm.js

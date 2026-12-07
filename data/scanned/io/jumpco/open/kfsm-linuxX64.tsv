@@ -13,3 +13,4 @@
 1.6.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/jumpco/open/kfsm-linuxX64/1.6.0/kfsm-linuxX64-1.6.0.jar returned status 404
 1.6.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/jumpco/open/kfsm-linuxX64/1.6.1/kfsm-linuxX64-1.6.1.jar returned status 404
 1.9.0-RC1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/jumpco/open/kfsm-linuxX64/1.9.0-RC1/kfsm-linuxX64-1.9.0-RC1.jar returned status 404
+2.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/jumpco/open/kfsm-linuxX64/2.0.0/kfsm-linuxX64-2.0.0.jar returned status 404

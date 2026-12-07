@@ -114,3 +114,4 @@
 3.0.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/softa/softa-parent/3.0.5/softa-parent-3.0.5.jar returned status 404
 3.0.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/softa/softa-parent/3.0.6/softa-parent-3.0.6.jar returned status 404
 3.0.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/softa/softa-parent/3.0.7/softa-parent-3.0.7.jar returned status 404
+3.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/softa/softa-parent/3.2.1/softa-parent-3.2.1.jar returned status 404
