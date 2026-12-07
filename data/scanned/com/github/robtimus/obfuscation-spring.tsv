@@ -16,3 +16,4 @@
 2.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/github/robtimus/obfuscation-spring/2.3/obfuscation-spring-2.3.jar returned status 404
 2.3.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/github/robtimus/obfuscation-spring/2.3.1/obfuscation-spring-2.3.1.jar returned status 404
 3.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/github/robtimus/obfuscation-spring/3.0/obfuscation-spring-3.0.jar returned status 404
+3.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/github/robtimus/obfuscation-spring/3.1/obfuscation-spring-3.1.jar returned status 404

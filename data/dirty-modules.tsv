@@ -455,3 +455,16 @@ org.slf4j
 com.github.oshi.ffm
 com.github.oshi.common
 com.github.oshi.metrics
+com.poiji
+com.github.tomcat11.slf4j.logback
+com.github.tomcat9.slf4j.logback
+com.github.tomcat10.slf4j.logback
+com.github.turasa.signalservice
+com.aidocing
+com.microsoft.copilot.java
+com.lifeastroapi
+com.lifeastroapi.spring
+com.dreaminhex.hexdb.jdbc
+emon
+io.xlate.staedi
+org.jsoup

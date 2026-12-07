@@ -1044,6 +1044,7 @@
 3.5.0-beta.1709		2026-12-05T06:50:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.5.0-beta.1709/lc3Lib-3.5.0-beta.1709.jar returned status 404
 3.5.0-beta.1712		2026-12-05T06:50:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.5.0-beta.1712/lc3Lib-3.5.0-beta.1712.jar returned status 404
 3.5.0-beta.1718		2026-12-05T06:50:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.5.0-beta.1718/lc3Lib-3.5.0-beta.1718.jar returned status 404
+3.5.0-beta.1720			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.5.0-beta.1720/lc3Lib-3.5.0-beta.1720.jar returned status 404
 3.5.0-dev.1238			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.5.0-dev.1238/lc3Lib-3.5.0-dev.1238.jar returned status 404
 3.5.0-dev.1239			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.5.0-dev.1239/lc3Lib-3.5.0-dev.1239.jar returned status 404
 3.5.0-dev.1240			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.5.0-dev.1240/lc3Lib-3.5.0-dev.1240.jar returned status 404
@@ -1260,6 +1261,7 @@
 3.5.0-dev.1585		2026-12-05T06:50:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.5.0-dev.1585/lc3Lib-3.5.0-dev.1585.jar returned status 404
 3.5.0-dev.1586		2026-12-05T06:50:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.5.0-dev.1586/lc3Lib-3.5.0-dev.1586.jar returned status 404
 3.5.0-dev.1587		2026-12-05T06:50:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.5.0-dev.1587/lc3Lib-3.5.0-dev.1587.jar returned status 404
+3.5.0-dev.1588			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.5.0-dev.1588/lc3Lib-3.5.0-dev.1588.jar returned status 404
 3.5.0-dev.1590		2026-12-05T06:50:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.5.0-dev.1590/lc3Lib-3.5.0-dev.1590.jar returned status 404
 3.5.0-dev.1591		2026-12-05T06:50:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.5.0-dev.1591/lc3Lib-3.5.0-dev.1591.jar returned status 404
 3.5.0-dev.1592		2026-12-05T06:50:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.5.0-dev.1592/lc3Lib-3.5.0-dev.1592.jar returned status 404
@@ -1340,3 +1342,7 @@
 3.6.0-dev.1716		2026-12-05T06:50:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.6.0-dev.1716/lc3Lib-3.6.0-dev.1716.jar returned status 404
 3.6.0-dev.1717		2026-12-05T06:50:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.6.0-dev.1717/lc3Lib-3.6.0-dev.1717.jar returned status 404
 3.6.0-dev.1719		2026-12-05T06:50:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.6.0-dev.1719/lc3Lib-3.6.0-dev.1719.jar returned status 404
+3.6.0-dev.1721			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.6.0-dev.1721/lc3Lib-3.6.0-dev.1721.jar returned status 404
+3.6.0-dev.1722			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.6.0-dev.1722/lc3Lib-3.6.0-dev.1722.jar returned status 404
+3.6.0-dev.1723			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.6.0-dev.1723/lc3Lib-3.6.0-dev.1723.jar returned status 404
+3.6.0-dev.1724			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.6.0-dev.1724/lc3Lib-3.6.0-dev.1724.jar returned status 404

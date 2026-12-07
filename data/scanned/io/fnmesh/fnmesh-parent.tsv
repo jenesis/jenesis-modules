@@ -2,3 +2,4 @@
 0.2.0		2026-09-12T06:14:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/fnmesh/fnmesh-parent/0.2.0/fnmesh-parent-0.2.0.jar returned status 404
 0.3.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/fnmesh/fnmesh-parent/0.3.0/fnmesh-parent-0.3.0.jar returned status 404
 0.3.0-rc1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/fnmesh/fnmesh-parent/0.3.0-rc1/fnmesh-parent-0.3.0-rc1.jar returned status 404
+0.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/fnmesh/fnmesh-parent/0.4.0/fnmesh-parent-0.4.0.jar returned status 404

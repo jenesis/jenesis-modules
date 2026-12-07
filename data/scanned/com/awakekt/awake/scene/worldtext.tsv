@@ -40,3 +40,4 @@
 0.87.5		2026-12-05T06:15:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/scene/worldtext/0.87.5/worldtext-0.87.5.jar returned status 404
 0.87.6		2026-12-05T06:15:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/scene/worldtext/0.87.6/worldtext-0.87.6.jar returned status 404
 0.88.0		2026-12-05T06:15:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/scene/worldtext/0.88.0/worldtext-0.88.0.jar returned status 404
+0.89.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/scene/worldtext/0.89.0/worldtext-0.89.0.jar returned status 404

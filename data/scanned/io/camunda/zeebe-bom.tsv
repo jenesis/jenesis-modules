@@ -136,6 +136,8 @@
 8.10.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.10.1/zeebe-bom-8.10.1.jar returned status 404
 8.10.1-rc1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.10.1-rc1/zeebe-bom-8.10.1-rc1.jar returned status 404
 8.10.10			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.10.10/zeebe-bom-8.10.10.jar returned status 404
+8.10.12			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.10.12/zeebe-bom-8.10.12.jar returned status 404
+8.10.13			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.10.13/zeebe-bom-8.10.13.jar returned status 404
 8.10.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.10.2/zeebe-bom-8.10.2.jar returned status 404
 8.10.2-rc1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.10.2-rc1/zeebe-bom-8.10.2-rc1.jar returned status 404
 8.10.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.10.3/zeebe-bom-8.10.3.jar returned status 404
@@ -149,6 +151,9 @@
 8.11.0-alpha1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.11.0-alpha1/zeebe-bom-8.11.0-alpha1.jar returned status 404
 8.11.0-alpha1-rc1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.11.0-alpha1-rc1/zeebe-bom-8.11.0-alpha1-rc1.jar returned status 404
 8.11.0-alpha1-rc2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.11.0-alpha1-rc2/zeebe-bom-8.11.0-alpha1-rc2.jar returned status 404
+8.11.0-alpha2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.11.0-alpha2/zeebe-bom-8.11.0-alpha2.jar returned status 404
+8.11.0-alpha2-rc2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.11.0-alpha2-rc2/zeebe-bom-8.11.0-alpha2-rc2.jar returned status 404
+8.11.0-alpha2-rc3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.11.0-alpha2-rc3/zeebe-bom-8.11.0-alpha2-rc3.jar returned status 404
 8.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.2.0/zeebe-bom-8.2.0.jar returned status 404
 8.2.0-alpha1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.2.0-alpha1/zeebe-bom-8.2.0-alpha1.jar returned status 404
 8.2.0-alpha2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.2.0-alpha2/zeebe-bom-8.2.0-alpha2.jar returned status 404
@@ -337,6 +342,7 @@
 8.6.41			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.6.41/zeebe-bom-8.6.41.jar returned status 404
 8.6.42			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.6.42/zeebe-bom-8.6.42.jar returned status 404
 8.6.43			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.6.43/zeebe-bom-8.6.43.jar returned status 404
+8.6.44			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.6.44/zeebe-bom-8.6.44.jar returned status 404
 8.6.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.6.5/zeebe-bom-8.6.5.jar returned status 404
 8.6.5-rc1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.6.5-rc1/zeebe-bom-8.6.5-rc1.jar returned status 404
 8.6.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.6.6/zeebe-bom-8.6.6.jar returned status 404
@@ -410,6 +416,7 @@
 8.7.44			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.7.44/zeebe-bom-8.7.44.jar returned status 404
 8.7.45			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.7.45/zeebe-bom-8.7.45.jar returned status 404
 8.7.46			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.7.46/zeebe-bom-8.7.46.jar returned status 404
+8.7.47			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.7.47/zeebe-bom-8.7.47.jar returned status 404
 8.7.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.7.5/zeebe-bom-8.7.5.jar returned status 404
 8.7.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.7.6/zeebe-bom-8.7.6.jar returned status 404
 8.7.6-rc1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.7.6-rc1/zeebe-bom-8.7.6-rc1.jar returned status 404
@@ -486,6 +493,8 @@
 8.8.45			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.8.45/zeebe-bom-8.8.45.jar returned status 404
 8.8.46			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.8.46/zeebe-bom-8.8.46.jar returned status 404
 8.8.47			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.8.47/zeebe-bom-8.8.47.jar returned status 404
+8.8.48			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.8.48/zeebe-bom-8.8.48.jar returned status 404
+8.8.49			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.8.49/zeebe-bom-8.8.49.jar returned status 404
 8.8.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.8.5/zeebe-bom-8.8.5.jar returned status 404
 8.8.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.8.6/zeebe-bom-8.8.6.jar returned status 404
 8.8.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.8.7/zeebe-bom-8.8.7.jar returned status 404
@@ -532,6 +541,7 @@
 8.9.28			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.9.28/zeebe-bom-8.9.28.jar returned status 404
 8.9.29			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.9.29/zeebe-bom-8.9.29.jar returned status 404
 8.9.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.9.3/zeebe-bom-8.9.3.jar returned status 404
+8.9.31			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.9.31/zeebe-bom-8.9.31.jar returned status 404
 8.9.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.9.4/zeebe-bom-8.9.4.jar returned status 404
 8.9.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.9.5/zeebe-bom-8.9.5.jar returned status 404
 8.9.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/zeebe-bom/8.9.6/zeebe-bom-8.9.6.jar returned status 404

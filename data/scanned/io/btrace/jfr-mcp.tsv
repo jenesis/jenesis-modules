@@ -69,3 +69,4 @@
 0.29.0			
 0.29.0	all	2026-10-03T19:26:28Z	
 0.30.0		2026-12-05T08:00:10Z	
+0.31.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/btrace/jfr-mcp/0.31.0/jfr-mcp-0.31.0.jar returned status 404
