@@ -13,3 +13,4 @@ J8.1.4		2026-06-12T05:32:51Z	IOException: Tail request on https://maven-central.
 J8.1.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/geoair/devkit/geoair-openapi-dependencies/J8.1.5/geoair-openapi-dependencies-J8.1.5.jar returned status 404
 J8.1.6		2026-08-31T03:40:29Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/geoair/devkit/geoair-openapi-dependencies/J8.1.6/geoair-openapi-dependencies-J8.1.6.jar returned status 404
 J8.1.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/geoair/devkit/geoair-openapi-dependencies/J8.1.7/geoair-openapi-dependencies-J8.1.7.jar returned status 404
+J8.1.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/geoair/devkit/geoair-openapi-dependencies/J8.1.8/geoair-openapi-dependencies-J8.1.8.jar returned status 404

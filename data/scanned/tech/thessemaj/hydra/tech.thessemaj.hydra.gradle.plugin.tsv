@@ -14,3 +14,5 @@
 3.0.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/thessemaj/hydra/tech.thessemaj.hydra.gradle.plugin/3.0.7/tech.thessemaj.hydra.gradle.plugin-3.0.7.jar returned status 404
 3.0.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/thessemaj/hydra/tech.thessemaj.hydra.gradle.plugin/3.0.8/tech.thessemaj.hydra.gradle.plugin-3.0.8.jar returned status 404
 3.0.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/thessemaj/hydra/tech.thessemaj.hydra.gradle.plugin/3.0.9/tech.thessemaj.hydra.gradle.plugin-3.0.9.jar returned status 404
+3.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/thessemaj/hydra/tech.thessemaj.hydra.gradle.plugin/3.1.0/tech.thessemaj.hydra.gradle.plugin-3.1.0.jar returned status 404
+3.1.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/thessemaj/hydra/tech.thessemaj.hydra.gradle.plugin/3.1.1/tech.thessemaj.hydra.gradle.plugin-3.1.1.jar returned status 404

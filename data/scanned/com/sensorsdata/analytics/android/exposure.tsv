@@ -36,6 +36,7 @@
 0.3.18			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/sensorsdata/analytics/android/exposure/0.3.18/exposure-0.3.18.jar returned status 404
 0.3.19			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/sensorsdata/analytics/android/exposure/0.3.19/exposure-0.3.19.jar returned status 404
 0.3.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/sensorsdata/analytics/android/exposure/0.3.2/exposure-0.3.2.jar returned status 404
+0.3.20			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/sensorsdata/analytics/android/exposure/0.3.20/exposure-0.3.20.jar returned status 404
 0.3.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/sensorsdata/analytics/android/exposure/0.3.3/exposure-0.3.3.jar returned status 404
 0.3.3-beta			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/sensorsdata/analytics/android/exposure/0.3.3-beta/exposure-0.3.3-beta.jar returned status 404
 0.3.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/sensorsdata/analytics/android/exposure/0.3.4/exposure-0.3.4.jar returned status 404
@@ -45,3 +46,4 @@
 0.3.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/sensorsdata/analytics/android/exposure/0.3.7/exposure-0.3.7.jar returned status 404
 0.3.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/sensorsdata/analytics/android/exposure/0.3.8/exposure-0.3.8.jar returned status 404
 0.3.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/sensorsdata/analytics/android/exposure/0.3.9/exposure-0.3.9.jar returned status 404
+0.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/sensorsdata/analytics/android/exposure/0.4.0/exposure-0.4.0.jar returned status 404

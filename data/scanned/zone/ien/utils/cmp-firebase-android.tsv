@@ -64,3 +64,5 @@
 3.8.2		2026-11-28T09:02:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/zone/ien/utils/cmp-firebase-android/3.8.2/cmp-firebase-android-3.8.2.jar returned status 404
 3.8.3-alpha01		2026-12-05T10:28:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/zone/ien/utils/cmp-firebase-android/3.8.3-alpha01/cmp-firebase-android-3.8.3-alpha01.jar returned status 404
 3.8.3-alpha02		2026-12-05T10:28:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/zone/ien/utils/cmp-firebase-android/3.8.3-alpha02/cmp-firebase-android-3.8.3-alpha02.jar returned status 404
+3.9.0-rc01			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/zone/ien/utils/cmp-firebase-android/3.9.0-rc01/cmp-firebase-android-3.9.0-rc01.jar returned status 404
+3.9.0-rc02			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/zone/ien/utils/cmp-firebase-android/3.9.0-rc02/cmp-firebase-android-3.9.0-rc02.jar returned status 404

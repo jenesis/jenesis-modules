@@ -15,3 +15,6 @@
 2.4.0		2026-09-24T14:40:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/xyz/tcheeric/nostr-java/2.4.0/nostr-java-2.4.0.jar returned status 404
 2.4.1		2026-09-25T16:20:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/xyz/tcheeric/nostr-java/2.4.1/nostr-java-2.4.1.jar returned status 404
 2.4.2		2026-10-04T21:52:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/xyz/tcheeric/nostr-java/2.4.2/nostr-java-2.4.2.jar returned status 404
+2.4.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/xyz/tcheeric/nostr-java/2.4.3/nostr-java-2.4.3.jar returned status 404
+2.4.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/xyz/tcheeric/nostr-java/2.4.4/nostr-java-2.4.4.jar returned status 404
+2.4.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/xyz/tcheeric/nostr-java/2.4.5/nostr-java-2.4.5.jar returned status 404

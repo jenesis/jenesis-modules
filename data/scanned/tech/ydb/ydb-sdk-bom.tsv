@@ -74,3 +74,4 @@
 2.4.8		2026-07-20T11:19:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/ydb/ydb-sdk-bom/2.4.8/ydb-sdk-bom-2.4.8.jar returned status 404
 2.4.9		2026-08-14T16:13:17Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/ydb/ydb-sdk-bom/2.4.9/ydb-sdk-bom-2.4.9.jar returned status 404
 2.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/ydb/ydb-sdk-bom/2.5.0/ydb-sdk-bom-2.5.0.jar returned status 404
+2.5.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/ydb/ydb-sdk-bom/2.5.1/ydb-sdk-bom-2.5.1.jar returned status 404
