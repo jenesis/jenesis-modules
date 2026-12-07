@@ -8,3 +8,4 @@
 0.3.0			
 0.4.0		2026-10-19T17:57:18Z	
 0.5.0			
+0.6.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/chirino/memory-service/memory-service-binary-linux-arm64/0.6.0/memory-service-binary-linux-arm64-0.6.0.jar returned status 404

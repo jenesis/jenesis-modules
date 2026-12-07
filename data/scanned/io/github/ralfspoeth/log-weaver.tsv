@@ -9,3 +9,4 @@
 0.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ralfspoeth/log-weaver/0.9/log-weaver-0.9.jar returned status 404
 1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ralfspoeth/log-weaver/1.0/log-weaver-1.0.jar returned status 404
 1.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ralfspoeth/log-weaver/1.1/log-weaver-1.1.jar returned status 404
+1.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ralfspoeth/log-weaver/1.2/log-weaver-1.2.jar returned status 404

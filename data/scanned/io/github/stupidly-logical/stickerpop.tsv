@@ -1,3 +1,4 @@
 0.1.0		2026-11-23T12:40:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/stupidly-logical/stickerpop/0.1.0/stickerpop-0.1.0.jar returned status 404
 0.1.1		2026-11-23T12:40:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/stupidly-logical/stickerpop/0.1.1/stickerpop-0.1.1.jar returned status 404
 0.1.2		2026-12-05T08:31:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/stupidly-logical/stickerpop/0.1.2/stickerpop-0.1.2.jar returned status 404
+0.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/stupidly-logical/stickerpop/0.2.0/stickerpop-0.2.0.jar returned status 404

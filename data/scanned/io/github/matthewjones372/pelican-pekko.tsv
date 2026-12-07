@@ -7,3 +7,5 @@
 1.1.0			
 1.2.0			
 2.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/matthewjones372/pelican-pekko/2.0.0/pelican-pekko-2.0.0.jar returned status 404
+2.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/matthewjones372/pelican-pekko/2.1.0/pelican-pekko-2.1.0.jar returned status 404
+2.1.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/matthewjones372/pelican-pekko/2.1.1/pelican-pekko-2.1.1.jar returned status 404
