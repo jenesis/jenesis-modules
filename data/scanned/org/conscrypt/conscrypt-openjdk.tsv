@@ -143,6 +143,7 @@
 2.1.0	osx-x86_64	2019-04-03T11:08:26Z	
 2.1.0	windows-x86	2019-04-03T11:23:31Z	
 2.1.0	windows-x86_64	2019-04-03T11:23:28Z	
+2.10.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/conscrypt/conscrypt-openjdk/2.10.0/conscrypt-openjdk-2.10.0.jar returned status 404
 2.10.0	linux-aarch_64	2026-11-28T08:06:21Z	
 2.10.0	linux-x86_64	2026-11-28T08:06:22Z	
 2.10.0	osx-aarch_64	2026-11-28T08:06:23Z	

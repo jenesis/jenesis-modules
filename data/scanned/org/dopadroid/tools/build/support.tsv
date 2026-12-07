@@ -1,3 +1,4 @@
 1.0.1		2026-12-05T09:18:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/dopadroid/tools/build/support/1.0.1/support-1.0.1.jar returned status 404
 1.0.2		2026-12-05T09:18:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/dopadroid/tools/build/support/1.0.2/support-1.0.2.jar returned status 404
 1.0.21		2026-12-05T09:18:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/dopadroid/tools/build/support/1.0.21/support-1.0.21.jar returned status 404
+1.0.22			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/dopadroid/tools/build/support/1.0.22/support-1.0.22.jar returned status 404

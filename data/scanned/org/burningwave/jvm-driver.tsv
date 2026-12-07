@@ -133,3 +133,5 @@
 8.8.0		2022-07-21T07:37:34Z	
 8.8.1		2022-07-21T08:55:35Z	
 8.9.0		2022-07-21T14:14:40Z	
+9.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/burningwave/jvm-driver/9.0.0/jvm-driver-9.0.0.jar returned status 404
+9.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/burningwave/jvm-driver/9.0.1/jvm-driver-9.0.1.jar returned status 404

@@ -34,3 +34,4 @@
 3.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/openidentityplatform/commons/auth-filters/authz-filter/3.2.0/authz-filter-3.2.0.jar returned status 404
 3.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/openidentityplatform/commons/auth-filters/authz-filter/3.2.1/authz-filter-3.2.1.jar returned status 404
 3.2.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/openidentityplatform/commons/auth-filters/authz-filter/3.2.2/authz-filter-3.2.2.jar returned status 404
+3.2.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/openidentityplatform/commons/auth-filters/authz-filter/3.2.3/authz-filter-3.2.3.jar returned status 404

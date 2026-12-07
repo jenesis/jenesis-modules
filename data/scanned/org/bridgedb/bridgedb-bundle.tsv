@@ -56,3 +56,4 @@
 3.1.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/bridgedb/bridgedb-bundle/3.1.4/bridgedb-bundle-3.1.4.jar returned status 404
 3.1.6		2026-07-02T11:27:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/bridgedb/bridgedb-bundle/3.1.6/bridgedb-bundle-3.1.6.jar returned status 404
 3.1.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/bridgedb/bridgedb-bundle/3.1.7/bridgedb-bundle-3.1.7.jar returned status 404
+4.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/bridgedb/bridgedb-bundle/4.0.1/bridgedb-bundle-4.0.1.jar returned status 404

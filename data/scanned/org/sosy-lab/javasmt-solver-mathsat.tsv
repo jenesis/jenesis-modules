@@ -5,3 +5,4 @@
 5.6.15			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/sosy-lab/javasmt-solver-mathsat/5.6.15/javasmt-solver-mathsat-5.6.15.jar returned status 404
 5.6.16			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/sosy-lab/javasmt-solver-mathsat/5.6.16/javasmt-solver-mathsat-5.6.16.jar returned status 404
 5.6.19			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/sosy-lab/javasmt-solver-mathsat/5.6.19/javasmt-solver-mathsat-5.6.19.jar returned status 404
+5.6.20			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/sosy-lab/javasmt-solver-mathsat/5.6.20/javasmt-solver-mathsat-5.6.20.jar returned status 404
