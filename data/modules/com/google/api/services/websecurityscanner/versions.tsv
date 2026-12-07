@@ -97,3 +97,6 @@ v1alpha-rev20231021-2.9.2	automatic	com.google.apis	google-api-services-websecur
 v1-rev20261104-2.9.2	automatic	com.google.apis	google-api-services-websecurityscanner	2026-11-07T01:26:21Z	
 v1beta-rev20261104-2.9.2	automatic	com.google.apis	google-api-services-websecurityscanner	2026-11-07T01:26:21Z	
 v1alpha-rev20261104-2.9.2	automatic	com.google.apis	google-api-services-websecurityscanner	2026-11-07T01:26:21Z	
+v1-rev20261104-2.9.3	automatic	com.google.apis	google-api-services-websecurityscanner	2026-12-06T01:40:00Z	
+v1beta-rev20261104-2.9.3	automatic	com.google.apis	google-api-services-websecurityscanner	2026-12-06T01:40:00Z	
+v1alpha-rev20261104-2.9.3	automatic	com.google.apis	google-api-services-websecurityscanner	2026-12-06T01:40:00Z	

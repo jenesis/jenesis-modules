@@ -103,4 +103,8 @@
 2.3.4-beta.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/aliyun/rum/com.aliyun.rum.gradle.plugin/2.3.4-beta.1/com.aliyun.rum.gradle.plugin-2.3.4-beta.1.jar returned status 404
 2.3.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/aliyun/rum/com.aliyun.rum.gradle.plugin/2.3.5/com.aliyun.rum.gradle.plugin-2.3.5.jar returned status 404
 2.3.5-beta.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/aliyun/rum/com.aliyun.rum.gradle.plugin/2.3.5-beta.1/com.aliyun.rum.gradle.plugin-2.3.5-beta.1.jar returned status 404
+2.3.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/aliyun/rum/com.aliyun.rum.gradle.plugin/2.3.6/com.aliyun.rum.gradle.plugin-2.3.6.jar returned status 404
 2.3.6-beta.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/aliyun/rum/com.aliyun.rum.gradle.plugin/2.3.6-beta.1/com.aliyun.rum.gradle.plugin-2.3.6-beta.1.jar returned status 404
+2.3.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/aliyun/rum/com.aliyun.rum.gradle.plugin/2.3.7/com.aliyun.rum.gradle.plugin-2.3.7.jar returned status 404
+2.3.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/aliyun/rum/com.aliyun.rum.gradle.plugin/2.3.8/com.aliyun.rum.gradle.plugin-2.3.8.jar returned status 404
+2.4.0-beta.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/aliyun/rum/com.aliyun.rum.gradle.plugin/2.4.0-beta.1/com.aliyun.rum.gradle.plugin-2.4.0-beta.1.jar returned status 404
