@@ -3,3 +3,6 @@
 0.28.1		2026-12-05T08:29:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/samuolis/domposable/domposable-rive-wasm-js/0.28.1/domposable-rive-wasm-js-0.28.1.jar returned status 404
 0.29.0		2026-12-05T08:29:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/samuolis/domposable/domposable-rive-wasm-js/0.29.0/domposable-rive-wasm-js-0.29.0.jar returned status 404
 0.30.0		2026-12-05T08:29:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/samuolis/domposable/domposable-rive-wasm-js/0.30.0/domposable-rive-wasm-js-0.30.0.jar returned status 404
+0.31.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/samuolis/domposable/domposable-rive-wasm-js/0.31.0/domposable-rive-wasm-js-0.31.0.jar returned status 404
+0.31.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/samuolis/domposable/domposable-rive-wasm-js/0.31.1/domposable-rive-wasm-js-0.31.1.jar returned status 404
+0.32.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/samuolis/domposable/domposable-rive-wasm-js/0.32.0/domposable-rive-wasm-js-0.32.0.jar returned status 404

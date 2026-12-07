@@ -1,3 +1,4 @@
 0.1.0		2026-07-24T16:32:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/yuroyami/kitecore-android/0.1.0/kitecore-android-0.1.0.jar returned status 404
 0.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/yuroyami/kitecore-android/0.2.0/kitecore-android-0.2.0.jar returned status 404
 0.3.0		2026-12-05T08:35:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/yuroyami/kitecore-android/0.3.0/kitecore-android-0.3.0.jar returned status 404
+0.3.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/yuroyami/kitecore-android/0.3.1/kitecore-android-0.3.1.jar returned status 404

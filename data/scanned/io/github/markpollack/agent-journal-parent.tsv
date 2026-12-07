@@ -15,3 +15,4 @@
 1.8.1		2026-08-24T21:13:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/markpollack/agent-journal-parent/1.8.1/agent-journal-parent-1.8.1.jar returned status 404
 1.8.2		2026-08-25T00:22:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/markpollack/agent-journal-parent/1.8.2/agent-journal-parent-1.8.2.jar returned status 404
 1.9.0		2026-08-25T20:59:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/markpollack/agent-journal-parent/1.9.0/agent-journal-parent-1.9.0.jar returned status 404
+2.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/markpollack/agent-journal-parent/2.0.0/agent-journal-parent-2.0.0.jar returned status 404

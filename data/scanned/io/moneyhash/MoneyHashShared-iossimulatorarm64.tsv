@@ -262,6 +262,7 @@ b4bc6b3			IOException: Tail request on https://maven-central.storage-download.go
 b4bc6b3	metadata	2025-07-08T10:43:53Z	
 b60c4e3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/moneyhash/MoneyHashShared-iossimulatorarm64/b60c4e3/MoneyHashShared-iossimulatorarm64-b60c4e3.jar returned status 404
 b60c4e3	metadata	2024-09-25T17:22:27Z	
+b77aafa			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/moneyhash/MoneyHashShared-iossimulatorarm64/b77aafa/MoneyHashShared-iossimulatorarm64-b77aafa.jar returned status 404
 b8d14b0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/moneyhash/MoneyHashShared-iossimulatorarm64/b8d14b0/MoneyHashShared-iossimulatorarm64-b8d14b0.jar returned status 404
 b8d14b0	metadata	2026-03-18T15:23:34Z	
 bb5b6bc			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/moneyhash/MoneyHashShared-iossimulatorarm64/bb5b6bc/MoneyHashShared-iossimulatorarm64-bb5b6bc.jar returned status 404

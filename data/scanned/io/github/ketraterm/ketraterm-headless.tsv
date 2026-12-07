@@ -2,3 +2,5 @@
 0.5.0		2026-11-09T13:20:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ketraterm/ketraterm-headless/0.5.0/ketraterm-headless-0.5.0.jar returned status 404
 1.0.0		2026-11-19T09:44:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ketraterm/ketraterm-headless/1.0.0/ketraterm-headless-1.0.0.jar returned status 404
 1.0.1		2026-11-19T09:44:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ketraterm/ketraterm-headless/1.0.1/ketraterm-headless-1.0.1.jar returned status 404
+1.0.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ketraterm/ketraterm-headless/1.0.2/ketraterm-headless-1.0.2.jar returned status 404
+1.0.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ketraterm/ketraterm-headless/1.0.3/ketraterm-headless-1.0.3.jar returned status 404

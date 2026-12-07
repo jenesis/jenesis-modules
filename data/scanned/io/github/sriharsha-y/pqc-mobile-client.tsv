@@ -4,6 +4,8 @@
 0.11.0		2026-06-11T09:10:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sriharsha-y/pqc-mobile-client/0.11.0/pqc-mobile-client-0.11.0.jar returned status 404
 0.12.0		2026-06-11T17:34:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sriharsha-y/pqc-mobile-client/0.12.0/pqc-mobile-client-0.12.0.jar returned status 404
 0.13.0		2026-12-05T08:31:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sriharsha-y/pqc-mobile-client/0.13.0/pqc-mobile-client-0.13.0.jar returned status 404
+0.14.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sriharsha-y/pqc-mobile-client/0.14.0/pqc-mobile-client-0.14.0.jar returned status 404
+0.15.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sriharsha-y/pqc-mobile-client/0.15.0/pqc-mobile-client-0.15.0.jar returned status 404
 0.3.0		2026-05-27T04:24:44Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sriharsha-y/pqc-mobile-client/0.3.0/pqc-mobile-client-0.3.0.jar returned status 404
 0.4.0		2026-05-28T08:41:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sriharsha-y/pqc-mobile-client/0.4.0/pqc-mobile-client-0.4.0.jar returned status 404
 0.5.0		2026-05-28T09:55:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sriharsha-y/pqc-mobile-client/0.5.0/pqc-mobile-client-0.5.0.jar returned status 404

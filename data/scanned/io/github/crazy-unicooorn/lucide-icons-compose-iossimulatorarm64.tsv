@@ -16,3 +16,4 @@
 1.77.0-1	metadata	2026-11-23T12:27:48Z	
 1.84.0-1		2026-12-05T08:17:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/crazy-unicooorn/lucide-icons-compose-iossimulatorarm64/1.84.0-1/lucide-icons-compose-iossimulatorarm64-1.84.0-1.jar returned status 404
 1.84.0-1	metadata	2026-12-05T08:17:34Z	
+1.88.0-1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/crazy-unicooorn/lucide-icons-compose-iossimulatorarm64/1.88.0-1/lucide-icons-compose-iossimulatorarm64-1.88.0-1.jar returned status 404

@@ -230,3 +230,7 @@
 8.6.1		2026-12-05T08:16:59Z	InvalidModuleDescriptorException: Unsupported major.minor version 71.0
 8.7		2026-12-05T08:17:00Z	InvalidModuleDescriptorException: Unsupported major.minor version 71.0
 8.7.1		2026-12-05T08:17:00Z	InvalidModuleDescriptorException: Unsupported major.minor version 71.0
+8.7.2			InvalidModuleDescriptorException: Unsupported major.minor version 71.0
+8.7.3			InvalidModuleDescriptorException: Unsupported major.minor version 71.0
+8.8.0			InvalidModuleDescriptorException: Unsupported major.minor version 71.0
+8.8.1			InvalidModuleDescriptorException: Unsupported major.minor version 71.0

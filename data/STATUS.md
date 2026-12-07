@@ -1,8 +1,8 @@
 # Crawl status
 
-- Updated: 2026-12-07T16:50:06.540350062Z
+- Updated: 2026-12-07T16:54:09.507128652Z
 - Sync mode: SKIPPED
-- This run: processed=18343, named=277, automatic=333, failed=3
+- This run: processed=20362, named=319, automatic=381, failed=15
 - Throughput: 8 coordinates/sec
 - Current chunk started: 2026-12-07T16:11:14.338686726Z
 - Last applied index chunk: 946

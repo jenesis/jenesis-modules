@@ -5,3 +5,4 @@
 0.2.1		2026-11-10T00:50:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/violateer/doc-template-parent/0.2.1/doc-template-parent-0.2.1.jar returned status 404
 0.3.0		2026-11-12T03:45:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/violateer/doc-template-parent/0.3.0/doc-template-parent-0.3.0.jar returned status 404
 0.3.0.1		2026-11-12T06:16:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/violateer/doc-template-parent/0.3.0.1/doc-template-parent-0.3.0.1.jar returned status 404
+0.3.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/violateer/doc-template-parent/0.3.1/doc-template-parent-0.3.1.jar returned status 404

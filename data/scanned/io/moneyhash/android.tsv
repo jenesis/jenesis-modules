@@ -167,6 +167,8 @@
 4.2.2-cp			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/moneyhash/android/4.2.2-cp/android-4.2.2-cp.jar returned status 404
 4.2.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/moneyhash/android/4.2.3/android-4.2.3.jar returned status 404
 4.2.3-cp			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/moneyhash/android/4.2.3-cp/android-4.2.3-cp.jar returned status 404
+4.2.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/moneyhash/android/4.2.4/android-4.2.4.jar returned status 404
+4.2.4-cp			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/moneyhash/android/4.2.4-cp/android-4.2.4-cp.jar returned status 404
 4055e54			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/moneyhash/android/4055e54/android-4055e54.jar returned status 404
 42a8239			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/moneyhash/android/42a8239/android-42a8239.jar returned status 404
 43568c6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/moneyhash/android/43568c6/android-43568c6.jar returned status 404

@@ -9,3 +9,4 @@
 2.8.0-rc1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/compevol/beast3/2.8.0-rc1/beast3-2.8.0-rc1.jar returned status 404
 2.8.0-rc2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/compevol/beast3/2.8.0-rc2/beast3-2.8.0-rc2.jar returned status 404
 2.8.0-rc3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/compevol/beast3/2.8.0-rc3/beast3-2.8.0-rc3.jar returned status 404
+2.8.0-rc4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/compevol/beast3/2.8.0-rc4/beast3-2.8.0-rc4.jar returned status 404

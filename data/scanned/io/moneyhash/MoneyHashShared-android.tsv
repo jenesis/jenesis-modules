@@ -262,6 +262,7 @@ b4bc6b3			IOException: Tail request on https://maven-central.storage-download.go
 b4bc6b3	debug-sources	2025-07-08T10:43:53Z	
 b60c4e3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/moneyhash/MoneyHashShared-android/b60c4e3/MoneyHashShared-android-b60c4e3.jar returned status 404
 b60c4e3	debug-sources	2024-09-25T17:21:50Z	
+b77aafa			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/moneyhash/MoneyHashShared-android/b77aafa/MoneyHashShared-android-b77aafa.jar returned status 404
 b8d14b0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/moneyhash/MoneyHashShared-android/b8d14b0/MoneyHashShared-android-b8d14b0.jar returned status 404
 b8d14b0	debug-sources	2026-03-18T15:23:33Z	
 bb5b6bc			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/moneyhash/MoneyHashShared-android/bb5b6bc/MoneyHashShared-android-bb5b6bc.jar returned status 404
