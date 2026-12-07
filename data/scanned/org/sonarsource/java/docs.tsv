@@ -97,3 +97,4 @@
 8.9.2.39294			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/sonarsource/java/docs/8.9.2.39294/docs-8.9.2.39294.jar returned status 404
 8.9.3.40165			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/sonarsource/java/docs/8.9.3.40165/docs-8.9.3.40165.jar returned status 404
 8.9.4.40912			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/sonarsource/java/docs/8.9.4.40912/docs-8.9.4.40912.jar returned status 404
+9.0.0.60184			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/sonarsource/java/docs/9.0.0.60184/docs-9.0.0.60184.jar returned status 404

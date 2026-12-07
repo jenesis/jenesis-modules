@@ -1,3 +1,4 @@
+10.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/apache/juneau/juneau-examples/10.0.0/juneau-examples-10.0.0.jar returned status 404
 6.4.0-incubating			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/apache/juneau/juneau-examples/6.4.0-incubating/juneau-examples-6.4.0-incubating.jar returned status 404
 7.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/apache/juneau/juneau-examples/7.0.0/juneau-examples-7.0.0.jar returned status 404
 7.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/apache/juneau/juneau-examples/7.0.1/juneau-examples-7.0.1.jar returned status 404

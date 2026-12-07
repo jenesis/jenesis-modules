@@ -55,6 +55,7 @@
 1.20.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/apache/flink/flink-state-backends/1.20.3/flink-state-backends-1.20.3.jar returned status 404
 1.20.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/apache/flink/flink-state-backends/1.20.4/flink-state-backends-1.20.4.jar returned status 404
 1.20.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/apache/flink/flink-state-backends/1.20.5/flink-state-backends-1.20.5.jar returned status 404
+1.20.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/apache/flink/flink-state-backends/1.20.6/flink-state-backends-1.20.6.jar returned status 404
 1.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/apache/flink/flink-state-backends/1.5.0/flink-state-backends-1.5.0.jar returned status 404
 1.5.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/apache/flink/flink-state-backends/1.5.1/flink-state-backends-1.5.1.jar returned status 404
 1.5.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/apache/flink/flink-state-backends/1.5.2/flink-state-backends-1.5.2.jar returned status 404
@@ -89,3 +90,4 @@
 2.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/apache/flink/flink-state-backends/2.2.0/flink-state-backends-2.2.0.jar returned status 404
 2.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/apache/flink/flink-state-backends/2.2.1/flink-state-backends-2.2.1.jar returned status 404
 2.3.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/apache/flink/flink-state-backends/2.3.0/flink-state-backends-2.3.0.jar returned status 404
+2.3.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/apache/flink/flink-state-backends/2.3.1/flink-state-backends-2.3.1.jar returned status 404

@@ -514,6 +514,7 @@
 0.3.16-dev0j+816d5ec	metadata	2026-12-05T09:18:24Z	
 0.3.16-dev0k+353f438		2026-12-05T09:18:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/template-for-kotlin-multiplatform-projects-macosarm64/0.3.16-dev0k+353f438/template-for-kotlin-multiplatform-projects-macosarm64-0.3.16-dev0k+353f438.jar returned status 404
 0.3.16-dev0k+353f438	metadata	2026-12-05T09:18:24Z	
+0.3.16-dev0l+300602f			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/template-for-kotlin-multiplatform-projects-macosarm64/0.3.16-dev0l+300602f/template-for-kotlin-multiplatform-projects-macosarm64-0.3.16-dev0l+300602f.jar returned status 404
 0.3.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/template-for-kotlin-multiplatform-projects-macosarm64/0.3.2/template-for-kotlin-multiplatform-projects-macosarm64-0.3.2.jar returned status 404
 0.3.2	metadata	2025-08-14T13:18:40Z	
 0.3.2-dev01+b3b533f			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/template-for-kotlin-multiplatform-projects-macosarm64/0.3.2-dev01+b3b533f/template-for-kotlin-multiplatform-projects-macosarm64-0.3.2-dev01+b3b533f.jar returned status 404

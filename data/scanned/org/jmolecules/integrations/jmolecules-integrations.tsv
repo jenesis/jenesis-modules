@@ -27,6 +27,7 @@
 0.31.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jmolecules/integrations/jmolecules-integrations/0.31.0/jmolecules-integrations-0.31.0.jar returned status 404
 0.32.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jmolecules/integrations/jmolecules-integrations/0.32.0/jmolecules-integrations-0.32.0.jar returned status 404
 0.33.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jmolecules/integrations/jmolecules-integrations/0.33.0/jmolecules-integrations-0.33.0.jar returned status 404
+0.34.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jmolecules/integrations/jmolecules-integrations/0.34.0/jmolecules-integrations-0.34.0.jar returned status 404
 0.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jmolecules/integrations/jmolecules-integrations/0.4.0/jmolecules-integrations-0.4.0.jar returned status 404
 0.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jmolecules/integrations/jmolecules-integrations/0.5.0/jmolecules-integrations-0.5.0.jar returned status 404
 0.6.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jmolecules/integrations/jmolecules-integrations/0.6.0/jmolecules-integrations-0.6.0.jar returned status 404

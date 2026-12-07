@@ -49,6 +49,7 @@
 2.19.5		2026-03-10T23:38:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/distribution/integ-test-zip/opensearch/2.19.5/opensearch-2.19.5.jar returned status 404
 2.19.6		2026-07-02T23:06:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/distribution/integ-test-zip/opensearch/2.19.6/opensearch-2.19.6.jar returned status 404
 2.19.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/distribution/integ-test-zip/opensearch/2.19.7/opensearch-2.19.7.jar returned status 404
+2.19.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/distribution/integ-test-zip/opensearch/2.19.8/opensearch-2.19.8.jar returned status 404
 2.2.0		2022-08-12T20:35:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/distribution/integ-test-zip/opensearch/2.2.0/opensearch-2.2.0.jar returned status 404
 2.2.1		2022-09-01T00:14:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/distribution/integ-test-zip/opensearch/2.2.1/opensearch-2.2.1.jar returned status 404
 2.3.0		2022-09-14T02:03:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/distribution/integ-test-zip/opensearch/2.3.0/opensearch-2.3.0.jar returned status 404
@@ -64,6 +65,7 @@
 3.0.0-beta1		2025-04-23T03:36:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/distribution/integ-test-zip/opensearch/3.0.0-beta1/opensearch-3.0.0-beta1.jar returned status 404
 3.1.0		2025-06-24T21:12:16Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/distribution/integ-test-zip/opensearch/3.1.0/opensearch-3.1.0.jar returned status 404
 3.10.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/distribution/integ-test-zip/opensearch/3.10.0/opensearch-3.10.0.jar returned status 404
+3.10.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/distribution/integ-test-zip/opensearch/3.10.1/opensearch-3.10.1.jar returned status 404
 3.2.0		2025-08-19T22:56:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/distribution/integ-test-zip/opensearch/3.2.0/opensearch-3.2.0.jar returned status 404
 3.3.0		2025-10-14T22:06:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/distribution/integ-test-zip/opensearch/3.3.0/opensearch-3.3.0.jar returned status 404
 3.3.1		2025-10-22T19:29:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/distribution/integ-test-zip/opensearch/3.3.1/opensearch-3.3.1.jar returned status 404

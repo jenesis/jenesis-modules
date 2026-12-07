@@ -513,6 +513,7 @@
 5.26.31			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/neo4j/neo4j-community/5.26.31/neo4j-community-5.26.31.jar returned status 404
 5.26.32			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/neo4j/neo4j-community/5.26.32/neo4j-community-5.26.32.jar returned status 404
 5.26.33			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/neo4j/neo4j-community/5.26.33/neo4j-community-5.26.33.jar returned status 404
+5.26.34			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/neo4j/neo4j-community/5.26.34/neo4j-community-5.26.34.jar returned status 404
 5.26.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/neo4j/neo4j-community/5.26.4/neo4j-community-5.26.4.jar returned status 404
 5.26.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/neo4j/neo4j-community/5.26.5/neo4j-community-5.26.5.jar returned status 404
 5.26.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/neo4j/neo4j-community/5.26.6/neo4j-community-5.26.6.jar returned status 404

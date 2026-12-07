@@ -49,6 +49,7 @@
 2.19.5		2026-03-10T23:38:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/wildfly/2.19.5/wildfly-2.19.5.jar returned status 404
 2.19.6		2026-07-02T23:06:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/wildfly/2.19.6/wildfly-2.19.6.jar returned status 404
 2.19.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/wildfly/2.19.7/wildfly-2.19.7.jar returned status 404
+2.19.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/wildfly/2.19.8/wildfly-2.19.8.jar returned status 404
 2.2.0		2022-08-12T20:34:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/wildfly/2.2.0/wildfly-2.2.0.jar returned status 404
 2.2.1		2022-09-01T00:14:29Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/wildfly/2.2.1/wildfly-2.2.1.jar returned status 404
 2.3.0		2022-09-14T02:03:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/wildfly/2.3.0/wildfly-2.3.0.jar returned status 404
@@ -64,6 +65,7 @@
 3.0.0-beta1		2025-04-23T03:36:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/wildfly/3.0.0-beta1/wildfly-3.0.0-beta1.jar returned status 404
 3.1.0		2025-06-24T21:12:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/wildfly/3.1.0/wildfly-3.1.0.jar returned status 404
 3.10.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/wildfly/3.10.0/wildfly-3.10.0.jar returned status 404
+3.10.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/wildfly/3.10.1/wildfly-3.10.1.jar returned status 404
 3.2.0		2025-08-19T22:56:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/wildfly/3.2.0/wildfly-3.2.0.jar returned status 404
 3.3.0		2025-10-14T22:06:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/wildfly/3.3.0/wildfly-3.3.0.jar returned status 404
 3.3.1		2025-10-22T19:29:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opensearch/wildfly/3.3.1/wildfly-3.3.1.jar returned status 404

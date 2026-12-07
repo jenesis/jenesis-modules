@@ -20,3 +20,4 @@
 0.3.16-dev0j+816d5ec	metadata	2026-12-05T09:18:28Z	
 0.3.16-dev0k+353f438		2026-12-05T09:18:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/template-for-kotlin-multiplatform-projects-watchosdevicearm64/0.3.16-dev0k+353f438/template-for-kotlin-multiplatform-projects-watchosdevicearm64-0.3.16-dev0k+353f438.jar returned status 404
 0.3.16-dev0k+353f438	metadata	2026-12-05T09:18:28Z	
+0.3.16-dev0l+300602f			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/template-for-kotlin-multiplatform-projects-watchosdevicearm64/0.3.16-dev0l+300602f/template-for-kotlin-multiplatform-projects-watchosdevicearm64-0.3.16-dev0l+300602f.jar returned status 404
