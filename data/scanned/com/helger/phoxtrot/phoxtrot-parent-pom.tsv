@@ -1,3 +1,8 @@
 0.1.0		2026-11-10T07:39:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/helger/phoxtrot/phoxtrot-parent-pom/0.1.0/phoxtrot-parent-pom-0.1.0.jar returned status 404
 0.2.0		2026-11-14T22:36:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/helger/phoxtrot/phoxtrot-parent-pom/0.2.0/phoxtrot-parent-pom-0.2.0.jar returned status 404
 0.3.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/helger/phoxtrot/phoxtrot-parent-pom/0.3.0/phoxtrot-parent-pom-0.3.0.jar returned status 404
+0.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/helger/phoxtrot/phoxtrot-parent-pom/0.4.0/phoxtrot-parent-pom-0.4.0.jar returned status 404
+0.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/helger/phoxtrot/phoxtrot-parent-pom/0.5.0/phoxtrot-parent-pom-0.5.0.jar returned status 404
+0.5.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/helger/phoxtrot/phoxtrot-parent-pom/0.5.1/phoxtrot-parent-pom-0.5.1.jar returned status 404
+0.5.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/helger/phoxtrot/phoxtrot-parent-pom/0.5.2/phoxtrot-parent-pom-0.5.2.jar returned status 404
+0.6.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/helger/phoxtrot/phoxtrot-parent-pom/0.6.0/phoxtrot-parent-pom-0.6.0.jar returned status 404

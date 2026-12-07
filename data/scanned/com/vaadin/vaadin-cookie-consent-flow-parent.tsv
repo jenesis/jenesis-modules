@@ -40,6 +40,8 @@
 14.14.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/14.14.0/vaadin-cookie-consent-flow-parent-14.14.0.jar returned status 404
 14.14.0-beta1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/14.14.0-beta1/vaadin-cookie-consent-flow-parent-14.14.0-beta1.jar returned status 404
 14.14.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/14.14.1/vaadin-cookie-consent-flow-parent-14.14.1.jar returned status 404
+14.14.10			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/14.14.10/vaadin-cookie-consent-flow-parent-14.14.10.jar returned status 404
+14.14.11			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/14.14.11/vaadin-cookie-consent-flow-parent-14.14.11.jar returned status 404
 14.14.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/14.14.2/vaadin-cookie-consent-flow-parent-14.14.2.jar returned status 404
 14.14.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/14.14.3/vaadin-cookie-consent-flow-parent-14.14.3.jar returned status 404
 14.14.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/14.14.4/vaadin-cookie-consent-flow-parent-14.14.4.jar returned status 404
@@ -307,6 +309,8 @@
 23.6.18			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/23.6.18/vaadin-cookie-consent-flow-parent-23.6.18.jar returned status 404
 23.6.19			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/23.6.19/vaadin-cookie-consent-flow-parent-23.6.19.jar returned status 404
 23.6.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/23.6.2/vaadin-cookie-consent-flow-parent-23.6.2.jar returned status 404
+23.6.20			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/23.6.20/vaadin-cookie-consent-flow-parent-23.6.20.jar returned status 404
+23.6.21			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/23.6.21/vaadin-cookie-consent-flow-parent-23.6.21.jar returned status 404
 23.6.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/23.6.3/vaadin-cookie-consent-flow-parent-23.6.3.jar returned status 404
 23.6.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/23.6.4/vaadin-cookie-consent-flow-parent-23.6.4.jar returned status 404
 23.6.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/23.6.5/vaadin-cookie-consent-flow-parent-23.6.5.jar returned status 404
@@ -356,6 +360,7 @@
 24.10.12		2026-10-19T06:22:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.10.12/vaadin-cookie-consent-flow-parent-24.10.12.jar returned status 404
 24.10.13			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.10.13/vaadin-cookie-consent-flow-parent-24.10.13.jar returned status 404
 24.10.14			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.10.14/vaadin-cookie-consent-flow-parent-24.10.14.jar returned status 404
+24.10.15			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.10.15/vaadin-cookie-consent-flow-parent-24.10.15.jar returned status 404
 24.10.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.10.2/vaadin-cookie-consent-flow-parent-24.10.2.jar returned status 404
 24.10.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.10.3/vaadin-cookie-consent-flow-parent-24.10.3.jar returned status 404
 24.10.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.10.4/vaadin-cookie-consent-flow-parent-24.10.4.jar returned status 404
@@ -419,7 +424,9 @@
 24.4.26		2026-10-19T06:32:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.4.26/vaadin-cookie-consent-flow-parent-24.4.26.jar returned status 404
 24.4.27			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.4.27/vaadin-cookie-consent-flow-parent-24.4.27.jar returned status 404
 24.4.28			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.4.28/vaadin-cookie-consent-flow-parent-24.4.28.jar returned status 404
+24.4.29			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.4.29/vaadin-cookie-consent-flow-parent-24.4.29.jar returned status 404
 24.4.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.4.3/vaadin-cookie-consent-flow-parent-24.4.3.jar returned status 404
+24.4.30			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.4.30/vaadin-cookie-consent-flow-parent-24.4.30.jar returned status 404
 24.4.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.4.4/vaadin-cookie-consent-flow-parent-24.4.4.jar returned status 404
 24.4.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.4.5/vaadin-cookie-consent-flow-parent-24.4.5.jar returned status 404
 24.4.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.4.6/vaadin-cookie-consent-flow-parent-24.4.6.jar returned status 404
@@ -467,6 +474,8 @@
 24.7.18			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.7.18/vaadin-cookie-consent-flow-parent-24.7.18.jar returned status 404
 24.7.19			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.7.19/vaadin-cookie-consent-flow-parent-24.7.19.jar returned status 404
 24.7.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.7.2/vaadin-cookie-consent-flow-parent-24.7.2.jar returned status 404
+24.7.20			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.7.20/vaadin-cookie-consent-flow-parent-24.7.20.jar returned status 404
+24.7.21			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.7.21/vaadin-cookie-consent-flow-parent-24.7.21.jar returned status 404
 24.7.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.7.3/vaadin-cookie-consent-flow-parent-24.7.3.jar returned status 404
 24.7.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.7.4/vaadin-cookie-consent-flow-parent-24.7.4.jar returned status 404
 24.7.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.7.5/vaadin-cookie-consent-flow-parent-24.7.5.jar returned status 404
@@ -516,6 +525,7 @@
 24.9.24		2026-10-19T06:22:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.9.24/vaadin-cookie-consent-flow-parent-24.9.24.jar returned status 404
 24.9.25			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.9.25/vaadin-cookie-consent-flow-parent-24.9.25.jar returned status 404
 24.9.26			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.9.26/vaadin-cookie-consent-flow-parent-24.9.26.jar returned status 404
+24.9.27			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.9.27/vaadin-cookie-consent-flow-parent-24.9.27.jar returned status 404
 24.9.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.9.3/vaadin-cookie-consent-flow-parent-24.9.3.jar returned status 404
 24.9.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.9.4/vaadin-cookie-consent-flow-parent-24.9.4.jar returned status 404
 24.9.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-cookie-consent-flow-parent/24.9.5/vaadin-cookie-consent-flow-parent-24.9.5.jar returned status 404

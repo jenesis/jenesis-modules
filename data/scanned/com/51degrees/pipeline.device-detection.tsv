@@ -513,3 +513,4 @@
 4.5.97		2026-08-25T03:56:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/51degrees/pipeline.device-detection/4.5.97/pipeline.device-detection-4.5.97.jar returned status 404
 4.5.98		2026-08-28T06:49:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/51degrees/pipeline.device-detection/4.5.98/pipeline.device-detection-4.5.98.jar returned status 404
 4.5.99		2026-08-30T03:43:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/51degrees/pipeline.device-detection/4.5.99/pipeline.device-detection-4.5.99.jar returned status 404
+4.6.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/51degrees/pipeline.device-detection/4.6.2/pipeline.device-detection-4.6.2.jar returned status 404

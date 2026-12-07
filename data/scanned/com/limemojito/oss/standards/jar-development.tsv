@@ -66,6 +66,7 @@
 17.0.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/limemojito/oss/standards/jar-development/17.0.9/jar-development-17.0.9.jar returned status 404
 18.0.282		2026-07-02T05:04:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/limemojito/oss/standards/jar-development/18.0.282/jar-development-18.0.282.jar returned status 404
 18.0.300		2026-07-03T01:47:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/limemojito/oss/standards/jar-development/18.0.300/jar-development-18.0.300.jar returned status 404
+18.0.371			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/limemojito/oss/standards/jar-development/18.0.371/jar-development-18.0.371.jar returned status 404
 2.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/limemojito/oss/standards/jar-development/2.0.0/jar-development-2.0.0.jar returned status 404
 2.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/limemojito/oss/standards/jar-development/2.5.0/jar-development-2.5.0.jar returned status 404
 2.5.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/limemojito/oss/standards/jar-development/2.5.1/jar-development-2.5.1.jar returned status 404

@@ -179,6 +179,8 @@
 23.6.18			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/23.6.18/vaadin-material-theme-flow-parent-23.6.18.jar returned status 404
 23.6.19			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/23.6.19/vaadin-material-theme-flow-parent-23.6.19.jar returned status 404
 23.6.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/23.6.2/vaadin-material-theme-flow-parent-23.6.2.jar returned status 404
+23.6.20			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/23.6.20/vaadin-material-theme-flow-parent-23.6.20.jar returned status 404
+23.6.21			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/23.6.21/vaadin-material-theme-flow-parent-23.6.21.jar returned status 404
 23.6.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/23.6.3/vaadin-material-theme-flow-parent-23.6.3.jar returned status 404
 23.6.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/23.6.4/vaadin-material-theme-flow-parent-23.6.4.jar returned status 404
 23.6.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/23.6.5/vaadin-material-theme-flow-parent-23.6.5.jar returned status 404
@@ -228,6 +230,7 @@
 24.10.12		2026-10-19T06:22:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.10.12/vaadin-material-theme-flow-parent-24.10.12.jar returned status 404
 24.10.13			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.10.13/vaadin-material-theme-flow-parent-24.10.13.jar returned status 404
 24.10.14			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.10.14/vaadin-material-theme-flow-parent-24.10.14.jar returned status 404
+24.10.15			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.10.15/vaadin-material-theme-flow-parent-24.10.15.jar returned status 404
 24.10.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.10.2/vaadin-material-theme-flow-parent-24.10.2.jar returned status 404
 24.10.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.10.3/vaadin-material-theme-flow-parent-24.10.3.jar returned status 404
 24.10.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.10.4/vaadin-material-theme-flow-parent-24.10.4.jar returned status 404
@@ -291,7 +294,9 @@
 24.4.26		2026-10-19T06:32:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.4.26/vaadin-material-theme-flow-parent-24.4.26.jar returned status 404
 24.4.27			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.4.27/vaadin-material-theme-flow-parent-24.4.27.jar returned status 404
 24.4.28			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.4.28/vaadin-material-theme-flow-parent-24.4.28.jar returned status 404
+24.4.29			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.4.29/vaadin-material-theme-flow-parent-24.4.29.jar returned status 404
 24.4.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.4.3/vaadin-material-theme-flow-parent-24.4.3.jar returned status 404
+24.4.30			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.4.30/vaadin-material-theme-flow-parent-24.4.30.jar returned status 404
 24.4.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.4.4/vaadin-material-theme-flow-parent-24.4.4.jar returned status 404
 24.4.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.4.5/vaadin-material-theme-flow-parent-24.4.5.jar returned status 404
 24.4.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.4.6/vaadin-material-theme-flow-parent-24.4.6.jar returned status 404
@@ -339,6 +344,8 @@
 24.7.18			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.7.18/vaadin-material-theme-flow-parent-24.7.18.jar returned status 404
 24.7.19			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.7.19/vaadin-material-theme-flow-parent-24.7.19.jar returned status 404
 24.7.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.7.2/vaadin-material-theme-flow-parent-24.7.2.jar returned status 404
+24.7.20			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.7.20/vaadin-material-theme-flow-parent-24.7.20.jar returned status 404
+24.7.21			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.7.21/vaadin-material-theme-flow-parent-24.7.21.jar returned status 404
 24.7.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.7.3/vaadin-material-theme-flow-parent-24.7.3.jar returned status 404
 24.7.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.7.4/vaadin-material-theme-flow-parent-24.7.4.jar returned status 404
 24.7.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.7.5/vaadin-material-theme-flow-parent-24.7.5.jar returned status 404
@@ -388,6 +395,7 @@
 24.9.24		2026-10-19T06:22:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.9.24/vaadin-material-theme-flow-parent-24.9.24.jar returned status 404
 24.9.25			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.9.25/vaadin-material-theme-flow-parent-24.9.25.jar returned status 404
 24.9.26			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.9.26/vaadin-material-theme-flow-parent-24.9.26.jar returned status 404
+24.9.27			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.9.27/vaadin-material-theme-flow-parent-24.9.27.jar returned status 404
 24.9.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.9.3/vaadin-material-theme-flow-parent-24.9.3.jar returned status 404
 24.9.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.9.4/vaadin-material-theme-flow-parent-24.9.4.jar returned status 404
 24.9.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-material-theme-flow-parent/24.9.5/vaadin-material-theme-flow-parent-24.9.5.jar returned status 404

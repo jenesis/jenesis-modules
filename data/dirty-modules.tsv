@@ -304,3 +304,9 @@ zlink.stream.connector
 zlink.http.client
 cn.buildify.bundle.api
 com.profesorfalken.wmi4java
+com.libdbm.bigdata
+com.libdbm.compress
+com.exodius_software.stepdoc.core
+com.exodius_software.stepdoc.annotations
+com.qucelerate.aigateway
+iofairy.functional

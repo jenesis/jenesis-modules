@@ -97,6 +97,7 @@
 23.6.15			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/23.6.15/flow-plugins-23.6.15.jar returned status 404
 23.6.16			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/23.6.16/flow-plugins-23.6.16.jar returned status 404
 23.6.17			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/23.6.17/flow-plugins-23.6.17.jar returned status 404
+23.6.18			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/23.6.18/flow-plugins-23.6.18.jar returned status 404
 23.6.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/23.6.2/flow-plugins-23.6.2.jar returned status 404
 23.6.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/23.6.3/flow-plugins-23.6.3.jar returned status 404
 23.6.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/23.6.4/flow-plugins-23.6.4.jar returned status 404
@@ -165,6 +166,7 @@
 24.10.16			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.10.16/flow-plugins-24.10.16.jar returned status 404
 24.10.17			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.10.17/flow-plugins-24.10.17.jar returned status 404
 24.10.18			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.10.18/flow-plugins-24.10.18.jar returned status 404
+24.10.19			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.10.19/flow-plugins-24.10.19.jar returned status 404
 24.10.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.10.2/flow-plugins-24.10.2.jar returned status 404
 24.10.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.10.3/flow-plugins-24.10.3.jar returned status 404
 24.10.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.10.4/flow-plugins-24.10.4.jar returned status 404
@@ -226,6 +228,7 @@
 24.4.20			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.4.20/flow-plugins-24.4.20.jar returned status 404
 24.4.21			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.4.21/flow-plugins-24.4.21.jar returned status 404
 24.4.22			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.4.22/flow-plugins-24.4.22.jar returned status 404
+24.4.23			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.4.23/flow-plugins-24.4.23.jar returned status 404
 24.4.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.4.3/flow-plugins-24.4.3.jar returned status 404
 24.4.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.4.4/flow-plugins-24.4.4.jar returned status 404
 24.4.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.4.5/flow-plugins-24.4.5.jar returned status 404
@@ -280,6 +283,8 @@
 24.7.19			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.7.19/flow-plugins-24.7.19.jar returned status 404
 24.7.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.7.2/flow-plugins-24.7.2.jar returned status 404
 24.7.20			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.7.20/flow-plugins-24.7.20.jar returned status 404
+24.7.21			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.7.21/flow-plugins-24.7.21.jar returned status 404
+24.7.22			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.7.22/flow-plugins-24.7.22.jar returned status 404
 24.7.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.7.3/flow-plugins-24.7.3.jar returned status 404
 24.7.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.7.4/flow-plugins-24.7.4.jar returned status 404
 24.7.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.7.5/flow-plugins-24.7.5.jar returned status 404
@@ -336,6 +341,7 @@
 24.9.30			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.9.30/flow-plugins-24.9.30.jar returned status 404
 24.9.31			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.9.31/flow-plugins-24.9.31.jar returned status 404
 24.9.32			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.9.32/flow-plugins-24.9.32.jar returned status 404
+24.9.33			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.9.33/flow-plugins-24.9.33.jar returned status 404
 24.9.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.9.4/flow-plugins-24.9.4.jar returned status 404
 24.9.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.9.5/flow-plugins-24.9.5.jar returned status 404
 24.9.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/24.9.6/flow-plugins-24.9.6.jar returned status 404
@@ -428,7 +434,11 @@
 25.3.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/25.3.5/flow-plugins-25.3.5.jar returned status 404
 25.3.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/25.3.6/flow-plugins-25.3.6.jar returned status 404
 25.3.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/25.3.7/flow-plugins-25.3.7.jar returned status 404
+25.3.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/25.3.8/flow-plugins-25.3.8.jar returned status 404
+25.3.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/25.3.9/flow-plugins-25.3.9.jar returned status 404
 25.4.0-beta1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/25.4.0-beta1/flow-plugins-25.4.0-beta1.jar returned status 404
+25.4.0-beta2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/25.4.0-beta2/flow-plugins-25.4.0-beta2.jar returned status 404
+25.4.0-rc1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/25.4.0-rc1/flow-plugins-25.4.0-rc1.jar returned status 404
 7.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/7.0.0/flow-plugins-7.0.0.jar returned status 404
 7.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/7.0.1/flow-plugins-7.0.1.jar returned status 404
 7.0.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/flow-plugins/7.0.2/flow-plugins-7.0.2.jar returned status 404
