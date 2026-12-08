@@ -1,3 +1,4 @@
+v2-rev20261011-2.9.3	automatic	com.google.apis	google-api-services-retail
 v2-rev20261011-2.9.2	automatic	com.google.apis	google-api-services-retail
 v2-rev20261011-2.0.0	automatic	com.google.apis	google-api-services-retail
 v2-rev20260813-2.0.0	automatic	com.google.apis	google-api-services-retail
@@ -135,6 +136,7 @@ v2-rev20210226-1.31.0	automatic	com.google.apis	google-api-services-retail
 v2-rev20210212-1.31.0	automatic	com.google.apis	google-api-services-retail
 v2-rev20210205-1.31.0	automatic	com.google.apis	google-api-services-retail
 v2-rev20210129-1.31.0	automatic	com.google.apis	google-api-services-retail
+v2beta-rev20261011-2.9.3	automatic	com.google.apis	google-api-services-retail
 v2beta-rev20261011-2.9.2	automatic	com.google.apis	google-api-services-retail
 v2beta-rev20261011-2.0.0	automatic	com.google.apis	google-api-services-retail
 v2beta-rev20260813-2.0.0	automatic	com.google.apis	google-api-services-retail
@@ -279,6 +281,7 @@ v2beta-rev20210226-1.31.0	automatic	com.google.apis	google-api-services-retail
 v2beta-rev20210212-1.31.0	automatic	com.google.apis	google-api-services-retail
 v2beta-rev20210205-1.31.0	automatic	com.google.apis	google-api-services-retail
 v2beta-rev20210129-1.31.0	automatic	com.google.apis	google-api-services-retail
+v2alpha-rev20261011-2.9.3	automatic	com.google.apis	google-api-services-retail
 v2alpha-rev20261011-2.9.2	automatic	com.google.apis	google-api-services-retail
 v2alpha-rev20261011-2.0.0	automatic	com.google.apis	google-api-services-retail
 v2alpha-rev20260920-2.0.0	automatic	com.google.apis	google-api-services-retail

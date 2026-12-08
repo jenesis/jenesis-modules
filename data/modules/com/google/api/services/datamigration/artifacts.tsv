@@ -1,3 +1,4 @@
+v1-rev20261103-2.9.3	automatic	com.google.apis	google-api-services-datamigration
 v1-rev20261103-2.9.2	automatic	com.google.apis	google-api-services-datamigration
 v1-rev20261015-2.9.2	automatic	com.google.apis	google-api-services-datamigration
 v1-rev20261015-2.0.0	automatic	com.google.apis	google-api-services-datamigration
@@ -102,6 +103,7 @@ v1-rev20210506-1.31.0	automatic	com.google.apis	google-api-services-datamigratio
 v1-rev20210413-1.31.0	automatic	com.google.apis	google-api-services-datamigration
 v1-rev20210317-1.31.0	automatic	com.google.apis	google-api-services-datamigration
 v1-rev20210307-1.31.0	automatic	com.google.apis	google-api-services-datamigration
+v1beta1-rev20260718-2.9.3	automatic	com.google.apis	google-api-services-datamigration
 v1beta1-rev20260718-2.9.2	automatic	com.google.apis	google-api-services-datamigration
 v1beta1-rev20260718-2.0.0	automatic	com.google.apis	google-api-services-datamigration
 v1beta1-rev20260511-2.0.0	automatic	com.google.apis	google-api-services-datamigration
