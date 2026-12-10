@@ -1,6 +1,6 @@
 # Module ownership drifters
 
-Generated 2026-12-09. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
+Generated 2026-12-10. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
 
 | Category | Unresolved | Resolved via owners.tsv |
 |---|---:|---:|
@@ -1538,7 +1538,7 @@ com.fasterxml.jackson.dataformat.cbor  [fork: keep `com.fasterxml.jackson.datafo
   A * com.fasterxml.jackson.dataformat     2017-10..2026-11 2.21.9               |.===================|
   R   net.snowflake                        2023-06..2026-12 4.4.7                |............========|
   ?   software.amazon.glue                 2026-10..2026-11 3.0.0                |...................=|
-  R   org.apache.dolphinscheduler          2025-03..2026-09 3.4.3                |................====|
+  R   org.apache.dolphinscheduler          2025-03..2026-09 3.4.3                |................===.|
   R   org.eclipse.ditto                    2022-03..2026-08 1.2.3                |..........=========.|
   R   com.amazonaws                        2020-09..2025-12 1.12.797             |.......===========..|
     + 18 more: org.apache.jackrabbit, software.amazon.neptune, org.elasticsearch.plugin, com.hazelcast.jet, org.duracloud, org.alluxio, org.apache.beam, com.liferay.portal, io.kestra.plugin, org.apache.flink, edu.internet2.middleware.grouper, org.apache.pinot, (+6 more)
@@ -2144,7 +2144,7 @@ org.locationtech.jts  [fork: keep `org.locationtech.jts`, `org.datasyslab` still
   ?   org.datasyslab                       2026-09..2026-09 1.21.0-datasyslab-1  |...................=|
 com.dlsc.atlantafx.themes  [fork: keep `com.dlsc.atlantafx`, `io.xpipe` still publishes the name]
   ? * com.dlsc.atlantafx                   2026-05..2026-05 1.9.0                |..................=.|
-  ?   io.xpipe                             2026-09..2026-09 1.9.1                |...................=|
+  ?   io.xpipe                             2026-09..2026-09 1.9.1                |..................=.|
 org.hsqldb  [fork: keep `org.hsqldb`, `io.synclite` still publishes the name]
   A * org.hsqldb                           2021-04..2024-11 2.7.4                |........========....|
   ?   io.synclite                          2026-07..2026-09 1.1.0                |..................=.|
@@ -2680,7 +2680,7 @@ org.springdoc.openapi.ui  [owned by `org.springdoc`; 3 other group(s) shade the 
 org.springdoc.openapi.webflux.core  [owned by `org.springdoc`; 2 other group(s) shade the name]
   A * org.springdoc                        2020-12..2026-11 2.10.1               |.......=============|
   ?   io.github.vpelikh                    2026-06..2026-08 5.1.0                |..................=.|
-  R   io.github.lisi9988                   2025-08..2025-12 2.8.14               |.................=..|
+  R   io.github.lisi9988                   2025-08..2025-12 2.8.14               |................==..|
 org.springdoc.openapi.webflux.scalar  [owned by `org.springdoc`; 2 other group(s) shade the name]
   A * org.springdoc                        2025-09..2026-11 2.10.1               |.................===|
   ?   io.github.vpelikh                    2026-06..2026-08 5.1.0                |..................=.|
@@ -2688,7 +2688,7 @@ org.springdoc.openapi.webflux.scalar  [owned by `org.springdoc`; 2 other group(s
 org.springdoc.openapi.webflux.ui  [owned by `org.springdoc`; 2 other group(s) shade the name]
   A * org.springdoc                        2020-12..2026-11 2.10.1               |.......=============|
   ?   io.github.vpelikh                    2026-06..2026-08 5.1.0                |..................=.|
-  R   io.github.lisi9988                   2025-08..2025-12 2.8.14               |.................=..|
+  R   io.github.lisi9988                   2025-08..2025-12 2.8.14               |................==..|
 org.springdoc.openapi.webmvc.core  [owned by `org.springdoc`; 2 other group(s) shade the name]
   A * org.springdoc                        2020-12..2026-11 2.10.1               |.......=============|
   ?   io.github.vpelikh                    2026-06..2026-08 5.1.0                |..................=.|
@@ -2863,31 +2863,31 @@ io.vertx.codegen.api  [owned by `io.vertx`; 1 other group(s) shade the name]
   ?   io.smallrye.reactive                 2026-09..2026-09 4.0.2                |...................=|
 com.apollographql.apollo.tooling  [owned by `com.apollographql.apollo`; 1 other group(s) shade the name]
   ? * com.apollographql.apollo             2024-07..2026-10 4.4.4                |..............======|
-  ?   no.beint.apollo                      2026-09..2026-09 5.1.0-beint.2        |...................=|
+  ?   no.beint.apollo                      2026-09..2026-09 5.1.0-beint.2        |..................=.|
 com.apollographql.apollo.runtime  [owned by `com.apollographql.apollo`; 1 other group(s) shade the name]
   ? * com.apollographql.apollo             2024-07..2026-10 4.4.4                |..............======|
-  ?   no.beint.apollo                      2026-09..2026-09 5.1.0-beint.2        |...................=|
+  ?   no.beint.apollo                      2026-09..2026-09 5.1.0-beint.2        |..................=.|
 com.apollographql.apollo.cache.normalized.api  [owned by `com.apollographql.apollo`; 1 other group(s) shade the name]
   ? * com.apollographql.apollo             2024-07..2026-10 4.4.4                |..............======|
-  ?   no.beint.apollo                      2026-09..2026-09 5.1.0-beint.2        |...................=|
+  ?   no.beint.apollo                      2026-09..2026-09 5.1.0-beint.2        |..................=.|
 com.apollographql.apollo.mpp  [owned by `com.apollographql.apollo`; 1 other group(s) shade the name]
   ? * com.apollographql.apollo             2024-07..2026-10 4.4.4                |..............======|
-  ?   no.beint.apollo                      2026-09..2026-09 5.1.0-beint.2        |...................=|
+  ?   no.beint.apollo                      2026-09..2026-09 5.1.0-beint.2        |..................=.|
 com.apollographql.apollo.gradle  [owned by `com.apollographql.apollo`; 1 other group(s) shade the name]
   ? * com.apollographql.apollo             2024-07..2026-10 4.4.4                |..............======|
-  ?   no.beint.apollo                      2026-09..2026-09 5.1.0-beint.2        |...................=|
+  ?   no.beint.apollo                      2026-09..2026-09 5.1.0-beint.2        |..................=.|
 com.apollographql.apollo.ast  [owned by `com.apollographql.apollo`; 1 other group(s) shade the name]
   ? * com.apollographql.apollo             2024-07..2026-10 4.4.4                |..............======|
-  ?   no.beint.apollo                      2026-09..2026-09 5.1.0-beint.2        |...................=|
+  ?   no.beint.apollo                      2026-09..2026-09 5.1.0-beint.2        |..................=.|
 com.apollographql.apollo.compiler  [owned by `com.apollographql.apollo`; 1 other group(s) shade the name]
   ? * com.apollographql.apollo             2024-07..2026-10 4.4.4                |..............======|
-  ?   no.beint.apollo                      2026-09..2026-09 5.1.0-beint.2        |...................=|
+  ?   no.beint.apollo                      2026-09..2026-09 5.1.0-beint.2        |..................=.|
 com.apollographql.apollo.api  [owned by `com.apollographql.apollo`; 1 other group(s) shade the name]
   ? * com.apollographql.apollo             2024-07..2026-10 4.4.4                |..............======|
-  ?   no.beint.apollo                      2026-09..2026-09 5.1.0-beint.2        |...................=|
+  ?   no.beint.apollo                      2026-09..2026-09 5.1.0-beint.2        |..................=.|
 com.apollographql.apollo.annotations  [owned by `com.apollographql.apollo`; 1 other group(s) shade the name]
   ? * com.apollographql.apollo             2024-07..2026-10 4.4.4                |..............======|
-  ?   no.beint.apollo                      2026-09..2026-09 5.1.0-beint.2        |...................=|
+  ?   no.beint.apollo                      2026-09..2026-09 5.1.0-beint.2        |..................=.|
 com.github.jknack.handlebars  [owned by `com.github.jknack`; 3 other group(s) shade the name]
   A * com.github.jknack                    2024-03..2026-10 4.5.8                |..............======|
   R   org.craftercms                       2026-04..2026-10 4.7.10               |..................==|
@@ -2921,7 +2921,7 @@ org.tinylog.impl  [owned by `org.tinylog`; 1 other group(s) shade the name]
   ?   cn.enaium.cafully                    2023-02..2023-03 1.1.1                |............=.......|
 com.apollographql.apollo.gradle.tasks  [owned by `com.apollographql.apollo`; 1 other group(s) shade the name]
   ? * com.apollographql.apollo             2025-06..2026-09 5.2.0                |................====|
-  ?   no.beint.apollo                      2026-09..2026-09 5.1.0-beint.2        |...................=|
+  ?   no.beint.apollo                      2026-09..2026-09 5.1.0-beint.2        |..................=.|
 io.vavr.test  [owned by `io.vavr`; 1 other group(s) shade the name]
   ? * io.vavr                              2017-11..2026-09 1.0.0                |..==================|
   ?   com.guizmaii                         2026-09..2026-09 1.0.1                |...................=|
@@ -3171,22 +3171,22 @@ tuweni.units  [owned by `org.apache.tuweni` (groupId minus two segments is the m
   ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |................=...|
   ?   io.tmio                              2023-05..2023-07 2.4.2                |............=.......|
 mosaic.animation  [owned by `com.jakewharton.mosaic` (groupId minus two segments is the module prefix); 1 other group(s) shade the name]
-  ? * com.jakewharton.mosaic               2025-08..2025-08 0.18.0               |.................=..|
+  ? * com.jakewharton.mosaic               2025-08..2025-08 0.18.0               |................=...|
   ?   ee.schimke.composeai.mosaic          2026-05..2026-05 0.18.0-1             |..................=.|
 mosaic.runtime  [owned by `com.jakewharton.mosaic` (groupId minus two segments is the module prefix); 1 other group(s) shade the name]
-  ? * com.jakewharton.mosaic               2025-08..2025-08 0.18.0               |.................=..|
+  ? * com.jakewharton.mosaic               2025-08..2025-08 0.18.0               |................=...|
   ?   ee.schimke.composeai.mosaic          2026-05..2026-05 0.18.0-1             |..................=.|
 mosaic.tty  [owned by `com.jakewharton.mosaic` (groupId minus two segments is the module prefix); 1 other group(s) shade the name]
-  ? * com.jakewharton.mosaic               2025-08..2025-08 0.18.0               |.................=..|
+  ? * com.jakewharton.mosaic               2025-08..2025-08 0.18.0               |................=...|
   ?   ee.schimke.composeai.mosaic          2026-05..2026-05 0.18.0-1             |..................=.|
 mosaic.terminal  [owned by `com.jakewharton.mosaic` (groupId minus two segments is the module prefix); 1 other group(s) shade the name]
-  ? * com.jakewharton.mosaic               2025-08..2025-08 0.18.0               |.................=..|
+  ? * com.jakewharton.mosaic               2025-08..2025-08 0.18.0               |................=...|
   ?   ee.schimke.composeai.mosaic          2026-05..2026-05 0.18.0-1             |..................=.|
 mosaic.testing  [owned by `com.jakewharton.mosaic` (groupId minus two segments is the module prefix); 1 other group(s) shade the name]
-  ? * com.jakewharton.mosaic               2025-08..2025-08 0.18.0               |.................=..|
+  ? * com.jakewharton.mosaic               2025-08..2025-08 0.18.0               |................=...|
   ?   ee.schimke.composeai.mosaic          2026-05..2026-05 0.18.0-1             |..................=.|
 mosaic.tty.terminal  [owned by `com.jakewharton.mosaic` (groupId minus two segments is the module prefix); 1 other group(s) shade the name]
-  ? * com.jakewharton.mosaic               2025-08..2025-08 0.18.0               |.................=..|
+  ? * com.jakewharton.mosaic               2025-08..2025-08 0.18.0               |................=...|
   ?   ee.schimke.composeai.mosaic          2026-05..2026-05 0.18.0-1             |..................=.|
 tucache.core  [owned by `co.tunan.tucache` (groupId minus two segments is the module prefix); 1 other group(s) shade the name]
   ? * co.tunan.tucache                     2024-02..2024-02 1.0.4.RELEASE        |..............=.....|
