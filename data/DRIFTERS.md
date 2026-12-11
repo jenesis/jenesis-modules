@@ -1,6 +1,6 @@
 # Module ownership drifters
 
-Generated 2026-12-10. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
+Generated 2026-12-11. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
 
 | Category | Unresolved | Resolved via owners.tsv |
 |---|---:|---:|
@@ -1681,7 +1681,7 @@ org.apache.logging.log4j.core  [fork: keep `org.apache.logging.log4j`, `me.bechb
   R   app.freerouting                      2026-05..2026-11 2.6.0                |..................==|
   ?   io.github.jseqa                      2026-11..2026-11 0.1.0                |...................=|
   R   io.openems                           2026-02..2026-10 3.4.0-openems.2      |.................===|
-  R   com.ghgande                          2025-12..2026-09 3.4.0                |.................===|
+  R   com.ghgande                          2025-12..2026-09 3.4.0                |.................==.|
     + 21 more: dk.dma.ais.lib, org.lucee, nl.tno.org.portico, org.beilstein, com.kount, com.github.aquality-automation, com.github.bilderherunterlader, com.gemecosystem.gemjar, io.github.alien-tools, com.webforj, io.github.egonw, com.liferay, (+9 more)
 com.networknt.schema  [fork: keep `com.networknt`, `xyz.tcheeric` still publishes the name]
   A * com.networknt                        2023-04..2026-11 3.0.9                |............========|
@@ -1919,7 +1919,7 @@ jakarta.ws.rs  [fork: keep `jakarta.ws.rs`, `io.github.tblsoft.solr` still publi
     + 14 more: com.inteligr8.activiti, com.affinidi.tdk, me.chrissw-r1, com.biit-solutions, com.github.xeroapi, com.liferay, no.telenor.sdk, org.opengis.cite, com.documents4j, com.github.estuaryoss, com.jcabi, com.datadoghq, (+2 more)
 com.github.victools.jsonschema.generator  [fork: keep `com.github.victools`, `com.scivicslab` still publishes the name]
   A * com.github.victools                  2023-03..2026-02 5.0.0                |............======..|
-  ?   com.scivicslab                       2026-09..2026-11 4.8.0                |...................=|
+  ?   com.scivicslab                       2026-09..2026-11 4.8.0                |..................==|
   R   org.drools                           2023-05..2026-03 10.2.0               |............=======.|
 io.matthewnelson.kmp.tor.resource.lib.tor  [fork: keep `io.matthewnelson.kmp-tor`, `com.sparrowwallet` still publishes the name]
   ? * io.matthewnelson.kmp-tor             2024-11..2026-02 409.5.0              |...............===..|
