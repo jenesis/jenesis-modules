@@ -1,6 +1,6 @@
 # Module ownership drifters
 
-Generated 2026-12-11. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
+Generated 2026-12-12. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
 
 | Category | Unresolved | Resolved via owners.tsv |
 |---|---:|---:|
@@ -1426,7 +1426,7 @@ org.apache.commons.text  [fork: keep `org.apache.commons`, `org.bonitasoft.engin
     + 20 more: net.officefloor.tutorial, com.vmlens, ru.biosoft.diagrams, io.github.venkateshamurthy, dev.jbang, io.github.davidwhitlock.joy, io.github.pro4d, org.bidib.com.github.markusbernhardt, fr.lirmm.graphik, io.github.noeltoy, io.github.mderevyankoaqa, com.salesforce.functions, (+8 more)
 org.yaml.snakeyaml  [fork: keep `org.yaml`, `org.conductoross` still publishes the name]
   A * org.yaml                             2019-02..2026-08 2.7                  |....===============.|
-  R   org.conductoross                     2026-03..2026-12 3.32.6               |..................==|
+  R   org.conductoross                     2026-03..2026-12 3.32.6               |.................===|
   R   com.nvidia                           2023-04..2026-12 26.10.4              |............========|
   R   com.sparkutils                       2024-12..2026-11 0.2.2-RC2            |...............=====|
   R   org.apache.flink                     2025-03..2026-11 2.3.1                |................====|
@@ -1785,13 +1785,13 @@ com.github.wnameless.json.base  [fork: keep `com.github.wnameless.json`, `com.ku
 jakarta.annotation  [fork: keep `jakarta.annotation`, `io.quarkus` still publishes the name]
   A * jakarta.annotation                   2020-01..2024-02 3.0.0                |......=========.....|
   R   io.quarkus                           2024-08..2026-11 3.40.2               |...............=====|
-  ?   org.apache.iotdb                     2026-09..2026-11 2.0.12               |...................=|
+  ?   org.apache.iotdb                     2026-09..2026-11 2.0.12               |..................==|
   ?   org.eclipse.hawkbit                  2026-11..2026-11 1.2.0                |...................=|
   R   org.apache.tomcat                    2020-09..2026-11 10.1.62              |.......=============|
   R   com.heroku                           2024-10..2026-11 10.1.61.0            |...............=====|
     + 20 more: io.github.n1ckl0sk0rtge, se.swedenconnect.keycloak, com.datadoghq, org.tinystruct, org.apache.james, com.intuit.quickbooks-online, com.segment.analytics.java, org.eclipse.ecsp, com.jcabi, com.affinidi.tdk, net.welen.jmole, de.fraunhofer.sit.sse.flowdroid, (+8 more)
 org.tukaani.xz  [fork: keep `org.tukaani`, `io.anserini` still publishes the name]
-  A * org.tukaani                          2018-01..2026-03 1.12                 |..=================.|
+  A * org.tukaani                          2018-01..2026-03 1.12                 |..================..|
   R   io.anserini                          2022-01..2026-11 2.4.0                |..........==========|
   R   org.sonarsource.javascript           2023-09..2026-11 14.6.0.46571         |.............=======|
   R   de.m3y.parquet                       2025-01..2026-11 1.18.2               |...............=====|
@@ -2579,7 +2579,7 @@ tools.jackson.databind  [owned by `tools.jackson.core`; 5 other group(s) shade t
   ?   org.telegram                         2026-11..2026-11 10.4.0               |...................=|
   ?   de.codelix.commandapi                2026-08..2026-08 4.4.0                |..................=.|
   R   com.smartystreets.api                2026-01..2026-07 7.2.0                |.................==.|
-  R   software.xdev.mockserver             2026-03..2026-03 2.0.4                |..................=.|
+  R   software.xdev.mockserver             2026-03..2026-03 2.0.4                |.................==.|
   R   io.github.koinsaari                  2025-11..2025-11 0.1.0                |.................=..|
 com.fasterxml.jackson.datatype.joda  [owned by `com.fasterxml.jackson.datatype`; 4 other group(s) shade the name]
   A * com.fasterxml.jackson.datatype       2017-10..2026-11 2.21.9               |.===================|
@@ -3339,7 +3339,7 @@ _Showing the 200 most recently active of 358. For the full list, emit the SetOwn
 jcef  [no clear owner; `me.friwi` is earliest and most recent]
   ? * me.friwi                             2021-12..2026-09 jcef-17e805a+cef-152.0.6+g708dc14+chromium-152.0.7977.83 |.........===========|
   ?   org.daviante.kromium                 2026-12..2026-12 1.0.1.150-b21        |...................=|
-  ?   dev.daviante                         2026-09..2026-09 3.0.150-b11          |...................=|
+  ?   dev.daviante                         2026-09..2026-09 3.0.150-b11          |..................==|
   ?   io.github.trethore                   2026-02..2026-08 jcef-3d0026d+cef-146.0.10+g8219561+chromium-146.0.7680.179 |.................==.|
 org.apache.commons.io  [no clear owner; `commons-io` is earliest and most recent]
   ? * commons-io                           2017-10..2026-04 2.22.0               |.==================.|
@@ -3855,7 +3855,7 @@ org.eclipse.osgi  [no clear owner; `org.eclipse.tycho` is earliest and most rece
   ?   org.bonitasoft.bpm                   2023-10..2026-11 10.0.5               |.............=======|
   ?   net.kieker-monitoring                2026-04..2026-11 2.0.4                |..................==|
   ?   io.joynr.tools.generator             2025-01..2026-09 1.26.7               |...............=====|
-  ?   org.eclipse.platform                 2018-06..2026-09 3.24.300             |...=================|
+  ?   org.eclipse.platform                 2018-06..2026-09 3.24.300             |...================.|
   ?   org.alfasoftware                     2021-05..2026-04 2.7.0                |........===========.|
     + 22 more: de.funfried.libraries, io.github.alien-tools, org.tango-controls, org.tango-controls.pogo, ch.reportingsoft.birt, com.liferay, net.revelc.code.formatter, org.kie.j2cl.tools.external, io.github.dogla, com.vertispan.j2cl.external, fr.inria.gforge.spirals, org.geneweaver, (+10 more)
 jakarta.security.auth.message  [no clear owner; `jakarta.authentication` is earliest and most recent]
