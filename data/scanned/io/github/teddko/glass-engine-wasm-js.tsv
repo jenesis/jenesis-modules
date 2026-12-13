@@ -1,2 +1,6 @@
 0.1.0		2026-12-05T08:32:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/teddko/glass-engine-wasm-js/0.1.0/glass-engine-wasm-js-0.1.0.jar returned status 404
 0.2.0		2026-12-05T08:32:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/teddko/glass-engine-wasm-js/0.2.0/glass-engine-wasm-js-0.2.0.jar returned status 404
+0.2.1		2026-12-12T08:08:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/teddko/glass-engine-wasm-js/0.2.1/glass-engine-wasm-js-0.2.1.jar returned status 404
+0.2.2		2026-12-12T08:08:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/teddko/glass-engine-wasm-js/0.2.2/glass-engine-wasm-js-0.2.2.jar returned status 404
+0.2.3		2026-12-12T08:08:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/teddko/glass-engine-wasm-js/0.2.3/glass-engine-wasm-js-0.2.3.jar returned status 404
+0.2.4		2026-12-12T08:08:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/teddko/glass-engine-wasm-js/0.2.4/glass-engine-wasm-js-0.2.4.jar returned status 404

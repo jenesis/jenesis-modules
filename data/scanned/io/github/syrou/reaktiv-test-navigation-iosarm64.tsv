@@ -98,3 +98,5 @@
 0.15.87	metadata	2026-12-05T08:32:14Z	
 0.15.88		2026-12-05T08:32:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/syrou/reaktiv-test-navigation-iosarm64/0.15.88/reaktiv-test-navigation-iosarm64-0.15.88.jar returned status 404
 0.15.88	metadata	2026-12-05T08:32:14Z	
+0.15.89		2026-12-12T08:08:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/syrou/reaktiv-test-navigation-iosarm64/0.15.89/reaktiv-test-navigation-iosarm64-0.15.89.jar returned status 404
+0.15.89	metadata	2026-12-12T08:08:22Z	

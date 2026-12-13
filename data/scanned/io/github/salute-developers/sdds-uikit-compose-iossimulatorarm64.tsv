@@ -20,3 +20,5 @@
 0.56.0	metadata	2026-11-11T12:52:07Z	
 0.57.0		2026-11-28T07:12:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/salute-developers/sdds-uikit-compose-iossimulatorarm64/0.57.0/sdds-uikit-compose-iossimulatorarm64-0.57.0.jar returned status 404
 0.57.0	metadata	2026-11-28T07:12:01Z	
+0.58.0		2026-12-12T08:03:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/salute-developers/sdds-uikit-compose-iossimulatorarm64/0.58.0/sdds-uikit-compose-iossimulatorarm64-0.58.0.jar returned status 404
+0.58.0	metadata	2026-12-12T08:03:59Z	

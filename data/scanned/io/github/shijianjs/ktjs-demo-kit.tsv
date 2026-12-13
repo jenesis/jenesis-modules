@@ -1,1 +1,2 @@
 0.1.0		2026-12-05T08:30:47Z	
+0.2.0		2026-12-12T08:04:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/shijianjs/ktjs-demo-kit/0.2.0/ktjs-demo-kit-0.2.0.jar returned status 404

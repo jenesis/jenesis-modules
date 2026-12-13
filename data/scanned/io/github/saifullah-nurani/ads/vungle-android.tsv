@@ -8,3 +8,5 @@
 1.1.7		2026-06-29T01:02:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/saifullah-nurani/ads/vungle-android/1.1.7/vungle-android-1.1.7.jar returned status 404
 1.1.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/saifullah-nurani/ads/vungle-android/1.1.8/vungle-android-1.1.8.jar returned status 404
 1.1.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/saifullah-nurani/ads/vungle-android/1.1.9/vungle-android-1.1.9.jar returned status 404
+1.2.0		2026-12-12T08:03:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/saifullah-nurani/ads/vungle-android/1.2.0/vungle-android-1.2.0.jar returned status 404
+2.0.0		2026-12-12T08:03:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/saifullah-nurani/ads/vungle-android/2.0.0/vungle-android-2.0.0.jar returned status 404

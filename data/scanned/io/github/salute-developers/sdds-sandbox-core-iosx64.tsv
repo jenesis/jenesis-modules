@@ -16,3 +16,5 @@
 0.17.0	metadata	2026-11-11T12:44:23Z	
 0.18.0		2026-11-28T07:11:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/salute-developers/sdds-sandbox-core-iosx64/0.18.0/sdds-sandbox-core-iosx64-0.18.0.jar returned status 404
 0.18.0	metadata	2026-11-28T07:11:57Z	
+0.19.0		2026-12-12T08:03:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/salute-developers/sdds-sandbox-core-iosx64/0.19.0/sdds-sandbox-core-iosx64-0.19.0.jar returned status 404
+0.19.0	metadata	2026-12-12T08:03:55Z	
