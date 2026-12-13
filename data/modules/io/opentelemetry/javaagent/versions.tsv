@@ -128,3 +128,4 @@
 2.34.0-alpha	automatic	io.opentelemetry.javaagent	opentelemetry-agent-for-testing	2026-11-18T23:50:29Z	
 2.34.0	automatic	io.opentelemetry.javaagent	opentelemetry-javaagent	2026-11-18T23:50:29Z	
 3.1.1	automatic	com.vaadin	observability-kit-agent	2026-11-20T10:44:51Z	
+0.2.1	automatic	io.github.elven-observability	elven-opentelemetry-instrumentation-javaagent	2026-12-11T00:39:08Z	

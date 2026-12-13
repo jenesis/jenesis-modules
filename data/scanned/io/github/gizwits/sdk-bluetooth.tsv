@@ -39,6 +39,7 @@
 0.5.8-rongwei		2026-08-19T10:17:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk-bluetooth/0.5.8-rongwei/sdk-bluetooth-0.5.8-rongwei.jar returned status 404
 0.6.0-rongwei		2026-11-28T07:06:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk-bluetooth/0.6.0-rongwei/sdk-bluetooth-0.6.0-rongwei.jar returned status 404
 0.6.1-rongwei		2026-12-05T08:20:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk-bluetooth/0.6.1-rongwei/sdk-bluetooth-0.6.1-rongwei.jar returned status 404
+0.6.2-rongwei		2026-12-12T07:49:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk-bluetooth/0.6.2-rongwei/sdk-bluetooth-0.6.2-rongwei.jar returned status 404
 1.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk-bluetooth/1.0.1/sdk-bluetooth-1.0.1.jar returned status 404
 1.0.10			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk-bluetooth/1.0.10/sdk-bluetooth-1.0.10.jar returned status 404
 1.0.12			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk-bluetooth/1.0.12/sdk-bluetooth-1.0.12.jar returned status 404
@@ -197,6 +198,7 @@
 1.4.22		2026-12-05T08:20:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk-bluetooth/1.4.22/sdk-bluetooth-1.4.22.jar returned status 404
 1.4.23		2026-12-05T08:20:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk-bluetooth/1.4.23/sdk-bluetooth-1.4.23.jar returned status 404
 1.4.24		2026-12-05T08:20:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk-bluetooth/1.4.24/sdk-bluetooth-1.4.24.jar returned status 404
+1.4.25		2026-12-12T07:49:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk-bluetooth/1.4.25/sdk-bluetooth-1.4.25.jar returned status 404
 1.4.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk-bluetooth/1.4.3/sdk-bluetooth-1.4.3.jar returned status 404
 1.4.3-bololo			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk-bluetooth/1.4.3-bololo/sdk-bluetooth-1.4.3-bololo.jar returned status 404
 1.4.3-light			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gizwits/sdk-bluetooth/1.4.3-light/sdk-bluetooth-1.4.3-light.jar returned status 404

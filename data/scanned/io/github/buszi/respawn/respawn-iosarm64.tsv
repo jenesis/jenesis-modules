@@ -6,3 +6,5 @@
 1.0.2	metadata	2026-10-08T18:15:58Z	
 1.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/buszi/respawn/respawn-iosarm64/1.1.0/respawn-iosarm64-1.1.0.jar returned status 404
 1.1.0	metadata	2026-10-09T06:32:03Z	
+1.2.0		2026-12-12T07:46:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/buszi/respawn/respawn-iosarm64/1.2.0/respawn-iosarm64-1.2.0.jar returned status 404
+1.2.0	metadata	2026-12-12T07:46:03Z	

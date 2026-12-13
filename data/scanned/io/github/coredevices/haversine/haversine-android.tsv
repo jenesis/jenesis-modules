@@ -15,6 +15,7 @@
 269a726			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/coredevices/haversine/haversine-android/269a726/haversine-android-269a726.jar returned status 404
 2b2036a			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/coredevices/haversine/haversine-android/2b2036a/haversine-android-2b2036a.jar returned status 404
 2c6e6d2		2026-08-11T02:40:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/coredevices/haversine/haversine-android/2c6e6d2/haversine-android-2c6e6d2.jar returned status 404
+3dc0d11		2026-12-12T07:47:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/coredevices/haversine/haversine-android/3dc0d11/haversine-android-3dc0d11.jar returned status 404
 3df7911			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/coredevices/haversine/haversine-android/3df7911/haversine-android-3df7911.jar returned status 404
 447f642			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/coredevices/haversine/haversine-android/447f642/haversine-android-447f642.jar returned status 404
 508a124		2026-06-19T18:06:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/coredevices/haversine/haversine-android/508a124/haversine-android-508a124.jar returned status 404
@@ -39,10 +40,12 @@
 8e536c0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/coredevices/haversine/haversine-android/8e536c0/haversine-android-8e536c0.jar returned status 404
 91c3a1b			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/coredevices/haversine/haversine-android/91c3a1b/haversine-android-91c3a1b.jar returned status 404
 91c3d4d			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/coredevices/haversine/haversine-android/91c3d4d/haversine-android-91c3d4d.jar returned status 404
+95d7f1a		2026-12-12T07:47:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/coredevices/haversine/haversine-android/95d7f1a/haversine-android-95d7f1a.jar returned status 404
 974efdb			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/coredevices/haversine/haversine-android/974efdb/haversine-android-974efdb.jar returned status 404
 97885d3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/coredevices/haversine/haversine-android/97885d3/haversine-android-97885d3.jar returned status 404
 9a82ed9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/coredevices/haversine/haversine-android/9a82ed9/haversine-android-9a82ed9.jar returned status 404
 9c2cdf1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/coredevices/haversine/haversine-android/9c2cdf1/haversine-android-9c2cdf1.jar returned status 404
+9c50cef		2026-12-12T07:47:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/coredevices/haversine/haversine-android/9c50cef/haversine-android-9c50cef.jar returned status 404
 9e1aba4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/coredevices/haversine/haversine-android/9e1aba4/haversine-android-9e1aba4.jar returned status 404
 9f9f3ba		2026-08-11T21:58:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/coredevices/haversine/haversine-android/9f9f3ba/haversine-android-9f9f3ba.jar returned status 404
 a1f990e		2026-05-27T15:49:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/coredevices/haversine/haversine-android/a1f990e/haversine-android-a1f990e.jar returned status 404
@@ -68,4 +71,5 @@ f785b37			IOException: Tail request on https://maven-central.storage-download.go
 f801265			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/coredevices/haversine/haversine-android/f801265/haversine-android-f801265.jar returned status 404
 f8d8bd7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/coredevices/haversine/haversine-android/f8d8bd7/haversine-android-f8d8bd7.jar returned status 404
 fcbc26a			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/coredevices/haversine/haversine-android/fcbc26a/haversine-android-fcbc26a.jar returned status 404
+fe7f8e1		2026-12-12T07:47:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/coredevices/haversine/haversine-android/fe7f8e1/haversine-android-fe7f8e1.jar returned status 404
 ff43b50			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/coredevices/haversine/haversine-android/ff43b50/haversine-android-ff43b50.jar returned status 404

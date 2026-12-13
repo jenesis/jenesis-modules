@@ -40,3 +40,5 @@
 5.7.0	metadata	2026-12-05T08:17:56Z	
 5.8.0		2026-12-05T08:17:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/damian-rafael-lattenero/kap-resilience-macosx64/5.8.0/kap-resilience-macosx64-5.8.0.jar returned status 404
 5.8.0	metadata	2026-12-05T08:17:56Z	
+5.9.0		2026-12-12T07:47:44Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/damian-rafael-lattenero/kap-resilience-macosx64/5.9.0/kap-resilience-macosx64-5.9.0.jar returned status 404
+5.9.0	metadata	2026-12-12T07:47:44Z	

@@ -4,3 +4,7 @@
 4.3		2026-12-05T08:20:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gentoo-37006/myrelib/4.3/myrelib-4.3.jar returned status 404
 4.4		2026-12-05T08:20:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gentoo-37006/myrelib/4.4/myrelib-4.4.jar returned status 404
 4.5		2026-12-05T08:20:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gentoo-37006/myrelib/4.5/myrelib-4.5.jar returned status 404
+4.6		2026-12-12T07:49:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gentoo-37006/myrelib/4.6/myrelib-4.6.jar returned status 404
+4.7		2026-12-12T07:49:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gentoo-37006/myrelib/4.7/myrelib-4.7.jar returned status 404
+4.8		2026-12-12T07:49:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gentoo-37006/myrelib/4.8/myrelib-4.8.jar returned status 404
+4.9		2026-12-12T07:49:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/gentoo-37006/myrelib/4.9/myrelib-4.9.jar returned status 404

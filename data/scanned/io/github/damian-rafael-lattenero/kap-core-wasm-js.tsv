@@ -14,3 +14,4 @@
 5.6.0		2026-12-05T08:17:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/damian-rafael-lattenero/kap-core-wasm-js/5.6.0/kap-core-wasm-js-5.6.0.jar returned status 404
 5.7.0		2026-12-05T08:17:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/damian-rafael-lattenero/kap-core-wasm-js/5.7.0/kap-core-wasm-js-5.7.0.jar returned status 404
 5.8.0		2026-12-05T08:17:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/damian-rafael-lattenero/kap-core-wasm-js/5.8.0/kap-core-wasm-js-5.8.0.jar returned status 404
+5.9.0		2026-12-12T07:47:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/damian-rafael-lattenero/kap-core-wasm-js/5.9.0/kap-core-wasm-js-5.9.0.jar returned status 404

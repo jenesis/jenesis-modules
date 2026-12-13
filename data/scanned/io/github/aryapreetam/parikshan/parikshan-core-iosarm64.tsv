@@ -14,3 +14,5 @@
 0.0.9	metadata	2026-08-28T15:23:03Z	
 0.1.0		2026-11-28T07:03:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/aryapreetam/parikshan/parikshan-core-iosarm64/0.1.0/parikshan-core-iosarm64-0.1.0.jar returned status 404
 0.1.0	metadata	2026-11-28T07:03:47Z	
+0.1.1		2026-12-12T07:44:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/aryapreetam/parikshan/parikshan-core-iosarm64/0.1.1/parikshan-core-iosarm64-0.1.1.jar returned status 404
+0.1.1	metadata	2026-12-12T07:44:52Z	
