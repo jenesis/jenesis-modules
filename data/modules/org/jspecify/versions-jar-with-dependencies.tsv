@@ -47,3 +47,4 @@
 2.0.12	named	org.apache.iotdb	pipe-opc-ua-sink-example	2026-11-17T09:57:28Z	
 5.1.0	named	org.springframework.cloud	spring-cloud-build-docs	2026-11-19T19:02:59Z	1.0.1
 8.10.1	named	io.zeebe.redis	zeebe-redis-exporter	2026-12-04T16:04:50Z	1.0.1
+3.55.0	named	com.google.cloud	google-cloud-firestore	2026-12-12T00:29:44Z	1.0.1

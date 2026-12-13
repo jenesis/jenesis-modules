@@ -179,3 +179,7 @@ v1-rev20261016-2.9.2	automatic	com.google.apis	google-api-services-iam	2026-10-2
 v1-rev20261023-2.9.2	automatic	com.google.apis	google-api-services-iam	2026-10-31T01:27:36Z	
 v1-rev20261106-2.9.2	automatic	com.google.apis	google-api-services-iam	2026-11-13T01:26:26Z	
 v1-rev20261125-2.9.2	automatic	com.google.apis	google-api-services-iam	2026-12-04T01:40:40Z	
+v2-rev20250502-2.9.3	automatic	com.google.apis	google-api-services-iam	2026-12-09T01:54:51Z	
+v2beta-rev20250502-2.9.3	automatic	com.google.apis	google-api-services-iam	2026-12-09T01:54:51Z	
+v1-rev20261125-2.9.3	automatic	com.google.apis	google-api-services-iam	2026-12-09T01:54:51Z	
+v1-rev20261204-2.9.3	automatic	com.google.apis	google-api-services-iam	2026-12-11T01:32:04Z	
