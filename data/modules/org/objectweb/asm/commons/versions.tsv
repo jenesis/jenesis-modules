@@ -316,3 +316,4 @@ RELEASE113	named	org.netbeans.external	asm-commons-7.2	2020-02-21T16:30:26Z	7.2.
 1.0.0-M2	named	io.micronaut.scala	micronaut-inject-scala_3.9.0	2026-11-30T16:00:32Z	9.10.1
 0.17.0-jr.1	named	io.github.jarrunner.teavm	teavm-relocated-libs-asm-commons	2026-12-04T12:10:03Z	9.10.1
 0.17.1	named	org.teavm	teavm-relocated-libs-asm-commons	2026-12-04T18:00:20Z	9.10.1
+0.18.1	named	org.ngengine	mokavm-relocated-libs-asm-commons	2026-12-10T11:54:42Z	9.10.1

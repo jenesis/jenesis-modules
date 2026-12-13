@@ -110,3 +110,6 @@
 1.4.0-dev.46			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/simpleble/simpledroidbridge/1.4.0-dev.46/simpledroidbridge-1.4.0-dev.46.jar returned status 404
 1.4.1-dev.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/simpleble/simpledroidbridge/1.4.1-dev.1/simpledroidbridge-1.4.1-dev.1.jar returned status 404
 1.4.1-dev.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/simpleble/simpledroidbridge/1.4.1-dev.2/simpledroidbridge-1.4.1-dev.2.jar returned status 404
+1.5.0-dev.20		2026-12-12T09:17:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/simpleble/simpledroidbridge/1.5.0-dev.20/simpledroidbridge-1.5.0-dev.20.jar returned status 404
+1.5.0-dev.21		2026-12-12T09:17:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/simpleble/simpledroidbridge/1.5.0-dev.21/simpledroidbridge-1.5.0-dev.21.jar returned status 404
+1.5.0-dev.22		2026-12-12T09:17:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/simpleble/simpledroidbridge/1.5.0-dev.22/simpledroidbridge-1.5.0-dev.22.jar returned status 404

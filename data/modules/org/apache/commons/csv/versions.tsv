@@ -499,3 +499,6 @@
 13.21.0.7037	named	org.sonarsource.scanner.engine	sonar-scanner-engine-community	2026-11-24T09:25:24Z	1.14.1
 13.22.0.7048	named	org.sonarsource.scanner.engine	sonar-scanner-engine-community	2026-11-24T15:40:34Z	1.14.1
 13.23.0.7057	named	org.sonarsource.scanner.engine	sonar-scanner-engine-community	2026-11-25T14:27:48Z	1.14.1
+13.24.0.7203	named	org.sonarsource.scanner.engine	sonar-scanner-engine-community	2026-12-08T12:50:12Z	1.14.1
+13.25.0.7217	named	org.sonarsource.scanner.engine	sonar-scanner-engine-community	2026-12-09T07:10:17Z	1.14.1
+13.26.0.7246	named	org.sonarsource.scanner.engine	sonar-scanner-engine-community	2026-12-10T13:15:48Z	1.14.1
