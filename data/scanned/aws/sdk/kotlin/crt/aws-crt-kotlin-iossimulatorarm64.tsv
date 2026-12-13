@@ -34,3 +34,7 @@
 0.13.0	metadata	2026-06-30T17:34:53Z	
 0.13.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/crt/aws-crt-kotlin-iossimulatorarm64/0.13.1/aws-crt-kotlin-iossimulatorarm64-0.13.1.jar returned status 404
 0.13.1	metadata	2026-11-04T17:47:16Z	
+0.13.2		2026-12-12T05:22:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/crt/aws-crt-kotlin-iossimulatorarm64/0.13.2/aws-crt-kotlin-iossimulatorarm64-0.13.2.jar returned status 404
+0.13.2	metadata	2026-12-12T05:22:31Z	
+0.13.3		2026-12-12T05:22:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/crt/aws-crt-kotlin-iossimulatorarm64/0.13.3/aws-crt-kotlin-iossimulatorarm64-0.13.3.jar returned status 404
+0.13.3	metadata	2026-12-12T05:22:31Z	
