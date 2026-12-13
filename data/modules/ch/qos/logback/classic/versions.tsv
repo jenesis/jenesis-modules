@@ -3751,3 +3751,9 @@
 3.9.0-snapshot.20261202.14956.0.ve8d5dd21	named	com.daml	codegen-js	2026-12-03T06:24:55Z	1.6.3
 3.9.0-snapshot.20261202.14956.0.ve8d5dd21	named	com.daml	codegen-jvm-main	2026-12-03T06:24:55Z	1.6.3
 3.9.0-snapshot.20261202.14956.0.ve8d5dd21	named	com.daml	codegen-java	2026-12-03T06:24:56Z	1.6.3
+3.8.0	named	com.daml	codegen-java	2026-12-08T00:12:08Z	1.6.3
+3.8.0	named	com.daml	codegen-js	2026-12-08T00:12:08Z	1.6.3
+3.8.0	named	com.daml	codegen-jvm-main	2026-12-08T00:12:08Z	1.6.3
+3.8.1	named	com.daml	codegen-js	2026-12-08T14:15:29Z	1.6.3
+3.8.1	named	com.daml	codegen-java	2026-12-08T14:15:30Z	1.6.3
+3.8.1	named	com.daml	codegen-jvm-main	2026-12-08T14:15:30Z	1.6.3
