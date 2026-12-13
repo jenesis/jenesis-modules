@@ -1,3 +1,5 @@
+v1-rev20261204-2.9.4	automatic	com.google.apis	google-api-services-analyticshub
+v1-rev20261204-2.9.3	automatic	com.google.apis	google-api-services-analyticshub
 v1-rev20261011-2.9.3	automatic	com.google.apis	google-api-services-analyticshub
 v1-rev20261011-2.9.2	automatic	com.google.apis	google-api-services-analyticshub
 v1-rev20261011-2.0.0	automatic	com.google.apis	google-api-services-analyticshub
@@ -48,6 +50,7 @@ v1-rev20230220-2.0.0	automatic	com.google.apis	google-api-services-analyticshub
 v1-rev20230127-2.0.0	automatic	com.google.apis	google-api-services-analyticshub
 v1-rev20230116-2.0.0	automatic	com.google.apis	google-api-services-analyticshub
 v1-rev20220909-2.0.0	automatic	com.google.apis	google-api-services-analyticshub
+v1beta1-rev20260914-2.9.4	automatic	com.google.apis	google-api-services-analyticshub
 v1beta1-rev20260914-2.9.3	automatic	com.google.apis	google-api-services-analyticshub
 v1beta1-rev20260914-2.9.2	automatic	com.google.apis	google-api-services-analyticshub
 v1beta1-rev20260914-2.0.0	automatic	com.google.apis	google-api-services-analyticshub

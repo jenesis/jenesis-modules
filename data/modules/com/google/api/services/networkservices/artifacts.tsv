@@ -1,3 +1,6 @@
+v1-rev20261130-2.9.4	automatic	com.google.apis	google-api-services-networkservices
+v1-rev20261130-2.9.3	automatic	com.google.apis	google-api-services-networkservices
+v1-rev20261111-2.9.3	automatic	com.google.apis	google-api-services-networkservices
 v1-rev20261111-2.9.2	automatic	com.google.apis	google-api-services-networkservices
 v1-rev20261109-2.9.2	automatic	com.google.apis	google-api-services-networkservices
 v1-rev20261027-2.9.2	automatic	com.google.apis	google-api-services-networkservices
@@ -83,6 +86,9 @@ v1-rev20210922-1.32.1	automatic	com.google.apis	google-api-services-networkservi
 v1-rev20210811-1.32.1	automatic	com.google.apis	google-api-services-networkservices
 v1-rev20210728-1.32.1	automatic	com.google.apis	google-api-services-networkservices
 v1-rev20210721-1.32.1	automatic	com.google.apis	google-api-services-networkservices
+v1beta1-rev20261130-2.9.4	automatic	com.google.apis	google-api-services-networkservices
+v1beta1-rev20261130-2.9.3	automatic	com.google.apis	google-api-services-networkservices
+v1beta1-rev20261111-2.9.3	automatic	com.google.apis	google-api-services-networkservices
 v1beta1-rev20261111-2.9.2	automatic	com.google.apis	google-api-services-networkservices
 v1beta1-rev20261109-2.9.2	automatic	com.google.apis	google-api-services-networkservices
 v1beta1-rev20261101-2.9.2	automatic	com.google.apis	google-api-services-networkservices

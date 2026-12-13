@@ -1,3 +1,5 @@
+v1-rev20261111-2.9.4	automatic	com.google.apis	google-api-services-backupdr
+v1-rev20261111-2.9.3	automatic	com.google.apis	google-api-services-backupdr
 v1-rev20261111-2.9.2	automatic	com.google.apis	google-api-services-backupdr
 v1-rev20261105-2.9.2	automatic	com.google.apis	google-api-services-backupdr
 v1-rev20261028-2.9.2	automatic	com.google.apis	google-api-services-backupdr
@@ -29,6 +31,8 @@ v1-rev20231224-2.0.0	automatic	com.google.apis	google-api-services-backupdr
 v1-rev20231029-2.0.0	automatic	com.google.apis	google-api-services-backupdr
 v1-rev20231008-2.0.0	automatic	com.google.apis	google-api-services-backupdr
 v1-rev20230919-2.0.0	automatic	com.google.apis	google-api-services-backupdr
+v1beta-rev20261130-2.9.4	automatic	com.google.apis	google-api-services-backupdr
+v1beta-rev20261130-2.9.3	automatic	com.google.apis	google-api-services-backupdr
 v1beta-rev20261111-2.9.2	automatic	com.google.apis	google-api-services-backupdr
 v1beta-rev20261105-2.9.2	automatic	com.google.apis	google-api-services-backupdr
 v1beta-rev20261028-2.9.2	automatic	com.google.apis	google-api-services-backupdr

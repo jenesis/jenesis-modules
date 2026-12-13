@@ -1,3 +1,5 @@
+v1-rev20260929-2.9.4	automatic	com.google.apis	google-api-services-documentai
+v1-rev20260929-2.9.3	automatic	com.google.apis	google-api-services-documentai
 v1-rev20260929-2.9.2	automatic	com.google.apis	google-api-services-documentai
 v1-rev20260929-2.0.0	automatic	com.google.apis	google-api-services-documentai
 v1-rev20260706-2.0.0	automatic	com.google.apis	google-api-services-documentai
@@ -121,6 +123,8 @@ v1-rev20210507-1.31.0	automatic	com.google.apis	google-api-services-documentai
 v1-rev20210430-1.31.0	automatic	com.google.apis	google-api-services-documentai
 v1-rev20210413-1.31.0	automatic	com.google.apis	google-api-services-documentai
 v1-rev20210329-1.31.0	automatic	com.google.apis	google-api-services-documentai
+v1beta3-rev20260929-2.9.4	automatic	com.google.apis	google-api-services-documentai
+v1beta3-rev20260929-2.9.3	automatic	com.google.apis	google-api-services-documentai
 v1beta3-rev20260929-2.9.2	automatic	com.google.apis	google-api-services-documentai
 v1beta3-rev20260929-2.0.0	automatic	com.google.apis	google-api-services-documentai
 v1beta3-rev20260706-2.0.0	automatic	com.google.apis	google-api-services-documentai

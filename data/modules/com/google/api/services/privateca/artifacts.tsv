@@ -1,3 +1,5 @@
+v1-rev20261202-2.9.4	automatic	com.google.apis	google-api-services-privateca
+v1-rev20260529-2.9.3	automatic	com.google.apis	google-api-services-privateca
 v1-rev20260529-2.9.2	automatic	com.google.apis	google-api-services-privateca
 v1-rev20260529-2.0.0	automatic	com.google.apis	google-api-services-privateca
 v1-rev20260430-2.0.0	automatic	com.google.apis	google-api-services-privateca
@@ -63,6 +65,8 @@ v1-rev20210614-1.31.5	automatic	com.google.apis	google-api-services-privateca
 v1-rev20210614-1.31.0	automatic	com.google.apis	google-api-services-privateca
 v1-rev20210601-1.31.0	automatic	com.google.apis	google-api-services-privateca
 v1-rev20210525-1.31.0	automatic	com.google.apis	google-api-services-privateca
+v1beta1-rev20260430-2.9.4	automatic	com.google.apis	google-api-services-privateca
+v1beta1-rev20260430-2.9.3	automatic	com.google.apis	google-api-services-privateca
 v1beta1-rev20260430-2.9.2	automatic	com.google.apis	google-api-services-privateca
 v1beta1-rev20260430-2.0.0	automatic	com.google.apis	google-api-services-privateca
 v1beta1-rev20260318-2.0.0	automatic	com.google.apis	google-api-services-privateca

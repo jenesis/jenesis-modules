@@ -1,3 +1,5 @@
+v1-rev20260409-2.9.4	automatic	com.google.apis	google-api-services-authorizedbuyersmarketplace
+v1-rev20260409-2.9.3	automatic	com.google.apis	google-api-services-authorizedbuyersmarketplace
 v1-rev20260409-2.9.2	automatic	com.google.apis	google-api-services-authorizedbuyersmarketplace
 v1-rev20260409-2.0.0	automatic	com.google.apis	google-api-services-authorizedbuyersmarketplace
 v1-rev20251211-2.0.0	automatic	com.google.apis	google-api-services-authorizedbuyersmarketplace
@@ -31,6 +33,8 @@ v1-rev20220212-1.32.1	automatic	com.google.apis	google-api-services-authorizedbu
 v1-rev20211123-1.32.1	automatic	com.google.apis	google-api-services-authorizedbuyersmarketplace
 v1-rev20211115-1.32.1	automatic	com.google.apis	google-api-services-authorizedbuyersmarketplace
 v1-rev20211008-1.32.1	automatic	com.google.apis	google-api-services-authorizedbuyersmarketplace
+v1beta-rev20261020-2.9.4	automatic	com.google.apis	google-api-services-authorizedbuyersmarketplace
+v1beta-rev20261020-2.9.3	automatic	com.google.apis	google-api-services-authorizedbuyersmarketplace
 v1beta-rev20261020-2.9.2	automatic	com.google.apis	google-api-services-authorizedbuyersmarketplace
 v1beta-rev20261020-2.0.0	automatic	com.google.apis	google-api-services-authorizedbuyersmarketplace
 v1beta-rev20260828-2.0.0	automatic	com.google.apis	google-api-services-authorizedbuyersmarketplace
@@ -41,6 +45,8 @@ v1beta-rev20260609-2.0.0	automatic	com.google.apis	google-api-services-authorize
 v1beta-rev20251211-2.0.0	automatic	com.google.apis	google-api-services-authorizedbuyersmarketplace
 v1beta-rev20250910-2.0.0	automatic	com.google.apis	google-api-services-authorizedbuyersmarketplace
 v1beta-rev20250616-2.0.0	automatic	com.google.apis	google-api-services-authorizedbuyersmarketplace
+v1alpha-rev20261020-2.9.4	automatic	com.google.apis	google-api-services-authorizedbuyersmarketplace
+v1alpha-rev20261020-2.9.3	automatic	com.google.apis	google-api-services-authorizedbuyersmarketplace
 v1alpha-rev20261020-2.9.2	automatic	com.google.apis	google-api-services-authorizedbuyersmarketplace
 v1alpha-rev20261020-2.0.0	automatic	com.google.apis	google-api-services-authorizedbuyersmarketplace
 v1alpha-rev20260828-2.0.0	automatic	com.google.apis	google-api-services-authorizedbuyersmarketplace

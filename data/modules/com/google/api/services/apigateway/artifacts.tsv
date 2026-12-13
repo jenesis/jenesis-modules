@@ -1,3 +1,5 @@
+v1-rev20261028-2.9.4	automatic	com.google.apis	google-api-services-apigateway
+v1-rev20261028-2.9.3	automatic	com.google.apis	google-api-services-apigateway
 v1-rev20261028-2.9.2	automatic	com.google.apis	google-api-services-apigateway
 v1-rev20261014-2.9.2	automatic	com.google.apis	google-api-services-apigateway
 v1-rev20261014-2.0.0	automatic	com.google.apis	google-api-services-apigateway
@@ -35,6 +37,8 @@ v1-rev20210408-1.31.0	automatic	com.google.apis	google-api-services-apigateway
 v1-rev20210310-1.31.0	automatic	com.google.apis	google-api-services-apigateway
 v1-rev20210107-1.31.0	automatic	com.google.apis	google-api-services-apigateway
 v1-rev20201211-1.31.0	automatic	com.google.apis	google-api-services-apigateway
+v1beta-rev20261207-2.9.4	automatic	com.google.apis	google-api-services-apigateway
+v1beta-rev20261028-2.9.3	automatic	com.google.apis	google-api-services-apigateway
 v1beta-rev20261028-2.9.2	automatic	com.google.apis	google-api-services-apigateway
 v1beta-rev20261014-2.9.2	automatic	com.google.apis	google-api-services-apigateway
 v1beta-rev20261014-2.0.0	automatic	com.google.apis	google-api-services-apigateway

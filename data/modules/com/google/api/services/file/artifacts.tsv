@@ -1,3 +1,5 @@
+v1-rev20261109-2.9.4	automatic	com.google.apis	google-api-services-file
+v1-rev20261109-2.9.3	automatic	com.google.apis	google-api-services-file
 v1-rev20261109-2.9.2	automatic	com.google.apis	google-api-services-file
 v1-rev20260819-2.9.2	automatic	com.google.apis	google-api-services-file
 v1-rev20260819-2.0.0	automatic	com.google.apis	google-api-services-file
@@ -98,6 +100,8 @@ v1-rev20190627-1.29.2	automatic	com.google.apis	google-api-services-file
 v1-rev20190627-1.28.0	automatic	com.google.apis	google-api-services-file
 v1-rev20190613-1.30.1	automatic	com.google.apis	google-api-services-file
 v1-rev20190613-1.29.2	automatic	com.google.apis	google-api-services-file
+v1beta1-rev20261029-2.9.4	automatic	com.google.apis	google-api-services-file
+v1beta1-rev20261029-2.9.3	automatic	com.google.apis	google-api-services-file
 v1beta1-rev20261029-2.9.2	automatic	com.google.apis	google-api-services-file
 v1beta1-rev20261006-2.9.2	automatic	com.google.apis	google-api-services-file
 v1beta1-rev20261006-2.0.0	automatic	com.google.apis	google-api-services-file
