@@ -1,0 +1,4 @@
+0.2.0		2026-12-12T09:23:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/pw/binom/db/ksqlite-watchosarm32/0.2.0/ksqlite-watchosarm32-0.2.0.jar returned status 404
+0.2.0	metadata	2026-12-12T09:23:23Z	
+0.2.1		2026-12-12T09:23:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/pw/binom/db/ksqlite-watchosarm32/0.2.1/ksqlite-watchosarm32-0.2.1.jar returned status 404
+0.2.1	metadata	2026-12-12T09:23:24Z	

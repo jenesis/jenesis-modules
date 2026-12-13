@@ -110,3 +110,7 @@
 13.0.0.Beta4	automatic	org.wildfly.clustering	wildfly-clustering-session-container-servlet-5.0	2026-11-25T20:26:57Z	
 13.0.0.Beta4	automatic	org.wildfly.clustering	wildfly-clustering-session-container-servlet-6.0	2026-11-25T20:26:57Z	
 13.0.0.Beta4	automatic	org.wildfly.clustering	wildfly-clustering-session-container-servlet-6.1	2026-11-25T20:26:57Z	
+13.0.0.CR1	automatic	org.wildfly.clustering	wildfly-clustering-session-container-servlet-4.0	2026-12-10T15:28:18Z	
+13.0.0.CR1	automatic	org.wildfly.clustering	wildfly-clustering-session-container-servlet-5.0	2026-12-10T15:28:18Z	
+13.0.0.CR1	automatic	org.wildfly.clustering	wildfly-clustering-session-container-servlet-6.0	2026-12-10T15:28:18Z	
+13.0.0.CR1	automatic	org.wildfly.clustering	wildfly-clustering-session-container-servlet-6.1	2026-12-10T15:28:18Z	

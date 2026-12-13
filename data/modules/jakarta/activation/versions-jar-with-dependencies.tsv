@@ -1857,3 +1857,6 @@
 8.0	named	org.uma.jmetal	jmetal-core	2026-12-01T11:55:02Z	
 19.0.0	named	com.github.xeroapi	xero-java	2026-12-03T02:30:09Z	2.1.0
 8.0.1	named	org.uma.jmetal	jmetal-core	2026-12-03T11:20:18Z	
+1.1.14	named	org.tinystruct	tinystruct-netty-http-server	2026-12-06T16:25:18Z	2.1.4
+1.1.15	named	org.tinystruct	tinystruct-netty-http-server	2026-12-09T16:20:23Z	2.1.4
+1.1.16	named	org.tinystruct	tinystruct-netty-http-server	2026-12-10T15:59:55Z	2.1.4

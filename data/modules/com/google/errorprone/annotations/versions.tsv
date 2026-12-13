@@ -542,3 +542,4 @@
 4.5.0	named	org.checkerframework	dataflow-errorprone	2026-12-01T18:55:50Z	2.53.0
 4.5.0	named	org.checkerframework	dataflow-nullaway	2026-12-01T18:55:50Z	2.53.0
 4.5.0	named	org.checkerframework	dataflow-shaded	2026-12-01T18:55:50Z	2.53.0
+0.11.1	named	org.wiremock.extensions	wiremock-state-extension-standalone	2026-12-08T12:16:05Z	2.50.0

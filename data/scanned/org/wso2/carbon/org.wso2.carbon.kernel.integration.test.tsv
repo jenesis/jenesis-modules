@@ -213,6 +213,7 @@
 4.12.68		2026-11-28T08:46:32Z	
 4.12.69		2026-12-05T10:02:55Z	
 4.12.7		2026-03-03T07:04:50Z	
+4.12.70		2026-12-12T09:22:20Z	
 4.12.8		2026-03-09T09:59:18Z	
 4.12.9		2026-03-10T07:02:09Z	
 4.4.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/wso2/carbon/org.wso2.carbon.kernel.integration.test/4.4.1/org.wso2.carbon.kernel.integration.test-4.4.1.jar returned status 404

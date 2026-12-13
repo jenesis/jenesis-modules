@@ -867,3 +867,4 @@
 2.44.2	named	org.jfrog.buildinfo	build-info-extractor-npm	2026-11-16T05:21:32Z	2.18.12
 2.44.2	named	org.jfrog.buildinfo	build-info-extractor-nuget	2026-11-16T05:21:32Z	2.18.12
 2.44.2	named	org.jfrog.buildinfo	build-info-extractor-pip	2026-11-16T05:21:32Z	2.18.12
+4.2.4	named	org.wso2.language.server	mi-language-server	2026-12-10T13:58:11Z	2.16.1
