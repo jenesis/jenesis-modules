@@ -50,3 +50,4 @@
 2.0.84.Final	named	io.netty	netty-tcnative-classes	2026-09-08T01:56:23Z	2.0.84.Final
 2.0.85.Final	named	io.netty	netty-tcnative-classes	2026-11-02T09:20:00Z	2.0.85.Final
 2.0.86.Final	named	io.netty	netty-tcnative-classes	2026-11-16T13:31:26Z	2.0.86.Final
+4.4.28	named	org.neo4j.driver	neo4j-java-driver	2026-12-11T17:34:43Z	2.0.86.Final

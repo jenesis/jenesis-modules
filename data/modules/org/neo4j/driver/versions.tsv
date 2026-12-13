@@ -258,3 +258,8 @@
 6.2.0-s_2.13	named	org.neo4j.connectors	spark	2026-11-20T13:36:03Z	6.3.0
 6.4.0	named	org.neo4j.driver	neo4j-java-driver	2026-11-27T15:15:26Z	6.4.0
 6.4.0	named	org.neo4j.driver	neo4j-java-driver-all	2026-11-27T15:15:27Z	6.4.0
+6.5.0	named	org.neo4j.driver	neo4j-java-driver	2026-12-08T16:20:58Z	6.5.0
+6.5.0	named	org.neo4j.driver	neo4j-java-driver-all	2026-12-08T16:20:59Z	6.5.0
+5.28.16	named	org.neo4j.driver	neo4j-java-driver	2026-12-11T16:44:55Z	5.28.16
+5.28.16	named	org.neo4j.driver	neo4j-java-driver-all	2026-12-11T16:44:55Z	5.28.16
+4.4.28	automatic	org.neo4j.driver	neo4j-java-driver-slim	2026-12-11T17:34:43Z	
