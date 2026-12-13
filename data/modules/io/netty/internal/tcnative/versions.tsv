@@ -1084,5 +1084,8 @@ experimental-1.13.1	named	com.datastrato	iceberg-gcp-bundle	2026-12-02T13:06:19Z
 48.2.1	named	com.google.api-ads	google-ads-shadowjar	2026-12-02T21:43:55Z	2.0.75.Final
 4.0.0	named	org.apache.camel.quarkus	camel-quarkus-milvus-client	2026-12-04T07:51:21Z	2.0.74.Final
 5.5.1	named	org.finos.legend.engine	legend-engine-xt-relationalStore-spanner-jdbc-shaded	2026-12-04T13:50:14Z	2.0.72.Final
+2.0.87.Final	named	io.netty	netty-tcnative	2026-12-07T14:07:31Z	2.0.87.Final
+2.0.87.Final	named	io.netty	netty-tcnative-boringssl-static	2026-12-07T14:07:32Z	2.0.87.Final
 5.5.2	named	org.finos.legend.engine	legend-engine-xt-relationalStore-spanner-jdbc-shaded	2026-12-07T18:01:07Z	2.0.72.Final
 1.42.0	named	io.temporal	temporal-shaded	2026-12-08T22:25:37Z	2.0.81.Final
+3.0.15	named	io.milvus	milvus-sdk-java	2026-12-09T05:04:43Z	2.0.74.Final

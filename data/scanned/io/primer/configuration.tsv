@@ -39,6 +39,7 @@
 2.53.0		2026-08-25T09:07:44Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/primer/configuration/2.53.0/configuration-2.53.0.jar returned status 404
 2.53.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/primer/configuration/2.53.1/configuration-2.53.1.jar returned status 404
 2.54.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/primer/configuration/2.54.0/configuration-2.54.0.jar returned status 404
+2.55.0		2026-12-12T08:17:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/primer/configuration/2.55.0/configuration-2.55.0.jar returned status 404
 3.0.0-beta.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/primer/configuration/3.0.0-beta.1/configuration-3.0.0-beta.1.jar returned status 404
 3.0.0-beta.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/primer/configuration/3.0.0-beta.2/configuration-3.0.0-beta.2.jar returned status 404
 3.0.0-beta.3		2026-06-25T13:13:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/primer/configuration/3.0.0-beta.3/configuration-3.0.0-beta.3.jar returned status 404
@@ -47,3 +48,4 @@
 3.0.0-beta.6		2026-08-12T13:02:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/primer/configuration/3.0.0-beta.6/configuration-3.0.0-beta.6.jar returned status 404
 3.0.0-beta.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/primer/configuration/3.0.0-beta.7/configuration-3.0.0-beta.7.jar returned status 404
 3.0.0-beta.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/primer/configuration/3.0.0-beta.8/configuration-3.0.0-beta.8.jar returned status 404
+3.0.0-beta.9		2026-12-12T08:17:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/primer/configuration/3.0.0-beta.9/configuration-3.0.0-beta.9.jar returned status 404

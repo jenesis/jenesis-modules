@@ -297,3 +297,5 @@ experimental-1.13.1	named	com.datastrato	iceberg-spark-runtime-3.5_2.13	2026-12-
 experimental-1.13.1	named	com.datastrato	iceberg-spark-runtime-4.1_2.13	2026-12-02T13:06:18Z	4.2.18.Final
 experimental-1.13.1	named	com.datastrato	iceberg-spark-runtime-4.0_2.13	2026-12-02T13:06:26Z	4.2.18.Final
 1.13.0	named	org.apache.kyuubi	kyuubi-hive-jdbc-shaded	2026-12-03T10:53:13Z	4.2.7.Final
+4.2.22.Final	named	io.netty	netty-buffer	2026-12-08T01:49:42Z	4.2.22.Final
+4.1.142.Final	automatic	io.netty	netty-buffer	2026-12-08T02:13:30Z	

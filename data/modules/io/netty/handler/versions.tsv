@@ -231,4 +231,6 @@
 3.6.4-21.1	named	org.apache.flink	flink-shaded-zookeeper-3	2026-11-26T08:16:45Z	4.2.21.Final
 3.7.2-21.1	named	org.apache.flink	flink-shaded-zookeeper-3	2026-11-26T08:16:51Z	4.2.21.Final
 3.8.8-21.1	named	org.apache.flink	flink-shaded-zookeeper-3	2026-11-26T08:16:58Z	4.2.21.Final
+4.2.22.Final	named	io.netty	netty-handler	2026-12-08T01:49:42Z	4.2.22.Final
+4.1.142.Final	automatic	io.netty	netty-handler	2026-12-08T02:13:31Z	
 5.2.1	named	org.openidentityplatform.opendj	opendj-embedded-server-examples	2026-12-10T15:22:49Z	4.2.18.Final
