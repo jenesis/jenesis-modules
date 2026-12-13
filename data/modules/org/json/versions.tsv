@@ -714,3 +714,5 @@
 1.0.0-alpha.31	named	org.test-charm	bean-util	2026-11-15T04:20:18Z	20251224
 20260814	named	io.github.dasilvafg	jjson	2026-11-28T03:59:50Z	20260814
 2.3.0	named	cc.synkdev	NexusCore	2026-11-30T17:56:28Z	20260814
+4.2.0	named	io.github.projectunified	mc-server-updater-standalone	2026-12-08T07:45:04Z	20260814
+4.2.1	named	io.github.projectunified	mc-server-updater-standalone	2026-12-08T08:00:14Z	20260814

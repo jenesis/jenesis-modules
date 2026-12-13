@@ -6,3 +6,5 @@
 1.0.0-rc02	metadata	2026-11-28T07:10:21Z	
 1.0.0-rc03		2026-11-28T07:10:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mradzinski/eventus-compose-iossimulatorarm64/1.0.0-rc03/eventus-compose-iossimulatorarm64-1.0.0-rc03.jar returned status 404
 1.0.0-rc03	metadata	2026-11-28T07:10:21Z	
+1.0.1		2026-12-12T07:58:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mradzinski/eventus-compose-iossimulatorarm64/1.0.1/eventus-compose-iossimulatorarm64-1.0.1.jar returned status 404
+1.0.1	metadata	2026-12-12T07:58:21Z	

@@ -62,3 +62,5 @@
 7.0.0	plain	2026-10-29T15:09:55Z	
 7.1.0		2026-11-19T09:49:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/pluxurydolo/cloudinary-spring-boot-starter/7.1.0/cloudinary-spring-boot-starter-7.1.0.jar returned status 404
 7.1.0	plain	2026-11-19T09:49:13Z	
+7.2.0		2026-12-12T07:59:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/pluxurydolo/cloudinary-spring-boot-starter/7.2.0/cloudinary-spring-boot-starter-7.2.0.jar returned status 404
+7.2.0	plain	2026-12-12T07:59:40Z	

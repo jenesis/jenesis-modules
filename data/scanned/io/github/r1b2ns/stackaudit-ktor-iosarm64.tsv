@@ -12,3 +12,7 @@
 0.4.2	metadata	2026-12-05T08:28:43Z	
 0.4.3		2026-12-05T08:28:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/r1b2ns/stackaudit-ktor-iosarm64/0.4.3/stackaudit-ktor-iosarm64-0.4.3.jar returned status 404
 0.4.3	metadata	2026-12-05T08:28:43Z	
+1.0.0		2026-12-12T08:00:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/r1b2ns/stackaudit-ktor-iosarm64/1.0.0/stackaudit-ktor-iosarm64-1.0.0.jar returned status 404
+1.0.0	metadata	2026-12-12T08:00:35Z	
+1.1.0		2026-12-12T08:00:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/r1b2ns/stackaudit-ktor-iosarm64/1.1.0/stackaudit-ktor-iosarm64-1.1.0.jar returned status 404
+1.1.0	metadata	2026-12-12T08:00:36Z	

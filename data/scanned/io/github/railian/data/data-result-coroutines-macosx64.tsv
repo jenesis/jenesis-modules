@@ -4,3 +4,5 @@
 0.3.0-alpha05	metadata	2024-07-27T20:33:27Z	
 0.3.0-alpha06			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/railian/data/data-result-coroutines-macosx64/0.3.0-alpha06/data-result-coroutines-macosx64-0.3.0-alpha06.jar returned status 404
 0.3.0-alpha06	metadata	2024-07-28T22:59:14Z	
+0.3.0-alpha08		2026-12-12T08:00:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/railian/data/data-result-coroutines-macosx64/0.3.0-alpha08/data-result-coroutines-macosx64-0.3.0-alpha08.jar returned status 404
+0.3.0-alpha08	metadata	2026-12-12T08:00:48Z	

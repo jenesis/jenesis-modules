@@ -42,3 +42,5 @@
 5.0.0	plain	2026-10-29T17:31:55Z	
 5.1.0		2026-11-19T09:49:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/pluxurydolo/persistent-scope-spring-boot-starter/5.1.0/persistent-scope-spring-boot-starter-5.1.0.jar returned status 404
 5.1.0	plain	2026-11-19T09:49:14Z	
+5.2.0		2026-12-12T08:00:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/pluxurydolo/persistent-scope-spring-boot-starter/5.2.0/persistent-scope-spring-boot-starter-5.2.0.jar returned status 404
+5.2.0	plain	2026-12-12T07:59:40Z	

@@ -1,1 +1,2 @@
 6.0.LTS			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/nikita36078/ffmpeg-kit/6.0.LTS/ffmpeg-kit-6.0.LTS.jar returned status 404
+6.1.LTS		2026-12-12T07:58:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/nikita36078/ffmpeg-kit/6.1.LTS/ffmpeg-kit-6.1.LTS.jar returned status 404

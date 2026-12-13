@@ -539,3 +539,7 @@
 0.89.0-0rc2	debug-sources	2026-11-23T12:37:02Z	
 0.89.0-0rc2	debugOptimized-sources	2026-11-23T12:37:02Z	
 0.89.0-0rc2	release-sources	2026-11-23T12:37:02Z	
+0.89.0-0rc5		2026-12-12T08:01:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/react-native-tvos/react-android/0.89.0-0rc5/react-android-0.89.0-0rc5.jar returned status 404
+0.89.0-0rc5	debug-sources	2026-12-12T08:01:01Z	
+0.89.0-0rc5	debugOptimized-sources	2026-12-12T08:01:01Z	
+0.89.0-0rc5	release-sources	2026-12-12T08:01:01Z	

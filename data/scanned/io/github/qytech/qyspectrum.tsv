@@ -1,1 +1,3 @@
 0.0.1-snapshot		2026-09-16T06:51:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/qytech/qyspectrum/0.0.1-snapshot/qyspectrum-0.0.1-snapshot.jar returned status 404
+0.0.2		2026-12-12T08:00:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/qytech/qyspectrum/0.0.2/qyspectrum-0.0.2.jar returned status 404
+0.0.3		2026-12-12T08:00:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/qytech/qyspectrum/0.0.3/qyspectrum-0.0.3.jar returned status 404

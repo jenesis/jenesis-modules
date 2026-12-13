@@ -1,0 +1,2 @@
+0.1.0		2026-12-12T07:58:16Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/monke85/garttuner/0.1.0/garttuner-0.1.0.jar returned status 404
+0.1.1		2026-12-12T07:58:17Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/monke85/garttuner/0.1.1/garttuner-0.1.1.jar returned status 404
