@@ -5430,3 +5430,4 @@ ml-2.1.2	named	io.mapsmessaging	jms_selector_parser	2026-10-18T23:25:42Z	2.14.0
 2.2.0.1	named	com.tencent.polaris	polaris-all	2026-12-04T08:40:21Z	2.9.0
 0.0.23-alpha	named	com.pinterest.v5.sdk	pinterest-java-sdk	2026-12-04T19:25:10Z	2.10.1
 6.5.0.80029	named	org.sonarsource.sonarlint.ls	sonarlint-language-server	2026-12-07T11:16:53Z	2.15.0
+0.35.0	named	org.finos.legend.engine.ide.lsp	legend-engine-ide-lsp-server-shaded	2026-12-08T16:15:15Z	2.10.1

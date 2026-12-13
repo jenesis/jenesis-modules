@@ -8,3 +8,4 @@
 4.7.0.stable		2026-06-18T13:54:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/godotengine/godot-debug/4.7.0.stable/godot-debug-4.7.0.stable.jar returned status 404
 4.7.1.stable			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/godotengine/godot-debug/4.7.1.stable/godot-debug-4.7.1.stable.jar returned status 404
 4.7.2.stable		2026-08-18T17:24:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/godotengine/godot-debug/4.7.2.stable/godot-debug-4.7.2.stable.jar returned status 404
+4.8.0.stable		2026-12-12T08:59:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/godotengine/godot-debug/4.8.0.stable/godot-debug-4.8.0.stable.jar returned status 404

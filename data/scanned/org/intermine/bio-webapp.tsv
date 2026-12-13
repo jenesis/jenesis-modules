@@ -16,5 +16,7 @@
 5.0.7	classes	2022-04-27T10:31:28Z	
 5.0.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/intermine/bio-webapp/5.0.8/bio-webapp-5.0.8.jar returned status 404
 5.0.8	classes	2022-06-23T10:03:15Z	
+5.0.9	classes	2026-12-12T09:03:31Z	
 5.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/intermine/bio-webapp/5.1.0/bio-webapp-5.1.0.jar returned status 404
 5.1.0	classes	2022-08-26T15:30:09Z	
+5.1.1	classes	2026-12-12T09:03:31Z	

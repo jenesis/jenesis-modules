@@ -246,6 +246,7 @@
 7.4.15.Final			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/hibernate/orm/hibernate-platform/7.4.15.Final/hibernate-platform-7.4.15.Final.jar returned status 404
 7.4.16.Final			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/hibernate/orm/hibernate-platform/7.4.16.Final/hibernate-platform-7.4.16.Final.jar returned status 404
 7.4.17.Final			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/hibernate/orm/hibernate-platform/7.4.17.Final/hibernate-platform-7.4.17.Final.jar returned status 404
+7.4.18.Final		2026-12-12T09:00:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/hibernate/orm/hibernate-platform/7.4.18.Final/hibernate-platform-7.4.18.Final.jar returned status 404
 7.4.2.Final		2026-06-21T00:27:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/hibernate/orm/hibernate-platform/7.4.2.Final/hibernate-platform-7.4.2.Final.jar returned status 404
 7.4.3.Final		2026-06-28T00:53:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/hibernate/orm/hibernate-platform/7.4.3.Final/hibernate-platform-7.4.3.Final.jar returned status 404
 7.4.4.Final		2026-07-05T00:50:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/hibernate/orm/hibernate-platform/7.4.4.Final/hibernate-platform-7.4.4.Final.jar returned status 404
@@ -261,3 +262,4 @@
 8.0.0.Beta4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/hibernate/orm/hibernate-platform/8.0.0.Beta4/hibernate-platform-8.0.0.Beta4.jar returned status 404
 8.0.0.CR1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/hibernate/orm/hibernate-platform/8.0.0.CR1/hibernate-platform-8.0.0.CR1.jar returned status 404
 8.0.0.CR2		2026-11-28T08:23:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/hibernate/orm/hibernate-platform/8.0.0.CR2/hibernate-platform-8.0.0.CR2.jar returned status 404
+8.0.0.CR3		2026-12-12T09:00:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/hibernate/orm/hibernate-platform/8.0.0.CR3/hibernate-platform-8.0.0.CR3.jar returned status 404
