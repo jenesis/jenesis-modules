@@ -10,3 +10,11 @@
 1.9.52	metadata	2026-12-05T05:15:04Z	
 1.9.53		2026-12-05T05:15:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/backupexternal-iossimulatorarm64/1.9.53/backupexternal-iossimulatorarm64-1.9.53.jar returned status 404
 1.9.53	metadata	2026-12-05T05:15:04Z	
+1.9.54		2026-12-12T05:16:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/backupexternal-iossimulatorarm64/1.9.54/backupexternal-iossimulatorarm64-1.9.54.jar returned status 404
+1.9.54	metadata	2026-12-12T05:16:00Z	
+1.9.55		2026-12-12T05:16:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/backupexternal-iossimulatorarm64/1.9.55/backupexternal-iossimulatorarm64-1.9.55.jar returned status 404
+1.9.55	metadata	2026-12-12T05:16:00Z	
+1.9.56		2026-12-12T05:16:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/backupexternal-iossimulatorarm64/1.9.56/backupexternal-iossimulatorarm64-1.9.56.jar returned status 404
+1.9.56	metadata	2026-12-12T05:16:01Z	
+1.9.57		2026-12-12T05:16:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/backupexternal-iossimulatorarm64/1.9.57/backupexternal-iossimulatorarm64-1.9.57.jar returned status 404
+1.9.57	metadata	2026-12-12T05:16:01Z	
