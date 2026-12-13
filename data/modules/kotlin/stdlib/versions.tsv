@@ -2550,3 +2550,6 @@ unspecified	named	dev.robocode.tankroyale	robocode-tankroyale-server	2026-04-05T
 1.5.0	named	dev.robocode.tankroyale	robocode-tankroyale-server	2026-12-01T21:42:15Z	
 2.5.0	named	org.jetbrains.kotlin	kotlin-stdlib	2026-12-02T08:50:29Z	
 0.0.15	named	se.liu.research.hefquin	hefquin-cli	2026-12-06T14:00:05Z	
+4.12.14	named	net.corda	corda-tools-checkpoint-agent	2026-12-08T10:55:25Z	
+4.13.6	named	net.corda	corda-tools-checkpoint-agent	2026-12-08T17:11:13Z	
+4.14.5	named	net.corda	corda-tools-checkpoint-agent	2026-12-08T17:11:14Z	

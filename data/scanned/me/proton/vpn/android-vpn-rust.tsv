@@ -31,5 +31,7 @@
 1.0.56		2026-12-05T08:56:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/vpn/android-vpn-rust/1.0.56/android-vpn-rust-1.0.56.jar returned status 404
 1.0.57		2026-12-05T08:56:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/vpn/android-vpn-rust/1.0.57/android-vpn-rust-1.0.57.jar returned status 404
 1.0.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/vpn/android-vpn-rust/1.0.6/android-vpn-rust-1.0.6.jar returned status 404
+1.0.61		2026-12-12T08:27:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/vpn/android-vpn-rust/1.0.61/android-vpn-rust-1.0.61.jar returned status 404
+1.0.62		2026-12-12T08:27:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/vpn/android-vpn-rust/1.0.62/android-vpn-rust-1.0.62.jar returned status 404
 1.0.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/vpn/android-vpn-rust/1.0.7/android-vpn-rust-1.0.7.jar returned status 404
 1.0.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/vpn/android-vpn-rust/1.0.8/android-vpn-rust-1.0.8.jar returned status 404

@@ -510,3 +510,4 @@ interface-v1.0.29	named	io.get-coursier	coursier-util_2.12	2026-09-16T12:03:15Z	
 2.1.15	named	io.get-coursier	lm-coursier-shaded_2.12	2026-12-06T19:16:22Z	1.23.2
 2.1.16	named	io.get-coursier	lm-coursier-shaded_2.12	2026-12-06T19:26:05Z	1.24.1
 2.3.1	named	org.jetbrains.dokka	analysis-kotlin-symbols	2026-12-08T17:00:03Z	1.23.2
+5.4.3	named	net.serenity-bdd	serenity-cli	2026-12-09T12:45:03Z	1.24.1

@@ -37,3 +37,4 @@
 36.8.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/core/biometric-presentation/36.8.0/biometric-presentation-36.8.0.jar returned status 404
 36.8.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/core/biometric-presentation/36.8.1/biometric-presentation-36.8.1.jar returned status 404
 37.0.0		2026-11-28T07:53:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/core/biometric-presentation/37.0.0/biometric-presentation-37.0.0.jar returned status 404
+37.1.0		2026-12-12T08:27:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/core/biometric-presentation/37.1.0/biometric-presentation-37.1.0.jar returned status 404

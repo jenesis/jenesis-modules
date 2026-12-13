@@ -496,7 +496,11 @@
 0.169.54		2026-11-28T07:53:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/mail/common/lib/0.169.54/lib-0.169.54.jar returned status 404
 0.169.55		2026-11-28T07:53:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/mail/common/lib/0.169.55/lib-0.169.55.jar returned status 404
 0.169.56		2026-12-05T08:56:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/mail/common/lib/0.169.56/lib-0.169.56.jar returned status 404
+0.169.57		2026-12-12T08:27:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/mail/common/lib/0.169.57/lib-0.169.57.jar returned status 404
+0.169.58		2026-12-12T08:27:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/mail/common/lib/0.169.58/lib-0.169.58.jar returned status 404
+0.169.59		2026-12-12T08:27:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/mail/common/lib/0.169.59/lib-0.169.59.jar returned status 404
 0.169.6		2026-08-05T16:04:16Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/mail/common/lib/0.169.6/lib-0.169.6.jar returned status 404
+0.169.60		2026-12-12T08:27:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/mail/common/lib/0.169.60/lib-0.169.60.jar returned status 404
 0.169.7		2026-08-06T12:33:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/mail/common/lib/0.169.7/lib-0.169.7.jar returned status 404
 0.169.8		2026-08-07T10:58:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/mail/common/lib/0.169.8/lib-0.169.8.jar returned status 404
 0.169.9		2026-08-07T16:13:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/me/proton/mail/common/lib/0.169.9/lib-0.169.9.jar returned status 404
