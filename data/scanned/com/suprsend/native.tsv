@@ -30,3 +30,4 @@
 2.0.1		2026-06-03T15:31:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/suprsend/native/2.0.1/native-2.0.1.jar returned status 404
 2.0.2		2026-06-11T13:56:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/suprsend/native/2.0.2/native-2.0.2.jar returned status 404
 2.0.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/suprsend/native/2.0.3/native-2.0.3.jar returned status 404
+3.0.0		2026-12-12T06:57:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/suprsend/native/3.0.0/native-3.0.0.jar returned status 404
