@@ -36,3 +36,5 @@
 2.9.0-rc-1	named	ai.timefold.solver	timefold-solver-quarkus-jackson-integration-test	2026-11-16T16:12:50Z	2.9.0-rc-1
 2.9.0	named	ai.timefold.solver.enterprise	timefold-solver-enterprise-quarkus-jackson-integration-test	2026-12-03T12:55:06Z	2.9.0
 2.9.0	named	ai.timefold.solver	timefold-solver-quarkus-jackson-integration-test	2026-12-03T12:55:07Z	2.9.0
+2.10.0-rc-1	named	ai.timefold.solver.enterprise	timefold-solver-enterprise-quarkus-jackson-integration-test	2026-12-11T07:45:03Z	2.10.0-rc-1
+2.10.0-rc-1	named	ai.timefold.solver	timefold-solver-quarkus-jackson-integration-test	2026-12-11T07:45:05Z	2.10.0-rc-1
