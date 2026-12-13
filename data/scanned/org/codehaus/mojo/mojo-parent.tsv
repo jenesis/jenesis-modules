@@ -89,3 +89,4 @@
 97			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/codehaus/mojo/mojo-parent/97/mojo-parent-97.jar returned status 404
 97	config	2026-07-20T17:55:31Z	
 98			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/codehaus/mojo/mojo-parent/98/mojo-parent-98.jar returned status 404
+98	config	2026-12-12T08:41:13Z	

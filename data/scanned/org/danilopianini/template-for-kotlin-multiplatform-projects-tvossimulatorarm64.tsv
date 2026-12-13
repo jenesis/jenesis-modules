@@ -456,6 +456,8 @@
 0.3.15-dev0i+ae6fe86	metadata	2026-11-05T03:10:20Z	
 0.3.15-dev0j+ab34100			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/template-for-kotlin-multiplatform-projects-tvossimulatorarm64/0.3.15-dev0j+ab34100/template-for-kotlin-multiplatform-projects-tvossimulatorarm64-0.3.15-dev0j+ab34100.jar returned status 404
 0.3.15-dev0j+ab34100	metadata	2026-11-06T00:45:03Z	
+0.3.16		2026-12-12T08:42:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/template-for-kotlin-multiplatform-projects-tvossimulatorarm64/0.3.16/template-for-kotlin-multiplatform-projects-tvossimulatorarm64-0.3.16.jar returned status 404
+0.3.16	metadata	2026-12-12T08:42:27Z	
 0.3.16-dev01+f9ad331			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/template-for-kotlin-multiplatform-projects-tvossimulatorarm64/0.3.16-dev01+f9ad331/template-for-kotlin-multiplatform-projects-tvossimulatorarm64-0.3.16-dev01+f9ad331.jar returned status 404
 0.3.16-dev01+f9ad331	metadata	2026-11-06T10:25:10Z	
 0.3.16-dev02+6b10509			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/template-for-kotlin-multiplatform-projects-tvossimulatorarm64/0.3.16-dev02+6b10509/template-for-kotlin-multiplatform-projects-tvossimulatorarm64-0.3.16-dev02+6b10509.jar returned status 404
@@ -493,6 +495,21 @@
 0.3.16-dev0k+353f438		2026-12-05T09:18:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/template-for-kotlin-multiplatform-projects-tvossimulatorarm64/0.3.16-dev0k+353f438/template-for-kotlin-multiplatform-projects-tvossimulatorarm64-0.3.16-dev0k+353f438.jar returned status 404
 0.3.16-dev0k+353f438	metadata	2026-12-05T09:18:25Z	
 0.3.16-dev0l+300602f			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/template-for-kotlin-multiplatform-projects-tvossimulatorarm64/0.3.16-dev0l+300602f/template-for-kotlin-multiplatform-projects-tvossimulatorarm64-0.3.16-dev0l+300602f.jar returned status 404
+0.3.16-dev0l+300602f	metadata	2026-12-12T08:42:27Z	
+0.3.16-dev0m+180a4c3		2026-12-12T08:42:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/template-for-kotlin-multiplatform-projects-tvossimulatorarm64/0.3.16-dev0m+180a4c3/template-for-kotlin-multiplatform-projects-tvossimulatorarm64-0.3.16-dev0m+180a4c3.jar returned status 404
+0.3.16-dev0m+180a4c3	metadata	2026-12-12T08:42:27Z	
+0.3.17-dev01+ed940cf		2026-12-12T08:42:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/template-for-kotlin-multiplatform-projects-tvossimulatorarm64/0.3.17-dev01+ed940cf/template-for-kotlin-multiplatform-projects-tvossimulatorarm64-0.3.17-dev01+ed940cf.jar returned status 404
+0.3.17-dev01+ed940cf	metadata	2026-12-12T08:42:28Z	
+0.3.17-dev01+f07e7b4		2026-12-12T08:42:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/template-for-kotlin-multiplatform-projects-tvossimulatorarm64/0.3.17-dev01+f07e7b4/template-for-kotlin-multiplatform-projects-tvossimulatorarm64-0.3.17-dev01+f07e7b4.jar returned status 404
+0.3.17-dev01+f07e7b4	metadata	2026-12-12T08:42:28Z	
+0.3.17-dev02+a947e2f		2026-12-12T08:42:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/template-for-kotlin-multiplatform-projects-tvossimulatorarm64/0.3.17-dev02+a947e2f/template-for-kotlin-multiplatform-projects-tvossimulatorarm64-0.3.17-dev02+a947e2f.jar returned status 404
+0.3.17-dev02+a947e2f	metadata	2026-12-12T08:42:28Z	
+0.3.17-dev05+9f70815		2026-12-12T08:42:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/template-for-kotlin-multiplatform-projects-tvossimulatorarm64/0.3.17-dev05+9f70815/template-for-kotlin-multiplatform-projects-tvossimulatorarm64-0.3.17-dev05+9f70815.jar returned status 404
+0.3.17-dev05+9f70815	metadata	2026-12-12T08:42:28Z	
+0.3.17-dev05+d68c661		2026-12-12T08:42:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/template-for-kotlin-multiplatform-projects-tvossimulatorarm64/0.3.17-dev05+d68c661/template-for-kotlin-multiplatform-projects-tvossimulatorarm64-0.3.17-dev05+d68c661.jar returned status 404
+0.3.17-dev05+d68c661	metadata	2026-12-12T08:42:28Z	
+0.3.17-dev06+ad32e9a		2026-12-12T08:42:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/template-for-kotlin-multiplatform-projects-tvossimulatorarm64/0.3.17-dev06+ad32e9a/template-for-kotlin-multiplatform-projects-tvossimulatorarm64-0.3.17-dev06+ad32e9a.jar returned status 404
+0.3.17-dev06+ad32e9a	metadata	2026-12-12T08:42:28Z	
 0.3.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/template-for-kotlin-multiplatform-projects-tvossimulatorarm64/0.3.2/template-for-kotlin-multiplatform-projects-tvossimulatorarm64-0.3.2.jar returned status 404
 0.3.2	metadata	2025-08-14T13:18:40Z	
 0.3.2-dev01+b3b533f			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/template-for-kotlin-multiplatform-projects-tvossimulatorarm64/0.3.2-dev01+b3b533f/template-for-kotlin-multiplatform-projects-tvossimulatorarm64-0.3.2-dev01+b3b533f.jar returned status 404

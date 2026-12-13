@@ -393,6 +393,9 @@
 3.34.10-rc1		2026-12-05T09:14:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/conductoross/conductor-server/3.34.10-rc1/conductor-server-3.34.10-rc1.jar returned status 404
 3.34.10-rc1	boot	2026-12-05T09:18:05Z	
 3.34.10-rc1	plain	2026-12-05T09:14:30Z	
+3.34.11		2026-12-12T08:41:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/conductoross/conductor-server/3.34.11/conductor-server-3.34.11.jar returned status 404
+3.34.11	boot	2026-12-12T08:45:11Z	
+3.34.11	plain	2026-12-12T08:41:33Z	
 3.34.2		2026-11-28T08:06:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/conductoross/conductor-server/3.34.2/conductor-server-3.34.2.jar returned status 404
 3.34.2	boot	2026-11-28T08:09:42Z	
 3.34.2	plain	2026-11-28T08:06:07Z	
@@ -441,12 +444,21 @@
 3.35.0-rc2		2026-12-05T09:14:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/conductoross/conductor-server/3.35.0-rc2/conductor-server-3.35.0-rc2.jar returned status 404
 3.35.0-rc2	boot	2026-12-05T09:18:06Z	
 3.35.0-rc2	plain	2026-12-05T09:14:31Z	
+3.35.0-rc3		2026-12-12T08:41:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/conductoross/conductor-server/3.35.0-rc3/conductor-server-3.35.0-rc3.jar returned status 404
+3.35.0-rc3	boot	2026-12-12T08:45:09Z	
+3.35.0-rc3	plain	2026-12-12T08:41:33Z	
+3.35.0-rc4		2026-12-12T08:41:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/conductoross/conductor-server/3.35.0-rc4/conductor-server-3.35.0-rc4.jar returned status 404
+3.35.0-rc4	boot	2026-12-12T08:45:09Z	
+3.35.0-rc4	plain	2026-12-12T08:41:33Z	
 3.4.0		2026-08-07T19:35:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/conductoross/conductor-server/3.4.0/conductor-server-3.4.0.jar returned status 404
 3.4.0	boot	2026-08-07T19:35:32Z	
 3.4.0	plain	2026-08-07T19:35:32Z	
 4.0.0-alpha.1		2026-08-26T17:20:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/conductoross/conductor-server/4.0.0-alpha.1/conductor-server-4.0.0-alpha.1.jar returned status 404
 4.0.0-alpha.1	boot	2026-08-26T17:20:56Z	
 4.0.0-alpha.1	plain	2026-08-26T17:20:56Z	
+4.0.0-rc1		2026-12-12T08:41:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/conductoross/conductor-server/4.0.0-rc1/conductor-server-4.0.0-rc1.jar returned status 404
+4.0.0-rc1	boot	2026-12-12T08:45:11Z	
+4.0.0-rc1	plain	2026-12-12T08:41:33Z	
 ain			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/conductoross/conductor-server/ain/conductor-server-ain.jar returned status 404
 ain	boot	2026-10-27T17:52:21Z	
 ain	plain	2026-10-27T17:52:16Z	
