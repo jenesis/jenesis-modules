@@ -1,2 +1,4 @@
 0.1.0		2026-10-19T21:14:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kotlinmania/libm-kotlin-macosarm64/0.1.0/libm-kotlin-macosarm64-0.1.0.jar returned status 404
 0.1.0	metadata	2026-10-19T21:14:26Z	
+0.2.16		2026-12-12T07:52:11Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kotlinmania/libm-kotlin-macosarm64/0.2.16/libm-kotlin-macosarm64-0.2.16.jar returned status 404
+0.2.16	metadata	2026-12-12T07:52:11Z	

@@ -4,3 +4,5 @@
 0.2.1	metadata	2026-10-15T07:16:53Z	
 0.2.2		2026-11-19T09:45:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kotlinmania/thiserror-kotlin-tvosarm64/0.2.2/thiserror-kotlin-tvosarm64-0.2.2.jar returned status 404
 0.2.2	metadata	2026-11-19T09:45:07Z	
+0.2.3		2026-12-12T07:52:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kotlinmania/thiserror-kotlin-tvosarm64/0.2.3/thiserror-kotlin-tvosarm64-0.2.3.jar returned status 404
+0.2.3	metadata	2026-12-12T07:52:51Z	

@@ -1,2 +1,4 @@
 0.1.1		2026-05-24T22:39:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kotlinmania/once-cell-kotlin-iosarm64/0.1.1/once-cell-kotlin-iosarm64-0.1.1.jar returned status 404
 0.1.1	metadata	2026-05-24T22:39:26Z	
+0.1.2		2026-12-12T07:52:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kotlinmania/once-cell-kotlin-iosarm64/0.1.2/once-cell-kotlin-iosarm64-0.1.2.jar returned status 404
+0.1.2	metadata	2026-12-12T07:52:13Z	

@@ -2,3 +2,4 @@
 2		2026-11-01T20:50:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kemurixd/saikou-neo-extension-api-android/2/saikou-neo-extension-api-android-2.jar returned status 404
 3		2026-11-05T20:10:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kemurixd/saikou-neo-extension-api-android/3/saikou-neo-extension-api-android-3.jar returned status 404
 4		2026-11-05T20:34:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kemurixd/saikou-neo-extension-api-android/4/saikou-neo-extension-api-android-4.jar returned status 404
+5		2026-12-12T07:51:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kemurixd/saikou-neo-extension-api-android/5/saikou-neo-extension-api-android-5.jar returned status 404

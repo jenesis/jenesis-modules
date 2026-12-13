@@ -28,3 +28,4 @@
 9.0.45			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/idrisplay-ops/partymania-sdk/9.0.45/partymania-sdk-9.0.45.jar returned status 404
 9.0.46		2026-11-19T09:42:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/idrisplay-ops/partymania-sdk/9.0.46/partymania-sdk-9.0.46.jar returned status 404
 9.0.47		2026-11-28T07:06:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/idrisplay-ops/partymania-sdk/9.0.47/partymania-sdk-9.0.47.jar returned status 404
+9.0.48		2026-12-12T07:50:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/idrisplay-ops/partymania-sdk/9.0.48/partymania-sdk-9.0.48.jar returned status 404
