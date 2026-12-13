@@ -1,0 +1,2 @@
+0.1.0		2026-12-12T09:39:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/auricvex/spectro/spectro-kotlin/0.1.0/spectro-kotlin-0.1.0.jar returned status 404
+0.2.0		2026-12-12T09:39:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/auricvex/spectro/spectro-kotlin/0.2.0/spectro-kotlin-0.2.0.jar returned status 404

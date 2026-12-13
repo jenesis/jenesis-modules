@@ -3,3 +3,5 @@
 0.22.1		2026-12-05T10:28:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ws/tride/tridekit-multiplatform-android/0.22.1/tridekit-multiplatform-android-0.22.1.jar returned status 404
 0.22.2		2026-12-05T10:28:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ws/tride/tridekit-multiplatform-android/0.22.2/tridekit-multiplatform-android-0.22.2.jar returned status 404
 0.23.0		2026-12-05T10:28:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ws/tride/tridekit-multiplatform-android/0.23.0/tridekit-multiplatform-android-0.23.0.jar returned status 404
+0.23.1		2026-12-12T09:42:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ws/tride/tridekit-multiplatform-android/0.23.1/tridekit-multiplatform-android-0.23.1.jar returned status 404
+0.24.0		2026-12-12T09:42:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ws/tride/tridekit-multiplatform-android/0.24.0/tridekit-multiplatform-android-0.24.0.jar returned status 404
