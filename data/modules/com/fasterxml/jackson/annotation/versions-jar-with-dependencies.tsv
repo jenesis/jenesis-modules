@@ -5561,7 +5561,12 @@ v1.5.0	named	com.affinidi.tdk	credential.verification.client	2025-05-20T15:54:08
 4.0.27	named	io.github.techelliiptica	merv-client-api	2026-12-04T07:25:13Z	2.15.2
 7.2.3.35	named	com.kinetica	kinetica-jdbc	2026-12-04T17:34:42Z	2.22
 2.0.8	named	io.orqueio.bpm	orqueio-engine-rest	2026-12-07T12:31:23Z	2.20
+1.70.0	named	com.wingify.sdk	wingify-fme-java-sdk	2026-12-07T13:06:32Z	2.15.2
+1.70.0	named	com.vwo.sdk	vwo-fme-java-sdk	2026-12-07T13:20:29Z	2.15.2
 1.0.12	named	io.orqueio.bpm	orqueio-engine-rest	2026-12-07T13:45:29Z	2.20
 0.25.0	named	top.bella	openai-service	2026-12-08T10:00:42Z	2.14.2
 5.0.0	named	software.amazon.neptune	gremlin-client	2026-12-08T12:59:30Z	2.18.12
 4.0.5	named	software.amazon.neptune	gremlin-client	2026-12-08T12:59:30Z	2.18.12
+8.804.15	named	com.yahoo.vespa	config-application-package	2026-12-09T10:45:25Z	2.23
+1.75.0	named	com.wingify.sdk	wingify-fme-java-sdk	2026-12-10T10:05:18Z	2.15.2
+1.75.0	named	com.vwo.sdk	vwo-fme-java-sdk	2026-12-10T10:15:01Z	2.15.2
