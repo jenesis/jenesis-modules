@@ -1,1 +1,2 @@
 3.6.0		2026-10-04T15:25:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/brahmkshatriya/ktorwasi/ktor-client-wasi-wasm-wasi/3.6.0/ktor-client-wasi-wasm-wasi-3.6.0.jar returned status 404
+3.6.2		2026-12-12T07:15:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/brahmkshatriya/ktorwasi/ktor-client-wasi-wasm-wasi/3.6.2/ktor-client-wasi-wasm-wasi-3.6.2.jar returned status 404

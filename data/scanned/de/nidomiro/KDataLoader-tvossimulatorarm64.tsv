@@ -1,0 +1,10 @@
+0.6.0		2026-12-12T07:14:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/nidomiro/KDataLoader-tvossimulatorarm64/0.6.0/KDataLoader-tvossimulatorarm64-0.6.0.jar returned status 404
+0.6.0	metadata	2026-12-12T07:14:09Z	
+0.6.0-alpha.2		2026-12-12T07:14:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/nidomiro/KDataLoader-tvossimulatorarm64/0.6.0-alpha.2/KDataLoader-tvossimulatorarm64-0.6.0-alpha.2.jar returned status 404
+0.6.0-alpha.2	metadata	2026-12-12T07:14:09Z	
+0.7.0-rc.1		2026-12-12T07:14:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/nidomiro/KDataLoader-tvossimulatorarm64/0.7.0-rc.1/KDataLoader-tvossimulatorarm64-0.7.0-rc.1.jar returned status 404
+0.7.0-rc.1	metadata	2026-12-12T07:14:09Z	
+1.0.0		2026-12-12T07:14:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/nidomiro/KDataLoader-tvossimulatorarm64/1.0.0/KDataLoader-tvossimulatorarm64-1.0.0.jar returned status 404
+1.0.0	metadata	2026-12-12T07:14:09Z	
+1.0.0-rc.1		2026-12-12T07:14:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/nidomiro/KDataLoader-tvossimulatorarm64/1.0.0-rc.1/KDataLoader-tvossimulatorarm64-1.0.0-rc.1.jar returned status 404
+1.0.0-rc.1	metadata	2026-12-12T07:14:09Z	

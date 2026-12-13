@@ -18,6 +18,8 @@
 17.0.0	metadata	2026-10-27T15:12:33Z	
 18.0.0		2026-11-19T08:55:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/g000sha256/tdl-coroutines-macosx64/18.0.0/tdl-coroutines-macosx64-18.0.0.jar returned status 404
 18.0.0	metadata	2026-11-19T08:55:12Z	
+19.0.0		2026-12-12T07:16:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/g000sha256/tdl-coroutines-macosx64/19.0.0/tdl-coroutines-macosx64-19.0.0.jar returned status 404
+19.0.0	metadata	2026-12-12T07:16:52Z	
 4.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/g000sha256/tdl-coroutines-macosx64/4.1.0/tdl-coroutines-macosx64-4.1.0.jar returned status 404
 4.1.0	metadata	2025-10-12T19:57:52Z	
 5.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/g000sha256/tdl-coroutines-macosx64/5.0.0/tdl-coroutines-macosx64-5.0.0.jar returned status 404

@@ -18,3 +18,4 @@
 3.7.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/bluefalcon/blue-falcon-peripheral-js/3.7.9/blue-falcon-peripheral-js-3.7.9.jar returned status 404
 3.8.0		2026-11-28T06:39:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/bluefalcon/blue-falcon-peripheral-js/3.8.0/blue-falcon-peripheral-js-3.8.0.jar returned status 404
 3.8.1		2026-12-05T07:40:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/bluefalcon/blue-falcon-peripheral-js/3.8.1/blue-falcon-peripheral-js-3.8.1.jar returned status 404
+3.8.2		2026-12-12T07:14:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/bluefalcon/blue-falcon-peripheral-js/3.8.2/blue-falcon-peripheral-js-3.8.2.jar returned status 404

@@ -1,0 +1,6 @@
+2.0.1		2026-12-12T07:14:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/axonpack/kmp-query/kmp-query-iosarm64/2.0.1/kmp-query-iosarm64-2.0.1.jar returned status 404
+2.0.1	metadata	2026-12-12T07:14:34Z	
+2.1.0		2026-12-12T07:14:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/axonpack/kmp-query/kmp-query-iosarm64/2.1.0/kmp-query-iosarm64-2.1.0.jar returned status 404
+2.1.0	metadata	2026-12-12T07:14:34Z	
+2.1.1		2026-12-12T07:14:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/axonpack/kmp-query/kmp-query-iosarm64/2.1.1/kmp-query-iosarm64-2.1.1.jar returned status 404
+2.1.1	metadata	2026-12-12T07:14:34Z	

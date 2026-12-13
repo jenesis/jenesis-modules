@@ -1328,3 +1328,4 @@
 2.5.0	named	org.jetbrains.kotlin	kotlin-build-tools-impl	2026-12-02T08:50:27Z	
 26.5.11	named	io.valkyrja	sindri	2026-12-07T22:51:03Z	
 26.5.12	named	io.valkyrja	sindri	2026-12-09T00:24:05Z	
+2.0.0-alpha.8	named	dev.detekt	detekt-rules-ktlint-wrapper	2026-12-11T01:20:03Z	

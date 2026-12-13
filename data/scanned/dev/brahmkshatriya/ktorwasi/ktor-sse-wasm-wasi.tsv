@@ -1,1 +1,2 @@
 3.6.0		2026-10-04T15:25:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/brahmkshatriya/ktorwasi/ktor-sse-wasm-wasi/3.6.0/ktor-sse-wasm-wasi-3.6.0.jar returned status 404
+3.6.2		2026-12-12T07:15:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/brahmkshatriya/ktorwasi/ktor-sse-wasm-wasi/3.6.2/ktor-sse-wasm-wasi-3.6.2.jar returned status 404

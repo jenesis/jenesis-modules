@@ -2,3 +2,5 @@
 2.5.0	metadata	2026-11-19T08:54:14Z	
 2.5.1		2026-11-19T08:54:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/alllexey/my-itmo-api-iossimulatorarm64/2.5.1/my-itmo-api-iossimulatorarm64-2.5.1.jar returned status 404
 2.5.1	metadata	2026-11-19T08:54:15Z	
+2.5.2		2026-12-12T07:14:29Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/alllexey/my-itmo-api-iossimulatorarm64/2.5.2/my-itmo-api-iossimulatorarm64-2.5.2.jar returned status 404
+2.5.2	metadata	2026-12-12T07:14:29Z	
