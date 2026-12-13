@@ -1,2 +1,4 @@
+0.0.47		2026-12-12T07:20:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/kilua/kilua-rpc-vertx-metro-macosarm64/0.0.47/kilua-rpc-vertx-metro-macosarm64-0.0.47.jar returned status 404
+0.0.47	metadata	2026-12-12T07:20:12Z	
 0.0.47-RC		2026-11-15T08:45:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/kilua/kilua-rpc-vertx-metro-macosarm64/0.0.47-RC/kilua-rpc-vertx-metro-macosarm64-0.0.47-RC.jar returned status 404
 0.0.47-RC	metadata	2026-11-15T08:45:03Z	

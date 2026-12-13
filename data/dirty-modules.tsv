@@ -3496,3 +3496,8 @@ dev.spartaficial.spartdesk
 kotlinx.serialization.core
 com.formdev.flatlaf
 org.apache.bcel
+dev.restate.sdk.core
+dev.orbitspace.sdk
+dev.openfeature.contrib.tools.tck
+dev.lindera
+langchain4j.community.oci.genai
