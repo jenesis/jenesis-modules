@@ -126,6 +126,8 @@
 0.66.0	metadata	2026-12-05T10:05:37Z	
 0.67.0		2026-12-05T10:05:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-data-transform-iosarm64/0.67.0/skainet-data-transform-iosarm64-0.67.0.jar returned status 404
 0.67.0	metadata	2026-12-05T10:05:37Z	
+0.68.0		2026-12-12T09:25:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-data-transform-iosarm64/0.68.0/skainet-data-transform-iosarm64-0.68.0.jar returned status 404
+0.68.0	metadata	2026-12-12T09:25:37Z	
 0.8.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-data-transform-iosarm64/0.8.3/skainet-data-transform-iosarm64-0.8.3.jar returned status 404
 0.8.3	metadata	2026-01-18T20:12:02Z	
 0.9.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-data-transform-iosarm64/0.9.0/skainet-data-transform-iosarm64-0.9.0.jar returned status 404

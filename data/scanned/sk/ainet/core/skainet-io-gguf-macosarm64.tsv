@@ -138,6 +138,8 @@
 0.66.0	metadata	2026-12-05T10:05:49Z	
 0.67.0		2026-12-05T10:05:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-io-gguf-macosarm64/0.67.0/skainet-io-gguf-macosarm64-0.67.0.jar returned status 404
 0.67.0	metadata	2026-12-05T10:05:49Z	
+0.68.0		2026-12-12T09:25:44Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-io-gguf-macosarm64/0.68.0/skainet-io-gguf-macosarm64-0.68.0.jar returned status 404
+0.68.0	metadata	2026-12-12T09:25:44Z	
 0.7.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-io-gguf-macosarm64/0.7.0/skainet-io-gguf-macosarm64-0.7.0.jar returned status 404
 0.7.0	metadata	2026-01-14T06:13:17Z	
 0.7.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-io-gguf-macosarm64/0.7.1/skainet-io-gguf-macosarm64-0.7.1.jar returned status 404

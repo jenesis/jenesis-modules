@@ -140,6 +140,8 @@
 0.66.0	metadata	2026-12-05T10:05:13Z	
 0.67.0		2026-12-05T10:05:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-backend-cpu-iosarm64/0.67.0/skainet-backend-cpu-iosarm64-0.67.0.jar returned status 404
 0.67.0	metadata	2026-12-05T10:05:13Z	
+0.68.0		2026-12-12T09:25:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-backend-cpu-iosarm64/0.68.0/skainet-backend-cpu-iosarm64-0.68.0.jar returned status 404
+0.68.0	metadata	2026-12-12T09:25:25Z	
 0.7.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-backend-cpu-iosarm64/0.7.0/skainet-backend-cpu-iosarm64-0.7.0.jar returned status 404
 0.7.0	metadata	2026-01-14T06:13:07Z	
 0.7.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-backend-cpu-iosarm64/0.7.1/skainet-backend-cpu-iosarm64-0.7.1.jar returned status 404

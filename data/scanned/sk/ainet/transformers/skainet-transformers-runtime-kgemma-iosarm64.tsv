@@ -52,3 +52,5 @@
 0.64.2	metadata	2026-11-09T12:04:17Z	
 0.66.0		2026-12-05T10:06:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/transformers/skainet-transformers-runtime-kgemma-iosarm64/0.66.0/skainet-transformers-runtime-kgemma-iosarm64-0.66.0.jar returned status 404
 0.66.0	metadata	2026-12-05T10:06:32Z	
+0.67.0		2026-12-12T09:26:11Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/transformers/skainet-transformers-runtime-kgemma-iosarm64/0.67.0/skainet-transformers-runtime-kgemma-iosarm64-0.67.0.jar returned status 404
+0.67.0	metadata	2026-12-12T09:26:10Z	
