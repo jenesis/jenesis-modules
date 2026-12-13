@@ -382,3 +382,4 @@
 2.3.1	named	org.apache.flink	flink-s3-fs-native	2026-11-26T08:14:16Z	4.2.6.Final
 4.2.22.Final	named	io.netty	netty-codec-http	2026-12-08T01:49:42Z	4.2.22.Final
 4.1.142.Final	automatic	io.netty	netty-codec-http	2026-12-08T02:13:30Z	
+2.0.0	named	de.fraunhofer.iosb.ilt.faaast.service	starter	2026-12-08T16:30:28Z	4.2.21.Final

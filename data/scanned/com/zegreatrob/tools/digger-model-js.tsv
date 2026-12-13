@@ -367,6 +367,9 @@
 3.1.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/3.1.7/digger-model-js-3.1.7.jar returned status 404
 3.1.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/3.1.8/digger-model-js-3.1.8.jar returned status 404
 3.1.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/3.1.9/digger-model-js-3.1.9.jar returned status 404
+3.10.0		2026-12-12T07:08:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/3.10.0/digger-model-js-3.10.0.jar returned status 404
+3.11.0		2026-12-12T07:08:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/3.11.0/digger-model-js-3.11.0.jar returned status 404
+3.12.0		2026-12-12T07:08:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/3.12.0/digger-model-js-3.12.0.jar returned status 404
 3.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/3.2.0/digger-model-js-3.2.0.jar returned status 404
 3.3.0		2026-08-04T00:01:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/3.3.0/digger-model-js-3.3.0.jar returned status 404
 3.4.0		2026-08-04T00:17:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/3.4.0/digger-model-js-3.4.0.jar returned status 404
@@ -414,6 +417,11 @@
 3.9.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/3.9.0/digger-model-js-3.9.0.jar returned status 404
 3.9.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/3.9.1/digger-model-js-3.9.1.jar returned status 404
 3.9.10		2026-12-05T07:30:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/3.9.10/digger-model-js-3.9.10.jar returned status 404
+3.9.11		2026-12-12T07:08:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/3.9.11/digger-model-js-3.9.11.jar returned status 404
+3.9.12		2026-12-12T07:08:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/3.9.12/digger-model-js-3.9.12.jar returned status 404
+3.9.13		2026-12-12T07:08:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/3.9.13/digger-model-js-3.9.13.jar returned status 404
+3.9.14		2026-12-12T07:08:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/3.9.14/digger-model-js-3.9.14.jar returned status 404
+3.9.15		2026-12-12T07:08:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/3.9.15/digger-model-js-3.9.15.jar returned status 404
 3.9.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/3.9.2/digger-model-js-3.9.2.jar returned status 404
 3.9.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/3.9.3/digger-model-js-3.9.3.jar returned status 404
 3.9.4		2026-11-19T08:45:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/3.9.4/digger-model-js-3.9.4.jar returned status 404
@@ -422,3 +430,9 @@
 3.9.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/3.9.7/digger-model-js-3.9.7.jar returned status 404
 3.9.8		2026-11-28T06:30:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/3.9.8/digger-model-js-3.9.8.jar returned status 404
 3.9.9		2026-12-05T07:30:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/3.9.9/digger-model-js-3.9.9.jar returned status 404
+4.0.0		2026-12-12T07:08:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/4.0.0/digger-model-js-4.0.0.jar returned status 404
+4.0.1		2026-12-12T07:08:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/4.0.1/digger-model-js-4.0.1.jar returned status 404
+4.0.2		2026-12-12T07:08:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/4.0.2/digger-model-js-4.0.2.jar returned status 404
+4.1.0		2026-12-12T07:08:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/4.1.0/digger-model-js-4.1.0.jar returned status 404
+5.0.0		2026-12-12T07:08:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/5.0.0/digger-model-js-5.0.0.jar returned status 404
+5.0.1		2026-12-12T07:08:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/digger-model-js/5.0.1/digger-model-js-5.0.1.jar returned status 404
