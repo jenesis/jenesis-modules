@@ -28,3 +28,11 @@
 1.9.52	metadata	2026-12-05T05:53:33Z	
 1.9.53		2026-12-05T05:53:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/schemas-macosx64/1.9.53/schemas-macosx64-1.9.53.jar returned status 404
 1.9.53	metadata	2026-12-05T05:53:33Z	
+1.9.54		2026-12-12T05:42:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/schemas-macosx64/1.9.54/schemas-macosx64-1.9.54.jar returned status 404
+1.9.54	metadata	2026-12-12T05:42:38Z	
+1.9.55		2026-12-12T05:42:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/schemas-macosx64/1.9.55/schemas-macosx64-1.9.55.jar returned status 404
+1.9.55	metadata	2026-12-12T05:42:38Z	
+1.9.56		2026-12-12T05:42:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/schemas-macosx64/1.9.56/schemas-macosx64-1.9.56.jar returned status 404
+1.9.56	metadata	2026-12-12T05:42:38Z	
+1.9.57		2026-12-12T05:42:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/schemas-macosx64/1.9.57/schemas-macosx64-1.9.57.jar returned status 404
+1.9.57	metadata	2026-12-12T05:42:38Z	
