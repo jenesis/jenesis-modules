@@ -1110,3 +1110,5 @@
 17.0.0-M1	named	org.primefaces	primefaces-cli	2026-12-01T09:16:22Z	4.7.7
 15.0.21	named	org.primefaces	primefaces-cli	2026-12-02T07:49:50Z	4.7.6
 16.0.4	named	org.primefaces	primefaces-cli	2026-12-02T13:36:18Z	4.7.7
+1.3.1	named	run.endive	cli-experimental	2026-12-10T12:00:09Z	4.7.7
+1.3.1	named	run.endive	build-time-compiler-cli-experimental	2026-12-10T12:00:10Z	4.7.7
