@@ -1,6 +1,7 @@
 0.1.0		2026-10-05T15:56:23Z	
 0.1.0-rc.14		2026-10-05T05:16:13Z	
 0.10.0		2026-10-13T05:16:13Z	
+0.100.0		2026-12-12T06:00:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/pool/0.100.0/pool-0.100.0.jar returned status 404
 0.11.0		2026-10-13T09:56:11Z	
 0.11.1		2026-10-13T11:21:06Z	
 0.12.0			
@@ -74,3 +75,13 @@
 0.88.0		2026-12-05T06:15:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/pool/0.88.0/pool-0.88.0.jar returned status 404
 0.89.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/pool/0.89.0/pool-0.89.0.jar returned status 404
 0.9.0		2026-10-12T21:56:20Z	
+0.90.0		2026-12-12T06:00:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/pool/0.90.0/pool-0.90.0.jar returned status 404
+0.91.0		2026-12-12T06:00:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/pool/0.91.0/pool-0.91.0.jar returned status 404
+0.92.0		2026-12-12T06:00:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/pool/0.92.0/pool-0.92.0.jar returned status 404
+0.93.0		2026-12-12T06:00:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/pool/0.93.0/pool-0.93.0.jar returned status 404
+0.94.0		2026-12-12T06:00:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/pool/0.94.0/pool-0.94.0.jar returned status 404
+0.95.0		2026-12-12T06:00:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/pool/0.95.0/pool-0.95.0.jar returned status 404
+0.96.0		2026-12-12T06:00:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/pool/0.96.0/pool-0.96.0.jar returned status 404
+0.97.0		2026-12-12T06:00:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/pool/0.97.0/pool-0.97.0.jar returned status 404
+0.98.0		2026-12-12T06:00:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/pool/0.98.0/pool-0.98.0.jar returned status 404
+0.99.0		2026-12-12T06:00:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/pool/0.99.0/pool-0.99.0.jar returned status 404

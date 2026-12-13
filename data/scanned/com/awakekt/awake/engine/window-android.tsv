@@ -6,6 +6,7 @@
 0.1.0-rc.8		2026-10-03T11:42:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/engine/window-android/0.1.0-rc.8/window-android-0.1.0-rc.8.jar returned status 404
 0.1.0-rc.9		2026-10-03T14:02:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/engine/window-android/0.1.0-rc.9/window-android-0.1.0-rc.9.jar returned status 404
 0.10.0		2026-10-13T05:16:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/engine/window-android/0.10.0/window-android-0.10.0.jar returned status 404
+0.100.0		2026-12-12T06:00:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/engine/window-android/0.100.0/window-android-0.100.0.jar returned status 404
 0.11.0		2026-10-13T09:56:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/engine/window-android/0.11.0/window-android-0.11.0.jar returned status 404
 0.11.1		2026-10-13T11:21:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/engine/window-android/0.11.1/window-android-0.11.1.jar returned status 404
 0.12.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/engine/window-android/0.12.0/window-android-0.12.0.jar returned status 404
@@ -79,3 +80,13 @@
 0.88.0		2026-12-05T06:15:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/engine/window-android/0.88.0/window-android-0.88.0.jar returned status 404
 0.89.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/engine/window-android/0.89.0/window-android-0.89.0.jar returned status 404
 0.9.0		2026-10-12T21:56:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/engine/window-android/0.9.0/window-android-0.9.0.jar returned status 404
+0.90.0		2026-12-12T06:00:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/engine/window-android/0.90.0/window-android-0.90.0.jar returned status 404
+0.91.0		2026-12-12T06:00:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/engine/window-android/0.91.0/window-android-0.91.0.jar returned status 404
+0.92.0		2026-12-12T06:00:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/engine/window-android/0.92.0/window-android-0.92.0.jar returned status 404
+0.93.0		2026-12-12T06:00:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/engine/window-android/0.93.0/window-android-0.93.0.jar returned status 404
+0.94.0		2026-12-12T06:00:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/engine/window-android/0.94.0/window-android-0.94.0.jar returned status 404
+0.95.0		2026-12-12T06:00:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/engine/window-android/0.95.0/window-android-0.95.0.jar returned status 404
+0.96.0		2026-12-12T06:00:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/engine/window-android/0.96.0/window-android-0.96.0.jar returned status 404
+0.97.0		2026-12-12T06:00:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/engine/window-android/0.97.0/window-android-0.97.0.jar returned status 404
+0.98.0		2026-12-12T06:00:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/engine/window-android/0.98.0/window-android-0.98.0.jar returned status 404
+0.99.0		2026-12-12T06:00:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/engine/window-android/0.99.0/window-android-0.99.0.jar returned status 404

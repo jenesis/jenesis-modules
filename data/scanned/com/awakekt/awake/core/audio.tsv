@@ -26,6 +26,7 @@
 0.1.0-rc.8			
 0.1.0-rc.9			
 0.10.0		2026-10-13T05:16:12Z	
+0.100.0		2026-12-12T05:59:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/audio/0.100.0/audio-0.100.0.jar returned status 404
 0.11.0		2026-10-13T09:56:10Z	
 0.11.1		2026-10-13T11:21:05Z	
 0.12.0			
@@ -99,3 +100,13 @@
 0.88.0		2026-12-05T06:14:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/audio/0.88.0/audio-0.88.0.jar returned status 404
 0.89.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/audio/0.89.0/audio-0.89.0.jar returned status 404
 0.9.0		2026-10-12T21:56:19Z	
+0.90.0		2026-12-12T05:59:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/audio/0.90.0/audio-0.90.0.jar returned status 404
+0.91.0		2026-12-12T05:59:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/audio/0.91.0/audio-0.91.0.jar returned status 404
+0.92.0		2026-12-12T05:59:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/audio/0.92.0/audio-0.92.0.jar returned status 404
+0.93.0		2026-12-12T05:59:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/audio/0.93.0/audio-0.93.0.jar returned status 404
+0.94.0		2026-12-12T05:59:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/audio/0.94.0/audio-0.94.0.jar returned status 404
+0.95.0		2026-12-12T05:59:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/audio/0.95.0/audio-0.95.0.jar returned status 404
+0.96.0		2026-12-12T05:59:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/audio/0.96.0/audio-0.96.0.jar returned status 404
+0.97.0		2026-12-12T05:59:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/audio/0.97.0/audio-0.97.0.jar returned status 404
+0.98.0		2026-12-12T05:59:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/audio/0.98.0/audio-0.98.0.jar returned status 404
+0.99.0		2026-12-12T05:59:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/audio/0.99.0/audio-0.99.0.jar returned status 404
