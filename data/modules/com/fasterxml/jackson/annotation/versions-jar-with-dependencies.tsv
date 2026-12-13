@@ -5569,5 +5569,8 @@ v1.5.0	named	com.affinidi.tdk	credential.verification.client	2025-05-20T15:54:08
 5.0.0	named	software.amazon.neptune	gremlin-client	2026-12-08T12:59:30Z	2.18.12
 4.0.5	named	software.amazon.neptune	gremlin-client	2026-12-08T12:59:30Z	2.18.12
 8.804.15	named	com.yahoo.vespa	config-application-package	2026-12-09T10:45:25Z	2.23
+11.72.2	named	com.silanis.esl	esl-java-sdk	2026-12-10T03:30:03Z	2.21
+11.72.2	named	com.silanis.esl	sdk	2026-12-10T03:30:03Z	2.21
+11.72.2	named	com.silanis.esl	tester	2026-12-10T03:30:03Z	2.21
 1.75.0	named	com.wingify.sdk	wingify-fme-java-sdk	2026-12-10T10:05:18Z	2.15.2
 1.75.0	named	com.vwo.sdk	vwo-fme-java-sdk	2026-12-10T10:15:01Z	2.15.2
