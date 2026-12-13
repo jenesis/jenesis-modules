@@ -7,3 +7,6 @@
 0.6.0-rc2_spark_4.0.3	named	io.indextables	indextables_spark	2026-07-03T12:01:06Z	1.5.1
 8.0.2	named	com.microsoft.azure.kusto	kusto-data	2026-11-27T06:15:10Z	1.5.1
 8.0.2	named	com.microsoft.azure.kusto	kusto-ingest	2026-11-27T06:15:10Z	1.5.1
+8.0.3	named	com.microsoft.azure.kusto	kusto-data	2026-12-08T13:46:50Z	1.5.1
+8.0.3	named	com.microsoft.azure.kusto	kusto-ingest	2026-12-08T13:46:50Z	1.5.1
+0.0.2-beta	named	com.microsoft.azure.kusto	kusto-ingest-v2	2026-12-08T13:46:50Z	1.5.1

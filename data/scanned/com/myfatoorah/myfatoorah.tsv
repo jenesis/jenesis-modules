@@ -69,3 +69,4 @@
 4.3.1		2026-06-17T12:59:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/myfatoorah/myfatoorah/4.3.1/myfatoorah-4.3.1.jar returned status 404
 4.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/myfatoorah/myfatoorah/4.4.0/myfatoorah-4.4.0.jar returned status 404
 4.4.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/myfatoorah/myfatoorah/4.4.1/myfatoorah-4.4.1.jar returned status 404
+4.4.2		2026-12-12T06:40:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/myfatoorah/myfatoorah/4.4.2/myfatoorah-4.4.2.jar returned status 404
