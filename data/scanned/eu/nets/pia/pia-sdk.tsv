@@ -52,6 +52,7 @@
 2.7.0	createJavadoc	2022-11-30T11:20:44Z	
 2.7.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/eu/nets/pia/pia-sdk/2.7.1/pia-sdk-2.7.1.jar returned status 404
 2.7.1	createJavadoc	2023-02-24T16:13:54Z	
+2.7.10		2026-12-12T07:26:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/eu/nets/pia/pia-sdk/2.7.10/pia-sdk-2.7.10.jar returned status 404
 2.7.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/eu/nets/pia/pia-sdk/2.7.2/pia-sdk-2.7.2.jar returned status 404
 2.7.2	createJavadoc	2023-04-18T09:44:20Z	
 2.7.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/eu/nets/pia/pia-sdk/2.7.3/pia-sdk-2.7.3.jar returned status 404

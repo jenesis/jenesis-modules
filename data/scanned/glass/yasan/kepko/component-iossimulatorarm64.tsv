@@ -179,6 +179,14 @@
 1.8.3		2026-11-28T06:46:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/kepko/component-iossimulatorarm64/1.8.3/component-iossimulatorarm64-1.8.3.jar returned status 404
 1.8.3	metadata	2026-11-28T06:46:48Z	
 1.8.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/kepko/component-iossimulatorarm64/1.8.4/component-iossimulatorarm64-1.8.4.jar returned status 404
+1.8.4	metadata	2026-12-12T07:28:35Z	
 1.8.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/kepko/component-iossimulatorarm64/1.8.5/component-iossimulatorarm64-1.8.5.jar returned status 404
+1.8.5	metadata	2026-12-12T07:28:35Z	
 1.8.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/kepko/component-iossimulatorarm64/1.8.6/component-iossimulatorarm64-1.8.6.jar returned status 404
+1.8.6	metadata	2026-12-12T07:28:35Z	
 1.8.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/kepko/component-iossimulatorarm64/1.8.7/component-iossimulatorarm64-1.8.7.jar returned status 404
+1.8.7	metadata	2026-12-12T07:28:35Z	
+1.8.8		2026-12-12T07:28:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/kepko/component-iossimulatorarm64/1.8.8/component-iossimulatorarm64-1.8.8.jar returned status 404
+1.8.8	metadata	2026-12-12T07:28:36Z	
+1.8.9		2026-12-12T07:28:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/kepko/component-iossimulatorarm64/1.8.9/component-iossimulatorarm64-1.8.9.jar returned status 404
+1.8.9	metadata	2026-12-12T07:28:36Z	

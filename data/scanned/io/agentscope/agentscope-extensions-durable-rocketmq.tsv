@@ -1,0 +1,1 @@
+2.1.0-beta2		2026-12-12T07:30:02Z	InvalidModuleDescriptorException: Package com.google.gson.stream missing from ModulePackages class file attribute

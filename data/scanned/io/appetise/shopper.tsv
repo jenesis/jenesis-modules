@@ -1,0 +1,2 @@
+0.1.0		2026-12-12T07:30:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/appetise/shopper/0.1.0/shopper-0.1.0.jar returned status 404
+0.2.0		2026-12-12T07:30:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/appetise/shopper/0.2.0/shopper-0.2.0.jar returned status 404

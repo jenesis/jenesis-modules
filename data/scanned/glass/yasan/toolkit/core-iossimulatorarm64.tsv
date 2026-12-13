@@ -123,7 +123,13 @@
 1.7.23		2026-11-28T06:47:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/core-iossimulatorarm64/1.7.23/core-iossimulatorarm64-1.7.23.jar returned status 404
 1.7.23	metadata	2026-11-28T06:47:03Z	
 1.7.24			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/core-iossimulatorarm64/1.7.24/core-iossimulatorarm64-1.7.24.jar returned status 404
+1.7.24	metadata	2026-12-12T07:29:21Z	
 1.7.25			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/core-iossimulatorarm64/1.7.25/core-iossimulatorarm64-1.7.25.jar returned status 404
+1.7.25	metadata	2026-12-12T07:29:21Z	
+1.7.26		2026-12-12T07:29:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/core-iossimulatorarm64/1.7.26/core-iossimulatorarm64-1.7.26.jar returned status 404
+1.7.26	metadata	2026-12-12T07:29:21Z	
+1.7.27		2026-12-12T07:29:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/core-iossimulatorarm64/1.7.27/core-iossimulatorarm64-1.7.27.jar returned status 404
+1.7.27	metadata	2026-12-12T07:29:21Z	
 1.7.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/core-iossimulatorarm64/1.7.3/core-iossimulatorarm64-1.7.3.jar returned status 404
 1.7.3	metadata	2025-12-30T15:39:27Z	
 1.7.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/toolkit/core-iossimulatorarm64/1.7.4/core-iossimulatorarm64-1.7.4.jar returned status 404

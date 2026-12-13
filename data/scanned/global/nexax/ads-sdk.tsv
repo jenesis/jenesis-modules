@@ -59,8 +59,14 @@
 3.3.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/global/nexax/ads-sdk/3.3.2/ads-sdk-3.3.2.jar returned status 404
 3.3.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/global/nexax/ads-sdk/3.3.3/ads-sdk-3.3.3.jar returned status 404
 3.3.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/global/nexax/ads-sdk/3.3.4/ads-sdk-3.3.4.jar returned status 404
+3.3.5		2026-12-12T07:29:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/global/nexax/ads-sdk/3.3.5/ads-sdk-3.3.5.jar returned status 404
+3.3.6		2026-12-12T07:29:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/global/nexax/ads-sdk/3.3.6/ads-sdk-3.3.6.jar returned status 404
+3.3.7		2026-12-12T07:29:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/global/nexax/ads-sdk/3.3.7/ads-sdk-3.3.7.jar returned status 404
+3.3.8		2026-12-12T07:29:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/global/nexax/ads-sdk/3.3.8/ads-sdk-3.3.8.jar returned status 404
+3.3.9		2026-12-12T07:29:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/global/nexax/ads-sdk/3.3.9/ads-sdk-3.3.9.jar returned status 404
 3.4.0		2026-10-09T11:51:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/global/nexax/ads-sdk/3.4.0/ads-sdk-3.4.0.jar returned status 404
 3.4.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/global/nexax/ads-sdk/3.4.1/ads-sdk-3.4.1.jar returned status 404
 3.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/global/nexax/ads-sdk/3.5.0/ads-sdk-3.5.0.jar returned status 404
 3.5.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/global/nexax/ads-sdk/3.5.1/ads-sdk-3.5.1.jar returned status 404
 4.0.0		2026-12-05T07:55:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/global/nexax/ads-sdk/4.0.0/ads-sdk-4.0.0.jar returned status 404
+4.0.1		2026-12-12T07:29:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/global/nexax/ads-sdk/4.0.1/ads-sdk-4.0.1.jar returned status 404
