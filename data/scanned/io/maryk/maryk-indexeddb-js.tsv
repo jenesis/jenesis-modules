@@ -3,3 +3,4 @@
 0.12.1		2026-08-25T06:50:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/maryk/maryk-indexeddb-js/0.12.1/maryk-indexeddb-js-0.12.1.jar returned status 404
 0.13.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/maryk/maryk-indexeddb-js/0.13.0/maryk-indexeddb-js-0.13.0.jar returned status 404
 0.14.0		2026-11-19T10:10:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/maryk/maryk-indexeddb-js/0.14.0/maryk-indexeddb-js-0.14.0.jar returned status 404
+0.15.0		2026-12-12T08:14:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/maryk/maryk-indexeddb-js/0.15.0/maryk-indexeddb-js-0.15.0.jar returned status 404

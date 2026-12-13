@@ -28,3 +28,5 @@
 0.87.6	dokka	2026-08-06T03:46:09Z	
 0.87.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/wanggenlin/libsignal-android/0.87.7/libsignal-android-0.87.7.jar returned status 404
 0.87.7	dokka	2026-10-10T12:41:03Z	
+0.87.8		2026-12-12T08:10:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/wanggenlin/libsignal-android/0.87.8/libsignal-android-0.87.8.jar returned status 404
+0.87.8	dokka	2026-12-12T08:10:00Z	

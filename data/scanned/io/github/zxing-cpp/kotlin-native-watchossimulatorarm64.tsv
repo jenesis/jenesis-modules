@@ -10,3 +10,5 @@
 3.2.0	metadata	2026-11-28T07:18:38Z	
 3.2.1		2026-12-05T08:35:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/zxing-cpp/kotlin-native-watchossimulatorarm64/3.2.1/kotlin-native-watchossimulatorarm64-3.2.1.jar returned status 404
 3.2.1	metadata	2026-12-05T08:35:38Z	
+3.2.2		2026-12-12T08:11:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/zxing-cpp/kotlin-native-watchossimulatorarm64/3.2.2/kotlin-native-watchossimulatorarm64-3.2.2.jar returned status 404
+3.2.2	metadata	2026-12-12T08:11:58Z	

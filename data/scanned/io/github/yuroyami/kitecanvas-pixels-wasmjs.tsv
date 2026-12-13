@@ -1,0 +1,4 @@
+0.1.0		2026-12-12T08:11:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/yuroyami/kitecanvas-pixels-wasmjs/0.1.0/kitecanvas-pixels-wasmjs-0.1.0.jar returned status 404
+0.2.0		2026-12-12T08:11:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/yuroyami/kitecanvas-pixels-wasmjs/0.2.0/kitecanvas-pixels-wasmjs-0.2.0.jar returned status 404
+0.2.1		2026-12-12T08:11:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/yuroyami/kitecanvas-pixels-wasmjs/0.2.1/kitecanvas-pixels-wasmjs-0.2.1.jar returned status 404
+0.2.2		2026-12-12T08:11:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/yuroyami/kitecanvas-pixels-wasmjs/0.2.2/kitecanvas-pixels-wasmjs-0.2.2.jar returned status 404
