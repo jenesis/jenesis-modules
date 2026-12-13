@@ -110,3 +110,6 @@
 3.6.13	automatic	org.apache.cxf	cxf-rt-rs-security-jose	2026-10-01T19:10:14Z	
 4.2.4-gov4j-1	automatic	org.gov4j.thirdparty.org.apache.cxf	cxf-rt-rs-security-jose	2026-10-19T17:11:53Z	
 3.6.13-gov4j-1	automatic	org.gov4j.thirdparty.org.apache.cxf	cxf-rt-rs-security-jose	2026-10-19T17:11:53Z	
+4.2.5	automatic	org.apache.cxf	cxf-rt-rs-security-jose	2026-12-04T14:33:45Z	
+4.1.10	automatic	org.apache.cxf	cxf-rt-rs-security-jose	2026-12-04T15:09:08Z	
+3.6.14	automatic	org.apache.cxf	cxf-rt-rs-security-jose	2026-12-04T15:54:54Z	

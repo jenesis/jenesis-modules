@@ -86,3 +86,6 @@
 4.2.4	automatic	org.apache.cxf.systests.wsdl_maven	cxf-systests-codegen	2026-10-01T16:38:48Z	
 4.1.9	automatic	org.apache.cxf.systests.wsdl_maven	cxf-systests-codegen	2026-10-01T18:01:25Z	
 3.6.13	automatic	org.apache.cxf.systests.wsdl_maven	cxf-systests-codegen	2026-10-01T19:18:39Z	
+4.2.5	automatic	org.apache.cxf.systests.wsdl_maven	cxf-systests-codegen	2026-12-04T14:40:27Z	
+4.1.10	automatic	org.apache.cxf.systests.wsdl_maven	cxf-systests-codegen	2026-12-04T15:15:53Z	
+3.6.14	automatic	org.apache.cxf.systests.wsdl_maven	cxf-systests-codegen	2026-12-04T16:03:29Z	

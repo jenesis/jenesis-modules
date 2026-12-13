@@ -5421,6 +5421,8 @@ ml-2.1.2	named	io.mapsmessaging	jms_selector_parser	2026-10-18T23:25:42Z	2.14.0
 26.4.1	named	org.apache.doris	flink-doris-connector-2.1	2026-11-27T02:49:54Z	2.10.1
 26.4.1	named	org.apache.doris	flink-doris-connector-2.2	2026-11-27T02:51:17Z	2.10.1
 26.4.1	named	org.apache.doris	flink-doris-connector-2.3	2026-11-27T02:52:41Z	2.10.1
+4.1.15	named	org.apache.hbase.thirdparty	hbase-shaded-gson	2026-11-27T13:52:04Z	2.15.0
+2.2.2	named	org.apache.flink	flink-python	2026-11-30T06:12:04Z	2.10.1
 2.4.2	named	io.logz.sender	logzio-sender	2026-11-30T19:45:12Z	2.15.0
 2.5.1	named	io.logz.logback	logzio-logback-appender	2026-11-30T21:30:45Z	2.15.0
 10.38.0.16364	named	org.sonarsource.dotnet	sonar-csharp-plugin	2026-12-03T09:44:51Z	2.15.0

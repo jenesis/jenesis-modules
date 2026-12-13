@@ -228,3 +228,5 @@
 11.0.29	named	org.apache.tomcat	tomcat-el-api	2026-11-09T19:45:35Z	6.0
 10.1.62	named	org.apache.tomcat	tomcat-el-api	2026-11-10T14:21:53Z	5.0
 6.1.0-M3	named	jakarta.el	jakarta.el-api	2026-12-02T17:16:20Z	6.1.0-M3
+11.0.30	named	org.apache.tomcat	tomcat-el-api	2026-12-03T00:26:20Z	6.0
+10.1.63	named	org.apache.tomcat	tomcat-el-api	2026-12-04T15:02:11Z	5.0

@@ -26,6 +26,7 @@
 8.1.2	named	com.ironcorelabs	tenant-security-java	2026-11-18T19:45:38Z	1.0.3
 33.7.2-jre-20.1	named	org.apache.flink	flink-shaded-guava	2026-11-25T21:29:47Z	1.0.3
 33.7.2-jre-21.1	named	org.apache.flink	flink-shaded-guava	2026-11-26T08:16:14Z	1.0.3
+4.1.15	named	org.apache.hbase.thirdparty	hbase-shaded-miscellaneous	2026-11-27T13:52:16Z	1.0.3
 1.20_2.12_2.1.1	named	com.huaweicloud.dws	dws-connector-flink	2026-12-01T08:12:33Z	1.0.3
 1.17_2.12_2.1.1	named	com.huaweicloud.dws	dws-connector-flink	2026-12-01T08:12:33Z	1.0.3
 1.15_2.12_2.1.1	named	com.huaweicloud.dws	dws-connector-flink	2026-12-01T08:12:33Z	1.0.3

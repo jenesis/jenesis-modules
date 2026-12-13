@@ -211,3 +211,6 @@
 11.0.29	named	org.apache.tomcat	tomcat-catalina-ha	2026-11-09T19:45:23Z	11.0.29
 9.0.124	named	org.apache.tomcat	tomcat-catalina-ha	2026-11-09T20:57:46Z	9.0.124
 10.1.62	named	org.apache.tomcat	tomcat-catalina-ha	2026-11-10T14:21:27Z	10.1.62
+11.0.30	named	org.apache.tomcat	tomcat-catalina-ha	2026-12-03T00:26:09Z	11.0.30
+9.0.125	named	org.apache.tomcat	tomcat-catalina-ha	2026-12-03T08:43:28Z	9.0.125
+10.1.63	named	org.apache.tomcat	tomcat-catalina-ha	2026-12-04T15:01:46Z	10.1.63

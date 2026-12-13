@@ -213,3 +213,5 @@
 11.0.29	named	org.apache.tomcat	tomcat-jsp-api	2026-11-09T19:45:42Z	4.0
 10.1.62	named	org.apache.tomcat	tomcat-jsp-api	2026-11-10T14:22:09Z	3.1
 10.1.62.0	named	com.heroku	webapp-runner	2026-12-01T12:33:42Z	3.1
+11.0.30	named	org.apache.tomcat	tomcat-jsp-api	2026-12-03T00:26:27Z	4.0
+10.1.63	named	org.apache.tomcat	tomcat-jsp-api	2026-12-04T15:02:26Z	3.1

@@ -54,3 +54,4 @@
 9.11.0.wso2v1	named	org.wso2.orbit.org.apache.solr	solr	2026-11-17T15:01:28Z	9.12.3
 2.5.1	named	com.infinilabs.easysearch	easysearch-lucene	2026-11-18T10:03:38Z	
 2.5.2	named	com.infinilabs.easysearch	easysearch-lucene	2026-11-25T02:04:55Z	
+10.6.1	named	org.apache.lucene	lucene-core	2026-12-08T00:31:55Z	10.6.1
