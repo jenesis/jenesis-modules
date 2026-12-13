@@ -46,3 +46,5 @@
 2.0.0	metadata	2026-10-28T17:48:14Z	
 2.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/synth/kmp-zip-kotlinx-iossimulatorarm64/2.1.0/kmp-zip-kotlinx-iossimulatorarm64-2.1.0.jar returned status 404
 2.1.0	metadata	2026-11-01T18:55:05Z	
+3.0.0		2026-12-12T08:35:17Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/synth/kmp-zip-kotlinx-iossimulatorarm64/3.0.0/kmp-zip-kotlinx-iossimulatorarm64-3.0.0.jar returned status 404
+3.0.0	metadata	2026-12-12T08:35:17Z	
