@@ -2612,3 +2612,6 @@ CANARY-2.3.1	named	org.linqs	psl-neural	2021-09-11T18:25:29Z	2.13.0
 3.1.0	named	org.apache.seatunnel	seatunnel-transforms-v2-udf	2026-11-14T18:36:37Z	2.17.1
 2.25.6	named	org.apache.logging.log4j	log4j-api	2026-11-26T14:54:04Z	2.25.6
 2.26.1	named	org.lucee	log4j-api	2026-12-07T09:16:17Z	2.26.1
+2.3.0	named	com.ibm.galasa	com.ibm.galasa.dli.manager	2026-12-11T14:32:36Z	2.25.5
+2.3.0	named	com.ibm.galasa	com.ibm.galasa.framework	2026-12-11T14:32:36Z	2.25.5
+2.3.0	named	com.ibm.galasa	com.ibm.galasa.security	2026-12-11T14:32:36Z	2.25.5

@@ -1981,6 +1981,8 @@ wire-hashing	named	io.github.graphdsl	graphdsl-gradle-plugin	2026-09-25T18:21:16
 2.11.0	named	io.github.falllazy	lazychat	2026-12-01T18:32:50Z	
 2.5.0	named	org.jetbrains.kotlin	kotlin-stdlib-jdk8	2026-12-02T08:50:29Z	
 2.7.0	named	com.google.genai	google-genai	2026-12-03T00:40:03Z	
+2.8.0	named	com.google.genai	google-genai	2026-12-08T03:49:56Z	
 4.12.14	named	net.corda	corda-opentelemetry-driver	2026-12-08T10:55:25Z	
 4.14.5	named	net.corda	corda-opentelemetry-driver	2026-12-08T17:11:13Z	
 4.13.6	named	net.corda	corda-opentelemetry-driver	2026-12-08T17:11:13Z	
+2.9.0	named	com.google.genai	google-genai	2026-12-10T16:48:10Z	
