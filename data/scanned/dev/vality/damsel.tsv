@@ -334,4 +334,6 @@
 1.714-09f693a	v714	2026-10-23T12:46:57Z	
 1.716-48c8b46		2026-12-05T07:47:08Z	
 1.716-48c8b46	v716	2026-12-05T07:47:07Z	
+1.717-eb8e30a		2026-12-12T07:23:43Z	
+1.717-eb8e30a	v717	2026-12-12T07:23:43Z	
 SNAPSHOT			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/vality/damsel/SNAPSHOT/damsel-SNAPSHOT.jar returned status 404

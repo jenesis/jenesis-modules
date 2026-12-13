@@ -266,3 +266,5 @@
 4.1.9	plain	2026-06-08T14:35:50Z	
 4.3.3		2026-08-23T15:33:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/tommasop1804/spring-utils/4.3.3/spring-utils-4.3.3.jar returned status 404
 4.3.3	plain	2026-08-23T15:33:10Z	
+5.3.0		2026-12-12T07:23:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/tommasop1804/spring-utils/5.3.0/spring-utils-5.3.0.jar returned status 404
+5.3.0	plain	2026-12-12T07:23:34Z	

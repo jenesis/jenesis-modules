@@ -13,3 +13,5 @@
 0.23.0		2026-11-23T12:14:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/livery-capture-cmp-android/0.23.0/livery-capture-cmp-android-0.23.0.jar returned status 404
 0.26.0		2026-11-28T06:45:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/livery-capture-cmp-android/0.26.0/livery-capture-cmp-android-0.26.0.jar returned status 404
 0.27.0		2026-12-05T07:54:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/livery-capture-cmp-android/0.27.0/livery-capture-cmp-android-0.27.0.jar returned status 404
+0.29.0		2026-12-12T07:25:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/livery-capture-cmp-android/0.29.0/livery-capture-cmp-android-0.29.0.jar returned status 404
+0.30.0		2026-12-12T07:25:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/livery-capture-cmp-android/0.30.0/livery-capture-cmp-android-0.30.0.jar returned status 404

@@ -104,9 +104,19 @@
 4.0.0	metadata	2026-11-28T06:45:51Z	
 4.1.0		2026-11-28T06:45:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-embedded-iossimulatorarm64/4.1.0/rc-player-embedded-iossimulatorarm64-4.1.0.jar returned status 404
 4.1.0	metadata	2026-11-28T06:45:51Z	
+4.10.0		2026-12-12T07:25:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-embedded-iossimulatorarm64/4.10.0/rc-player-embedded-iossimulatorarm64-4.10.0.jar returned status 404
+4.10.0	metadata	2026-12-12T07:25:49Z	
+4.11.0		2026-12-12T07:25:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-embedded-iossimulatorarm64/4.11.0/rc-player-embedded-iossimulatorarm64-4.11.0.jar returned status 404
+4.11.0	metadata	2026-12-12T07:25:49Z	
 4.3.0		2026-12-05T07:54:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-embedded-iossimulatorarm64/4.3.0/rc-player-embedded-iossimulatorarm64-4.3.0.jar returned status 404
 4.3.0	metadata	2026-12-05T07:54:37Z	
 4.5.1		2026-12-05T07:54:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-embedded-iossimulatorarm64/4.5.1/rc-player-embedded-iossimulatorarm64-4.5.1.jar returned status 404
 4.5.1	metadata	2026-12-05T07:54:37Z	
 4.5.2		2026-12-05T07:54:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-embedded-iossimulatorarm64/4.5.2/rc-player-embedded-iossimulatorarm64-4.5.2.jar returned status 404
 4.5.2	metadata	2026-12-05T07:54:37Z	
+4.6.0		2026-12-12T07:25:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-embedded-iossimulatorarm64/4.6.0/rc-player-embedded-iossimulatorarm64-4.6.0.jar returned status 404
+4.6.0	metadata	2026-12-12T07:25:49Z	
+4.7.0		2026-12-12T07:25:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-embedded-iossimulatorarm64/4.7.0/rc-player-embedded-iossimulatorarm64-4.7.0.jar returned status 404
+4.7.0	metadata	2026-12-12T07:25:49Z	
+4.8.0		2026-12-12T07:25:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-embedded-iossimulatorarm64/4.8.0/rc-player-embedded-iossimulatorarm64-4.8.0.jar returned status 404
+4.8.0	metadata	2026-12-12T07:25:49Z	
