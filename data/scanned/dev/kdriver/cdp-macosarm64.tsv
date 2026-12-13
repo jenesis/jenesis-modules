@@ -116,3 +116,5 @@
 0.7.0	metadata	2026-11-23T12:09:07Z	
 0.7.1		2026-12-05T07:43:44Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/kdriver/cdp-macosarm64/0.7.1/cdp-macosarm64-0.7.1.jar returned status 404
 0.7.1	metadata	2026-12-05T07:43:44Z	
+0.7.2		2026-12-12T07:19:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/kdriver/cdp-macosarm64/0.7.2/cdp-macosarm64-0.7.2.jar returned status 404
+0.7.2	metadata	2026-12-12T07:19:54Z	

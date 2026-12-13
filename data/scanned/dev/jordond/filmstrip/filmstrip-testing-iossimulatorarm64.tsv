@@ -1,3 +1,11 @@
+0.10.0		2026-12-12T07:19:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/jordond/filmstrip/filmstrip-testing-iossimulatorarm64/0.10.0/filmstrip-testing-iossimulatorarm64-0.10.0.jar returned status 404
+0.10.0	metadata	2026-12-12T07:19:39Z	
+0.10.1		2026-12-12T07:19:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/jordond/filmstrip/filmstrip-testing-iossimulatorarm64/0.10.1/filmstrip-testing-iossimulatorarm64-0.10.1.jar returned status 404
+0.10.1	metadata	2026-12-12T07:19:39Z	
+0.11.0		2026-12-12T07:19:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/jordond/filmstrip/filmstrip-testing-iossimulatorarm64/0.11.0/filmstrip-testing-iossimulatorarm64-0.11.0.jar returned status 404
+0.11.0	metadata	2026-12-12T07:19:39Z	
+0.11.1		2026-12-12T07:19:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/jordond/filmstrip/filmstrip-testing-iossimulatorarm64/0.11.1/filmstrip-testing-iossimulatorarm64-0.11.1.jar returned status 404
+0.11.1	metadata	2026-12-12T07:19:39Z	
 0.2.0		2026-11-12T03:30:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/jordond/filmstrip/filmstrip-testing-iossimulatorarm64/0.2.0/filmstrip-testing-iossimulatorarm64-0.2.0.jar returned status 404
 0.2.0	metadata	2026-11-12T03:30:18Z	
 0.2.1		2026-11-12T04:34:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/jordond/filmstrip/filmstrip-testing-iossimulatorarm64/0.2.1/filmstrip-testing-iossimulatorarm64-0.2.1.jar returned status 404
@@ -28,3 +36,5 @@
 0.8.1	metadata	2026-12-05T07:43:30Z	
 0.8.2		2026-12-05T07:43:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/jordond/filmstrip/filmstrip-testing-iossimulatorarm64/0.8.2/filmstrip-testing-iossimulatorarm64-0.8.2.jar returned status 404
 0.8.2	metadata	2026-12-05T07:43:30Z	
+0.9.0		2026-12-12T07:19:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/jordond/filmstrip/filmstrip-testing-iossimulatorarm64/0.9.0/filmstrip-testing-iossimulatorarm64-0.9.0.jar returned status 404
+0.9.0	metadata	2026-12-12T07:19:39Z	

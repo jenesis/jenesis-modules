@@ -125,3 +125,25 @@
 9.0.1-1	full-macos-x64	2026-09-02T23:39:06Z	
 9.0.1-1	full-windows-arm64	2026-09-02T23:39:06Z	
 9.0.1-1	full-windows-x64	2026-09-02T23:39:06Z	
+9.1-1		2026-12-12T07:18:11Z	
+9.1-1	core-linux-arm64	2026-12-12T07:18:05Z	
+9.1-1	core-linux-musl-arm64	2026-12-12T07:18:05Z	
+9.1-1	core-linux-musl-x64	2026-12-12T07:18:05Z	
+9.1-1	core-linux-x64	2026-12-12T07:18:05Z	
+9.1-1	core-macos-arm64	2026-12-12T07:18:04Z	
+9.1-1	core-windows-arm64	2026-12-12T07:18:05Z	
+9.1-1	core-windows-x64	2026-12-12T07:18:07Z	
+9.1-1	decode-linux-arm64	2026-12-12T07:18:12Z	
+9.1-1	decode-linux-musl-arm64	2026-12-12T07:18:12Z	
+9.1-1	decode-linux-musl-x64	2026-12-12T07:18:13Z	
+9.1-1	decode-linux-x64	2026-12-12T07:18:13Z	
+9.1-1	decode-macos-arm64	2026-12-12T07:18:11Z	
+9.1-1	decode-windows-arm64	2026-12-12T07:18:12Z	
+9.1-1	decode-windows-x64	2026-12-12T07:18:15Z	
+9.1-1	full-linux-arm64	2026-12-12T07:18:14Z	
+9.1-1	full-linux-musl-arm64	2026-12-12T07:18:15Z	
+9.1-1	full-linux-musl-x64	2026-12-12T07:18:16Z	
+9.1-1	full-linux-x64	2026-12-12T07:18:16Z	
+9.1-1	full-macos-arm64	2026-12-12T07:18:14Z	
+9.1-1	full-windows-arm64	2026-12-12T07:18:18Z	
+9.1-1	full-windows-x64	2026-12-12T07:18:20Z	
