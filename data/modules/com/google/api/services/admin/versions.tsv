@@ -179,3 +179,6 @@ directory_v1-rev20261104-2.9.2	automatic	com.google.apis	google-api-services-adm
 datatransfer_v1-rev20250707-2.9.3	automatic	com.google.apis	google-api-services-admin-datatransfer	2026-12-06T01:39:58Z	
 directory_v1-rev20261104-2.9.3	automatic	com.google.apis	google-api-services-admin-directory	2026-12-06T01:39:58Z	
 reports_v1-rev20260929-2.9.3	automatic	com.google.apis	google-api-services-admin-reports	2026-12-06T01:39:58Z	
+datatransfer_v1-rev20250707-2.9.4	automatic	com.google.apis	google-api-services-admin-datatransfer	2026-12-12T02:50:18Z	
+directory_v1-rev20261104-2.9.4	automatic	com.google.apis	google-api-services-admin-directory	2026-12-12T02:50:18Z	
+reports_v1-rev20260929-2.9.4	automatic	com.google.apis	google-api-services-admin-reports	2026-12-12T02:50:18Z	
