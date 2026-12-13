@@ -1,6 +1,7 @@
 1.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/br/com/dito/ditosdk/1.0.0/ditosdk-1.0.0.jar returned status 404
 3.1.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/br/com/dito/ditosdk/3.1.1/ditosdk-3.1.1.jar returned status 404
 3.10.0		2026-12-05T06:00:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/br/com/dito/ditosdk/3.10.0/ditosdk-3.10.0.jar returned status 404
+3.10.1		2026-12-12T05:47:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/br/com/dito/ditosdk/3.10.1/ditosdk-3.10.1.jar returned status 404
 3.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/br/com/dito/ditosdk/3.2.0/ditosdk-3.2.0.jar returned status 404
 3.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/br/com/dito/ditosdk/3.2.1/ditosdk-3.2.1.jar returned status 404
 3.3.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/br/com/dito/ditosdk/3.3.0/ditosdk-3.3.0.jar returned status 404
