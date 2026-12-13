@@ -1611,6 +1611,7 @@ v3.1.1	named	com.equinor.neqsim	neqsim	2025-11-14T16:08:05Z	3.19.0
 2.2.0	named	io.github.xdstorage	xdstorage-tools	2026-12-07T11:22:54Z	3.18.0
 0.1.9	named	de.grobmeier.json	jjson	2026-12-07T16:10:22Z	3.20.0
 2.2.1	named	io.github.xdstorage	xdstorage-tools	2026-12-08T13:15:20Z	3.18.0
+3.3.0	named	com.blazemeter.jmeter	jmeter-bzm-http2	2026-12-10T00:35:58Z	3.18.0
 1.56.0	named	io.openlineage	openlineage-sql-java	2026-12-10T15:00:39Z	3.18.0
 0.13	named	io.crysknife.ui	crysknife-ui-rest-generator	2026-12-11T06:04:58Z	3.19.0
 0.13	named	io.crysknife.ui	crysknife-ui-websocket-generator	2026-12-11T06:04:59Z	3.19.0

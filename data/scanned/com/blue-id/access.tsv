@@ -86,6 +86,11 @@
 12.63.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/blue-id/access/12.63.0/access-12.63.0.jar returned status 404
 12.64.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/blue-id/access/12.64.0/access-12.64.0.jar returned status 404
 12.65.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/blue-id/access/12.65.0/access-12.65.0.jar returned status 404
+12.67.0		2026-12-12T06:02:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/blue-id/access/12.67.0/access-12.67.0.jar returned status 404
+12.68.0		2026-12-12T06:02:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/blue-id/access/12.68.0/access-12.68.0.jar returned status 404
+12.69.0		2026-12-12T06:02:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/blue-id/access/12.69.0/access-12.69.0.jar returned status 404
+12.70.0		2026-12-12T06:02:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/blue-id/access/12.70.0/access-12.70.0.jar returned status 404
+12.71.0		2026-12-12T06:02:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/blue-id/access/12.71.0/access-12.71.0.jar returned status 404
 12.9.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/blue-id/access/12.9.0/access-12.9.0.jar returned status 404
 1720203945782			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/blue-id/access/1720203945782/access-1720203945782.jar returned status 404
 1720515887814			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/blue-id/access/1720515887814/access-1720515887814.jar returned status 404

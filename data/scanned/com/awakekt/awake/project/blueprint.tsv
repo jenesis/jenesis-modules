@@ -1,4 +1,5 @@
 0.10.0		2026-10-13T05:16:15Z	
+0.100.0		2026-12-12T06:01:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/project/blueprint/0.100.0/blueprint-0.100.0.jar returned status 404
 0.11.0		2026-10-13T09:56:13Z	
 0.11.1		2026-10-13T11:21:08Z	
 0.12.0			
@@ -68,3 +69,13 @@
 0.88.0		2026-12-05T06:15:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/project/blueprint/0.88.0/blueprint-0.88.0.jar returned status 404
 0.89.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/project/blueprint/0.89.0/blueprint-0.89.0.jar returned status 404
 0.9.0		2026-10-12T21:56:22Z	
+0.90.0		2026-12-12T06:01:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/project/blueprint/0.90.0/blueprint-0.90.0.jar returned status 404
+0.91.0		2026-12-12T06:01:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/project/blueprint/0.91.0/blueprint-0.91.0.jar returned status 404
+0.92.0		2026-12-12T06:01:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/project/blueprint/0.92.0/blueprint-0.92.0.jar returned status 404
+0.93.0		2026-12-12T06:01:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/project/blueprint/0.93.0/blueprint-0.93.0.jar returned status 404
+0.94.0		2026-12-12T06:01:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/project/blueprint/0.94.0/blueprint-0.94.0.jar returned status 404
+0.95.0		2026-12-12T06:01:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/project/blueprint/0.95.0/blueprint-0.95.0.jar returned status 404
+0.96.0		2026-12-12T06:01:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/project/blueprint/0.96.0/blueprint-0.96.0.jar returned status 404
+0.97.0		2026-12-12T06:01:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/project/blueprint/0.97.0/blueprint-0.97.0.jar returned status 404
+0.98.0		2026-12-12T06:01:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/project/blueprint/0.98.0/blueprint-0.98.0.jar returned status 404
+0.99.0		2026-12-12T06:01:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/project/blueprint/0.99.0/blueprint-0.99.0.jar returned status 404
