@@ -107,3 +107,4 @@
 2.52.2	named	software.xdev.mockserver	server	2026-11-09T09:31:10Z	2.23
 2.52.3	named	software.xdev.mockserver	server	2026-11-23T09:21:07Z	2.23
 2.52.4	named	software.xdev.mockserver	server	2026-12-09T07:40:15Z	2.23
+2.7.0	named	org.jolokia	jolokia-client-kubernetes	2026-12-11T13:50:03Z	2.22

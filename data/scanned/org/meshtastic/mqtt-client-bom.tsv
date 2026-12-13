@@ -8,3 +8,4 @@
 0.8.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/meshtastic/mqtt-client-bom/0.8.2/mqtt-client-bom-0.8.2.jar returned status 404
 0.9.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/meshtastic/mqtt-client-bom/0.9.0/mqtt-client-bom-0.9.0.jar returned status 404
 0.9.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/meshtastic/mqtt-client-bom/0.9.1/mqtt-client-bom-0.9.1.jar returned status 404
+0.9.2		2026-12-12T09:05:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/meshtastic/mqtt-client-bom/0.9.2/mqtt-client-bom-0.9.2.jar returned status 404
