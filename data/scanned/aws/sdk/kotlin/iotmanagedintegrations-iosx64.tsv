@@ -28,3 +28,11 @@
 1.9.52	metadata	2026-12-05T05:35:12Z	
 1.9.53		2026-12-05T05:35:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/iotmanagedintegrations-iosx64/1.9.53/iotmanagedintegrations-iosx64-1.9.53.jar returned status 404
 1.9.53	metadata	2026-12-05T05:35:12Z	
+1.9.54		2026-12-12T05:30:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/iotmanagedintegrations-iosx64/1.9.54/iotmanagedintegrations-iosx64-1.9.54.jar returned status 404
+1.9.54	metadata	2026-12-12T05:30:00Z	
+1.9.55		2026-12-12T05:30:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/iotmanagedintegrations-iosx64/1.9.55/iotmanagedintegrations-iosx64-1.9.55.jar returned status 404
+1.9.55	metadata	2026-12-12T05:30:01Z	
+1.9.56		2026-12-12T05:30:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/iotmanagedintegrations-iosx64/1.9.56/iotmanagedintegrations-iosx64-1.9.56.jar returned status 404
+1.9.56	metadata	2026-12-12T05:30:01Z	
+1.9.57		2026-12-12T05:30:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/iotmanagedintegrations-iosx64/1.9.57/iotmanagedintegrations-iosx64-1.9.57.jar returned status 404
+1.9.57	metadata	2026-12-12T05:30:01Z	
