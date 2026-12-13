@@ -72,6 +72,7 @@
 0.33.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/amplitude/middleware-session-replay-android/0.33.0/middleware-session-replay-android-0.33.0.jar returned status 404
 0.34.0		2026-11-28T05:44:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/amplitude/middleware-session-replay-android/0.34.0/middleware-session-replay-android-0.34.0.jar returned status 404
 0.34.1		2026-11-28T05:44:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/amplitude/middleware-session-replay-android/0.34.1/middleware-session-replay-android-0.34.1.jar returned status 404
+0.34.2		2026-12-12T05:56:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/amplitude/middleware-session-replay-android/0.34.2/middleware-session-replay-android-0.34.2.jar returned status 404
 0.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/amplitude/middleware-session-replay-android/0.4.0/middleware-session-replay-android-0.4.0.jar returned status 404
 0.4.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/amplitude/middleware-session-replay-android/0.4.1/middleware-session-replay-android-0.4.1.jar returned status 404
 0.4.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/amplitude/middleware-session-replay-android/0.4.2/middleware-session-replay-android-0.4.2.jar returned status 404
@@ -122,3 +123,4 @@
 1.0.1		2026-11-13T23:47:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/amplitude/middleware-session-replay-android/1.0.1/middleware-session-replay-android-1.0.1.jar returned status 404
 1.1.0		2026-11-17T02:10:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/amplitude/middleware-session-replay-android/1.1.0/middleware-session-replay-android-1.1.0.jar returned status 404
 1.2.0		2026-11-28T05:44:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/amplitude/middleware-session-replay-android/1.2.0/middleware-session-replay-android-1.2.0.jar returned status 404
+1.3.0		2026-12-12T05:56:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/amplitude/middleware-session-replay-android/1.3.0/middleware-session-replay-android-1.3.0.jar returned status 404

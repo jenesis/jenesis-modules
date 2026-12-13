@@ -1985,4 +1985,5 @@ wire-hashing	named	io.github.graphdsl	graphdsl-gradle-plugin	2026-09-25T18:21:16
 4.12.14	named	net.corda	corda-opentelemetry-driver	2026-12-08T10:55:25Z	
 4.14.5	named	net.corda	corda-opentelemetry-driver	2026-12-08T17:11:13Z	
 4.13.6	named	net.corda	corda-opentelemetry-driver	2026-12-08T17:11:13Z	
+1.0.4	named	cn.ctyun	ctyun-java-sdk-rds220220714	2026-12-09T02:39:31Z	
 2.9.0	named	com.google.genai	google-genai	2026-12-10T16:48:10Z	

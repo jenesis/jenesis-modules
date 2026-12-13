@@ -60,3 +60,5 @@
 3.4.2-3.3.3	metadata	2026-04-13T17:08:14Z	
 3.6.0-3.4.0		2026-10-13T12:50:44Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/ktorfitx/multiplatform-mock-watchosarm64/3.6.0-3.4.0/multiplatform-mock-watchosarm64-3.6.0-3.4.0.jar returned status 404
 3.6.0-3.4.0	metadata	2026-10-13T12:50:44Z	
+3.6.2-3.4.1		2026-12-12T05:53:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/ktorfitx/multiplatform-mock-watchosarm64/3.6.2-3.4.1/multiplatform-mock-watchosarm64-3.6.2-3.4.1.jar returned status 404
+3.6.2-3.4.1	metadata	2026-12-12T05:52:59Z	

@@ -22,6 +22,7 @@
 0.9.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/alviere/android/accounts/0.9.3/accounts-0.9.3.jar returned status 404
 0.9.30			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/alviere/android/accounts/0.9.30/accounts-0.9.30.jar returned status 404
 0.9.32			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/alviere/android/accounts/0.9.32/accounts-0.9.32.jar returned status 404
+0.9.33		2026-12-12T05:56:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/alviere/android/accounts/0.9.33/accounts-0.9.33.jar returned status 404
 0.9.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/alviere/android/accounts/0.9.4/accounts-0.9.4.jar returned status 404
 0.9.4.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/alviere/android/accounts/0.9.4.1/accounts-0.9.4.1.jar returned status 404
 0.9.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/alviere/android/accounts/0.9.5/accounts-0.9.5.jar returned status 404

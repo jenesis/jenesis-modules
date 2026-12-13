@@ -1,0 +1,2 @@
+2.6.0-beta01		2026-12-12T05:53:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/coach/zing/presentation-weight/2.6.0-beta01/presentation-weight-2.6.0-beta01.jar returned status 404
+2.6.0-beta02		2026-12-12T05:53:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/coach/zing/presentation-weight/2.6.0-beta02/presentation-weight-2.6.0-beta02.jar returned status 404

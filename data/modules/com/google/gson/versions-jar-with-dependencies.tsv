@@ -42794,3 +42794,6 @@
 1.20-vvr-11.9.0-jdk11	named	com.alibaba.ververica	ververica-connector-metaq	2026-10-08T08:45:54Z	2.11.0
 1.1.0	named	com.aliyun.openservices.aiservice	pairec-sdk	2026-10-29T10:11:19Z	2.8.6
 2026.11.26	named	com.adobe.aem.guides	aem-cif-guides-venia.it.tests	2026-11-26T15:38:15Z	2.8.9
+0.6.168-non-fastjson.1	named	com.aliyun.openservices	aliyun-log	2026-12-07T08:00:30Z	2.13.2
+0.3.32	named	com.aliyun.openservices	aliyun-log-producer	2026-12-07T08:40:26Z	2.13.2
+0.1.32	named	com.aliyun.openservices	aliyun-log-logback-appender	2026-12-08T04:05:11Z	2.13.2

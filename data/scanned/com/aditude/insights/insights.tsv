@@ -1,1 +1,2 @@
 1.0.0-alpha1		2026-11-13T16:08:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/aditude/insights/insights/1.0.0-alpha1/insights-1.0.0-alpha1.jar returned status 404
+1.0.0-alpha2		2026-12-12T05:53:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/aditude/insights/insights/1.0.0-alpha2/insights-1.0.0-alpha2.jar returned status 404

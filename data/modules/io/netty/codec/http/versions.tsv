@@ -382,4 +382,13 @@
 2.3.1	named	org.apache.flink	flink-s3-fs-native	2026-11-26T08:14:16Z	4.2.6.Final
 4.2.22.Final	named	io.netty	netty-codec-http	2026-12-08T01:49:42Z	4.2.22.Final
 4.1.142.Final	automatic	io.netty	netty-codec-http	2026-12-08T02:13:30Z	
+2026.49.1	named	com.amazonaws	athena-aws-cmdb	2026-12-08T16:09:36Z	4.2.17.Final
+2026.49.1	named	com.amazonaws	athena-cloudwatch	2026-12-08T16:09:36Z	4.2.17.Final
+2026.49.1	named	com.amazonaws	athena-cloudwatch-metrics	2026-12-08T16:09:36Z	4.2.17.Final
+2026.49.1	named	com.amazonaws	athena-jdbc	2026-12-08T16:09:36Z	4.2.17.Final
+2026.49.1	named	com.amazonaws	athena-mysql	2026-12-08T16:09:36Z	4.2.17.Final
+2026.49.1	named	com.amazonaws	athena-redshift	2026-12-08T16:09:36Z	4.2.17.Final
+2026.49.1	named	com.amazonaws	athena-dynamodb	2026-12-08T16:09:37Z	4.2.17.Final
+2026.49.1	named	com.amazonaws	athena-oracle	2026-12-08T16:09:37Z	4.2.17.Final
+2026.49.1	named	com.amazonaws	athena-postgresql	2026-12-08T16:09:37Z	4.2.17.Final
 2.0.0	named	de.fraunhofer.iosb.ilt.faaast.service	starter	2026-12-08T16:30:28Z	4.2.21.Final

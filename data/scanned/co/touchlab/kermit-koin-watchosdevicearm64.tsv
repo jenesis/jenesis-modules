@@ -1,2 +1,4 @@
 2.2.0		2026-09-08T18:06:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/co/touchlab/kermit-koin-watchosdevicearm64/2.2.0/kermit-koin-watchosdevicearm64-2.2.0.jar returned status 404
 2.2.0	metadata	2026-09-08T18:06:42Z	
+2.2.1		2026-12-12T05:53:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/co/touchlab/kermit-koin-watchosdevicearm64/2.2.1/kermit-koin-watchosdevicearm64-2.2.1.jar returned status 404
+2.2.1	metadata	2026-12-12T05:53:20Z	
