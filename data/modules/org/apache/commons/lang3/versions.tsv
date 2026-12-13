@@ -1614,3 +1614,5 @@ v3.1.1	named	com.equinor.neqsim	neqsim	2025-11-14T16:08:05Z	3.19.0
 1.56.0	named	io.openlineage	openlineage-sql-java	2026-12-10T15:00:39Z	3.18.0
 0.13	named	io.crysknife.ui	crysknife-ui-rest-generator	2026-12-11T06:04:58Z	3.19.0
 0.13	named	io.crysknife.ui	crysknife-ui-websocket-generator	2026-12-11T06:04:59Z	3.19.0
+3.31.0-Java8	named	com.equinor.neqsim	neqsim	2026-12-11T12:15:02Z	3.20.0
+3.31.0	named	com.equinor.neqsim	neqsim	2026-12-11T12:35:27Z	3.22.0
