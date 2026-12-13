@@ -32,3 +32,5 @@
 3.5.42	metadata	2026-12-05T08:25:09Z	
 3.5.43		2026-12-05T08:25:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/cmp-app-review-iosarm64/3.5.43/cmp-app-review-iosarm64-3.5.43.jar returned status 404
 3.5.43	metadata	2026-12-05T08:25:10Z	
+3.5.44		2026-12-12T07:57:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/cmp-app-review-iosarm64/3.5.44/cmp-app-review-iosarm64-3.5.44.jar returned status 404
+3.5.44	metadata	2026-12-12T07:57:39Z	

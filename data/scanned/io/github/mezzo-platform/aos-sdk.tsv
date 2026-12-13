@@ -1,1 +1,2 @@
 3.1.5		2026-12-05T08:24:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mezzo-platform/aos-sdk/3.1.5/aos-sdk-3.1.5.jar returned status 404
+3.2.0		2026-12-12T07:57:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mezzo-platform/aos-sdk/3.2.0/aos-sdk-3.2.0.jar returned status 404
