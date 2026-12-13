@@ -12,3 +12,5 @@
 0.9.3	metadata	2026-06-22T05:57:23Z	
 1.0.0		2026-06-27T10:20:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/androidpoet/supabase-e2ee-tvosarm64/1.0.0/supabase-e2ee-tvosarm64-1.0.0.jar returned status 404
 1.0.0	metadata	2026-06-27T10:20:31Z	
+1.1.0		2026-12-12T07:44:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/androidpoet/supabase-e2ee-tvosarm64/1.1.0/supabase-e2ee-tvosarm64-1.1.0.jar returned status 404
+1.1.0	metadata	2026-12-12T07:44:36Z	

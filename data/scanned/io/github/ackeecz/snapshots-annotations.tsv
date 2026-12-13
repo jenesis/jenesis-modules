@@ -4,3 +4,4 @@
 2.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ackeecz/snapshots-annotations/2.0.0/snapshots-annotations-2.0.0.jar returned status 404
 3.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ackeecz/snapshots-annotations/3.0.0/snapshots-annotations-3.0.0.jar returned status 404
 3.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ackeecz/snapshots-annotations/3.1.0/snapshots-annotations-3.1.0.jar returned status 404
+3.2.0		2026-12-12T07:43:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ackeecz/snapshots-annotations/3.2.0/snapshots-annotations-3.2.0.jar returned status 404

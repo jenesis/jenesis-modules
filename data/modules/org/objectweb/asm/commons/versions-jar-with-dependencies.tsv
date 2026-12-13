@@ -67,3 +67,5 @@
 3.6.4.Final	named	io.debezium	debezium-connector-cassandra-4	2026-11-10T09:24:48Z	9.1.0
 3.8.0.Alpha2	named	io.debezium	debezium-connector-dse	2026-11-19T10:39:43Z	9.1.0
 3.8.0.Alpha2	named	io.debezium	debezium-connector-cassandra-4	2026-11-19T10:39:44Z	9.1.0
+3.8.0.Beta1	named	io.debezium	debezium-connector-dse	2026-12-08T10:00:44Z	9.1.0
+3.8.0.Beta1	named	io.debezium	debezium-connector-cassandra-4	2026-12-08T10:00:45Z	9.1.0

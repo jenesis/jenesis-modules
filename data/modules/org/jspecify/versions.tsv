@@ -310,3 +310,5 @@ v20240317	named	com.google.javascript	closure-compiler	2024-03-19T00:14:48Z	0.2.
 2.7.0	named	org.jboss.elemento	elemento-router-processor-cdi	2026-12-07T12:50:20Z	
 2.15.0	named	net.flectone	packeteventsmodern-api	2026-12-08T17:35:16Z	
 0.13	named	org.treblereel.gwt.json.mapper	processor	2026-12-11T04:25:28Z	
+0.13	named	io.crysknife	crysknife-processor	2026-12-11T06:04:58Z	
+0.13	named	io.crysknife.ui	crysknife-ui-databinding-generator	2026-12-11T06:04:58Z	
