@@ -27,3 +27,4 @@
 0.29.0		2026-12-05T07:24:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/trendyol/stove-bom/0.29.0/stove-bom-0.29.0.jar returned status 404
 0.29.1		2026-12-05T07:24:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/trendyol/stove-bom/0.29.1/stove-bom-0.29.1.jar returned status 404
 0.29.2		2026-12-05T07:24:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/trendyol/stove-bom/0.29.2/stove-bom-0.29.2.jar returned status 404
+0.29.3		2026-12-12T07:01:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/trendyol/stove-bom/0.29.3/stove-bom-0.29.3.jar returned status 404
