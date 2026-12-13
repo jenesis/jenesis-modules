@@ -14,3 +14,5 @@
 3.5.0-alpha03	html-docs	2026-11-13T20:15:05Z	
 3.5.0-beta01		2026-12-05T09:00:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/nordicsemi/android/ota/3.5.0-beta01/ota-3.5.0-beta01.jar returned status 404
 3.5.0-beta01	html-docs	2026-12-05T09:00:26Z	
+3.5.0-beta02		2026-12-12T08:32:29Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/nordicsemi/android/ota/3.5.0-beta02/ota-3.5.0-beta02.jar returned status 404
+3.5.0-beta02	html-docs	2026-12-12T08:32:29Z	

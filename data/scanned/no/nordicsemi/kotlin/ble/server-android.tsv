@@ -1,2 +1,4 @@
 2.0.0-beta12		2026-12-05T09:00:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/nordicsemi/kotlin/ble/server-android/2.0.0-beta12/server-android-2.0.0-beta12.jar returned status 404
 2.0.0-beta12	html-docs	2026-12-05T09:00:27Z	
+2.0.0-beta13		2026-12-12T08:32:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/nordicsemi/kotlin/ble/server-android/2.0.0-beta13/server-android-2.0.0-beta13.jar returned status 404
+2.0.0-beta13	html-docs	2026-12-12T08:32:31Z	
