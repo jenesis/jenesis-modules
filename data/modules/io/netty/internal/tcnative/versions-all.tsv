@@ -89,3 +89,7 @@
 6.2.36	named	org.finos.timebase-ce	timebase-computations-std	2026-12-03T14:51:16Z	2.0.85.Final
 6.2.36	named	org.finos.timebase-ce	timebase-pub	2026-12-03T14:51:16Z	2.0.85.Final
 6.2.36	named	org.finos.timebase-ce	timebase-qql	2026-12-03T14:51:16Z	2.0.85.Final
+6.3.3	named	io.weaviate	client6	2026-12-08T15:25:17Z	2.0.81.Final
+6.3.4	named	io.weaviate	client6	2026-12-09T10:10:18Z	2.0.81.Final
+6.3.5	named	io.weaviate	client6	2026-12-09T15:56:14Z	2.0.81.Final
+6.3.6	named	io.weaviate	client6	2026-12-10T18:39:18Z	2.0.81.Final

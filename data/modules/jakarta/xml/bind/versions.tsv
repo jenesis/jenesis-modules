@@ -117,3 +117,5 @@
 4.1.0-M1	named	jakarta.xml.bind	jakarta.xml.bind-api	2026-05-02T19:08:06Z	4.1.0-M1
 3.0.18	named	com.github.bld-commons	jpa-service-plugin-generator	2026-05-04T13:47:23Z	4.0.4
 3.0.19	named	com.github.bld-commons	jpa-service-plugin-generator	2026-05-06T21:36:44Z	4.0.4
+4.1.0-M2	named	jakarta.xml.bind	jakarta.xml.bind-api	2026-12-07T14:02:13Z	4.1.0-M2
+4.0.6	named	jakarta.xml.bind	jakarta.xml.bind-api	2026-12-07T14:11:40Z	4.0.6

@@ -31,3 +31,4 @@
 5.0.4		2026-08-27T23:47:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/tryvital/vital-health-connect/5.0.4/vital-health-connect-5.0.4.jar returned status 404
 5.0.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/tryvital/vital-health-connect/5.0.5/vital-health-connect-5.0.5.jar returned status 404
 5.0.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/tryvital/vital-health-connect/5.0.6/vital-health-connect-5.0.6.jar returned status 404
+5.1.0		2026-12-12T08:21:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/tryvital/vital-health-connect/5.1.0/vital-health-connect-5.1.0.jar returned status 404
