@@ -342,3 +342,6 @@
 2.22.4	named	com.fasterxml.jackson.module	jackson-module-jakarta-xmlbind-annotations	2026-10-17T23:26:18Z	2.22.4
 2.23.0	named	com.fasterxml.jackson.module	jackson-module-jakarta-xmlbind-annotations	2026-11-08T00:55:54Z	2.23.0
 2.21.9	named	com.fasterxml.jackson.module	jackson-module-jakarta-xmlbind-annotations	2026-11-24T20:15:27Z	2.21.9
+2.18.13	named	com.fasterxml.jackson.module	jackson-module-jakarta-xmlbind-annotations	2026-12-13T00:00:34Z	2.18.13
+2.21.10	named	com.fasterxml.jackson.module	jackson-module-jakarta-xmlbind-annotations	2026-12-13T01:30:23Z	2.21.10
+2.23.1	named	com.fasterxml.jackson.module	jackson-module-jakarta-xmlbind-annotations	2026-12-13T04:00:42Z	2.23.1

@@ -1069,3 +1069,6 @@
 3.0.0	named	software.amazon.glue	schema-registry-serde-msk-iam	2026-11-21T02:52:18Z	2.22.4
 2.21.9	named	com.fasterxml.jackson.dataformat	jackson-dataformat-cbor	2026-11-24T21:01:07Z	2.21.9
 4.4.7	named	net.snowflake	snowflake-ingest-sdk	2026-12-01T23:29:36Z	2.18.1
+2.18.13	named	com.fasterxml.jackson.dataformat	jackson-dataformat-cbor	2026-12-13T00:00:34Z	2.18.13
+2.21.10	named	com.fasterxml.jackson.dataformat	jackson-dataformat-cbor	2026-12-13T01:39:55Z	2.21.10
+2.23.1	named	com.fasterxml.jackson.dataformat	jackson-dataformat-cbor	2026-12-13T04:06:11Z	2.23.1

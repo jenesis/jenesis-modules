@@ -176,3 +176,6 @@
 8.2.0	named	io.smartdatalake	embedded-kafka-schema-registry-shaded	2026-10-22T11:32:56Z	2.19.0
 2.23.0	named	com.fasterxml.jackson.jakarta.rs	jackson-jakarta-rs-json-provider	2026-11-08T01:36:03Z	2.23.0
 2.21.9	named	com.fasterxml.jackson.jakarta.rs	jackson-jakarta-rs-json-provider	2026-11-24T21:35:35Z	2.21.9
+2.18.13	named	com.fasterxml.jackson.jakarta.rs	jackson-jakarta-rs-json-provider	2026-12-13T00:44:57Z	2.18.13
+2.21.10	named	com.fasterxml.jackson.jakarta.rs	jackson-jakarta-rs-json-provider	2026-12-13T03:20:26Z	2.21.10
+2.23.1	named	com.fasterxml.jackson.jakarta.rs	jackson-jakarta-rs-json-provider	2026-12-13T04:29:55Z	2.23.1

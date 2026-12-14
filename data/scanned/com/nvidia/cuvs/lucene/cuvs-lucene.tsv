@@ -5,3 +5,4 @@
 26.06.0		2026-06-10T03:11:43Z	
 26.08.0		2026-08-10T17:45:22Z	
 26.10.0			
+26.12.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/nvidia/cuvs/lucene/cuvs-lucene/26.12.0/cuvs-lucene-26.12.0.jar returned status 404

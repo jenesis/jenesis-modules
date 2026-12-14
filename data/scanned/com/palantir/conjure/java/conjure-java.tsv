@@ -245,6 +245,10 @@
 8.101.0-rc1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/palantir/conjure/java/conjure-java/8.101.0-rc1/conjure-java-8.101.0-rc1.jar returned status 404
 8.102.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/palantir/conjure/java/conjure-java/8.102.0/conjure-java-8.102.0.jar returned status 404
 8.103.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/palantir/conjure/java/conjure-java/8.103.0/conjure-java-8.103.0.jar returned status 404
+8.104.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/palantir/conjure/java/conjure-java/8.104.0/conjure-java-8.104.0.jar returned status 404
+8.105.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/palantir/conjure/java/conjure-java/8.105.0/conjure-java-8.105.0.jar returned status 404
+8.106.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/palantir/conjure/java/conjure-java/8.106.0/conjure-java-8.106.0.jar returned status 404
+8.107.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/palantir/conjure/java/conjure-java/8.107.0/conjure-java-8.107.0.jar returned status 404
 8.11.0		2024-03-13T11:19:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/palantir/conjure/java/conjure-java/8.11.0/conjure-java-8.11.0.jar returned status 404
 8.12.0		2024-03-18T20:48:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/palantir/conjure/java/conjure-java/8.12.0/conjure-java-8.12.0.jar returned status 404
 8.13.0		2024-03-22T17:26:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/palantir/conjure/java/conjure-java/8.13.0/conjure-java-8.13.0.jar returned status 404

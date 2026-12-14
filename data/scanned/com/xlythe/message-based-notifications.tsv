@@ -6,3 +6,4 @@
 2.0.1		2026-12-12T07:07:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/xlythe/message-based-notifications/2.0.1/message-based-notifications-2.0.1.jar returned status 404
 2.0.2		2026-12-12T07:07:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/xlythe/message-based-notifications/2.0.2/message-based-notifications-2.0.2.jar returned status 404
 2.0.3		2026-12-12T07:07:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/xlythe/message-based-notifications/2.0.3/message-based-notifications-2.0.3.jar returned status 404
+2.0.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/xlythe/message-based-notifications/2.0.4/message-based-notifications-2.0.4.jar returned status 404

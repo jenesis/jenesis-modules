@@ -127,3 +127,6 @@
 3.3.0	named	tools.jackson.datatype	jackson-datatype-pcollections	2026-11-08T03:07:28Z	3.3.0
 2.21.9	named	com.fasterxml.jackson.datatype	jackson-datatype-pcollections	2026-11-24T21:06:45Z	2.21.9
 3.1.9	named	tools.jackson.datatype	jackson-datatype-pcollections	2026-11-24T22:29:12Z	3.1.9
+2.18.13	named	com.fasterxml.jackson.datatype	jackson-datatype-pcollections	2026-12-13T00:25:00Z	2.18.13
+2.21.10	named	com.fasterxml.jackson.datatype	jackson-datatype-pcollections	2026-12-13T02:50:52Z	2.21.10
+2.23.1	named	com.fasterxml.jackson.datatype	jackson-datatype-pcollections	2026-12-13T04:15:42Z	2.23.1

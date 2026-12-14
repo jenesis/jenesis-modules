@@ -172,6 +172,7 @@
 11.72.0	jar-with-dependencies	2026-11-28T06:17:23Z	
 11.72.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/silanis/esl/esl-java-sdk/11.72.1/esl-java-sdk-11.72.1.jar returned status 404
 11.72.1	jar-with-dependencies	2026-12-05T07:14:46Z	
+11.72.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/silanis/esl/esl-java-sdk/11.72.2/esl-java-sdk-11.72.2.jar returned status 404
 11.72.2	jar-with-dependencies	2026-12-12T06:54:18Z	
 11.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/silanis/esl/esl-java-sdk/11.8/esl-java-sdk-11.8.jar returned status 404
 11.8	jar-with-dependencies	2017-10-12T19:36:28Z	
