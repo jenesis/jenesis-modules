@@ -1,0 +1,14 @@
+io.recapi
+io.github.mfvanek.pg.model
+io.github.mfvanek.pg.connection
+io.github.mfvanek.pg.core
+io.github.mfvanek.pg.health
+io.github.mfvanek.pg.model.jackson3
+io.github.mfvanek.pg.health.logger
+io.github.mfvanek.pg.model.jackson2
+io.github.mfvanek.pg.spring
+io.github.mfvanek.pg.testing
+io.github.mfvanek.pg.generator
+io.github.nicklambourne.slackblocks
+io.github.borewit.lizzy
+io.github.kmipkit

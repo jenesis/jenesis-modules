@@ -440,3 +440,4 @@
 4.0.0.Beta3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/resteasy/reactive/resteasy-reactive-common-parent/4.0.0.Beta3/resteasy-reactive-common-parent-4.0.0.Beta3.jar returned status 404
 4.0.0.CR1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/resteasy/reactive/resteasy-reactive-common-parent/4.0.0.CR1/resteasy-reactive-common-parent-4.0.0.CR1.jar returned status 404
 4.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/resteasy/reactive/resteasy-reactive-common-parent/4.0.1/resteasy-reactive-common-parent-4.0.1.jar returned status 404
+4.0.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/resteasy/reactive/resteasy-reactive-common-parent/4.0.2/resteasy-reactive-common-parent-4.0.2.jar returned status 404
