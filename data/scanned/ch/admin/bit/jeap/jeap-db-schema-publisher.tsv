@@ -110,5 +110,16 @@
 3.69.0		2026-11-17T17:11:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-db-schema-publisher/3.69.0/jeap-db-schema-publisher-3.69.0.jar returned status 404
 3.7.0		2026-06-23T06:28:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-db-schema-publisher/3.7.0/jeap-db-schema-publisher-3.7.0.jar returned status 404
 3.70.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-db-schema-publisher/3.70.0/jeap-db-schema-publisher-3.70.0.jar returned status 404
+3.71.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-db-schema-publisher/3.71.0/jeap-db-schema-publisher-3.71.0.jar returned status 404
+3.73.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-db-schema-publisher/3.73.0/jeap-db-schema-publisher-3.73.0.jar returned status 404
+3.74.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-db-schema-publisher/3.74.0/jeap-db-schema-publisher-3.74.0.jar returned status 404
+3.75.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-db-schema-publisher/3.75.0/jeap-db-schema-publisher-3.75.0.jar returned status 404
+3.76.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-db-schema-publisher/3.76.0/jeap-db-schema-publisher-3.76.0.jar returned status 404
+3.77.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-db-schema-publisher/3.77.0/jeap-db-schema-publisher-3.77.0.jar returned status 404
+3.78.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-db-schema-publisher/3.78.0/jeap-db-schema-publisher-3.78.0.jar returned status 404
+3.79.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-db-schema-publisher/3.79.0/jeap-db-schema-publisher-3.79.0.jar returned status 404
 3.8.0		2026-06-30T09:03:16Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-db-schema-publisher/3.8.0/jeap-db-schema-publisher-3.8.0.jar returned status 404
+3.80.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-db-schema-publisher/3.80.0/jeap-db-schema-publisher-3.80.0.jar returned status 404
+3.81.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-db-schema-publisher/3.81.0/jeap-db-schema-publisher-3.81.0.jar returned status 404
+3.82.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-db-schema-publisher/3.82.0/jeap-db-schema-publisher-3.82.0.jar returned status 404
 3.9.0		2026-07-13T12:28:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-db-schema-publisher/3.9.0/jeap-db-schema-publisher-3.9.0.jar returned status 404

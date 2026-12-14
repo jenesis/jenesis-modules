@@ -63,6 +63,9 @@
 9.33.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jme-swagger-example/9.33.0/jme-swagger-example-9.33.0.jar returned status 404
 9.34.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jme-swagger-example/9.34.0/jme-swagger-example-9.34.0.jar returned status 404
 9.35.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jme-swagger-example/9.35.0/jme-swagger-example-9.35.0.jar returned status 404
+9.35.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jme-swagger-example/9.35.1/jme-swagger-example-9.35.1.jar returned status 404
+9.36.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jme-swagger-example/9.36.0/jme-swagger-example-9.36.0.jar returned status 404
+9.37.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jme-swagger-example/9.37.0/jme-swagger-example-9.37.0.jar returned status 404
 9.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jme-swagger-example/9.5.0/jme-swagger-example-9.5.0.jar returned status 404
 9.5.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jme-swagger-example/9.5.1/jme-swagger-example-9.5.1.jar returned status 404
 9.6.0		2026-10-05T23:25:44Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jme-swagger-example/9.6.0/jme-swagger-example-9.6.0.jar returned status 404

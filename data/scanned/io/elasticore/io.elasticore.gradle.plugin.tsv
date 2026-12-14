@@ -25,3 +25,6 @@
 3.0.261124			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/elasticore/io.elasticore.gradle.plugin/3.0.261124/io.elasticore.gradle.plugin-3.0.261124.jar returned status 404
 3.0.261127			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/elasticore/io.elasticore.gradle.plugin/3.0.261127/io.elasticore.gradle.plugin-3.0.261127.jar returned status 404
 3.0.261203			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/elasticore/io.elasticore.gradle.plugin/3.0.261203/io.elasticore.gradle.plugin-3.0.261203.jar returned status 404
+3.0.261207			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/elasticore/io.elasticore.gradle.plugin/3.0.261207/io.elasticore.gradle.plugin-3.0.261207.jar returned status 404
+3.1.0-rc1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/elasticore/io.elasticore.gradle.plugin/3.1.0-rc1/io.elasticore.gradle.plugin-3.1.0-rc1.jar returned status 404
+3.1.0-rc2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/elasticore/io.elasticore.gradle.plugin/3.1.0-rc2/io.elasticore.gradle.plugin-3.1.0-rc2.jar returned status 404

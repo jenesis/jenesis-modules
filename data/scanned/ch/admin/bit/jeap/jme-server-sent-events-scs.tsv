@@ -39,6 +39,8 @@
 11.15.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jme-server-sent-events-scs/11.15.0/jme-server-sent-events-scs-11.15.0.jar returned status 404
 11.16.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jme-server-sent-events-scs/11.16.0/jme-server-sent-events-scs-11.16.0.jar returned status 404
 11.17.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jme-server-sent-events-scs/11.17.0/jme-server-sent-events-scs-11.17.0.jar returned status 404
+11.18.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jme-server-sent-events-scs/11.18.0/jme-server-sent-events-scs-11.18.0.jar returned status 404
+11.19.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jme-server-sent-events-scs/11.19.0/jme-server-sent-events-scs-11.19.0.jar returned status 404
 11.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jme-server-sent-events-scs/11.2.0/jme-server-sent-events-scs-11.2.0.jar returned status 404
 11.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jme-server-sent-events-scs/11.2.1/jme-server-sent-events-scs-11.2.1.jar returned status 404
 11.3.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jme-server-sent-events-scs/11.3.0/jme-server-sent-events-scs-11.3.0.jar returned status 404

@@ -435,6 +435,7 @@
 4.5.1.233			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/agora/rtc/full-screen-sharing/4.5.1.233/full-screen-sharing-4.5.1.233.jar returned status 404
 4.5.1.236			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/agora/rtc/full-screen-sharing/4.5.1.236/full-screen-sharing-4.5.1.236.jar returned status 404
 4.5.1.237			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/agora/rtc/full-screen-sharing/4.5.1.237/full-screen-sharing-4.5.1.237.jar returned status 404
+4.5.1.238			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/agora/rtc/full-screen-sharing/4.5.1.238/full-screen-sharing-4.5.1.238.jar returned status 404
 4.5.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/agora/rtc/full-screen-sharing/4.5.2/full-screen-sharing-4.5.2.jar returned status 404
 4.5.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/agora/rtc/full-screen-sharing/4.5.2.1/full-screen-sharing-4.5.2.1.jar returned status 404
 4.5.2.130			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/agora/rtc/full-screen-sharing/4.5.2.130/full-screen-sharing-4.5.2.130.jar returned status 404

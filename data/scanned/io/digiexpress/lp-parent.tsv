@@ -62,6 +62,7 @@
 6.0.42			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/digiexpress/lp-parent/6.0.42/lp-parent-6.0.42.jar returned status 404
 6.0.43			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/digiexpress/lp-parent/6.0.43/lp-parent-6.0.43.jar returned status 404
 6.0.44			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/digiexpress/lp-parent/6.0.44/lp-parent-6.0.44.jar returned status 404
+6.0.46			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/digiexpress/lp-parent/6.0.46/lp-parent-6.0.46.jar returned status 404
 6.0.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/digiexpress/lp-parent/6.0.5/lp-parent-6.0.5.jar returned status 404
 6.0.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/digiexpress/lp-parent/6.0.6/lp-parent-6.0.6.jar returned status 404
 6.0.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/digiexpress/lp-parent/6.0.7/lp-parent-6.0.7.jar returned status 404

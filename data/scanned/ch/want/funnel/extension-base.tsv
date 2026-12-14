@@ -1,3 +1,6 @@
+3.0.100			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/want/funnel/extension-base/3.0.100/extension-base-3.0.100.jar returned status 404
+3.0.101			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/want/funnel/extension-base/3.0.101/extension-base-3.0.101.jar returned status 404
+3.0.102			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/want/funnel/extension-base/3.0.102/extension-base-3.0.102.jar returned status 404
 3.0.11			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/want/funnel/extension-base/3.0.11/extension-base-3.0.11.jar returned status 404
 3.0.12			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/want/funnel/extension-base/3.0.12/extension-base-3.0.12.jar returned status 404
 3.0.13			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/want/funnel/extension-base/3.0.13/extension-base-3.0.13.jar returned status 404
@@ -81,3 +84,4 @@
 3.0.96			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/want/funnel/extension-base/3.0.96/extension-base-3.0.96.jar returned status 404
 3.0.97			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/want/funnel/extension-base/3.0.97/extension-base-3.0.97.jar returned status 404
 3.0.98			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/want/funnel/extension-base/3.0.98/extension-base-3.0.98.jar returned status 404
+3.0.99			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/want/funnel/extension-base/3.0.99/extension-base-3.0.99.jar returned status 404

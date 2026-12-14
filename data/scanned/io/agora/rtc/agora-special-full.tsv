@@ -1187,6 +1187,7 @@
 4.5.1.233			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/agora/rtc/agora-special-full/4.5.1.233/agora-special-full-4.5.1.233.jar returned status 404
 4.5.1.236			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/agora/rtc/agora-special-full/4.5.1.236/agora-special-full-4.5.1.236.jar returned status 404
 4.5.1.237			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/agora/rtc/agora-special-full/4.5.1.237/agora-special-full-4.5.1.237.jar returned status 404
+4.5.1.238			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/agora/rtc/agora-special-full/4.5.1.238/agora-special-full-4.5.1.238.jar returned status 404
 4.5.1.245			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/agora/rtc/agora-special-full/4.5.1.245/agora-special-full-4.5.1.245.jar returned status 404
 4.5.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/agora/rtc/agora-special-full/4.5.2.1/agora-special-full-4.5.2.1.jar returned status 404
 4.5.2.1.KUMU			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/agora/rtc/agora-special-full/4.5.2.1.KUMU/agora-special-full-4.5.2.1.KUMU.jar returned status 404

@@ -29,6 +29,7 @@
 2.16.0			
 2.16.1			
 2.17.0		2026-10-18T21:41:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/floci/testcontainers-floci/2.17.0/testcontainers-floci-2.17.0.jar returned status 404
+2.18.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/floci/testcontainers-floci/2.18.0/testcontainers-floci-2.18.0.jar returned status 404
 2.3.0		2026-04-23T21:29:07Z	
 2.4.0		2026-04-24T10:11:27Z	
 2.5.0		2026-04-30T21:09:54Z	

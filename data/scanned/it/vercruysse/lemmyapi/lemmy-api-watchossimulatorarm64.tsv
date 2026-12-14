@@ -32,3 +32,4 @@
 1.0.0-rc.6	metadata	2026-12-05T08:54:30Z	
 1.0.0-rc.7		2026-12-05T08:54:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/vercruysse/lemmyapi/lemmy-api-watchossimulatorarm64/1.0.0-rc.7/lemmy-api-watchossimulatorarm64-1.0.0-rc.7.jar returned status 404
 1.0.0-rc.7	metadata	2026-12-05T08:54:31Z	
+1.0.0-rc.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/vercruysse/lemmyapi/lemmy-api-watchossimulatorarm64/1.0.0-rc.8/lemmy-api-watchossimulatorarm64-1.0.0-rc.8.jar returned status 404

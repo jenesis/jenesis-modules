@@ -42,6 +42,8 @@
 4.15.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-doc-service-instance/4.15.0/jeap-doc-service-instance-4.15.0.jar returned status 404
 4.16.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-doc-service-instance/4.16.0/jeap-doc-service-instance-4.16.0.jar returned status 404
 4.17.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-doc-service-instance/4.17.0/jeap-doc-service-instance-4.17.0.jar returned status 404
+4.18.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-doc-service-instance/4.18.0/jeap-doc-service-instance-4.18.0.jar returned status 404
+4.18.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-doc-service-instance/4.18.1/jeap-doc-service-instance-4.18.1.jar returned status 404
 4.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-doc-service-instance/4.2.0/jeap-doc-service-instance-4.2.0.jar returned status 404
 4.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-doc-service-instance/4.2.1/jeap-doc-service-instance-4.2.1.jar returned status 404
 4.3.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-doc-service-instance/4.3.0/jeap-doc-service-instance-4.3.0.jar returned status 404
@@ -52,3 +54,13 @@
 4.8.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-doc-service-instance/4.8.1/jeap-doc-service-instance-4.8.1.jar returned status 404
 4.8.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-doc-service-instance/4.8.2/jeap-doc-service-instance-4.8.2.jar returned status 404
 4.9.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-doc-service-instance/4.9.0/jeap-doc-service-instance-4.9.0.jar returned status 404
+5.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-doc-service-instance/5.1.0/jeap-doc-service-instance-5.1.0.jar returned status 404
+5.1.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-doc-service-instance/5.1.1/jeap-doc-service-instance-5.1.1.jar returned status 404
+6.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-doc-service-instance/6.0.0/jeap-doc-service-instance-6.0.0.jar returned status 404
+6.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-doc-service-instance/6.0.1/jeap-doc-service-instance-6.0.1.jar returned status 404
+6.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-doc-service-instance/6.1.0/jeap-doc-service-instance-6.1.0.jar returned status 404
+6.1.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-doc-service-instance/6.1.1/jeap-doc-service-instance-6.1.1.jar returned status 404
+6.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-doc-service-instance/6.2.0/jeap-doc-service-instance-6.2.0.jar returned status 404
+6.3.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-doc-service-instance/6.3.0/jeap-doc-service-instance-6.3.0.jar returned status 404
+6.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-doc-service-instance/6.5.0/jeap-doc-service-instance-6.5.0.jar returned status 404
+6.6.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-doc-service-instance/6.6.0/jeap-doc-service-instance-6.6.0.jar returned status 404
