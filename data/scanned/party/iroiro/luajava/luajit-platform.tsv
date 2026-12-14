@@ -92,6 +92,7 @@
 4.1.0	natives-ios	2026-01-03T08:50:14Z	
 4.1.0	natives-x86	2026-01-03T08:50:13Z	
 4.1.0	natives-x86_64	2026-01-03T08:50:14Z	
+4.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/party/iroiro/luajava/luajit-platform/4.2.0/luajit-platform-4.2.0.jar returned status 404
 4.2.0	natives-arm64-v8a	2026-12-12T09:23:02Z	
 4.2.0	natives-armeabi-v7a	2026-12-12T09:23:02Z	
 4.2.0	natives-desktop	2026-12-12T09:23:04Z	

@@ -18,3 +18,4 @@
 3.0.0		2026-10-16T01:11:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/au/gov/qld/services/kiteworks/kiteworks_integration/3.0.0/kiteworks_integration-3.0.0.jar returned status 404
 3.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/au/gov/qld/services/kiteworks/kiteworks_integration/3.0.1/kiteworks_integration-3.0.1.jar returned status 404
 3.0.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/au/gov/qld/services/kiteworks/kiteworks_integration/3.0.2/kiteworks_integration-3.0.2.jar returned status 404
+4.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/au/gov/qld/services/kiteworks/kiteworks_integration/4.0.0/kiteworks_integration-4.0.0.jar returned status 404

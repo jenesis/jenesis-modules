@@ -842,3 +842,8 @@ fr.insee.vtl.antlr
 fr.insee.vtl.jdbc
 net.joelinn.quartz.jobstore
 edu.hm.hafner.echarts.build.trends
+me.medisync
+se.deversity.asynctest
+se.deversity.asynctest.agent
+se.deversity.asynctest.analysis
+biz.smartassociates.smartwire.jdbc
