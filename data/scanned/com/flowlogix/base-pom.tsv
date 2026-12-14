@@ -62,6 +62,7 @@
 154			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flowlogix/base-pom/154/base-pom-154.jar returned status 404
 155			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flowlogix/base-pom/155/base-pom-155.jar returned status 404
 156			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flowlogix/base-pom/156/base-pom-156.jar returned status 404
+157			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flowlogix/base-pom/157/base-pom-157.jar returned status 404
 16			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flowlogix/base-pom/16/base-pom-16.jar returned status 404
 17			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flowlogix/base-pom/17/base-pom-17.jar returned status 404
 18			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flowlogix/base-pom/18/base-pom-18.jar returned status 404

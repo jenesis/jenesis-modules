@@ -38,3 +38,6 @@
 2.53.0		2026-12-12T06:54:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/snaplyagent/agent-compose/2.53.0/agent-compose-2.53.0.jar returned status 404
 2.54.0		2026-12-12T06:54:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/snaplyagent/agent-compose/2.54.0/agent-compose-2.54.0.jar returned status 404
 2.55.0		2026-12-12T06:54:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/snaplyagent/agent-compose/2.55.0/agent-compose-2.55.0.jar returned status 404
+2.56.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/snaplyagent/agent-compose/2.56.0/agent-compose-2.56.0.jar returned status 404
+2.57.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/snaplyagent/agent-compose/2.57.0/agent-compose-2.57.0.jar returned status 404
+2.58.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/snaplyagent/agent-compose/2.58.0/agent-compose-2.58.0.jar returned status 404

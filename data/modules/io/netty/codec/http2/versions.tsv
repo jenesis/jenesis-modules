@@ -268,3 +268,4 @@ experimental-1.13.1	named	com.datastrato	iceberg-aws-bundle	2026-12-02T13:06:18Z
 5.96.1	named	com.applitools	eyes-sdk-core-java5	2026-12-03T20:35:20Z	4.2.17.Final
 4.2.22.Final	named	io.netty	netty-codec-http2	2026-12-08T01:49:42Z	4.2.22.Final
 4.1.142.Final	automatic	io.netty	netty-codec-http2	2026-12-08T02:13:30Z	
+5.96.3	named	com.applitools	eyes-sdk-core-java5	2026-12-13T10:49:57Z	4.2.17.Final

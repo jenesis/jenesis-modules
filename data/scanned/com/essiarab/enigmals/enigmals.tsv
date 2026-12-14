@@ -6,3 +6,5 @@
 0.19.0		2026-12-12T06:15:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/essiarab/enigmals/enigmals/0.19.0/enigmals-0.19.0.jar returned status 404
 0.20.0		2026-12-12T06:15:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/essiarab/enigmals/enigmals/0.20.0/enigmals-0.20.0.jar returned status 404
 0.20.1		2026-12-12T06:15:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/essiarab/enigmals/enigmals/0.20.1/enigmals-0.20.1.jar returned status 404
+0.20.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/essiarab/enigmals/enigmals/0.20.2/enigmals-0.20.2.jar returned status 404
+0.21.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/essiarab/enigmals/enigmals/0.21.1/enigmals-0.21.1.jar returned status 404

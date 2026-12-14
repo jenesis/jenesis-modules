@@ -298,7 +298,9 @@
 1.1.1-RC196	mule-plugin	2026-12-05T06:26:41Z	
 1.1.1-RC197			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/files/mule-filescom-connector/1.1.1-RC197/mule-filescom-connector-1.1.1-RC197.jar returned status 404
 1.1.1-RC197	mule-plugin	2026-12-12T06:17:36Z	
+1.1.1-RC198			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/files/mule-filescom-connector/1.1.1-RC198/mule-filescom-connector-1.1.1-RC198.jar returned status 404
 1.1.1-RC198	mule-plugin	2026-12-12T06:17:36Z	
+1.1.1-RC199			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/files/mule-filescom-connector/1.1.1-RC199/mule-filescom-connector-1.1.1-RC199.jar returned status 404
 1.1.1-RC199	mule-plugin	2026-12-12T06:17:37Z	
 1.1.1-RC2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/files/mule-filescom-connector/1.1.1-RC2/mule-filescom-connector-1.1.1-RC2.jar returned status 404
 1.1.1-RC2	mule-plugin	2026-10-14T20:36:11Z	
@@ -476,6 +478,10 @@
 1.1.1-RC98	mule-plugin	2026-11-05T02:20:31Z	
 1.1.1-RC99			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/files/mule-filescom-connector/1.1.1-RC99/mule-filescom-connector-1.1.1-RC99.jar returned status 404
 1.1.1-RC99	mule-plugin	2026-11-05T15:26:21Z	
+1.1.2-RC1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/files/mule-filescom-connector/1.1.2-RC1/mule-filescom-connector-1.1.2-RC1.jar returned status 404
 1.1.2-RC1	mule-plugin	2026-12-12T06:17:37Z	
+1.1.2-RC2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/files/mule-filescom-connector/1.1.2-RC2/mule-filescom-connector-1.1.2-RC2.jar returned status 404
 1.1.2-RC2	mule-plugin	2026-12-12T06:17:37Z	
+1.1.2-RC3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/files/mule-filescom-connector/1.1.2-RC3/mule-filescom-connector-1.1.2-RC3.jar returned status 404
 1.1.2-RC3	mule-plugin	2026-12-12T06:17:38Z	
+1.1.2-RC4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/files/mule-filescom-connector/1.1.2-RC4/mule-filescom-connector-1.1.2-RC4.jar returned status 404
