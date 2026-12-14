@@ -1700,6 +1700,10 @@
 2.59.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/services-custom/2.59.8/services-custom-2.59.8.jar returned status 404
 2.59.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/services-custom/2.59.9/services-custom-2.59.9.jar returned status 404
 2.60.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/services-custom/2.60.0/services-custom-2.60.0.jar returned status 404
+2.60.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/services-custom/2.60.1/services-custom-2.60.1.jar returned status 404
+2.60.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/services-custom/2.60.2/services-custom-2.60.2.jar returned status 404
+2.60.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/services-custom/2.60.3/services-custom-2.60.3.jar returned status 404
+2.60.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/services-custom/2.60.4/services-custom-2.60.4.jar returned status 404
 2.7.29			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/services-custom/2.7.29/services-custom-2.7.29.jar returned status 404
 2.7.30			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/services-custom/2.7.30/services-custom-2.7.30.jar returned status 404
 2.7.31			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/services-custom/2.7.31/services-custom-2.7.31.jar returned status 404

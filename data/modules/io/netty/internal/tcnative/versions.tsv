@@ -1093,3 +1093,4 @@ experimental-1.13.1	named	com.datastrato	iceberg-gcp-bundle	2026-12-02T13:06:19Z
 3.0.15	named	io.milvus	milvus-sdk-java	2026-12-09T05:04:43Z	2.0.74.Final
 48.3.0	named	com.google.api-ads	google-ads-shadowjar	2026-12-09T23:12:37Z	2.0.75.Final
 2.85.0	named	com.google.api	gapic-generator-java	2026-12-12T01:00:20Z	2.0.81.Final
+5.5.3	named	org.finos.legend.engine	legend-engine-xt-relationalStore-spanner-jdbc-shaded	2026-12-12T13:05:27Z	2.0.72.Final

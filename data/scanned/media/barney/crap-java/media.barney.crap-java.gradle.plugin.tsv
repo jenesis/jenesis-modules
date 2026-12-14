@@ -10,3 +10,5 @@
 1.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/media/barney/crap-java/media.barney.crap-java.gradle.plugin/1.0.0/media.barney.crap-java.gradle.plugin-1.0.0.jar returned status 404
 1.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/media/barney/crap-java/media.barney.crap-java.gradle.plugin/1.0.1/media.barney.crap-java.gradle.plugin-1.0.1.jar returned status 404
 2.0.0		2026-10-17T12:41:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/media/barney/crap-java/media.barney.crap-java.gradle.plugin/2.0.0/media.barney.crap-java.gradle.plugin-2.0.0.jar returned status 404
+2.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/media/barney/crap-java/media.barney.crap-java.gradle.plugin/2.0.1/media.barney.crap-java.gradle.plugin-2.0.1.jar returned status 404
+2.0.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/media/barney/crap-java/media.barney.crap-java.gradle.plugin/2.0.2/media.barney.crap-java.gradle.plugin-2.0.2.jar returned status 404

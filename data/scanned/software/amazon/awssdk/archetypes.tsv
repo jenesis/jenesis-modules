@@ -1605,3 +1605,7 @@
 2.59.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/archetypes/2.59.8/archetypes-2.59.8.jar returned status 404
 2.59.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/archetypes/2.59.9/archetypes-2.59.9.jar returned status 404
 2.60.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/archetypes/2.60.0/archetypes-2.60.0.jar returned status 404
+2.60.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/archetypes/2.60.1/archetypes-2.60.1.jar returned status 404
+2.60.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/archetypes/2.60.2/archetypes-2.60.2.jar returned status 404
+2.60.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/archetypes/2.60.3/archetypes-2.60.3.jar returned status 404
+2.60.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/archetypes/2.60.4/archetypes-2.60.4.jar returned status 404

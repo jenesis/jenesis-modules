@@ -5,3 +5,4 @@
 29			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/nu/aron/maven-plugins/29/maven-plugins-29.jar returned status 404
 30			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/nu/aron/maven-plugins/30/maven-plugins-30.jar returned status 404
 31			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/nu/aron/maven-plugins/31/maven-plugins-31.jar returned status 404
+32			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/nu/aron/maven-plugins/32/maven-plugins-32.jar returned status 404

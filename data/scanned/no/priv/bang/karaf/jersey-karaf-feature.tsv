@@ -17,6 +17,7 @@
 1.9.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/priv/bang/karaf/jersey-karaf-feature/1.9.1/jersey-karaf-feature-1.9.1.jar returned status 404
 1.9.10			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/priv/bang/karaf/jersey-karaf-feature/1.9.10/jersey-karaf-feature-1.9.10.jar returned status 404
 1.9.11			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/priv/bang/karaf/jersey-karaf-feature/1.9.11/jersey-karaf-feature-1.9.11.jar returned status 404
+1.9.12			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/priv/bang/karaf/jersey-karaf-feature/1.9.12/jersey-karaf-feature-1.9.12.jar returned status 404
 1.9.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/priv/bang/karaf/jersey-karaf-feature/1.9.2/jersey-karaf-feature-1.9.2.jar returned status 404
 1.9.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/priv/bang/karaf/jersey-karaf-feature/1.9.3/jersey-karaf-feature-1.9.3.jar returned status 404
 1.9.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/priv/bang/karaf/jersey-karaf-feature/1.9.4/jersey-karaf-feature-1.9.4.jar returned status 404

@@ -4,6 +4,7 @@ J17.1.4		2026-06-12T05:34:35Z	IOException: Tail request on https://maven-central
 J17.1.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/geoair/devkit/geoair-standard/J17.1.5/geoair-standard-J17.1.5.jar returned status 404
 J17.1.6		2026-08-31T04:05:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/geoair/devkit/geoair-standard/J17.1.6/geoair-standard-J17.1.6.jar returned status 404
 J17.1.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/geoair/devkit/geoair-standard/J17.1.7/geoair-standard-J17.1.7.jar returned status 404
+J17.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/geoair/devkit/geoair-standard/J17.2.0/geoair-standard-J17.2.0.jar returned status 404
 J8.1.0-RC1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/geoair/devkit/geoair-standard/J8.1.0-RC1/geoair-standard-J8.1.0-RC1.jar returned status 404
 J8.1.0-RC2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/geoair/devkit/geoair-standard/J8.1.0-RC2/geoair-standard-J8.1.0-RC2.jar returned status 404
 J8.1.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/geoair/devkit/geoair-standard/J8.1.1/geoair-standard-J8.1.1.jar returned status 404
@@ -14,3 +15,4 @@ J8.1.5			IOException: Tail request on https://maven-central.storage-download.goo
 J8.1.6		2026-08-31T03:40:29Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/geoair/devkit/geoair-standard/J8.1.6/geoair-standard-J8.1.6.jar returned status 404
 J8.1.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/geoair/devkit/geoair-standard/J8.1.7/geoair-standard-J8.1.7.jar returned status 404
 J8.1.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/geoair/devkit/geoair-standard/J8.1.8/geoair-standard-J8.1.8.jar returned status 404
+J8.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/geoair/devkit/geoair-standard/J8.2.0/geoair-standard-J8.2.0.jar returned status 404
