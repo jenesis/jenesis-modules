@@ -2,3 +2,4 @@
 0.1.1		2026-12-12T07:23:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/thomas-kiljanczyk/onboard-tour/0.1.1/onboard-tour-0.1.1.jar returned status 404
 0.2.0		2026-12-12T07:23:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/thomas-kiljanczyk/onboard-tour/0.2.0/onboard-tour-0.2.0.jar returned status 404
 0.3.0		2026-12-12T07:23:33Z	
+0.4.0			

@@ -24,6 +24,7 @@
 10.7.2		2026-06-02T11:10:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/github/skeychen/dswork-parent/10.7.2/dswork-parent-10.7.2.jar returned status 404
 10.7.5		2026-06-02T12:03:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/github/skeychen/dswork-parent/10.7.5/dswork-parent-10.7.5.jar returned status 404
 10.7.6		2026-07-01T05:16:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/github/skeychen/dswork-parent/10.7.6/dswork-parent-10.7.6.jar returned status 404
+10.7.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/github/skeychen/dswork-parent/10.7.7/dswork-parent-10.7.7.jar returned status 404
 8.8.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/github/skeychen/dswork-parent/8.8.0/dswork-parent-8.8.0.jar returned status 404
 8.8.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/github/skeychen/dswork-parent/8.8.1/dswork-parent-8.8.1.jar returned status 404
 8.8.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/github/skeychen/dswork-parent/8.8.2/dswork-parent-8.8.2.jar returned status 404

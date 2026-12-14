@@ -11,3 +11,4 @@
 1.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/github/ifrugal/notification-channel-push/1.5.0/notification-channel-push-1.5.0.jar returned status 404
 1.6.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/github/ifrugal/notification-channel-push/1.6.0/notification-channel-push-1.6.0.jar returned status 404
 1.7.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/github/ifrugal/notification-channel-push/1.7.0/notification-channel-push-1.7.0.jar returned status 404
+1.7.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/github/ifrugal/notification-channel-push/1.7.1/notification-channel-push-1.7.1.jar returned status 404

@@ -48,3 +48,4 @@
 160.0.8179.0	metadata	2026-12-05T07:45:32Z	
 160.0.8193.0		2026-12-05T07:45:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/pdfium-iossimulatorarm64/160.0.8193.0/pdfium-iossimulatorarm64-160.0.8193.0.jar returned status 404
 160.0.8193.0	metadata	2026-12-05T07:45:32Z	
+161.0.8206.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/pdfium-iossimulatorarm64/161.0.8206.0/pdfium-iossimulatorarm64-161.0.8206.0.jar returned status 404

@@ -12,3 +12,4 @@
 0.29.0	metadata	2026-12-12T07:25:20Z	
 0.30.0		2026-12-12T07:25:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/livery-sessions-core-iosarm64/0.30.0/livery-sessions-core-iosarm64-0.30.0.jar returned status 404
 0.30.0	metadata	2026-12-12T07:25:20Z	
+0.32.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/livery-sessions-core-iosarm64/0.32.0/livery-sessions-core-iosarm64-0.32.0.jar returned status 404
