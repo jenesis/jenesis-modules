@@ -218,7 +218,14 @@
 15.40.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/dirigible/dirigible-parsers-parent/15.40.0/dirigible-parsers-parent-15.40.0.jar returned status 404
 15.41.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/dirigible/dirigible-parsers-parent/15.41.0/dirigible-parsers-parent-15.41.0.jar returned status 404
 15.42.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/dirigible/dirigible-parsers-parent/15.42.0/dirigible-parsers-parent-15.42.0.jar returned status 404
+15.44.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/dirigible/dirigible-parsers-parent/15.44.0/dirigible-parsers-parent-15.44.0.jar returned status 404
+15.45.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/dirigible/dirigible-parsers-parent/15.45.0/dirigible-parsers-parent-15.45.0.jar returned status 404
+15.46.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/dirigible/dirigible-parsers-parent/15.46.0/dirigible-parsers-parent-15.46.0.jar returned status 404
+15.47.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/dirigible/dirigible-parsers-parent/15.47.0/dirigible-parsers-parent-15.47.0.jar returned status 404
+15.48.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/dirigible/dirigible-parsers-parent/15.48.0/dirigible-parsers-parent-15.48.0.jar returned status 404
+15.49.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/dirigible/dirigible-parsers-parent/15.49.0/dirigible-parsers-parent-15.49.0.jar returned status 404
 15.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/dirigible/dirigible-parsers-parent/15.5.0/dirigible-parsers-parent-15.5.0.jar returned status 404
+15.50.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/dirigible/dirigible-parsers-parent/15.50.0/dirigible-parsers-parent-15.50.0.jar returned status 404
 15.6.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/dirigible/dirigible-parsers-parent/15.6.0/dirigible-parsers-parent-15.6.0.jar returned status 404
 15.7.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/dirigible/dirigible-parsers-parent/15.7.0/dirigible-parsers-parent-15.7.0.jar returned status 404
 15.8.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/dirigible/dirigible-parsers-parent/15.8.0/dirigible-parsers-parent-15.8.0.jar returned status 404

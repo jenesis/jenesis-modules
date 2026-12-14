@@ -408,6 +408,7 @@
 4.10.2-dev03+c36a430	metadata	2026-12-12T08:41:57Z	
 4.10.2-dev04+1d5009f		2026-12-12T08:41:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/maven-central-portal-kotlin-api-tvossimulatorarm64/4.10.2-dev04+1d5009f/maven-central-portal-kotlin-api-tvossimulatorarm64-4.10.2-dev04+1d5009f.jar returned status 404
 4.10.2-dev04+1d5009f	metadata	2026-12-12T08:41:58Z	
+4.10.2-dev05+e11350d			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/maven-central-portal-kotlin-api-tvossimulatorarm64/4.10.2-dev05+e11350d/maven-central-portal-kotlin-api-tvossimulatorarm64-4.10.2-dev05+e11350d.jar returned status 404
 4.2.1		2026-06-16T20:27:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/maven-central-portal-kotlin-api-tvossimulatorarm64/4.2.1/maven-central-portal-kotlin-api-tvossimulatorarm64-4.2.1.jar returned status 404
 4.2.1	metadata	2026-06-16T20:27:31Z	
 4.2.1-dev01+74cfe69		2026-06-14T12:17:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/maven-central-portal-kotlin-api-tvossimulatorarm64/4.2.1-dev01+74cfe69/maven-central-portal-kotlin-api-tvossimulatorarm64-4.2.1-dev01+74cfe69.jar returned status 404

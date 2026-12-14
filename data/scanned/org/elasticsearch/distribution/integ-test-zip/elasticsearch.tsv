@@ -365,3 +365,4 @@
 9.5.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/elasticsearch/distribution/integ-test-zip/elasticsearch/9.5.5/elasticsearch-9.5.5.jar returned status 404
 9.5.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/elasticsearch/distribution/integ-test-zip/elasticsearch/9.5.6/elasticsearch-9.5.6.jar returned status 404
 9.5.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/elasticsearch/distribution/integ-test-zip/elasticsearch/9.5.7/elasticsearch-9.5.7.jar returned status 404
+9.6.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/elasticsearch/distribution/integ-test-zip/elasticsearch/9.6.0/elasticsearch-9.6.0.jar returned status 404

@@ -7,3 +7,4 @@
 1.6.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/lockss/lockss-plugins-parent-pom/1.6.1/lockss-plugins-parent-pom-1.6.1.jar returned status 404
 1.6.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/lockss/lockss-plugins-parent-pom/1.6.2/lockss-plugins-parent-pom-1.6.2.jar returned status 404
 1.7.0		2026-07-14T19:19:44Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/lockss/lockss-plugins-parent-pom/1.7.0/lockss-plugins-parent-pom-1.7.0.jar returned status 404
+1.7.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/lockss/lockss-plugins-parent-pom/1.7.1/lockss-plugins-parent-pom-1.7.1.jar returned status 404

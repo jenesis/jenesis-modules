@@ -17,3 +17,4 @@
 6.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/fcrepo/camel/fcrepo-camel-toolbox/6.2.0/fcrepo-camel-toolbox-6.2.0.jar returned status 404
 6.2.0-RC			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/fcrepo/camel/fcrepo-camel-toolbox/6.2.0-RC/fcrepo-camel-toolbox-6.2.0-RC.jar returned status 404
 6.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/fcrepo/camel/fcrepo-camel-toolbox/6.2.1/fcrepo-camel-toolbox-6.2.1.jar returned status 404
+7.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/fcrepo/camel/fcrepo-camel-toolbox/7.0.0/fcrepo-camel-toolbox-7.0.0.jar returned status 404
