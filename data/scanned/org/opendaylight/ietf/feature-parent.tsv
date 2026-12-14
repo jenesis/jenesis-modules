@@ -5,6 +5,7 @@
 1.0.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opendaylight/ietf/feature-parent/1.0.4/feature-parent-1.0.4.jar returned status 404
 1.0.5		2026-06-09T15:17:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opendaylight/ietf/feature-parent/1.0.5/feature-parent-1.0.5.jar returned status 404
 1.0.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opendaylight/ietf/feature-parent/1.0.6/feature-parent-1.0.6.jar returned status 404
+1.0.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opendaylight/ietf/feature-parent/1.0.7/feature-parent-1.0.7.jar returned status 404
 2.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opendaylight/ietf/feature-parent/2.0.0/feature-parent-2.0.0.jar returned status 404
 2.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opendaylight/ietf/feature-parent/2.0.1/feature-parent-2.0.1.jar returned status 404
 2.0.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opendaylight/ietf/feature-parent/2.0.2/feature-parent-2.0.2.jar returned status 404

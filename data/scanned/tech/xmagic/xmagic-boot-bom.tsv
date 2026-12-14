@@ -1,2 +1,4 @@
 1.1.11		2026-07-27T14:32:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/xmagic/xmagic-boot-bom/1.1.11/xmagic-boot-bom-1.1.11.jar returned status 404
 1.1.8		2026-07-01T00:44:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/xmagic/xmagic-boot-bom/1.1.8/xmagic-boot-bom-1.1.8.jar returned status 404
+2.0.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/xmagic/xmagic-boot-bom/2.0.4/xmagic-boot-bom-2.0.4.jar returned status 404
+2.0.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/xmagic/xmagic-boot-bom/2.0.5/xmagic-boot-bom-2.0.5.jar returned status 404

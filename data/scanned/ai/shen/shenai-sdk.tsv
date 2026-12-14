@@ -15,3 +15,5 @@
 3.1.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/shen/shenai-sdk/3.1.7/shenai-sdk-3.1.7.jar returned status 404
 3.1.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/shen/shenai-sdk/3.1.8/shenai-sdk-3.1.8.jar returned status 404
 3.1.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/shen/shenai-sdk/3.1.9/shenai-sdk-3.1.9.jar returned status 404
+3.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/shen/shenai-sdk/3.2.0/shenai-sdk-3.2.0.jar returned status 404
+3.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/shen/shenai-sdk/3.2.1/shenai-sdk-3.2.1.jar returned status 404

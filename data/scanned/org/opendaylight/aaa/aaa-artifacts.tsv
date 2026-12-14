@@ -120,6 +120,7 @@
 0.21.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opendaylight/aaa/aaa-artifacts/0.21.4/aaa-artifacts-0.21.4.jar returned status 404
 0.21.5		2026-08-11T10:09:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opendaylight/aaa/aaa-artifacts/0.21.5/aaa-artifacts-0.21.5.jar returned status 404
 0.21.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opendaylight/aaa/aaa-artifacts/0.21.6/aaa-artifacts-0.21.6.jar returned status 404
+0.21.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opendaylight/aaa/aaa-artifacts/0.21.7/aaa-artifacts-0.21.7.jar returned status 404
 0.22.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opendaylight/aaa/aaa-artifacts/0.22.0/aaa-artifacts-0.22.0.jar returned status 404
 0.22.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opendaylight/aaa/aaa-artifacts/0.22.1/aaa-artifacts-0.22.1.jar returned status 404
 0.22.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/opendaylight/aaa/aaa-artifacts/0.22.2/aaa-artifacts-0.22.2.jar returned status 404

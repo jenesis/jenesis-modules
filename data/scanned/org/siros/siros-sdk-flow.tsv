@@ -35,3 +35,4 @@
 0.29.0		2026-12-12T09:17:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/siros/siros-sdk-flow/0.29.0/siros-sdk-flow-0.29.0.jar returned status 404
 0.30.0		2026-12-12T09:17:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/siros/siros-sdk-flow/0.30.0/siros-sdk-flow-0.30.0.jar returned status 404
 0.31.0		2026-12-12T09:17:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/siros/siros-sdk-flow/0.31.0/siros-sdk-flow-0.31.0.jar returned status 404
+0.31.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/siros/siros-sdk-flow/0.31.1/siros-sdk-flow-0.31.1.jar returned status 404

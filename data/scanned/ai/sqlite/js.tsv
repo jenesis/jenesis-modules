@@ -22,3 +22,4 @@
 1.4.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/sqlite/js/1.4.1/js-1.4.1.jar returned status 404
 1.4.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/sqlite/js/1.4.2/js-1.4.2.jar returned status 404
 1.4.3		2026-11-16T08:39:44Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/sqlite/js/1.4.3/js-1.4.3.jar returned status 404
+1.4.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/sqlite/js/1.4.4/js-1.4.4.jar returned status 404
