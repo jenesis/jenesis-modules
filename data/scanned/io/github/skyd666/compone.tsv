@@ -24,3 +24,4 @@
 1.0-beta24		2026-05-24T12:33:35Z	
 1.0-beta25			
 1.0-beta26			
+1.0-beta27			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/skyd666/compone/1.0-beta27/compone-1.0-beta27.jar returned status 404

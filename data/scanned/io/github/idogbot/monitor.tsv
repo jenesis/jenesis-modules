@@ -53,6 +53,8 @@
 1.2.23			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/idogbot/monitor/1.2.23/monitor-1.2.23.jar returned status 404
 1.2.24			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/idogbot/monitor/1.2.24/monitor-1.2.24.jar returned status 404
 1.2.25			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/idogbot/monitor/1.2.25/monitor-1.2.25.jar returned status 404
+1.2.26			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/idogbot/monitor/1.2.26/monitor-1.2.26.jar returned status 404
+1.2.27			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/idogbot/monitor/1.2.27/monitor-1.2.27.jar returned status 404
 1.2.3		2026-06-09T08:35:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/idogbot/monitor/1.2.3/monitor-1.2.3.jar returned status 404
 1.2.4		2026-06-10T05:22:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/idogbot/monitor/1.2.4/monitor-1.2.4.jar returned status 404
 1.2.5		2026-06-10T06:40:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/idogbot/monitor/1.2.5/monitor-1.2.5.jar returned status 404

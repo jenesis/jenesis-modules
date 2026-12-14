@@ -95,6 +95,10 @@
 3.0.18			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/mateu-webflux-parent/3.0.18/mateu-webflux-parent-3.0.18.jar returned status 404
 3.0.19			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/mateu-webflux-parent/3.0.19/mateu-webflux-parent-3.0.19.jar returned status 404
 3.0.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/mateu-webflux-parent/3.0.2/mateu-webflux-parent-3.0.2.jar returned status 404
+3.0.22			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/mateu-webflux-parent/3.0.22/mateu-webflux-parent-3.0.22.jar returned status 404
+3.0.23			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/mateu-webflux-parent/3.0.23/mateu-webflux-parent-3.0.23.jar returned status 404
+3.0.24			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/mateu-webflux-parent/3.0.24/mateu-webflux-parent-3.0.24.jar returned status 404
+3.0.25			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/mateu-webflux-parent/3.0.25/mateu-webflux-parent-3.0.25.jar returned status 404
 3.0.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/mateu-webflux-parent/3.0.3/mateu-webflux-parent-3.0.3.jar returned status 404
 3.0.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/mateu-webflux-parent/3.0.4/mateu-webflux-parent-3.0.4.jar returned status 404
 3.0.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/mateu-webflux-parent/3.0.5/mateu-webflux-parent-3.0.5.jar returned status 404

@@ -12,3 +12,4 @@
 2.0.2		2026-11-19T09:55:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/zj565061763/android/loader/2.0.2/loader-2.0.2.jar returned status 404
 2.1.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/zj565061763/android/loader/2.1.2/loader-2.1.2.jar returned status 404
 2.1.5		2026-12-12T08:11:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/zj565061763/android/loader/2.1.5/loader-2.1.5.jar returned status 404
+2.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/zj565061763/android/loader/2.2.0/loader-2.2.0.jar returned status 404

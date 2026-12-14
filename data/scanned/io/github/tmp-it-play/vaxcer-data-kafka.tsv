@@ -1,1 +1,2 @@
 1.2.0		2026-12-12T08:08:57Z	
+1.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tmp-it-play/vaxcer-data-kafka/1.2.1/vaxcer-data-kafka-1.2.1.jar returned status 404

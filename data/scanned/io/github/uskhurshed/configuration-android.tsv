@@ -53,6 +53,7 @@
 0.55.2		2026-11-28T07:16:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/uskhurshed/configuration-android/0.55.2/configuration-android-0.55.2.jar returned status 404
 0.55.3		2026-11-28T07:16:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/uskhurshed/configuration-android/0.55.3/configuration-android-0.55.3.jar returned status 404
 0.56.0		2026-11-28T07:16:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/uskhurshed/configuration-android/0.56.0/configuration-android-0.56.0.jar returned status 404
+0.57.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/uskhurshed/configuration-android/0.57.0/configuration-android-0.57.0.jar returned status 404
 0.6.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/uskhurshed/configuration-android/0.6.0/configuration-android-0.6.0.jar returned status 404
 0.7.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/uskhurshed/configuration-android/0.7.0/configuration-android-0.7.0.jar returned status 404
 0.8.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/uskhurshed/configuration-android/0.8.0/configuration-android-0.8.0.jar returned status 404

@@ -22,6 +22,7 @@
 1.0.30	linux-x86_64	2026-12-05T08:35:31Z	
 1.0.30	macos-aarch64	2026-12-05T08:35:30Z	
 1.0.30	windows-x64	2026-12-05T08:35:29Z	
+1.0.32			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/zirekhq/dengjen-stt-natives/1.0.32/dengjen-stt-natives-1.0.32.jar returned status 404
 1.0.32	linux-x86_64	2026-12-12T08:11:54Z	
 1.0.32	macos-aarch64	2026-12-12T08:11:55Z	
 1.0.32	windows-x64	2026-12-12T08:11:54Z	
