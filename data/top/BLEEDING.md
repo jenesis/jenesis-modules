@@ -766,7 +766,7 @@ Read every one of these as a **best case**. Central applies a limit to an organi
 | 719 | org.antlr:antlr-runtime 🚩 |  | 2022-04-10 | 19,5 |  | 3.5.3 |  | 18 | 0 | 0 | 0 |  |  |  |  |  |
 | 720 | io.projectreactor.netty:reactor-netty-http | reactor.netty.http ⚙️ | 2026-08-20 | 6,1 | 6,1 | 1.3.7 | 1.3.7 | 117 | 122 | 12 | 17 | 5 | 143,4 | 5,6 | 1,4 | - |
 | ~~721~~ | ~~com.google.jimfs:jimfs-parent~~ | ~~-~~ | ~~2026-08-18~~ | ~~12,8~~ | ~~-~~ | ~~1.3.2~~ | ~~-~~ | ~~5~~ | ~~0~~ | ~~1~~ | ~~0~~ | ~~2~~ | ~~30,0~~ | ~~0,6~~ | ~~0,1~~ | ~~-~~ |
-| 722 | org.apache.poi:poi ⚠️ | org.apache.poi.poi 🏷️ | 2025-11-26 | 19,5 | 5,9 | 5.5.1 | 5.5.1 | 67 | 14 | 0 | 1 |  |  |  |  |  |
+| 722 | org.apache.poi:poi ⚠️ | org.apache.poi.poi 🏷️ | 2025-11-26 | 19,5 | 5,9 | 5.5.1 | 5.5.1 | 67 | 15 | 0 | 2 |  |  |  |  |  |
 | ~~723~~ | ~~org.apache.maven.wagon:wagon 🚩~~ | ~~-~~ | ~~2006-05-07~~ | ~~20,6~~ | ~~-~~ | ~~1.0-alpha-2~~ | ~~-~~ | ~~2~~ | ~~0~~ | ~~0~~ | ~~0~~ | ~~-~~ | ~~-~~ | ~~-~~ | ~~-~~ | ~~-~~ |
 | 724 | com.ibm.icu:icu4j | com.ibm.icu ⚙️ | 2026-03-17 | 21,0 | 8,2 | 78.3 | 78.3 | 67 | 24 | 2 | 3 | 2 | 32,0 | 25,7 | 0,2 | - |
 | ~~725~~ | ~~org.eclipse.jetty:jetty-parent~~ | ~~-~~ | ~~-~~ | ~~-~~ | ~~-~~ | ~~-~~ | ~~-~~ | ~~0~~ | ~~0~~ | ~~0~~ | ~~0~~ | ~~55~~ | ~~988,0 🔺~~ | ~~72,8 🔺~~ | ~~2,0~~ | ~~🔺 files, size~~ |
@@ -788,7 +788,7 @@ Read every one of these as a **best case**. Central applies a limit to an organi
 | 741 | jakarta.servlet:jakarta.servlet-api | jakarta.servlet ✳️ | 2026-05-18 | 7,9 | 7,3 | 6.2.0-M2 | 6.2.0-M2 | 12 | 11 | 1 | 1 | 1 | 36,0 | 1,7 | 0,1 | - |
 | 742 | org.apache.geronimo.genesis:genesis-java5-flava |  |  |  |  |  |  | 0 | 0 | 0 | 0 |  |  |  |  |  |
 | 743 | io.micrometer:micrometer-jakarta9 | micrometer.jakarta9 ⚙️ | 2026-08-20 | 3,1 | 3,1 | 1.16.7 | 1.16.7 | 80 | 88 | 18 | 26 | 42 | 682,7 🔺 | 26,8 🔺 | 3,3 | 🔺 files, size |
-| 744 | org.apache.poi:poi-ooxml ⚠️ | org.apache.poi.ooxml 🏷️ | 2025-11-26 | 18,0 | 5,9 | 5.5.1 | 5.5.1 | 56 | 14 | 0 | 1 |  |  |  |  |  |
+| 744 | org.apache.poi:poi-ooxml ⚠️ | org.apache.poi.ooxml 🏷️ | 2025-11-26 | 18,0 | 5,9 | 5.5.1 | 5.5.1 | 56 | 15 | 0 | 2 |  |  |  |  |  |
 | ~~745~~ | ~~org.springframework.data:spring-data-jpa-parent~~ | ~~-~~ | ~~2026-08-20~~ | ~~0,3~~ | ~~-~~ | ~~4.0.7~~ | ~~-~~ | ~~3~~ | ~~0~~ | ~~3~~ | ~~0~~ | ~~28~~ | ~~72,8~~ | ~~15,6 🔺~~ | ~~6,9~~ | ~~🔺 size~~ |
 | 746 | org.slf4j:slf4j-jdk14 | org.slf4j.jul ✳️ | 2026-05-12 | 21,4 | 9,7 | 2.0.18 | 2.0.18 | 116 | 50 | 1 | 3 | 12 | 294,0 | 3,0 | 0,1 | - |
 | 747 | io.smallrye:jandex | org.jboss.jandex ✳️ | 2026-06-08 | 4,3 | 4,3 | 3.6.0 | 3.6.0 | 39 | 40 | 1 | 2 | 78 | 221,2 | 4,0 | 3,0 | - |
@@ -1004,7 +1004,7 @@ Read every one of these as a **best case**. Central applies a limit to an organi
 | 957 | org.jetbrains.kotlinx:kotlinx-coroutines-slf4j | kotlinx.coroutines.slf4j 🏷️ | 2026-05-07 | 8,3 | 3,8 | 1.11.0 | 1.11.0 | 97 | 20 | 3 | 3 | 790 | 807,0 🔺 | 83,7 🔺 | 38,6 🔺 | 🔺 files, size, releases |
 | 958 | org.seleniumhq.selenium:selenium-chrome-driver | org.seleniumhq.selenium.chrome_driver 🏷️ | 2026-12-12 | 17,0 | 8,4 | 4.55.0 | 4.55.0 | 196 | 96 | 11 | 16 | 40 | 383,6 | 65,7 🔺 | 1,3 | 🔺 size |
 | 959 | org.apache.httpcomponents:httpcore-nio 🚩 | org.apache.httpcomponents.httpcore.nio ⚙️ | 2022-11-26 | 19,4 | 7,9 | 4.4.16 | 4.4.16 | 50 | 6 | 0 | 0 |  |  |  |  |  |
-| 960 | org.apache.poi:poi-ooxml-lite ⚠️ | org.apache.poi.ooxml.schemas 🏷️ | 2025-11-26 | 5,9 | 5,9 | 5.5.1 | 5.5.1 | 13 | 14 | 0 | 1 |  |  |  |  |  |
+| 960 | org.apache.poi:poi-ooxml-lite ⚠️ | org.apache.poi.ooxml.schemas 🏷️ | 2025-11-26 | 5,9 | 5,9 | 5.5.1 | 5.5.1 | 13 | 15 | 0 | 2 |  |  |  |  |  |
 | 961 | com.squareup:kotlinpoet-jvm | com.squareup.kotlinpoet ⚙️ | 2026-03-27 | 3,1 | 3,1 | 2.3.0 | 2.3.0 | 12 | 13 | 1 | 2 | 9 | 90,3 | 36,7 | 1,0 | - |
 | 962 | com.esotericsoftware:minlog 🚩 | com.esotericsoftware.minlog ⚙️ | 2018-12-28 | 13,1 | 8,0 | 1.3.1 | 1.3.1 | 4 | 1 | 0 | 0 | 1 | 6,0 | 0,0 | 0,2 | - |
 | 963 | commons-httpclient:commons-httpclient 🚩 |  | 2007-08-21 | 21,6 |  | 3.1 |  | 31 | 0 | 0 | 0 |  |  |  |  |  |

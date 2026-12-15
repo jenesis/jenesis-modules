@@ -4,7 +4,7 @@
 > _Java-native config, everything the JDK provides built in, with `module-info.java` treated as a feature, not an afterthought._
 
 _Index timestamp: 2026-12-12 10:50:25 UTC_  
-_Current chunk started: 2026-12-13 04:19:45 UTC_  
+_Current chunk started: 2026-12-14 21:31:46 UTC_  
 _Index chain id: `1318453614498`_  
 _Last applied index chunk: 947_  
 
@@ -20,14 +20,14 @@ Catalogue-wide counts. Unless a section is explicitly labelled as "audit" or "hi
 
 | Metric | Value |
 |---|---:|
-| Total artifacts scanned | 19 767 586 |
-| Non-module artifacts | 17 599 604 |
+| Total artifacts scanned | 19 775 579 |
+| Non-module artifacts | 17 606 357 |
 | Modular artifacts | 1 802 367 |
 | Total automatic modules | 1 402 336 |
 | Total named modules | 400 031 |
 | Total named modules with module-info version | 303 242 |
-| Distinct Maven artifacts | 741 588 |
-| Distinct module names | 47 238 |
+| Distinct Maven artifacts | 741 589 |
+| Distinct module names | 47 243 |
 | Distinct automatic modules | 25 323 |
 | Distinct named modules | 20 317 |
 | Distinct named modules with module-info version | 14 981 |
@@ -146,9 +146,9 @@ Activity in the 7-day window ending at the **most recent tracked publication** (
 
 | Metric | Total | Named | Automatic |
 |---|---:|---:|---:|
-| Modules with a publication | 4 747 | 1 496 | 3 251 |
-| New version rows | 8 506 | 1 887 | 6 619 |
-| Non-modular artifacts | 60 744 | - | - |
+| Modules with a publication | 4 183 | 1 204 | 2 979 |
+| New version rows | 7 585 | 1 512 | 6 073 |
+| Non-modular artifacts | 34 340 | - | - |
 
 ## Monthly publications by type (last 12 months)
 
@@ -167,7 +167,7 @@ Per-month counts of **distinct entities** that published in the month. `Named`/`
 | 2026-09 | `█`&nbsp;3 866 (10.6%) | `▓▓`&nbsp;6 679 (18.4%) | `░░░░░░░░`&nbsp;25 827 (71.0%) |
 | 2026-10 | `█`&nbsp;4 275 (10.2%) | `▓▓▓`&nbsp;7 940 (18.9%) | `░░░░░░░░░░`&nbsp;29 725 (70.9%) |
 | 2026-11 | `█`&nbsp;3 972 (5.8%) | `▓▓▓`&nbsp;7 754 (11.3%) | `░░░░░░░░░░░░░░░░░░░`&nbsp;57 094 (83.0%) |
-| 2026-12 | `█`&nbsp;2 495 (3.8%) | `▓▓`&nbsp;4 787 (7.4%) | `░░░░░░░░░░░░░░░░░░░`&nbsp;57 696 (88.8%) |
+| 2026-12 | `█`&nbsp;2 495 (3.9%) | `▓▓`&nbsp;4 787 (7.4%) | `░░░░░░░░░░░░░░░░░░░`&nbsp;57 022 (88.7%) |
 
 ## Naming patterns
 
@@ -201,9 +201,9 @@ Recorded permanent failures across every scanned coordinate. Variable bits of we
 
 | Metric | Value |
 |---|---:|
-| Total failed coordinates | 4 334 722 |
-| Incorrectly indexed (mis-stamped 404s) | 4 330 684 |
-| Genuine artifact errors | 4 038 |
+| Total failed coordinates | 4 345 732 |
+| Incorrectly indexed (mis-stamped 404s) | 4 341 629 |
+| Genuine artifact errors | 4 103 |
 
 ### Top 25 genuine error messages
 
@@ -211,7 +211,7 @@ Excludes the mis-stamped-404 class broken out above, so the genuine artifact err
 
 | Error message | Count |
 |---|---:|
-| `InvalidModuleDescriptorException: Unsupported major.minor version <VERSION>` | 1 801 |
+| `InvalidModuleDescriptorException: Unsupported major.minor version <VERSION>` | 1 866 |
 | `IllegalArgumentException: End of central directory record not found in supplied tail buffer` | 594 |
 | `InvalidModuleDescriptorException: Package <PACKAGE> missing from ModulePackages class file attribute` | 547 |
 | `IllegalArgumentException: Illegal character in path at index <INDEX>: <PATH>` | 330 |
@@ -309,7 +309,7 @@ Module names that have been published under the most different groupIds across h
 | `com.fasterxml.jackson.databind` | 282 |
 | `com.fasterxml.jackson.core` | 243 |
 | `com.fasterxml.jackson.annotation [-jar-with-dependencies]` | 232 |
-| `org.slf4j` | 199 |
+| `org.slf4j` | 200 |
 | `com.fasterxml.jackson.annotation` | 191 |
 | `org.apache.logging.log4j` | 183 |
 | `kotlin.stdlib` | 155 |
