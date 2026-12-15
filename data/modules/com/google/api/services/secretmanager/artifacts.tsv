@@ -1,3 +1,4 @@
+v1-rev20261204-2.9.4	automatic	com.google.apis	google-api-services-secretmanager
 v1-rev20261204-2.9.3	automatic	com.google.apis	google-api-services-secretmanager
 v1-rev20261021-2.9.3	automatic	com.google.apis	google-api-services-secretmanager
 v1-rev20261021-2.9.2	automatic	com.google.apis	google-api-services-secretmanager
@@ -79,6 +80,7 @@ v1-rev20200403-1.30.9	automatic	com.google.apis	google-api-services-secretmanage
 v1-rev20200222-1.30.9	automatic	com.google.apis	google-api-services-secretmanager
 v1-rev20200222-1.30.8	automatic	com.google.apis	google-api-services-secretmanager
 v1-rev20200208-1.30.8	automatic	com.google.apis	google-api-services-secretmanager
+v1beta2-rev20261204-2.9.4	automatic	com.google.apis	google-api-services-secretmanager
 v1beta2-rev20261204-2.9.3	automatic	com.google.apis	google-api-services-secretmanager
 v1beta2-rev20260814-2.9.3	automatic	com.google.apis	google-api-services-secretmanager
 v1beta2-rev20260814-2.9.2	automatic	com.google.apis	google-api-services-secretmanager
@@ -108,6 +110,7 @@ v1beta2-rev20240523-2.0.0	automatic	com.google.apis	google-api-services-secretma
 v1beta2-rev20240424-2.0.0	automatic	com.google.apis	google-api-services-secretmanager
 v1beta2-rev20240314-2.0.0	automatic	com.google.apis	google-api-services-secretmanager
 v1beta2-rev20240309-2.0.0	automatic	com.google.apis	google-api-services-secretmanager
+v1beta1-rev20261204-2.9.4	automatic	com.google.apis	google-api-services-secretmanager
 v1beta1-rev20261204-2.9.3	automatic	com.google.apis	google-api-services-secretmanager
 v1beta1-rev20260814-2.9.3	automatic	com.google.apis	google-api-services-secretmanager
 v1beta1-rev20260814-2.9.2	automatic	com.google.apis	google-api-services-secretmanager

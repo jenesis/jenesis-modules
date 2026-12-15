@@ -1,3 +1,4 @@
+v5-rev20251214-2.9.4	automatic	com.google.apis	google-api-services-safebrowsing
 v5-rev20251214-2.9.3	automatic	com.google.apis	google-api-services-safebrowsing
 v5-rev20251214-2.9.2	automatic	com.google.apis	google-api-services-safebrowsing
 v5-rev20251214-2.0.0	automatic	com.google.apis	google-api-services-safebrowsing
@@ -6,6 +7,7 @@ v5-rev20240505-2.0.0	automatic	com.google.apis	google-api-services-safebrowsing
 v5-rev20240414-2.0.0	automatic	com.google.apis	google-api-services-safebrowsing
 v5-rev20240211-2.0.0	automatic	com.google.apis	google-api-services-safebrowsing
 v5-rev20230923-2.0.0	automatic	com.google.apis	google-api-services-safebrowsing
+v4-rev20230212-2.9.4	automatic	com.google.apis	google-api-services-safebrowsing
 v4-rev20230212-2.9.3	automatic	com.google.apis	google-api-services-safebrowsing
 v4-rev20230212-2.9.2	automatic	com.google.apis	google-api-services-safebrowsing
 v4-rev20230212-2.0.0	automatic	com.google.apis	google-api-services-safebrowsing

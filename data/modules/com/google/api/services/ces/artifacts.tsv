@@ -1,3 +1,4 @@
+v1-rev20261204-2.9.4	automatic	com.google.apis	google-api-services-ces
 v1-rev20261204-2.9.3	automatic	com.google.apis	google-api-services-ces
 v1-rev20261114-2.9.3	automatic	com.google.apis	google-api-services-ces
 v1-rev20261114-2.9.2	automatic	com.google.apis	google-api-services-ces
@@ -24,6 +25,7 @@ v1-rev20260312-2.0.0	automatic	com.google.apis	google-api-services-ces
 v1-rev20260304-2.0.0	automatic	com.google.apis	google-api-services-ces
 v1-rev20260227-2.0.0	automatic	com.google.apis	google-api-services-ces
 v1-rev20260218-2.0.0	automatic	com.google.apis	google-api-services-ces
+v1beta-rev20261204-2.9.4	automatic	com.google.apis	google-api-services-ces
 v1beta-rev20261204-2.9.3	automatic	com.google.apis	google-api-services-ces
 v1beta-rev20261114-2.9.3	automatic	com.google.apis	google-api-services-ces
 v1beta-rev20261114-2.9.2	automatic	com.google.apis	google-api-services-ces
