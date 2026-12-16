@@ -1,6 +1,6 @@
 # Module ownership drifters
 
-Generated 2026-12-15. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
+Generated 2026-12-16. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
 
 | Category | Unresolved | Resolved via owners.tsv |
 |---|---:|---:|
@@ -842,7 +842,7 @@ reactor.core  [explicit rule: owned by `io.projectreactor`; 2 other group(s) rej
   ?   com.guicedee.modules.services        2026-08..2026-11 2.5.1                |..................==|
   ?   io.github.ltslab                     2026-10..2026-10 3.7.19-ltslab.1      |...................=|
 reactor.netty.core  [explicit rule: owned by `io.projectreactor`; 2 other group(s) rejected]
-  A * io.projectreactor.netty              2020-10..2026-11 1.4.0                |.......=============|
+  A * io.projectreactor.netty              2020-10..2026-11 1.3.9                |.......=============|
   ?   io.github.ltslab                     2026-10..2026-10 1.2.18-ltslab.1      |...................=|
   R   io.github.sunny-chung                2024-06..2024-06 1.1.20-patch1        |..............=.....|
 reactor.netty.http  [explicit rule: owned by `io.projectreactor`; 2 other group(s) rejected]
@@ -878,7 +878,7 @@ kotlinx.coroutines.slf4j  [explicit rule: owned by `org.jetbrains`; 5 other grou
   A * org.jetbrains.kotlinx                2023-03..2026-05 1.11.0               |............=======.|
   ?   io.github.erenalpaslan               2026-08..2026-11 0.4.0                |..................==|
   A   org.jetbrains.intellij.deps.kotlinx  2025-09..2026-09 1.11.0-intellij-1    |.................===|
-  R   jp.co.gahojin.thrifty                2025-02..2025-05 4.6.3                |................=...|
+  R   jp.co.gahojin.thrifty                2025-02..2025-05 4.6.3                |...............==...|
   R   io.github.vooft                      2024-09..2025-02 0.5.4                |...............=....|
   R   dev.suresh.kmp                       2024-06..2024-07 0.15.0               |..............=.....|
     + 1 more: xyz.block
@@ -914,7 +914,7 @@ Earliest owner is foreign to the module name while a natural-namespace owner is 
 
 ```
 com.univapay.api  [republished by `io.sdks` (still active); belongs to `com.univapay`]
-  ? * io.sdks                              2026-07..2026-09 1.0.3                |..................==|
+  ? * io.sdks                              2026-07..2026-09 1.0.3                |..................=.|
   ?   com.univapay                         2026-08..2026-12 1.2.4                |..................==|
 com.sun.xml.bind  [republished by `org.glassfish.jaxb` (still active); belongs to `com.sun.xml.bind`]
   R * org.glassfish.jaxb                   2018-07..2019-01 2.3.2                |...==...............|
@@ -2950,7 +2950,7 @@ com.apollographql.apollo.gradle.tasks  [owned by `com.apollographql.apollo`; 1 o
   ?   no.beint.apollo                      2026-09..2026-09 5.1.0-beint.2        |..................=.|
 io.vavr.test  [owned by `io.vavr`; 1 other group(s) shade the name]
   ? * io.vavr                              2017-11..2026-09 1.0.0                |..==================|
-  ?   com.guizmaii                         2026-09..2026-09 1.0.1                |...................=|
+  ?   com.guizmaii                         2026-09..2026-09 1.0.1                |..................=.|
 org.mavai.punit.examples  [owned by `org.mavai`; 1 other group(s) shade the name]
   ? * org.mavai                            2026-05..2026-09 0.8.0                |..................=.|
   ?   org.javai                            2026-05..2026-05 0.6.99               |..................=.|
@@ -3044,7 +3044,7 @@ koog.agents.jvm  [owned by `ai.koog` (groupId minus TLD is the module prefix); 2
   ?   com.kreoh.kroog                      2026-08..2026-11 1.3.0-kroog.10       |..................==|
   ?   moe.tlaster.koog                     2026-11..2026-11 1.3.0                |...................=|
 koog.ktor.jvm  [owned by `ai.koog` (groupId minus TLD is the module prefix); 2 other group(s) shade the name]
-  ? * ai.koog                              2025-08..2026-11 1.4.0-beta           |.................===|
+  ? * ai.koog                              2025-08..2026-11 1.4.0-beta           |................====|
   ?   com.kreoh.kroog                      2026-08..2026-11 1.3.0-beta-kroog.10  |..................==|
   ?   moe.tlaster.koog                     2026-11..2026-11 1.3.0-beta           |...................=|
 koog.spring.ai.common.jvm  [owned by `ai.koog` (groupId minus TLD is the module prefix); 2 other group(s) shade the name]
@@ -3723,7 +3723,7 @@ prompt.executor.dashscope.client.jvm  [no clear owner; `ai.koog` is earliest and
   ?   com.kreoh.kroog                      2026-08..2026-11 1.3.0-beta-kroog.10  |..................==|
   ?   moe.tlaster.koog                     2026-11..2026-11 1.3.0-beta           |...................=|
 prompt.executor.deepseek.client.jvm  [no clear owner; `ai.koog` is earliest and most recent]
-  ? * ai.koog                              2025-08..2026-11 1.4.0-beta           |.................===|
+  ? * ai.koog                              2025-08..2026-11 1.4.0-beta           |................====|
   ?   com.kreoh.kroog                      2026-08..2026-11 1.3.0-beta-kroog.10  |..................==|
   ?   moe.tlaster.koog                     2026-11..2026-11 1.3.0-beta           |...................=|
 prompt.executor.google.client.jvm  [no clear owner; `ai.koog` is earliest and most recent]
@@ -4077,9 +4077,9 @@ api  [no clear owner; `org.apereo.cas` is earliest and most recent]
   ? * org.apereo.cas                       2018-11..2026-03 7.2.7.1              |...================.|
   ?   de.fkkaiser                          2026-10..2026-10 0.11.3               |...................=|
 library  [no clear owner; `build.buf.prototype` is earliest and most recent]
-  ? * build.buf.prototype                  2023-01..2023-01 v0.0.0-test0120      |............=.......|
+  ? * build.buf.prototype                  2023-01..2023-01 v0.0.0-test0120      |...........=........|
   ?   com.connectrpc                       2023-09..2026-10 0.10.0               |.............=======|
-  ?   build.buf                            2023-01..2023-09 0.1.10               |............==......|
+  ?   build.buf                            2023-01..2023-09 0.1.10               |...........===......|
 okhttp  [no clear owner; `build.buf` is earliest and most recent]
   ? * build.buf                            2023-02..2023-09 0.1.10               |............==......|
   ?   com.connectrpc                       2023-09..2026-10 0.10.0               |.............=======|

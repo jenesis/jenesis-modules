@@ -22,21 +22,21 @@ Catalogue-wide counts. Unless a section is explicitly labelled as "audit" or "hi
 |---|---:|
 | Total artifacts scanned | 19 775 579 |
 | Non-module artifacts | 17 606 357 |
-| Modular artifacts | 1 802 367 |
-| Total automatic modules | 1 402 336 |
-| Total named modules | 400 031 |
-| Total named modules with module-info version | 303 242 |
+| Modular artifacts | 1 803 468 |
+| Total automatic modules | 1 402 837 |
+| Total named modules | 400 631 |
+| Total named modules with module-info version | 303 800 |
 | Distinct Maven artifacts | 741 589 |
 | Distinct module names | 47 243 |
-| Distinct automatic modules | 25 323 |
-| Distinct named modules | 20 317 |
-| Distinct named modules with module-info version | 14 981 |
-| Distinct groupIds publishing modules | 6 407 |
-| Most recent tracked publication | 2026-12-12 04:50:33 UTC |
+| Distinct automatic modules | 25 326 |
+| Distinct named modules | 20 319 |
+| Distinct named modules with module-info version | 14 983 |
+| Distinct groupIds publishing modules | 6 410 |
+| Most recent tracked publication | 2026-12-14 00:00:36 UTC |
 
 ## Resolved catalogue size
 
-Across every `modules[-classifier].tsv` under `data/modules/`, the resolved view holds **386 685** distinct module-version rows. Each row is one (module name, classifier, `module-info` version) combination that survived owner resolution; rows whose `module-info` version contradicts the Maven version are excluded by the resolution policy.
+Across every `modules[-classifier].tsv` under `data/modules/`, the resolved view holds **387 285** distinct module-version rows. Each row is one (module name, classifier, `module-info` version) combination that survived owner resolution; rows whose `module-info` version contradicts the Maven version are excluded by the resolution policy.
 
 Of those, **252** rows (58 distinct values) carry a version key that is not a valid `ModuleDescriptor.Version` - it does not begin with a digit (e.g. a leading `v`, `r`, or `master-`, or stray strings like `@version@`). Such modules still load fine on the module path: a module version is optional metadata that resolution never uses, so the JVM keeps the string as `rawVersion()` and leaves the parsed `version()` empty rather than refusing the module.
 
@@ -50,8 +50,8 @@ Named vs automatic counts. Distinct-module counts use the **latest** version's t
 
 | Type | Distinct modules | Published rows |
 |---|---:|---:|
-| Named | 20 317 | 400 030 |
-| Automatic | 25 323 | 1 402 336 |
+| Named | 20 319 | 400 630 |
+| Automatic | 25 326 | 1 402 837 |
 
 ## Classifiers
 
@@ -92,24 +92,24 @@ Counts canonical **named publications** (one count per published JAR, not per di
 
 | Publication category | Publications |
 |---|---:|
-| `module-info` version matches the Maven coordinate version | 297 482 |
+| `module-info` version matches the Maven coordinate version | 298 040 |
 | `module-info` version is non-empty but differs from the Maven coordinate version | 5 760 |
-| `module-info` declared no version (Maven coordinate version is the only reference) | 64 002 |
+| `module-info` declared no version (Maven coordinate version is the only reference) | 64 044 |
 
 Same breakdown but counted once per **canonical module**, against the latest named row in its no-classifier resolved view (the row a consumer fetching the "latest" of a module would land on). Modules whose latest row is automatic are excluded.
 
 | Module category (by latest canonical named row) | Modules |
 |---|---:|
-| `module-info` version matches the Maven coordinate version | 13 190 |
+| `module-info` version matches the Maven coordinate version | 13 193 |
 | `module-info` version is non-empty but differs from the Maven coordinate version | 220 |
-| `module-info` declared no version (Maven coordinate version is the only reference) | 4 754 |
+| `module-info` declared no version (Maven coordinate version is the only reference) | 4 753 |
 
 Each row describes what the **version-mismatch filter** (drop every named row whose `module-info` version semantically contradicts its Maven coordinate version) leaves behind in the module's `modules.tsv`, counted once per **canonical module** (no-classifier view). Modules with no canonical named row are out of scope. The first row is the in-scope total; rows two through four are mutually exclusive and sum to it; the fifth row overlaps with rows three and four (it's the subset whose head-of-`modules.tsv` is the one the filter removes).
 
 | Module version filtering impact | Module names |
 |---|---:|
-| Canonical modules with at least one named row (in scope) | 18 315 |
-| Filter keeps every named row: `modules.tsv` is unchanged | 17 669 |
+| Canonical modules with at least one named row (in scope) | 18 317 |
+| Filter keeps every named row: `modules.tsv` is unchanged | 17 671 |
 | Filter drops some named rows but at least one survives: `modules.tsv` shrinks | 535 |
 | Filter drops every named row: `modules.tsv` is removed entirely | 111 |
 | Filter drops the module's current top row: "latest" shifts to an older Maven version (or vanishes if fully lost) | 220 |
@@ -137,7 +137,7 @@ Modules that have switched between named and automatic over their history. A mod
 
 | Direction | Modules |
 |---|---:|
-| Automatic → Named | 1 655 |
+| Automatic → Named | 1 656 |
 | Named → Automatic | 152 |
 
 ## Recent activity (last 7 days)
@@ -146,8 +146,8 @@ Activity in the 7-day window ending at the **most recent tracked publication** (
 
 | Metric | Total | Named | Automatic |
 |---|---:|---:|---:|
-| Modules with a publication | 4 183 | 1 204 | 2 979 |
-| New version rows | 7 585 | 1 512 | 6 073 |
+| Modules with a publication | 4 811 | 1 594 | 3 217 |
+| New version rows | 8 685 | 2 111 | 6 574 |
 | Non-modular artifacts | 34 340 | - | - |
 
 ## Monthly publications by type (last 12 months)
@@ -167,7 +167,7 @@ Per-month counts of **distinct entities** that published in the month. `Named`/`
 | 2026-09 | `█`&nbsp;3 866 (10.6%) | `▓▓`&nbsp;6 679 (18.4%) | `░░░░░░░░`&nbsp;25 827 (71.0%) |
 | 2026-10 | `█`&nbsp;4 275 (10.2%) | `▓▓▓`&nbsp;7 940 (18.9%) | `░░░░░░░░░░`&nbsp;29 725 (70.9%) |
 | 2026-11 | `█`&nbsp;3 972 (5.8%) | `▓▓▓`&nbsp;7 754 (11.3%) | `░░░░░░░░░░░░░░░░░░░`&nbsp;57 094 (83.0%) |
-| 2026-12 | `█`&nbsp;2 495 (3.9%) | `▓▓`&nbsp;4 787 (7.4%) | `░░░░░░░░░░░░░░░░░░░`&nbsp;57 022 (88.7%) |
+| 2026-12 | `█`&nbsp;2 870 (4.4%) | `▓▓`&nbsp;4 972 (7.7%) | `░░░░░░░░░░░░░░░░░░░`&nbsp;57 022 (87.9%) |
 
 ## Naming patterns
 
@@ -183,9 +183,9 @@ For each canonical (no-classifier) module that resolved to an owner (implicit or
 
 | Shared leading dot-segments | Canonical modules |
 |---:|---:|
-| 0 | 9 615 |
-| 1 | 1 344 |
-| 2 | 13 760 |
+| 0 | 9 617 |
+| 1 | 1 345 |
+| 2 | 13 762 |
 | 3 | 14 692 |
 | 4 | 2 632 |
 | 5 | 373 |
@@ -337,31 +337,31 @@ Modules whose most recent publication landed in the 7-day window ending at the m
 
 | Module | Last publication |
 |---|---|
-| `com.udibo.oauth2` | 2026-12-12 04:50:33 UTC |
-| `com.udibo.oauth2.cli` | 2026-12-12 04:50:33 UTC |
-| `com.udibo.oauth2.identity` | 2026-12-12 04:50:33 UTC |
-| `com.udibo.oauth2.servlet` | 2026-12-12 04:50:33 UTC |
-| `com.udibo.oauth2.spring` | 2026-12-12 04:50:33 UTC |
-| `com.udibo.oauth2.testing` | 2026-12-12 04:50:33 UTC |
-| `cn.tolim.spissatus4j.bc` | 2026-12-12 04:40:21 UTC |
-| `cn.tolim.spissatus4j.contract` | 2026-12-12 04:40:21 UTC |
-| `cn.tolim.spissatus4j.core` | 2026-12-12 04:40:21 UTC |
-| `cn.tolim.spissatus4j.crypto` | 2026-12-12 04:40:21 UTC |
-| `cn.tolim.spissatus4j.envelope` | 2026-12-12 04:40:21 UTC |
-| `cn.tolim.spissatus4j.gm` | 2026-12-12 04:40:21 UTC |
-| `cn.tolim.spissatus4j.key` | 2026-12-12 04:40:21 UTC |
-| `cn.tolim.spissatus4j.policy` | 2026-12-12 04:40:21 UTC |
-| `cn.tolim.spissatus4j.starter` | 2026-12-12 04:40:21 UTC |
-| `org.vibur.dbcp` | 2026-12-12 04:20:33 UTC |
-| `com.qucelerate.aigateway` | 2026-12-12 04:05:01 UTC |
-| `org.vibur.objectpool` | 2026-12-12 04:00:12 UTC |
-| `dev.isent` | 2026-12-12 03:30:57 UTC |
-| `dev.isent.spring` | 2026-12-12 03:30:57 UTC |
-| `dev.heaven.sdk` | 2026-12-12 03:15:38 UTC |
-| `com.google.api.services.privateca` | 2026-12-12 02:50:22 UTC |
-| `com.google.api.services.pubsub` | 2026-12-12 02:50:22 UTC |
-| `com.google.api.services.pubsublite` | 2026-12-12 02:50:22 UTC |
-| `com.google.api.services.recaptchaenterprise` | 2026-12-12 02:50:22 UTC |
+| `tools.jackson.dataformat.xml` | 2026-12-14 00:00:36 UTC |
+| `tools.jackson.dataformat.avro` | 2026-12-13 23:55:35 UTC |
+| `tools.jackson.dataformat.protobuf` | 2026-12-13 23:55:35 UTC |
+| `tools.jackson.dataformat.cbor` | 2026-12-13 23:55:34 UTC |
+| `tools.jackson.dataformat.csv` | 2026-12-13 23:55:34 UTC |
+| `tools.jackson.dataformat.ion` | 2026-12-13 23:55:34 UTC |
+| `tools.jackson.dataformat.properties` | 2026-12-13 23:55:34 UTC |
+| `tools.jackson.dataformat.smile` | 2026-12-13 23:55:34 UTC |
+| `tools.jackson.dataformat.toml` | 2026-12-13 23:55:34 UTC |
+| `tools.jackson.dataformat.yaml` | 2026-12-13 23:55:34 UTC |
+| `tools.jackson.module.afterburner` | 2026-12-13 23:50:03 UTC |
+| `tools.jackson.module.androidrecord` | 2026-12-13 23:50:03 UTC |
+| `tools.jackson.module.blackbird` | 2026-12-13 23:50:03 UTC |
+| `tools.jackson.module.guice` | 2026-12-13 23:50:03 UTC |
+| `tools.jackson.module.guice7` | 2026-12-13 23:50:03 UTC |
+| `tools.jackson.module.jakarta.xmlbind` | 2026-12-13 23:50:03 UTC |
+| `tools.jackson.module.jaxb` | 2026-12-13 23:50:03 UTC |
+| `tools.jackson.module.mrbean` | 2026-12-13 23:50:03 UTC |
+| `tools.jackson.module.noctordeser` | 2026-12-13 23:50:03 UTC |
+| `tools.jackson.module.osgi` | 2026-12-13 23:50:03 UTC |
+| `tools.jackson.jr.annotationsupport` | 2026-12-13 23:44:57 UTC |
+| `tools.jackson.jr.extension.javatime` | 2026-12-13 23:44:57 UTC |
+| `tools.jackson.jr.ob` | 2026-12-13 23:44:57 UTC |
+| `tools.jackson.jr.retrofit2` | 2026-12-13 23:44:57 UTC |
+| `tools.jackson.jr.stree` | 2026-12-13 23:44:57 UTC |
 
 ## Top 25 groupIds by average versions per module
 
