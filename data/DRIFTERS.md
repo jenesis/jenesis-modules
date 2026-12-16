@@ -842,7 +842,7 @@ reactor.core  [explicit rule: owned by `io.projectreactor`; 2 other group(s) rej
   ?   com.guicedee.modules.services        2026-08..2026-11 2.5.1                |..................==|
   ?   io.github.ltslab                     2026-10..2026-10 3.7.19-ltslab.1      |...................=|
 reactor.netty.core  [explicit rule: owned by `io.projectreactor`; 2 other group(s) rejected]
-  A * io.projectreactor.netty              2020-10..2026-11 1.3.9                |.......=============|
+  A * io.projectreactor.netty              2020-10..2026-11 1.4.0                |.......=============|
   ?   io.github.ltslab                     2026-10..2026-10 1.2.18-ltslab.1      |...................=|
   R   io.github.sunny-chung                2024-06..2024-06 1.1.20-patch1        |..............=.....|
 reactor.netty.http  [explicit rule: owned by `io.projectreactor`; 2 other group(s) rejected]
