@@ -1,6 +1,6 @@
 # Module ownership drifters
 
-Generated 2026-12-16. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
+Generated 2026-12-17. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
 
 | Category | Unresolved | Resolved via owners.tsv |
 |---|---:|---:|
@@ -1534,7 +1534,7 @@ io.github.classgraph  [fork: keep `io.github.classgraph`, `eu.europa.ted.eforms`
   R   io.github.openfeign.querydsl         2023-10..2026-11 5.1.2                |.............=======|
   R   org.javastro.vodsl                   2022-02..2026-11 0.4.11               |..........==========|
   R   org.finos.legend.engine              2025-10..2026-11 4.152.3              |.................===|
-  R   software.amazon.glue                 2021-06..2026-09 2.0.0                |.........===========|
+  R   software.amazon.glue                 2021-06..2026-09 2.0.0                |........============|
     + 78 more: org.dominokit, com.datarobot, dev.sixpack, tech.neander, org.finos.legend.sdlc, org.paramixel, dev.getelements.elements.crossfire, com.netgrif, org.plumelib, com.google.tsunami, org.finos.legend.depot, io.github.api-ghost-agent, (+66 more)
 org.eclipse.jetty.http  [fork: keep `org.eclipse.jetty`, `io.debezium` still publishes the name]
   ? * org.eclipse.jetty                    2018-11..2026-12 12.1.16              |...=================|
@@ -1850,7 +1850,7 @@ jakarta.json  [fork: keep `jakarta.json`, `io.github.qudtlib` still publishes th
   R   com.arangodb                         2025-08..2026-09 1.10.0               |................====|
   ?   com.vaimee                           2026-06..2026-06 4.3.2                |..................=.|
   R   org.eclipse.parsson                  2021-06..2026-05 1.1.9                |........===========.|
-  R   io.quarkus                           2024-10..2025-02 3.18.4               |...............==...|
+  R   io.quarkus                           2024-10..2025-02 3.18.4               |...............=....|
     + 9 more: org.openpreservation.jhove, zone.cogni.semanticz, com.exasol, io.github.changebooks, com.atomgraph.etl.csv, org.avaje.experiment, org.spdx, org.glassfish, com.mparticle
 io.matthewnelson.kmp.tor.resource.lib.tor  [fork: keep `io.matthewnelson.kmp-tor`, `com.sparrowwallet` still publishes the name]
   ? * io.matthewnelson.kmp-tor             2024-11..2026-02 409.5.0              |...............===..|
@@ -2712,7 +2712,7 @@ org.eclipse.jetty.client  [owned by `org.eclipse.jetty`; 2 other group(s) shade 
 org.eclipse.jetty.security  [owned by `org.eclipse.jetty`; 4 other group(s) shade the name]
   A * org.eclipse.jetty                    2018-11..2026-12 12.1.16              |...=================|
   ?   io.debezium                          2026-07..2026-11 3.7.1.Final          |..................==|
-  R   org.sonatype.nexus.common.components 2026-02..2026-09 3.95.4-01            |.................===|
+  R   org.sonatype.nexus.common.components 2026-02..2026-09 3.95.4-01            |.................==.|
   ?   ch.exense.step                       2026-06..2026-07 3.30.1               |..................=.|
   R   org.sonatype.nexus.jetty             2025-09..2026-01 3.87.2-01            |.................=..|
 org.eclipse.jetty.http2.common  [owned by `org.eclipse.jetty.http2`; 1 other group(s) shade the name]
@@ -2949,7 +2949,7 @@ com.apollographql.apollo.gradle.tasks  [owned by `com.apollographql.apollo`; 1 o
   ? * com.apollographql.apollo             2025-06..2026-09 5.2.0                |................====|
   ?   no.beint.apollo                      2026-09..2026-09 5.1.0-beint.2        |..................=.|
 io.vavr.test  [owned by `io.vavr`; 1 other group(s) shade the name]
-  ? * io.vavr                              2017-11..2026-09 1.0.0                |..==================|
+  ? * io.vavr                              2017-11..2026-09 1.0.0                |..=================.|
   ?   com.guizmaii                         2026-09..2026-09 1.0.1                |..................=.|
 org.mavai.punit.examples  [owned by `org.mavai`; 1 other group(s) shade the name]
   ? * org.mavai                            2026-05..2026-09 0.8.0                |..................=.|
@@ -3136,72 +3136,72 @@ zertjsse  [owned by `com.ibm.zertjsse` (groupId minus two segments is the module
 tuweni.bytes  [owned by `org.apache.tuweni` (groupId minus two segments is the module prefix); 3 other group(s) shade the name]
   ? * org.apache.tuweni                    2022-03..2022-11 2.3.1                |..........==........|
   ?   io.consensys.tuweni                  2025-02..2026-08 2.8.0                |................===.|
-  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |................=...|
+  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |...............==...|
   ?   io.tmio                              2023-05..2023-07 2.4.2                |............=.......|
 tuweni.concurrent  [owned by `org.apache.tuweni` (groupId minus two segments is the module prefix); 3 other group(s) shade the name]
   ? * org.apache.tuweni                    2022-03..2022-11 2.3.1                |..........==........|
   ?   io.consensys.tuweni                  2025-02..2026-08 2.8.0                |................===.|
-  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |................=...|
+  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |...............==...|
   ?   io.tmio                              2023-05..2023-07 2.4.2                |............=.......|
 tuweni.concurrent_coroutines  [owned by `org.apache.tuweni` (groupId minus two segments is the module prefix); 3 other group(s) shade the name]
   ? * org.apache.tuweni                    2022-03..2022-11 2.3.1                |..........==........|
   ?   io.consensys.tuweni                  2025-02..2026-08 2.8.0                |................===.|
-  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |................=...|
+  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |...............==...|
   ?   io.tmio                              2023-05..2023-07 2.4.2                |............=.......|
 tuweni.config  [owned by `org.apache.tuweni` (groupId minus two segments is the module prefix); 3 other group(s) shade the name]
   ? * org.apache.tuweni                    2022-03..2022-11 2.3.1                |..........==........|
   ?   io.consensys.tuweni                  2025-02..2026-08 2.8.0                |................===.|
-  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |................=...|
+  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |...............==...|
   ?   io.tmio                              2023-05..2023-07 2.4.2                |............=.......|
 tuweni.crypto  [owned by `org.apache.tuweni` (groupId minus two segments is the module prefix); 3 other group(s) shade the name]
   ? * org.apache.tuweni                    2022-03..2022-11 2.3.1                |..........==........|
   ?   io.consensys.tuweni                  2025-02..2026-08 2.8.0                |................===.|
-  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |................=...|
+  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |...............==...|
   ?   io.tmio                              2023-05..2023-07 2.4.2                |............=.......|
 tuweni.devp2p  [owned by `org.apache.tuweni` (groupId minus two segments is the module prefix); 3 other group(s) shade the name]
   ? * org.apache.tuweni                    2022-03..2022-11 2.3.1                |..........==........|
   ?   io.consensys.tuweni                  2025-02..2026-08 2.8.0                |................===.|
-  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |................=...|
+  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |...............==...|
   ?   io.tmio                              2023-05..2023-07 2.4.2                |............=.......|
 tuweni.io  [owned by `org.apache.tuweni` (groupId minus two segments is the module prefix); 3 other group(s) shade the name]
   ? * org.apache.tuweni                    2022-03..2022-11 2.3.1                |..........==........|
   ?   io.consensys.tuweni                  2025-02..2026-08 2.8.0                |................===.|
-  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |................=...|
+  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |...............==...|
   ?   io.tmio                              2023-05..2023-07 2.4.2                |............=.......|
 tuweni.junit  [owned by `org.apache.tuweni` (groupId minus two segments is the module prefix); 3 other group(s) shade the name]
   ? * org.apache.tuweni                    2022-03..2022-11 2.3.1                |..........==........|
   ?   io.consensys.tuweni                  2025-02..2026-08 2.8.0                |................===.|
-  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |................=...|
+  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |...............==...|
   ?   io.tmio                              2023-05..2023-07 2.4.2                |............=.......|
 tuweni.kademlia  [owned by `org.apache.tuweni` (groupId minus two segments is the module prefix); 3 other group(s) shade the name]
   ? * org.apache.tuweni                    2022-03..2022-11 2.3.1                |..........==........|
   ?   io.consensys.tuweni                  2025-02..2026-08 2.8.0                |................===.|
-  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |................=...|
+  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |...............==...|
   ?   io.tmio                              2023-05..2023-07 2.4.2                |............=.......|
 tuweni.net  [owned by `org.apache.tuweni` (groupId minus two segments is the module prefix); 3 other group(s) shade the name]
   ? * org.apache.tuweni                    2022-03..2022-11 2.3.1                |..........==........|
   ?   io.consensys.tuweni                  2025-02..2026-08 2.8.0                |................===.|
-  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |................=...|
+  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |...............==...|
   ?   io.tmio                              2023-05..2023-07 2.4.2                |............=.......|
 tuweni.rlp  [owned by `org.apache.tuweni` (groupId minus two segments is the module prefix); 3 other group(s) shade the name]
   ? * org.apache.tuweni                    2022-03..2022-11 2.3.1                |..........==........|
   ?   io.consensys.tuweni                  2025-02..2026-08 2.8.0                |................===.|
-  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |................=...|
+  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |...............==...|
   ?   io.tmio                              2023-05..2023-07 2.4.2                |............=.......|
 tuweni.ssz  [owned by `org.apache.tuweni` (groupId minus two segments is the module prefix); 3 other group(s) shade the name]
   ? * org.apache.tuweni                    2022-03..2022-11 2.3.1                |..........==........|
   ?   io.consensys.tuweni                  2025-02..2026-08 2.8.0                |................===.|
-  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |................=...|
+  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |...............==...|
   ?   io.tmio                              2023-05..2023-07 2.4.2                |............=.......|
 tuweni.toml  [owned by `org.apache.tuweni` (groupId minus two segments is the module prefix); 3 other group(s) shade the name]
   ? * org.apache.tuweni                    2022-03..2022-11 2.3.1                |..........==........|
   ?   io.consensys.tuweni                  2025-02..2026-08 2.8.0                |................===.|
-  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |................=...|
+  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |...............==...|
   ?   io.tmio                              2023-05..2023-07 2.4.2                |............=.......|
 tuweni.units  [owned by `org.apache.tuweni` (groupId minus two segments is the module prefix); 3 other group(s) shade the name]
   ? * org.apache.tuweni                    2022-03..2022-11 2.3.1                |..........==........|
   ?   io.consensys.tuweni                  2025-02..2026-08 2.8.0                |................===.|
-  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |................=...|
+  ?   io.consensys.protocols               2025-02..2025-02 2.6.0                |...............==...|
   ?   io.tmio                              2023-05..2023-07 2.4.2                |............=.......|
 mosaic.animation  [owned by `com.jakewharton.mosaic` (groupId minus two segments is the module prefix); 1 other group(s) shade the name]
   ? * com.jakewharton.mosaic               2025-08..2025-08 0.18.0               |................=...|
