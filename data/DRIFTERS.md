@@ -1,6 +1,6 @@
 # Module ownership drifters
 
-Generated 2026-12-17. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
+Generated 2026-12-18. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
 
 | Category | Unresolved | Resolved via owners.tsv |
 |---|---:|---:|
@@ -137,7 +137,7 @@ javafx.controls  [explicit rule: owned by `org.openjfx`; 8 other group(s) reject
   ?   org.jrebirth.af                      2026-11..2026-11 12.0.1               |...................=|
   R   org.glavo.hmcl.openjfx               2022-08..2026-08 25.0.4-linux-riscv64 |...........========.|
   R   com.sta-soft                         2025-09..2026-06 1.2                  |.................==.|
-  R   pro.verron.office-stamper            2026-03..2026-03 3.2                  |..................=.|
+  R   pro.verron.office-stamper            2026-03..2026-03 3.2                  |.................=..|
     + 3 more: org.jfxcore, org.jetbrains.lets-plot, io.github.martinheywang
 javafx.graphics  [explicit rule: owned by `org.openjfx`; 8 other group(s) rejected]
   A * org.openjfx                          2018-07..2026-11 25.0.5.1             |...=================|
@@ -1399,7 +1399,7 @@ jakarta.annotation  [fork: keep `jakarta.annotation`, `com.intuit.quickbooks-onl
   R   com.intuit.quickbooks-online         2023-11..2026-12 6.6.4                |.............=======|
   R   com.datadoghq                        2022-08..2026-12 2.63.0               |...........=========|
   R   org.apache.tomcat                    2020-09..2026-12 10.1.63              |.......=============|
-  R   io.quarkus                           2024-08..2026-11 3.40.2               |...............=====|
+  R   io.quarkus                           2024-08..2026-11 3.40.2               |..............======|
   ?   org.apache.iotdb                     2026-09..2026-11 2.0.12               |..................==|
     + 20 more: org.eclipse.hawkbit, com.heroku, io.github.n1ckl0sk0rtge, se.swedenconnect.keycloak, org.tinystruct, org.apache.james, com.segment.analytics.java, org.eclipse.ecsp, com.jcabi, com.affinidi.tdk, net.welen.jmole, de.fraunhofer.sit.sse.flowdroid, (+8 more)
 com.azure.http.netty  [fork: keep `com.azure`, `io.lakefs` still publishes the name]
@@ -1884,15 +1884,15 @@ com.github.javaparser.symbolsolver.core  [fork: keep `com.github.javaparser`, `o
   ?   org.key-project.proofjava            2026-06..2026-07 3.28.0-K13.6         |..................=.|
   R   io.joern                             2022-06..2022-06 3.24.3-SL3           |..........=.........|
 org.codehaus.janino  [fork: keep `org.codehaus.janino`, `io.github.janino-lts` still publishes the name]
-  ? * org.codehaus.janino                  2023-07..2024-02 3.1.12               |............===.....|
+  ? * org.codehaus.janino                  2023-07..2024-02 3.1.12               |............==......|
   ?   io.github.janino-lts                 2026-10..2026-11 3.1.21               |...................=|
   ?   io.github.digitalgust                2026-10..2026-11 4.0.1                |...................=|
 org.codehaus.commons.compiler  [fork: keep `org.codehaus.janino`, `io.github.janino-lts` still publishes the name]
-  ? * org.codehaus.janino                  2023-07..2024-02 3.1.12               |............===.....|
+  ? * org.codehaus.janino                  2023-07..2024-02 3.1.12               |............==......|
   ?   io.github.janino-lts                 2026-10..2026-11 3.1.21               |...................=|
   ?   io.github.digitalgust                2026-10..2026-11 4.0.1                |...................=|
 org.codehaus.commons.compiler.jdk  [fork: keep `org.codehaus.janino`, `io.github.janino-lts` still publishes the name]
-  ? * org.codehaus.janino                  2023-07..2024-02 3.1.12               |............===.....|
+  ? * org.codehaus.janino                  2023-07..2024-02 3.1.12               |............==......|
   ?   io.github.janino-lts                 2026-10..2026-11 3.1.21               |...................=|
   ?   io.github.digitalgust                2026-10..2026-11 4.0.1                |...................=|
 nl.basjes.parse.useragent  [fork: keep `nl.basjes.parse.useragent`, `io.github.deepcitizen` still publishes the name]
@@ -3128,7 +3128,7 @@ simbot.logger.slf4j2impl  [owned by `love.forte.simbot.logger` (groupId minus tw
 dagger  [owned by `com.google.dagger` (groupId minus two segments is the module prefix); 3 other group(s) shade the name]
   ? * com.google.dagger                    2021-06..2026-12 2.61                 |........============|
   ?   io.github.licy5352.dagger            2022-02..2026-03 2.55-kim-rc1         |..........=========.|
-  ?   me.gulya.dagger                      2025-08..2025-08 2.56.2-workaround10  |.................=..|
+  ?   me.gulya.dagger                      2025-08..2025-08 2.56.2-workaround10  |................=...|
   ?   io.github.jbock-java                 2021-10..2022-03 2.41.2               |.........==.........|
 zertjsse  [owned by `com.ibm.zertjsse` (groupId minus two segments is the module prefix); 0 other group(s) shade the name]
   ? * com.ibm.zertjsse                     2026-05..2026-09 11.0.32.0            |..................==|
@@ -3373,7 +3373,7 @@ flying.saucer.pdf  [no clear owner; `org.xhtmlrenderer` is earliest and most rec
   ? * org.xhtmlrenderer                    2024-09..2026-12 10.9.0               |...............=====|
   ?   io.github.openpdfsaucer              2025-03..2025-05 2.0.9                |................=...|
 net.sf.jsqlparser  [no clear owner; `com.github.jsqlparser` is earliest and most recent]
-  ? * com.github.jsqlparser                2024-03..2026-09 5.4                  |..............======|
+  ? * com.github.jsqlparser                2024-03..2026-09 5.4                  |..............=====.|
   ?   com.manticore-projects.jsqlformatter 2025-12..2026-12 5.4.334              |.................===|
   ?   ca.denisab85                         2026-11..2026-11 5.4.166              |...................=|
   ?   se.alipsa                            2025-12..2025-12 1.2.0                |.................=..|
@@ -4001,7 +4001,7 @@ org.apache.commons.cli  [no clear owner; `commons-cli` is earliest and most rece
   ?   com.nanolaba                         2025-07..2026-11 1.3                  |................====|
   ?   io.github.706412584                  2026-01..2026-10 1.5.3                |.................===|
   ?   org.apache.james                     2025-09..2026-09 3.9.1                |.................===|
-  ?   com.legsem.legstar                   2025-12..2026-09 2.1.5                |.................===|
+  ?   com.legsem.legstar                   2025-12..2026-09 2.1.5                |.................==.|
     + 25 more: org.apache.meecrowave, org.apktool, org.teavm, io.github.vdaburon, com.ericsson.bss.cassandra.ecaudit, io.github.gvergine, com.amazonaws, dev.walgo, org.apache.phoenix.thirdparty, net.thisptr, us.poliscore, com.github.oboehm, (+13 more)
 com.manticore.jsqlformatter  [no clear owner; `com.manticore-projects.jsqlformatter` is earliest and most recent]
   ? * com.manticore-projects.jsqlformatter 2025-06..2026-10 5.4.3                |................====|
@@ -4074,7 +4074,7 @@ io.swagger.petstore3  [no clear owner; `io.sdks` is earliest and most recent]
   ? * io.sdks                              2026-01..2026-02 1.0.2                |.................=..|
   ?   io.github.hassansattar-301           2026-10..2026-10 1.5.2                |...................=|
 api  [no clear owner; `org.apereo.cas` is earliest and most recent]
-  ? * org.apereo.cas                       2018-11..2026-03 7.2.7.1              |...================.|
+  ? * org.apereo.cas                       2018-11..2026-03 7.2.7.1              |...===============..|
   ?   de.fkkaiser                          2026-10..2026-10 0.11.3               |...................=|
 library  [no clear owner; `build.buf.prototype` is earliest and most recent]
   ? * build.buf.prototype                  2023-01..2023-01 v0.0.0-test0120      |...........=........|
