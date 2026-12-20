@@ -5458,3 +5458,6 @@ ml-2.1.2	named	io.mapsmessaging	jms_selector_parser	2026-10-18T23:25:42Z	2.14.0
 2.0.0-beta.5	named	com.github.jelmerk	hnswlib-spark_3_5_2.12	2026-12-11T21:30:25Z	2.8.9
 2.0.0-beta.5	named	com.github.jelmerk	hnswlib-spark_3_5_2.13	2026-12-11T21:30:26Z	2.8.9
 2.2.1.0	named	com.tencent.polaris	polaris-all	2026-12-12T03:11:20Z	2.9.0
+12.6.0.88837	named	org.sonarsource.sonarlint.core	sonarlint-java-client-dependencies	2026-12-18T15:23:13Z	2.15.0
+12.6.0.88837	named	org.sonarsource.sonarlint.core	sonarlint-java-client-osgi	2026-12-18T15:23:13Z	2.15.0
+6.6.0.80105	named	org.sonarsource.sonarlint.ls	sonarlint-language-server	2026-12-18T16:50:03Z	2.15.0
