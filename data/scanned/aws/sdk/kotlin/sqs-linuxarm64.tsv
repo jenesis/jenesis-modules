@@ -17,3 +17,8 @@
 1.9.55		2026-12-12T05:44:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/sqs-linuxarm64/1.9.55/sqs-linuxarm64-1.9.55.jar returned status 404
 1.9.56		2026-12-12T05:44:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/sqs-linuxarm64/1.9.56/sqs-linuxarm64-1.9.56.jar returned status 404
 1.9.57		2026-12-12T05:44:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/sqs-linuxarm64/1.9.57/sqs-linuxarm64-1.9.57.jar returned status 404
+1.9.58		2026-12-19T05:48:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/sqs-linuxarm64/1.9.58/sqs-linuxarm64-1.9.58.jar returned status 404
+1.9.59		2026-12-19T05:48:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/sqs-linuxarm64/1.9.59/sqs-linuxarm64-1.9.59.jar returned status 404
+1.9.60		2026-12-19T05:48:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/sqs-linuxarm64/1.9.60/sqs-linuxarm64-1.9.60.jar returned status 404
+1.9.61		2026-12-19T05:48:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/sqs-linuxarm64/1.9.61/sqs-linuxarm64-1.9.61.jar returned status 404
+1.9.62		2026-12-19T05:48:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/sqs-linuxarm64/1.9.62/sqs-linuxarm64-1.9.62.jar returned status 404
