@@ -1,3 +1,4 @@
+v2-rev20250502-2.9.4	automatic	com.google.apis	google-api-services-iam
 v2-rev20250502-2.9.3	automatic	com.google.apis	google-api-services-iam
 v2-rev20250502-2.9.2	automatic	com.google.apis	google-api-services-iam
 v2-rev20250502-2.0.0	automatic	com.google.apis	google-api-services-iam
@@ -10,6 +11,7 @@ v2-rev20240108-2.0.0	automatic	com.google.apis	google-api-services-iam
 v2-rev20230914-2.0.0	automatic	com.google.apis	google-api-services-iam
 v2-rev20230803-2.0.0	automatic	com.google.apis	google-api-services-iam
 v2-rev20230119-2.0.0	automatic	com.google.apis	google-api-services-iam
+v2beta-rev20250502-2.9.4	automatic	com.google.apis	google-api-services-iam
 v2beta-rev20250502-2.9.3	automatic	com.google.apis	google-api-services-iam
 v2beta-rev20250502-2.9.2	automatic	com.google.apis	google-api-services-iam
 v2beta-rev20250502-2.0.0	automatic	com.google.apis	google-api-services-iam
@@ -28,6 +30,7 @@ v2beta-rev20220526-1.32.1	automatic	com.google.apis	google-api-services-iam
 v2beta-rev20220421-1.32.1	automatic	com.google.apis	google-api-services-iam
 v2beta-rev20220413-1.32.1	automatic	com.google.apis	google-api-services-iam
 v2beta-rev20220331-1.32.1	automatic	com.google.apis	google-api-services-iam
+v1-rev20261210-2.9.4	automatic	com.google.apis	google-api-services-iam
 v1-rev20261204-2.9.3	automatic	com.google.apis	google-api-services-iam
 v1-rev20261125-2.9.3	automatic	com.google.apis	google-api-services-iam
 v1-rev20261125-2.9.2	automatic	com.google.apis	google-api-services-iam

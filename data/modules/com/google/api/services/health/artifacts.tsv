@@ -1,3 +1,4 @@
+v4-rev20261215-2.9.4	automatic	com.google.apis	google-api-services-health
 v4-rev20261210-2.9.4	automatic	com.google.apis	google-api-services-health
 v4-rev20261202-2.9.3	automatic	com.google.apis	google-api-services-health
 v4-rev20261202-2.9.2	automatic	com.google.apis	google-api-services-health
@@ -36,6 +37,8 @@ v4-rev20260503-2.0.0	automatic	com.google.apis	google-api-services-health
 v4-rev20260430-2.0.0	automatic	com.google.apis	google-api-services-health
 v4-rev20260416-2.0.0	automatic	com.google.apis	google-api-services-health
 v4-rev20260405-2.0.0	automatic	com.google.apis	google-api-services-health
+v4beta-rev20261215-2.9.4	automatic	com.google.apis	google-api-services-health
+v4beta-rev20261210-2.9.4	automatic	com.google.apis	google-api-services-health
 v4beta-rev20261202-2.9.4	automatic	com.google.apis	google-api-services-health
 v4beta-rev20261202-2.9.3	automatic	com.google.apis	google-api-services-health
 v4beta-rev20261202-2.9.2	automatic	com.google.apis	google-api-services-health

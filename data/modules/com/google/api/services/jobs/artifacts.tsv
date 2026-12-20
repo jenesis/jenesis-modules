@@ -1,3 +1,4 @@
+v4-rev20251014-2.9.4	automatic	com.google.apis	google-api-services-jobs
 v4-rev20251014-2.9.3	automatic	com.google.apis	google-api-services-jobs
 v4-rev20251014-2.9.2	automatic	com.google.apis	google-api-services-jobs
 v4-rev20251014-2.0.0	automatic	com.google.apis	google-api-services-jobs
@@ -25,6 +26,7 @@ v4-rev20210413-1.31.0	automatic	com.google.apis	google-api-services-jobs
 v4-rev20210309-1.31.0	automatic	com.google.apis	google-api-services-jobs
 v4-rev20210217-1.31.0	automatic	com.google.apis	google-api-services-jobs
 v4-rev20201124-1.31.0	automatic	com.google.apis	google-api-services-jobs
+v3-rev20251014-2.9.4	automatic	com.google.apis	google-api-services-jobs
 v3-rev20251014-2.9.3	automatic	com.google.apis	google-api-services-jobs
 v3-rev20251014-2.9.2	automatic	com.google.apis	google-api-services-jobs
 v3-rev20251014-2.0.0	automatic	com.google.apis	google-api-services-jobs
@@ -79,6 +81,7 @@ v3-rev20190629-1.29.2	automatic	com.google.apis	google-api-services-jobs
 v3-rev20190629-1.28.0	automatic	com.google.apis	google-api-services-jobs
 v3-rev20190531-1.30.1	automatic	com.google.apis	google-api-services-jobs
 v3-rev20190531-1.29.2	automatic	com.google.apis	google-api-services-jobs
+v3p1beta1-rev20251014-2.9.4	automatic	com.google.apis	google-api-services-jobs
 v3p1beta1-rev20251014-2.9.3	automatic	com.google.apis	google-api-services-jobs
 v3p1beta1-rev20251014-2.9.2	automatic	com.google.apis	google-api-services-jobs
 v3p1beta1-rev20251014-2.0.0	automatic	com.google.apis	google-api-services-jobs

@@ -2,6 +2,7 @@
 2.0.0	automatic	org.apache.pekko	pekko-http-core_2.13
 2.0.0-M2	automatic	org.apache.pekko	pekko-http-core_3
 2.0.0-M1	automatic	org.apache.pekko	pekko-http-core_3
+1.5.0	automatic	org.apache.pekko	pekko-http-core_2.12
 1.4.2	automatic	org.apache.pekko	pekko-http-core_3
 1.4.1	automatic	org.apache.pekko	pekko-http-core_3
 1.4.0	automatic	org.apache.pekko	pekko-http-core_2.12

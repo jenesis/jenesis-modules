@@ -1,3 +1,5 @@
+v1-rev20261210-2.9.4	automatic	com.google.apis	google-api-services-aiplatform
+v1-rev20261209-2.9.4	automatic	com.google.apis	google-api-services-aiplatform
 v1-rev20261201-2.9.4	automatic	com.google.apis	google-api-services-aiplatform
 v1-rev20261201-2.9.3	automatic	com.google.apis	google-api-services-aiplatform
 v1-rev20261114-2.9.3	automatic	com.google.apis	google-api-services-aiplatform
@@ -135,6 +137,8 @@ v1-rev20230908-2.0.0	automatic	com.google.apis	google-api-services-aiplatform
 v1-rev20230812-2.0.0	automatic	com.google.apis	google-api-services-aiplatform
 v1-rev20230809-2.0.0	automatic	com.google.apis	google-api-services-aiplatform
 v1-rev20230727-2.0.0	automatic	com.google.apis	google-api-services-aiplatform
+v1beta1-rev20261210-2.9.4	automatic	com.google.apis	google-api-services-aiplatform
+v1beta1-rev20261209-2.9.4	automatic	com.google.apis	google-api-services-aiplatform
 v1beta1-rev20261201-2.9.4	automatic	com.google.apis	google-api-services-aiplatform
 v1beta1-rev20261201-2.9.3	automatic	com.google.apis	google-api-services-aiplatform
 v1beta1-rev20261114-2.9.3	automatic	com.google.apis	google-api-services-aiplatform
