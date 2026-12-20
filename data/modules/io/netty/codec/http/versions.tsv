@@ -394,3 +394,6 @@
 2.0.0	named	de.fraunhofer.iosb.ilt.faaast.service	starter	2026-12-08T16:30:28Z	4.2.21.Final
 0.1.0	named	io.github.weisanju	loopflow	2026-12-14T12:45:35Z	4.2.15.Final
 0.1.1	named	io.github.weisanju	loopflow	2026-12-14T19:55:43Z	4.2.15.Final
+3.12.1	named	dev.zio	zio-http-shaded_2.12	2026-12-19T01:54:17Z	4.2.22.Final
+3.12.1	named	dev.zio	zio-http-shaded_2.13	2026-12-19T01:54:17Z	4.2.22.Final
+3.12.1	named	dev.zio	zio-http-shaded_3	2026-12-19T01:54:17Z	4.2.22.Final

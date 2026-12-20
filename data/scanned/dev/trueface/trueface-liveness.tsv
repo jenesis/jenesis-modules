@@ -8,3 +8,5 @@
 0.3.0		2026-08-23T07:36:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/trueface/trueface-liveness/0.3.0/trueface-liveness-0.3.0.jar returned status 404
 0.3.1		2026-08-23T07:49:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/trueface/trueface-liveness/0.3.1/trueface-liveness-0.3.1.jar returned status 404
 0.3.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/trueface/trueface-liveness/0.3.2/trueface-liveness-0.3.2.jar returned status 404
+0.3.3		2026-12-19T07:30:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/trueface/trueface-liveness/0.3.3/trueface-liveness-0.3.3.jar returned status 404
+0.3.4		2026-12-19T07:30:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/trueface/trueface-liveness/0.3.4/trueface-liveness-0.3.4.jar returned status 404

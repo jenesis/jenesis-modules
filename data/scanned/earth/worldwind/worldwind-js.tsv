@@ -214,3 +214,4 @@
 2.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/earth/worldwind/worldwind-js/2.1.0/worldwind-js-2.1.0.jar returned status 404
 2.1.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/earth/worldwind/worldwind-js/2.1.1/worldwind-js-2.1.1.jar returned status 404
 2.2.0		2026-12-05T07:53:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/earth/worldwind/worldwind-js/2.2.0/worldwind-js-2.2.0.jar returned status 404
+2.2.1		2026-12-19T07:31:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/earth/worldwind/worldwind-js/2.2.1/worldwind-js-2.2.1.jar returned status 404

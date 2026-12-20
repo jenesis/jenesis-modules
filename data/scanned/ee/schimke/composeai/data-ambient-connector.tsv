@@ -384,6 +384,8 @@
 3.30.2		2026-12-05T07:54:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/data-ambient-connector/3.30.2/data-ambient-connector-3.30.2.jar returned status 404
 3.30.3		2026-12-12T07:25:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/data-ambient-connector/3.30.3/data-ambient-connector-3.30.3.jar returned status 404
 3.30.4		2026-12-12T07:25:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/data-ambient-connector/3.30.4/data-ambient-connector-3.30.4.jar returned status 404
+3.30.5		2026-12-19T07:32:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/data-ambient-connector/3.30.5/data-ambient-connector-3.30.5.jar returned status 404
+3.30.6		2026-12-19T07:32:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/data-ambient-connector/3.30.6/data-ambient-connector-3.30.6.jar returned status 404
 3.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/data-ambient-connector/3.4.0/data-ambient-connector-3.4.0.jar returned status 404
 3.4.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/data-ambient-connector/3.4.1/data-ambient-connector-3.4.1.jar returned status 404
 3.4.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/data-ambient-connector/3.4.2/data-ambient-connector-3.4.2.jar returned status 404

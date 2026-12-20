@@ -29,7 +29,15 @@
 0.30.0		2026-12-12T07:25:16Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/livery-compose-material3-iossimulatorarm64/0.30.0/livery-compose-material3-iossimulatorarm64-0.30.0.jar returned status 404
 0.30.0	metadata	2026-12-12T07:25:16Z	
 0.31.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/livery-compose-material3-iossimulatorarm64/0.31.0/livery-compose-material3-iossimulatorarm64-0.31.0.jar returned status 404
+0.31.0	metadata	2026-12-19T07:32:40Z	
 0.32.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/livery-compose-material3-iossimulatorarm64/0.32.0/livery-compose-material3-iossimulatorarm64-0.32.0.jar returned status 404
+0.32.0	metadata	2026-12-19T07:32:40Z	
+0.34.0		2026-12-19T07:32:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/livery-compose-material3-iossimulatorarm64/0.34.0/livery-compose-material3-iossimulatorarm64-0.34.0.jar returned status 404
+0.34.0	metadata	2026-12-19T07:32:40Z	
+0.35.0		2026-12-19T07:32:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/livery-compose-material3-iossimulatorarm64/0.35.0/livery-compose-material3-iossimulatorarm64-0.35.0.jar returned status 404
+0.35.0	metadata	2026-12-19T07:32:40Z	
+0.36.0		2026-12-19T07:32:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/livery-compose-material3-iossimulatorarm64/0.36.0/livery-compose-material3-iossimulatorarm64-0.36.0.jar returned status 404
+0.36.0	metadata	2026-12-19T07:32:40Z	
 0.5.0		2026-11-07T22:56:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/livery-compose-material3-iossimulatorarm64/0.5.0/livery-compose-material3-iossimulatorarm64-0.5.0.jar returned status 404
 0.5.0	metadata	2026-11-07T22:56:03Z	
 0.8.0		2026-11-09T14:35:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/livery-compose-material3-iossimulatorarm64/0.8.0/livery-compose-material3-iossimulatorarm64-0.8.0.jar returned status 404

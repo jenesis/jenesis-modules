@@ -1,3 +1,6 @@
 0.3.0		2026-12-12T07:23:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/thomas-kiljanczyk/onboard-tour-iossimulatorarm64/0.3.0/onboard-tour-iossimulatorarm64-0.3.0.jar returned status 404
 0.3.0	metadata	2026-12-12T07:23:32Z	
 0.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/thomas-kiljanczyk/onboard-tour-iossimulatorarm64/0.4.0/onboard-tour-iossimulatorarm64-0.4.0.jar returned status 404
+0.4.0	metadata	2026-12-19T07:29:56Z	
+0.4.1		2026-12-19T07:29:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/thomas-kiljanczyk/onboard-tour-iossimulatorarm64/0.4.1/onboard-tour-iossimulatorarm64-0.4.1.jar returned status 404
+0.4.1	metadata	2026-12-19T07:29:56Z	

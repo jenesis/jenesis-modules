@@ -1,0 +1,2 @@
+2.0.0		2026-12-19T07:30:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/zagart/conventions/logging-linuxx64/2.0.0/logging-linuxx64-2.0.0.jar returned status 404
+2.1.0		2026-12-19T07:30:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/zagart/conventions/logging-linuxx64/2.1.0/logging-linuxx64-2.1.0.jar returned status 404

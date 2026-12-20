@@ -90,6 +90,8 @@
 4.1.0	metadata	2026-11-28T06:45:53Z	
 4.11.0		2026-12-12T07:25:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-trace-macosarm64/4.11.0/rc-player-trace-macosarm64-4.11.0.jar returned status 404
 4.11.0	metadata	2026-12-12T07:25:55Z	
+4.14.0		2026-12-19T07:37:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-trace-macosarm64/4.14.0/rc-player-trace-macosarm64-4.14.0.jar returned status 404
+4.14.0	metadata	2026-12-19T07:37:39Z	
 4.3.0		2026-12-05T07:54:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-trace-macosarm64/4.3.0/rc-player-trace-macosarm64-4.3.0.jar returned status 404
 4.3.0	metadata	2026-12-05T07:54:42Z	
 4.5.1		2026-12-05T07:54:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-trace-macosarm64/4.5.1/rc-player-trace-macosarm64-4.5.1.jar returned status 404

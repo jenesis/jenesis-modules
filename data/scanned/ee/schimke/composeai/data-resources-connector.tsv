@@ -361,6 +361,7 @@
 3.30.2		2026-12-05T07:54:16Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/data-resources-connector/3.30.2/data-resources-connector-3.30.2.jar returned status 404
 3.30.3		2026-12-12T07:25:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/data-resources-connector/3.30.3/data-resources-connector-3.30.3.jar returned status 404
 3.30.4		2026-12-12T07:25:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/data-resources-connector/3.30.4/data-resources-connector-3.30.4.jar returned status 404
+3.30.5		2026-12-19T07:32:29Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/data-resources-connector/3.30.5/data-resources-connector-3.30.5.jar returned status 404
 3.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/data-resources-connector/3.4.0/data-resources-connector-3.4.0.jar returned status 404
 3.4.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/data-resources-connector/3.4.1/data-resources-connector-3.4.1.jar returned status 404
 3.4.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/data-resources-connector/3.4.2/data-resources-connector-3.4.2.jar returned status 404

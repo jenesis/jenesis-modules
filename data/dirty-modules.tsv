@@ -4164,3 +4164,17 @@ jpms_dss_asic_cades
 jpms_dss_alert
 eu.cdevreeze.yaidom4j
 email.mailcycle
+edu.hm.hafner.codingstyle
+earth.exponential.cms
+earth.exponential.client
+dk.greentape.library.common.dataframes
+fr.traqueur.conduit.tck
+fr.traqueur.conduit.redis
+fr.traqueur.conduit.rabbitmq
+fr.traqueur.conduit.nats
+fr.traqueur.conduit
+fr.traqueur.commands
+dev.thihup.caleb.spi
+dev.thihup.caleb.servlet
+dev.thihup.caleb.embeddable
+dev.thihup.caleb.core

@@ -1,2 +1,4 @@
+0.14.0		2026-12-19T07:37:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/watchface/watchface-remote-wasm-js/0.14.0/watchface-remote-wasm-js-0.14.0.jar returned status 404
+0.15.0		2026-12-19T07:37:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/watchface/watchface-remote-wasm-js/0.15.0/watchface-remote-wasm-js-0.15.0.jar returned status 404
 0.16.0		2026-12-19T07:37:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/watchface/watchface-remote-wasm-js/0.16.0/watchface-remote-wasm-js-0.16.0.jar returned status 404
 0.16.1		2026-12-19T07:37:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/watchface/watchface-remote-wasm-js/0.16.1/watchface-remote-wasm-js-0.16.1.jar returned status 404
