@@ -7,3 +7,5 @@
 2.3.2		2026-11-28T05:42:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/co/tryterra/terra-android-testkit/2.3.2/terra-android-testkit-2.3.2.jar returned status 404
 2.4.0		2026-12-05T06:08:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/co/tryterra/terra-android-testkit/2.4.0/terra-android-testkit-2.4.0.jar returned status 404
 2.4.1		2026-12-12T05:53:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/co/tryterra/terra-android-testkit/2.4.1/terra-android-testkit-2.4.1.jar returned status 404
+2.4.2		2026-12-19T06:00:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/co/tryterra/terra-android-testkit/2.4.2/terra-android-testkit-2.4.2.jar returned status 404
+2.4.3		2026-12-19T06:00:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/co/tryterra/terra-android-testkit/2.4.3/terra-android-testkit-2.4.3.jar returned status 404
