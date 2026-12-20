@@ -53,3 +53,6 @@
 0.24.1		2026-12-12T07:12:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/community/flock/wirespec/converter/asyncapi-macosarm64/0.24.1/asyncapi-macosarm64-0.24.1.jar returned status 404
 0.24.1	metadata	2026-12-12T07:12:27Z	
 0.24.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/community/flock/wirespec/converter/asyncapi-macosarm64/0.24.3/asyncapi-macosarm64-0.24.3.jar returned status 404
+0.24.3	metadata	2026-12-19T07:22:41Z	
+0.24.4-RC.1		2026-12-19T07:22:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/community/flock/wirespec/converter/asyncapi-macosarm64/0.24.4-RC.1/asyncapi-macosarm64-0.24.4-RC.1.jar returned status 404
+0.24.4-RC.1	metadata	2026-12-19T07:22:41Z	

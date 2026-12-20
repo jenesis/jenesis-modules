@@ -444,3 +444,15 @@
 5.0.0		2026-12-12T07:08:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/5.0.0/dependency-bom-5.0.0.jar returned status 404
 5.0.1		2026-12-12T07:08:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/5.0.1/dependency-bom-5.0.1.jar returned status 404
 5.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/5.1.0/dependency-bom-5.1.0.jar returned status 404
+5.10.0		2026-12-19T07:22:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/5.10.0/dependency-bom-5.10.0.jar returned status 404
+5.2.0		2026-12-19T07:22:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/5.2.0/dependency-bom-5.2.0.jar returned status 404
+5.3.0		2026-12-19T07:22:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/5.3.0/dependency-bom-5.3.0.jar returned status 404
+5.4.0		2026-12-19T07:22:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/5.4.0/dependency-bom-5.4.0.jar returned status 404
+5.4.1		2026-12-19T07:22:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/5.4.1/dependency-bom-5.4.1.jar returned status 404
+5.5.0		2026-12-19T07:22:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/5.5.0/dependency-bom-5.5.0.jar returned status 404
+5.6.0		2026-12-19T07:22:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/5.6.0/dependency-bom-5.6.0.jar returned status 404
+5.6.1		2026-12-19T07:22:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/5.6.1/dependency-bom-5.6.1.jar returned status 404
+5.7.0		2026-12-19T07:22:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/5.7.0/dependency-bom-5.7.0.jar returned status 404
+5.7.1		2026-12-19T07:22:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/5.7.1/dependency-bom-5.7.1.jar returned status 404
+5.8.0		2026-12-19T07:22:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/5.8.0/dependency-bom-5.8.0.jar returned status 404
+5.9.0		2026-12-19T07:22:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/zegreatrob/tools/dependency-bom/5.9.0/dependency-bom-5.9.0.jar returned status 404
