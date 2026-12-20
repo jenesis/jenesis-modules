@@ -249,3 +249,5 @@
 3.6.1	metadata	2026-10-29T16:13:59Z	
 3.6.2		2026-11-28T07:23:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-client-websockets-iosarm64/3.6.2/ktor-client-websockets-iosarm64-3.6.2.jar returned status 404
 3.6.2	metadata	2026-11-28T07:23:20Z	
+3.6.3		2026-12-19T08:46:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-client-websockets-iosarm64/3.6.3/ktor-client-websockets-iosarm64-3.6.3.jar returned status 404
+3.6.3	metadata	2026-12-19T08:46:45Z	

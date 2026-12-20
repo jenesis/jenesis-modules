@@ -153,6 +153,8 @@
 3.2.3	metadata	2025-07-29T11:59:35Z	
 3.2.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-http-watchosx64/3.2.4/ktor-http-watchosx64-3.2.4.jar returned status 404
 3.2.4	metadata	2026-03-11T13:56:38Z	
+3.2.5		2026-12-19T08:47:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-http-watchosx64/3.2.5/ktor-http-watchosx64-3.2.5.jar returned status 404
+3.2.5	metadata	2026-12-19T08:47:46Z	
 3.3.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-http-watchosx64/3.3.0/ktor-http-watchosx64-3.3.0.jar returned status 404
 3.3.0	metadata	2025-09-11T12:06:21Z	
 3.3.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-http-watchosx64/3.3.1/ktor-http-watchosx64-3.3.1.jar returned status 404
@@ -163,6 +165,8 @@
 3.3.3	metadata	2025-11-26T13:48:29Z	
 3.3.4		2026-11-28T07:24:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-http-watchosx64/3.3.4/ktor-http-watchosx64-3.3.4.jar returned status 404
 3.3.4	metadata	2026-11-28T07:24:10Z	
+3.3.5		2026-12-19T08:47:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-http-watchosx64/3.3.5/ktor-http-watchosx64-3.3.5.jar returned status 404
+3.3.5	metadata	2026-12-19T08:47:46Z	
 3.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-http-watchosx64/3.4.0/ktor-http-watchosx64-3.4.0.jar returned status 404
 3.4.0	metadata	2026-01-22T10:40:37Z	
 3.4.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-http-watchosx64/3.4.1/ktor-http-watchosx64-3.4.1.jar returned status 404
@@ -173,6 +177,8 @@
 3.4.3	metadata	2026-04-22T09:14:00Z	
 3.4.4		2026-11-28T07:24:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-http-watchosx64/3.4.4/ktor-http-watchosx64-3.4.4.jar returned status 404
 3.4.4	metadata	2026-11-28T07:24:10Z	
+3.4.5		2026-12-19T08:47:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-http-watchosx64/3.4.5/ktor-http-watchosx64-3.4.5.jar returned status 404
+3.4.5	metadata	2026-12-19T08:47:47Z	
 3.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-http-watchosx64/3.5.0/ktor-http-watchosx64-3.5.0.jar returned status 404
 3.5.0	metadata	2026-05-14T14:35:54Z	
 3.5.1		2026-06-25T11:29:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-http-watchosx64/3.5.1/ktor-http-watchosx64-3.5.1.jar returned status 404
@@ -181,9 +187,13 @@
 3.5.2	metadata	2026-07-31T12:33:41Z	
 3.5.3		2026-11-28T07:24:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-http-watchosx64/3.5.3/ktor-http-watchosx64-3.5.3.jar returned status 404
 3.5.3	metadata	2026-11-28T07:24:10Z	
+3.5.4		2026-12-19T08:47:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-http-watchosx64/3.5.4/ktor-http-watchosx64-3.5.4.jar returned status 404
+3.5.4	metadata	2026-12-19T08:47:47Z	
 3.6.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-http-watchosx64/3.6.0/ktor-http-watchosx64-3.6.0.jar returned status 404
 3.6.0	metadata	2026-09-16T12:03:24Z	
 3.6.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-http-watchosx64/3.6.1/ktor-http-watchosx64-3.6.1.jar returned status 404
 3.6.1	metadata	2026-10-29T16:14:00Z	
 3.6.2		2026-11-28T07:24:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-http-watchosx64/3.6.2/ktor-http-watchosx64-3.6.2.jar returned status 404
 3.6.2	metadata	2026-11-28T07:24:10Z	
+3.6.3		2026-12-19T08:47:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-http-watchosx64/3.6.3/ktor-http-watchosx64-3.6.3.jar returned status 404
+3.6.3	metadata	2026-12-19T08:47:47Z	
