@@ -1,0 +1,2 @@
+2.0.0-rc.1		2026-12-19T09:05:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/skrape/skrapeit-browser-remote-android/2.0.0-rc.1/skrapeit-browser-remote-android-2.0.0-rc.1.jar returned status 404
+2.0.0-rc.2		2026-12-19T09:05:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/skrape/skrapeit-browser-remote-android/2.0.0-rc.2/skrapeit-browser-remote-android-2.0.0-rc.2.jar returned status 404

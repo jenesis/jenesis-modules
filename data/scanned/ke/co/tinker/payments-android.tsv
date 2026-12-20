@@ -1,0 +1,4 @@
+0.2.0		2026-12-19T09:06:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ke/co/tinker/payments-android/0.2.0/payments-android-0.2.0.jar returned status 404
+0.2.2		2026-12-19T09:06:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ke/co/tinker/payments-android/0.2.2/payments-android-0.2.2.jar returned status 404
+0.2.3		2026-12-19T09:06:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ke/co/tinker/payments-android/0.2.3/payments-android-0.2.3.jar returned status 404
+0.2.4		2026-12-19T09:06:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ke/co/tinker/payments-android/0.2.4/payments-android-0.2.4.jar returned status 404

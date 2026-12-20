@@ -1,0 +1,2 @@
+8.69.0		2026-12-19T09:02:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/sentry/sentry-opentelemetry-bom/8.69.0/sentry-opentelemetry-bom-8.69.0.jar returned status 404
+9.0.0-alpha.2		2026-12-19T09:02:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/sentry/sentry-opentelemetry-bom/9.0.0-alpha.2/sentry-opentelemetry-bom-9.0.0-alpha.2.jar returned status 404
