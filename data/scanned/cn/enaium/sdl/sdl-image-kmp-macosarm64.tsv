@@ -7,6 +7,7 @@
 1.0.3-fixed.3.4.10		2026-12-12T05:51:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/enaium/sdl/sdl-image-kmp-macosarm64/1.0.3-fixed.3.4.10/sdl-image-kmp-macosarm64-1.0.3-fixed.3.4.10.jar returned status 404
 1.0.3-fixed.3.4.10	metadata	2026-12-12T05:51:25Z	
 1.0.4-fixed.3.4.10			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/enaium/sdl/sdl-image-kmp-macosarm64/1.0.4-fixed.3.4.10/sdl-image-kmp-macosarm64-1.0.4-fixed.3.4.10.jar returned status 404
+1.0.4-fixed.3.4.10	metadata	2026-12-19T05:57:51Z	
 3.4.8.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/enaium/sdl/sdl-image-kmp-macosarm64/3.4.8.1/sdl-image-kmp-macosarm64-3.4.8.1.jar returned status 404
 3.4.8.1	metadata	2026-10-29T16:38:51Z	
 3.4.8.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/enaium/sdl/sdl-image-kmp-macosarm64/3.4.8.2/sdl-image-kmp-macosarm64-3.4.8.2.jar returned status 404

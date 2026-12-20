@@ -2,5 +2,7 @@
 1.0.0	metadata	2026-09-02T15:38:12Z	
 1.0.1		2026-09-03T09:45:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/enaium/curl/curl-kmp-iosx64/1.0.1/curl-kmp-iosx64-1.0.1.jar returned status 404
 1.0.1	metadata	2026-09-03T09:45:53Z	
+1.0.3-fixed.8.24.0		2026-12-19T05:57:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/enaium/curl/curl-kmp-iosx64/1.0.3-fixed.8.24.0/curl-kmp-iosx64-1.0.3-fixed.8.24.0.jar returned status 404
+1.0.3-fixed.8.24.0	metadata	2026-12-19T05:57:31Z	
 8.23.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/enaium/curl/curl-kmp-iosx64/8.23.0.1/curl-kmp-iosx64-8.23.0.1.jar returned status 404
 8.23.0.1	metadata	2026-11-08T13:45:14Z	
