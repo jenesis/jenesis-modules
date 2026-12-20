@@ -17,3 +17,8 @@
 1.9.55		2026-12-12T05:32:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/launchwizard-linuxx64/1.9.55/launchwizard-linuxx64-1.9.55.jar returned status 404
 1.9.56		2026-12-12T05:32:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/launchwizard-linuxx64/1.9.56/launchwizard-linuxx64-1.9.56.jar returned status 404
 1.9.57		2026-12-12T05:32:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/launchwizard-linuxx64/1.9.57/launchwizard-linuxx64-1.9.57.jar returned status 404
+1.9.58		2026-12-19T05:33:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/launchwizard-linuxx64/1.9.58/launchwizard-linuxx64-1.9.58.jar returned status 404
+1.9.59		2026-12-19T05:33:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/launchwizard-linuxx64/1.9.59/launchwizard-linuxx64-1.9.59.jar returned status 404
+1.9.60		2026-12-19T05:33:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/launchwizard-linuxx64/1.9.60/launchwizard-linuxx64-1.9.60.jar returned status 404
+1.9.61		2026-12-19T05:33:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/launchwizard-linuxx64/1.9.61/launchwizard-linuxx64-1.9.61.jar returned status 404
+1.9.62		2026-12-19T05:33:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/launchwizard-linuxx64/1.9.62/launchwizard-linuxx64-1.9.62.jar returned status 404
