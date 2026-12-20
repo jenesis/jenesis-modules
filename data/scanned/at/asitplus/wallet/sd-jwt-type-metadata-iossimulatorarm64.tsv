@@ -1,3 +1,7 @@
+10.0.0		2026-12-19T05:09:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/wallet/sd-jwt-type-metadata-iossimulatorarm64/10.0.0/sd-jwt-type-metadata-iossimulatorarm64-10.0.0.jar returned status 404
+10.0.0	metadata	2026-12-19T05:09:49Z	
+10.0.0-RC1		2026-12-19T05:09:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/wallet/sd-jwt-type-metadata-iossimulatorarm64/10.0.0-RC1/sd-jwt-type-metadata-iossimulatorarm64-10.0.0-RC1.jar returned status 404
+10.0.0-RC1	metadata	2026-12-19T05:09:49Z	
 6.0.0		2026-06-29T07:52:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/wallet/sd-jwt-type-metadata-iossimulatorarm64/6.0.0/sd-jwt-type-metadata-iossimulatorarm64-6.0.0.jar returned status 404
 6.0.0	metadata	2026-06-29T07:52:40Z	
 6.0.0-RC1		2026-06-22T10:18:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/wallet/sd-jwt-type-metadata-iossimulatorarm64/6.0.0-RC1/sd-jwt-type-metadata-iossimulatorarm64-6.0.0-RC1.jar returned status 404

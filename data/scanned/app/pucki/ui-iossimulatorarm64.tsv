@@ -6,3 +6,5 @@
 1.0.2	metadata	2026-10-09T09:36:21Z	
 1.0.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/pucki/ui-iossimulatorarm64/1.0.3/ui-iossimulatorarm64-1.0.3.jar returned status 404
 1.0.3	metadata	2026-11-04T20:54:36Z	
+1.0.5		2026-12-19T05:08:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/pucki/ui-iossimulatorarm64/1.0.5/ui-iossimulatorarm64-1.0.5.jar returned status 404
+1.0.5	metadata	2026-12-19T05:08:51Z	

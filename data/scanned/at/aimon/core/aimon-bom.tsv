@@ -7,3 +7,4 @@
 0.3.2		2026-10-08T00:51:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/aimon/core/aimon-bom/0.3.2/aimon-bom-0.3.2.jar returned status 404
 0.3.3		2026-10-20T23:56:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/aimon/core/aimon-bom/0.3.3/aimon-bom-0.3.3.jar returned status 404
 0.3.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/aimon/core/aimon-bom/0.3.4/aimon-bom-0.3.4.jar returned status 404
+0.3.5		2026-12-19T05:08:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/aimon/core/aimon-bom/0.3.5/aimon-bom-0.3.5.jar returned status 404

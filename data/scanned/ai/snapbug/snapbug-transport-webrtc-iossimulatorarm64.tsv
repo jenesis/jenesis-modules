@@ -5,6 +5,8 @@
 1.0.10	metadata	2026-12-12T05:07:33Z	
 1.0.11		2026-12-12T05:07:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-transport-webrtc-iossimulatorarm64/1.0.11/snapbug-transport-webrtc-iossimulatorarm64-1.0.11.jar returned status 404
 1.0.11	metadata	2026-12-12T05:07:33Z	
+1.0.12		2026-12-19T05:06:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-transport-webrtc-iossimulatorarm64/1.0.12/snapbug-transport-webrtc-iossimulatorarm64-1.0.12.jar returned status 404
+1.0.12	metadata	2026-12-19T05:06:57Z	
 1.0.2		2026-11-28T05:05:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-transport-webrtc-iossimulatorarm64/1.0.2/snapbug-transport-webrtc-iossimulatorarm64-1.0.2.jar returned status 404
 1.0.2	metadata	2026-11-28T05:05:31Z	
 1.0.3		2026-11-28T05:05:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-transport-webrtc-iossimulatorarm64/1.0.3/snapbug-transport-webrtc-iossimulatorarm64-1.0.3.jar returned status 404

@@ -1,3 +1,7 @@
+10.0.0		2026-12-19T05:09:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/wallet/openid-data-classes-iosarm64/10.0.0/openid-data-classes-iosarm64-10.0.0.jar returned status 404
+10.0.0	metadata	2026-12-19T05:09:42Z	
+10.0.0-RC1		2026-12-19T05:09:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/wallet/openid-data-classes-iosarm64/10.0.0-RC1/openid-data-classes-iosarm64-10.0.0-RC1.jar returned status 404
+10.0.0-RC1	metadata	2026-12-19T05:09:42Z	
 5.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/wallet/openid-data-classes-iosarm64/5.0.0/openid-data-classes-iosarm64-5.0.0.jar returned status 404
 5.0.0	metadata	2024-10-02T12:05:25Z	
 5.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/wallet/openid-data-classes-iosarm64/5.0.1/openid-data-classes-iosarm64-5.0.1.jar returned status 404

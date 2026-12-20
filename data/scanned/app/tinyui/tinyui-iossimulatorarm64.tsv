@@ -40,6 +40,10 @@
 0.15.0-alpha01	metadata	2026-12-12T05:12:17Z	
 0.15.0-alpha02		2026-12-12T05:12:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/tinyui/tinyui-iossimulatorarm64/0.15.0-alpha02/tinyui-iossimulatorarm64-0.15.0-alpha02.jar returned status 404
 0.15.0-alpha02	metadata	2026-12-12T05:12:18Z	
+0.15.0-alpha03		2026-12-19T05:08:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/tinyui/tinyui-iossimulatorarm64/0.15.0-alpha03/tinyui-iossimulatorarm64-0.15.0-alpha03.jar returned status 404
+0.15.0-alpha03	metadata	2026-12-19T05:08:55Z	
+0.15.0-alpha04		2026-12-19T05:08:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/tinyui/tinyui-iossimulatorarm64/0.15.0-alpha04/tinyui-iossimulatorarm64-0.15.0-alpha04.jar returned status 404
+0.15.0-alpha04	metadata	2026-12-19T05:08:55Z	
 0.2.0		2026-09-21T03:51:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/tinyui/tinyui-iossimulatorarm64/0.2.0/tinyui-iossimulatorarm64-0.2.0.jar returned status 404
 0.2.0	metadata	2026-09-21T03:51:10Z	
 0.3.0		2026-09-23T04:36:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/tinyui/tinyui-iossimulatorarm64/0.3.0/tinyui-iossimulatorarm64-0.3.0.jar returned status 404

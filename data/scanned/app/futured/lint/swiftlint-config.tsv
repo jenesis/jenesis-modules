@@ -1,1 +1,5 @@
 0.2.0		2026-12-12T05:12:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/futured/lint/swiftlint-config/0.2.0/swiftlint-config-0.2.0.jar returned status 404
+0.3.0		2026-12-19T05:08:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/futured/lint/swiftlint-config/0.3.0/swiftlint-config-0.3.0.jar returned status 404
+0.3.1		2026-12-19T05:08:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/futured/lint/swiftlint-config/0.3.1/swiftlint-config-0.3.1.jar returned status 404
+0.3.2		2026-12-19T05:08:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/futured/lint/swiftlint-config/0.3.2/swiftlint-config-0.3.2.jar returned status 404
+0.3.3		2026-12-19T05:08:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/futured/lint/swiftlint-config/0.3.3/swiftlint-config-0.3.3.jar returned status 404

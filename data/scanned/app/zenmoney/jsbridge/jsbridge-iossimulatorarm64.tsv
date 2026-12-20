@@ -69,6 +69,10 @@
 2.0.0-rc36	metadata	2026-12-12T05:12:23Z	
 2.0.0-rc37		2026-12-12T05:12:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/zenmoney/jsbridge/jsbridge-iossimulatorarm64/2.0.0-rc37/jsbridge-iossimulatorarm64-2.0.0-rc37.jar returned status 404
 2.0.0-rc37	metadata	2026-12-12T05:12:23Z	
+2.0.0-rc38		2026-12-19T05:08:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/zenmoney/jsbridge/jsbridge-iossimulatorarm64/2.0.0-rc38/jsbridge-iossimulatorarm64-2.0.0-rc38.jar returned status 404
+2.0.0-rc38	metadata	2026-12-19T05:08:57Z	
+2.0.0-rc39		2026-12-19T05:08:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/zenmoney/jsbridge/jsbridge-iossimulatorarm64/2.0.0-rc39/jsbridge-iossimulatorarm64-2.0.0-rc39.jar returned status 404
+2.0.0-rc39	metadata	2026-12-19T05:08:58Z	
 2.0.0-rc4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/zenmoney/jsbridge/jsbridge-iossimulatorarm64/2.0.0-rc4/jsbridge-iossimulatorarm64-2.0.0-rc4.jar returned status 404
 2.0.0-rc4	metadata	2025-12-10T12:03:08Z	
 2.0.0-rc5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/zenmoney/jsbridge/jsbridge-iossimulatorarm64/2.0.0-rc5/jsbridge-iossimulatorarm64-2.0.0-rc5.jar returned status 404

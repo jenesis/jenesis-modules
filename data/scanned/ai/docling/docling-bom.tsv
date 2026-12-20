@@ -12,3 +12,5 @@
 0.7.3		2026-12-05T05:06:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/docling/docling-bom/0.7.3/docling-bom-0.7.3.jar returned status 404
 0.7.4		2026-12-12T05:06:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/docling/docling-bom/0.7.4/docling-bom-0.7.4.jar returned status 404
 0.8.0		2026-12-12T05:06:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/docling/docling-bom/0.8.0/docling-bom-0.8.0.jar returned status 404
+0.8.1		2026-12-19T05:06:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/docling/docling-bom/0.8.1/docling-bom-0.8.1.jar returned status 404
+0.8.2		2026-12-19T05:06:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/docling/docling-bom/0.8.2/docling-bom-0.8.2.jar returned status 404

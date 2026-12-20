@@ -2,6 +2,7 @@
 0.1.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-annotation-android/0.1.1/snapbug-annotation-android-0.1.1.jar returned status 404
 1.0.10		2026-12-12T05:07:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-annotation-android/1.0.10/snapbug-annotation-android-1.0.10.jar returned status 404
 1.0.11		2026-12-12T05:07:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-annotation-android/1.0.11/snapbug-annotation-android-1.0.11.jar returned status 404
+1.0.12		2026-12-19T05:06:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-annotation-android/1.0.12/snapbug-annotation-android-1.0.12.jar returned status 404
 1.0.2		2026-11-28T05:04:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-annotation-android/1.0.2/snapbug-annotation-android-1.0.2.jar returned status 404
 1.0.3		2026-11-28T05:04:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-annotation-android/1.0.3/snapbug-annotation-android-1.0.3.jar returned status 404
 1.0.4		2026-11-28T05:04:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-annotation-android/1.0.4/snapbug-annotation-android-1.0.4.jar returned status 404

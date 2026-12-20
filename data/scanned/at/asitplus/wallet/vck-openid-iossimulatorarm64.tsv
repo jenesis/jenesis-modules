@@ -1,3 +1,7 @@
+10.0.0		2026-12-19T05:09:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/wallet/vck-openid-iossimulatorarm64/10.0.0/vck-openid-iossimulatorarm64-10.0.0.jar returned status 404
+10.0.0	metadata	2026-12-19T05:09:56Z	
+10.0.0-RC1		2026-12-19T05:09:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/wallet/vck-openid-iossimulatorarm64/10.0.0-RC1/vck-openid-iossimulatorarm64-10.0.0-RC1.jar returned status 404
+10.0.0-RC1	metadata	2026-12-19T05:09:55Z	
 4.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/wallet/vck-openid-iossimulatorarm64/4.1.0/vck-openid-iossimulatorarm64-4.1.0.jar returned status 404
 4.1.0	metadata	2024-08-02T15:03:00Z	
 4.1.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/wallet/vck-openid-iossimulatorarm64/4.1.1/vck-openid-iossimulatorarm64-4.1.1.jar returned status 404

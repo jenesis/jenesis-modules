@@ -25,6 +25,9 @@
 7.12.6		2026-12-12T05:12:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/opendocument/odr-core-android/7.12.6/odr-core-android-7.12.6.jar returned status 404
 7.13.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/opendocument/odr-core-android/7.13.0/odr-core-android-7.13.0.jar returned status 404
 7.14.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/opendocument/odr-core-android/7.14.0/odr-core-android-7.14.0.jar returned status 404
+7.15.0		2026-12-19T05:08:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/opendocument/odr-core-android/7.15.0/odr-core-android-7.15.0.jar returned status 404
+7.15.1		2026-12-19T05:08:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/opendocument/odr-core-android/7.15.1/odr-core-android-7.15.1.jar returned status 404
+7.16.0		2026-12-19T05:08:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/opendocument/odr-core-android/7.16.0/odr-core-android-7.16.0.jar returned status 404
 7.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/opendocument/odr-core-android/7.2.0/odr-core-android-7.2.0.jar returned status 404
 7.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/opendocument/odr-core-android/7.2.1/odr-core-android-7.2.1.jar returned status 404
 7.2.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/opendocument/odr-core-android/7.2.2/odr-core-android-7.2.2.jar returned status 404

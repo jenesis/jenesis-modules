@@ -21,3 +21,6 @@
 6.0.0		2026-11-28T05:03:48Z	
 6.0.1		2026-12-05T05:05:57Z	
 6.1.0		2026-12-12T05:06:15Z	
+7.0.0		2026-12-19T05:06:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/desertant/tongue/7.0.0/tongue-7.0.0.jar returned status 404
+7.0.1		2026-12-19T05:06:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/desertant/tongue/7.0.1/tongue-7.0.1.jar returned status 404
+7.0.2		2026-12-19T05:06:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/desertant/tongue/7.0.2/tongue-7.0.2.jar returned status 404

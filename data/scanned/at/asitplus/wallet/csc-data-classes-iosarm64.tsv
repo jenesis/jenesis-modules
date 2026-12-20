@@ -1,3 +1,7 @@
+10.0.0		2026-12-19T05:09:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/wallet/csc-data-classes-iosarm64/10.0.0/csc-data-classes-iosarm64-10.0.0.jar returned status 404
+10.0.0	metadata	2026-12-19T05:09:38Z	
+10.0.0-RC1		2026-12-19T05:09:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/wallet/csc-data-classes-iosarm64/10.0.0-RC1/csc-data-classes-iosarm64-10.0.0-RC1.jar returned status 404
+10.0.0-RC1	metadata	2026-12-19T05:09:38Z	
 5.10.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/wallet/csc-data-classes-iosarm64/5.10.0/csc-data-classes-iosarm64-5.10.0.jar returned status 404
 5.10.0	metadata	2025-12-03T10:19:43Z	
 5.10.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/wallet/csc-data-classes-iosarm64/5.10.1/csc-data-classes-iosarm64-5.10.1.jar returned status 404

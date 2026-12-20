@@ -31,3 +31,4 @@
 0.8.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/signum/supreme-android/0.8.2/supreme-android-0.8.2.jar returned status 404
 0.8.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/signum/supreme-android/0.8.3/supreme-android-0.8.3.jar returned status 404
 0.9.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/signum/supreme-android/0.9.0/supreme-android-0.9.0.jar returned status 404
+1.0.0-alpha		2026-12-19T05:09:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/signum/supreme-android/1.0.0-alpha/supreme-android-1.0.0-alpha.jar returned status 404

@@ -36,6 +36,8 @@
 2.0.0-rc35		2026-11-19T07:03:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/zenmoney/jsbridge/jsbridge-android/2.0.0-rc35/jsbridge-android-2.0.0-rc35.jar returned status 404
 2.0.0-rc36		2026-12-12T05:12:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/zenmoney/jsbridge/jsbridge-android/2.0.0-rc36/jsbridge-android-2.0.0-rc36.jar returned status 404
 2.0.0-rc37		2026-12-12T05:12:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/zenmoney/jsbridge/jsbridge-android/2.0.0-rc37/jsbridge-android-2.0.0-rc37.jar returned status 404
+2.0.0-rc38		2026-12-19T05:08:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/zenmoney/jsbridge/jsbridge-android/2.0.0-rc38/jsbridge-android-2.0.0-rc38.jar returned status 404
+2.0.0-rc39		2026-12-19T05:08:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/zenmoney/jsbridge/jsbridge-android/2.0.0-rc39/jsbridge-android-2.0.0-rc39.jar returned status 404
 2.0.0-rc4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/zenmoney/jsbridge/jsbridge-android/2.0.0-rc4/jsbridge-android-2.0.0-rc4.jar returned status 404
 2.0.0-rc5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/zenmoney/jsbridge/jsbridge-android/2.0.0-rc5/jsbridge-android-2.0.0-rc5.jar returned status 404
 2.0.0-rc6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/zenmoney/jsbridge/jsbridge-android/2.0.0-rc6/jsbridge-android-2.0.0-rc6.jar returned status 404
