@@ -36,3 +36,8 @@
 1.9.56	metadata	2026-12-12T05:24:07Z	
 1.9.57		2026-12-12T05:24:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/docdb-macosarm64/1.9.57/docdb-macosarm64-1.9.57.jar returned status 404
 1.9.57	metadata	2026-12-12T05:24:07Z	
+1.9.60		2026-12-19T05:24:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/docdb-macosarm64/1.9.60/docdb-macosarm64-1.9.60.jar returned status 404
+1.9.61		2026-12-19T05:24:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/docdb-macosarm64/1.9.61/docdb-macosarm64-1.9.61.jar returned status 404
+1.9.61	metadata	2026-12-19T05:24:02Z	
+1.9.62		2026-12-19T05:24:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/docdb-macosarm64/1.9.62/docdb-macosarm64-1.9.62.jar returned status 404
+1.9.62	metadata	2026-12-19T05:24:02Z	
