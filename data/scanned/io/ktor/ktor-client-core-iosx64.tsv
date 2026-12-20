@@ -227,6 +227,8 @@
 3.2.3	metadata	2025-07-29T12:00:29Z	
 3.2.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-client-core-iosx64/3.2.4/ktor-client-core-iosx64-3.2.4.jar returned status 404
 3.2.4	metadata	2026-03-11T13:55:41Z	
+3.2.5		2026-12-19T08:45:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-client-core-iosx64/3.2.5/ktor-client-core-iosx64-3.2.5.jar returned status 404
+3.2.5	metadata	2026-12-19T08:45:03Z	
 3.3.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-client-core-iosx64/3.3.0/ktor-client-core-iosx64-3.3.0.jar returned status 404
 3.3.0	metadata	2025-09-11T12:07:25Z	
 3.3.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-client-core-iosx64/3.3.1/ktor-client-core-iosx64-3.3.1.jar returned status 404
@@ -237,6 +239,8 @@
 3.3.3	metadata	2025-11-26T13:48:31Z	
 3.3.4		2026-11-28T07:22:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-client-core-iosx64/3.3.4/ktor-client-core-iosx64-3.3.4.jar returned status 404
 3.3.4	metadata	2026-11-28T07:22:03Z	
+3.3.5		2026-12-19T08:45:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-client-core-iosx64/3.3.5/ktor-client-core-iosx64-3.3.5.jar returned status 404
+3.3.5	metadata	2026-12-19T08:45:03Z	
 3.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-client-core-iosx64/3.4.0/ktor-client-core-iosx64-3.4.0.jar returned status 404
 3.4.0	metadata	2026-01-22T10:40:19Z	
 3.4.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-client-core-iosx64/3.4.1/ktor-client-core-iosx64-3.4.1.jar returned status 404
@@ -247,6 +251,8 @@
 3.4.3	metadata	2026-04-22T09:13:49Z	
 3.4.4		2026-11-28T07:22:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-client-core-iosx64/3.4.4/ktor-client-core-iosx64-3.4.4.jar returned status 404
 3.4.4	metadata	2026-11-28T07:22:03Z	
+3.4.5		2026-12-19T08:45:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-client-core-iosx64/3.4.5/ktor-client-core-iosx64-3.4.5.jar returned status 404
+3.4.5	metadata	2026-12-19T08:45:03Z	
 3.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-client-core-iosx64/3.5.0/ktor-client-core-iosx64-3.5.0.jar returned status 404
 3.5.0	metadata	2026-05-14T14:34:48Z	
 3.5.1		2026-06-25T11:29:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-client-core-iosx64/3.5.1/ktor-client-core-iosx64-3.5.1.jar returned status 404
@@ -255,9 +261,13 @@
 3.5.2	metadata	2026-07-31T12:33:47Z	
 3.5.3		2026-11-28T07:22:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-client-core-iosx64/3.5.3/ktor-client-core-iosx64-3.5.3.jar returned status 404
 3.5.3	metadata	2026-11-28T07:22:03Z	
+3.5.4		2026-12-19T08:45:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-client-core-iosx64/3.5.4/ktor-client-core-iosx64-3.5.4.jar returned status 404
+3.5.4	metadata	2026-12-19T08:45:03Z	
 3.6.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-client-core-iosx64/3.6.0/ktor-client-core-iosx64-3.6.0.jar returned status 404
 3.6.0	metadata	2026-09-16T12:03:20Z	
 3.6.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-client-core-iosx64/3.6.1/ktor-client-core-iosx64-3.6.1.jar returned status 404
 3.6.1	metadata	2026-10-29T16:13:56Z	
 3.6.2		2026-11-28T07:22:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-client-core-iosx64/3.6.2/ktor-client-core-iosx64-3.6.2.jar returned status 404
 3.6.2	metadata	2026-11-28T07:22:04Z	
+3.6.3		2026-12-19T08:45:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-client-core-iosx64/3.6.3/ktor-client-core-iosx64-3.6.3.jar returned status 404
+3.6.3	metadata	2026-12-19T08:45:04Z	
