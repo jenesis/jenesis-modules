@@ -83,3 +83,4 @@
 0.15.88		2026-12-05T08:32:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/syrou/reaktiv-introspection-linuxx64/0.15.88/reaktiv-introspection-linuxx64-0.15.88.jar returned status 404
 0.15.89		2026-12-12T08:08:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/syrou/reaktiv-introspection-linuxx64/0.15.89/reaktiv-introspection-linuxx64-0.15.89.jar returned status 404
 0.15.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/syrou/reaktiv-introspection-linuxx64/0.15.9/reaktiv-introspection-linuxx64-0.15.9.jar returned status 404
+0.15.90		2026-12-19T08:27:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/syrou/reaktiv-introspection-linuxx64/0.15.90/reaktiv-introspection-linuxx64-0.15.90.jar returned status 404

@@ -10,6 +10,10 @@
 0.2.12	metadata	2026-09-30T10:06:31Z	
 0.2.13			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ronjunevaldoz/shadcn-compose-iossimulatorarm64/0.2.13/shadcn-compose-iossimulatorarm64-0.2.13.jar returned status 404
 0.2.13	metadata	2026-10-01T17:07:38Z	
+0.2.14		2026-12-19T08:21:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ronjunevaldoz/shadcn-compose-iossimulatorarm64/0.2.14/shadcn-compose-iossimulatorarm64-0.2.14.jar returned status 404
+0.2.14	metadata	2026-12-19T08:21:37Z	
+0.2.15		2026-12-19T08:21:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ronjunevaldoz/shadcn-compose-iossimulatorarm64/0.2.15/shadcn-compose-iossimulatorarm64-0.2.15.jar returned status 404
+0.2.15	metadata	2026-12-19T08:21:38Z	
 0.2.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ronjunevaldoz/shadcn-compose-iossimulatorarm64/0.2.2/shadcn-compose-iossimulatorarm64-0.2.2.jar returned status 404
 0.2.2	metadata	2026-07-12T04:24:24Z	
 0.2.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ronjunevaldoz/shadcn-compose-iossimulatorarm64/0.2.3/shadcn-compose-iossimulatorarm64-0.2.3.jar returned status 404

@@ -11,3 +11,9 @@
 1.23.2-rapiddoc.1	windows-aarch64	2026-11-06T10:50:50Z	
 1.23.2-rapiddoc.1	windows-x86_64	2026-11-06T10:50:49Z	
 1.32.0-rapiddoc.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/rapidai/rapid-doc-ort/1.32.0-rapiddoc.1/rapid-doc-ort-1.32.0-rapiddoc.1.jar returned status 404
+1.32.0-rapiddoc.1	linux-aarch64	2026-12-19T08:20:08Z	
+1.32.0-rapiddoc.1	linux-x86_64	2026-12-19T08:20:18Z	
+1.32.0-rapiddoc.1	macos-aarch64	2026-12-19T08:20:22Z	
+1.32.0-rapiddoc.1	macos-x86_64	2026-12-19T08:20:21Z	
+1.32.0-rapiddoc.1	windows-aarch64	2026-12-19T08:20:29Z	
+1.32.0-rapiddoc.1	windows-x86_64	2026-12-19T08:20:25Z	

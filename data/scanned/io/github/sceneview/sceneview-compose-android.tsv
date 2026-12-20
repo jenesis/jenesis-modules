@@ -57,3 +57,6 @@
 4.77.0		2026-12-05T08:30:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sceneview/sceneview-compose-android/4.77.0/sceneview-compose-android-4.77.0.jar returned status 404
 4.78.0		2026-12-05T08:30:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sceneview/sceneview-compose-android/4.78.0/sceneview-compose-android-4.78.0.jar returned status 404
 4.79.0		2026-12-05T08:30:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sceneview/sceneview-compose-android/4.79.0/sceneview-compose-android-4.79.0.jar returned status 404
+4.80.0		2026-12-19T08:22:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sceneview/sceneview-compose-android/4.80.0/sceneview-compose-android-4.80.0.jar returned status 404
+4.81.0		2026-12-19T08:22:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sceneview/sceneview-compose-android/4.81.0/sceneview-compose-android-4.81.0.jar returned status 404
+4.82.0		2026-12-19T08:22:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sceneview/sceneview-compose-android/4.82.0/sceneview-compose-android-4.82.0.jar returned status 404

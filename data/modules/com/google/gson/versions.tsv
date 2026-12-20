@@ -5461,6 +5461,8 @@ ml-2.1.2	named	io.mapsmessaging	jms_selector_parser	2026-10-18T23:25:42Z	2.14.0
 3.40.2.1	named	io.quarkus	quarkus-grpc-protoc-plugin	2026-12-14T23:25:06Z	2.10
 4.0.2.1	named	io.quarkus	quarkus-grpc-protoc-plugin	2026-12-15T19:20:10Z	2.10
 1.0.4	named	nl.trusttech	digital-credentials-verifier	2026-12-16T14:34:53Z	2.10.1
+0.8.0	named	io.github.scalapb-json	protoc-lint-shaded_2.12	2026-12-17T02:50:23Z	2.11.0
+0.8.0	named	io.github.scalapb-json	protoc-lint-shaded_3	2026-12-17T02:50:23Z	2.11.0
 2.2.3	named	org.operaton.bpm	operaton-engine	2026-12-18T10:40:18Z	2.14.0
 2.3.0-M1	named	org.operaton.bpm	operaton-engine	2026-12-18T15:23:13Z	2.15.0
 12.6.0.88837	named	org.sonarsource.sonarlint.core	sonarlint-java-client-dependencies	2026-12-18T15:23:13Z	2.15.0

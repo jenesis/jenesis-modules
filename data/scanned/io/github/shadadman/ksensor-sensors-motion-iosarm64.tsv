@@ -3,7 +3,9 @@
 10.50.0		2026-11-28T07:12:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/shadadman/ksensor-sensors-motion-iosarm64/10.50.0/ksensor-sensors-motion-iosarm64-10.50.0.jar returned status 404
 10.50.0	metadata	2026-11-28T07:12:32Z	
 11.0.10			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/shadadman/ksensor-sensors-motion-iosarm64/11.0.10/ksensor-sensors-motion-iosarm64-11.0.10.jar returned status 404
+11.0.10	metadata	2026-12-19T08:23:17Z	
 11.0.11			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/shadadman/ksensor-sensors-motion-iosarm64/11.0.11/ksensor-sensors-motion-iosarm64-11.0.11.jar returned status 404
+11.0.11	metadata	2026-12-19T08:23:17Z	
 3.10.40			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/shadadman/ksensor-sensors-motion-iosarm64/3.10.40/ksensor-sensors-motion-iosarm64-3.10.40.jar returned status 404
 3.10.40	metadata	2026-07-28T10:14:23Z	
 3.4.10-alpha		2026-06-23T10:29:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/shadadman/ksensor-sensors-motion-iosarm64/3.4.10-alpha/ksensor-sensors-motion-iosarm64-3.4.10-alpha.jar returned status 404

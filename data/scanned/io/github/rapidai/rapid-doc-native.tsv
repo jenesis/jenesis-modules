@@ -11,3 +11,9 @@
 0.1.1	windows-aarch64	2026-11-06T10:50:50Z	
 0.1.1	windows-x86_64	2026-11-06T10:50:50Z	
 0.1.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/rapidai/rapid-doc-native/0.1.2/rapid-doc-native-0.1.2.jar returned status 404
+0.1.2	linux-aarch64	2026-12-19T08:20:16Z	
+0.1.2	linux-x86_64	2026-12-19T08:20:17Z	
+0.1.2	macos-aarch64	2026-12-19T08:20:15Z	
+0.1.2	macos-x86_64	2026-12-19T08:20:16Z	
+0.1.2	windows-aarch64	2026-12-19T08:20:15Z	
+0.1.2	windows-x86_64	2026-12-19T08:20:16Z	

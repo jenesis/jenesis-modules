@@ -3,7 +3,9 @@
 10.50.0		2026-11-28T07:12:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/shadadman/health-iosx64/10.50.0/health-iosx64-10.50.0.jar returned status 404
 10.50.0	metadata	2026-11-28T07:12:23Z	
 11.0.10			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/shadadman/health-iosx64/11.0.10/health-iosx64-11.0.10.jar returned status 404
+11.0.10	metadata	2026-12-19T08:22:43Z	
 11.0.11			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/shadadman/health-iosx64/11.0.11/health-iosx64-11.0.11.jar returned status 404
+11.0.11	metadata	2026-12-19T08:22:43Z	
 6.20.22		2026-08-11T07:33:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/shadadman/health-iosx64/6.20.22/health-iosx64-6.20.22.jar returned status 404
 6.20.22	metadata	2026-08-11T07:33:36Z	
 7.10.20		2026-08-13T17:42:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/shadadman/health-iosx64/7.10.20/health-iosx64-7.10.20.jar returned status 404
