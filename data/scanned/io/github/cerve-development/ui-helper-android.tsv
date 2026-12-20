@@ -93,3 +93,4 @@
 0.9.91		2026-08-14T12:58:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/cerve-development/ui-helper-android/0.9.91/ui-helper-android-0.9.91.jar returned status 404
 0.9.92			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/cerve-development/ui-helper-android/0.9.92/ui-helper-android-0.9.92.jar returned status 404
 0.9.93			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/cerve-development/ui-helper-android/0.9.93/ui-helper-android-0.9.93.jar returned status 404
+1.0.3		2026-12-19T08:04:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/cerve-development/ui-helper-android/1.0.3/ui-helper-android-1.0.3.jar returned status 404

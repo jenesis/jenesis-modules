@@ -1,0 +1,2 @@
+0.31.0		2026-12-19T07:58:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/fishjam/client/0.31.0/client-0.31.0.jar returned status 404
+0.31.1		2026-12-19T07:58:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/fishjam/client/0.31.1/client-0.31.1.jar returned status 404

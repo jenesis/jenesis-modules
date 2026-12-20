@@ -1,2 +1,3 @@
 2.0.0		2026-07-28T09:17:49Z	InvalidModuleDescriptorException: Package io.pjacoco.shaded.bytebuddy.build missing from ModulePackages class file attribute
+2.1.0		2026-12-19T08:03:33Z	InvalidModuleDescriptorException: Package io.pjacoco.shaded.bytebuddy.build missing from ModulePackages class file attribute
 2.1.0-rc.1		2026-12-12T07:45:35Z	InvalidModuleDescriptorException: Package io.pjacoco.shaded.bytebuddy.build missing from ModulePackages class file attribute

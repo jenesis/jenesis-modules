@@ -11,3 +11,4 @@
 1.4.1		2026-07-05T05:06:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/beyondwin/fixthis-compose-sidekick/1.4.1/fixthis-compose-sidekick-1.4.1.jar returned status 404
 1.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/beyondwin/fixthis-compose-sidekick/1.5.0/fixthis-compose-sidekick-1.5.0.jar returned status 404
 1.6.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/beyondwin/fixthis-compose-sidekick/1.6.0/fixthis-compose-sidekick-1.6.0.jar returned status 404
+1.7.0		2026-12-19T08:03:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/beyondwin/fixthis-compose-sidekick/1.7.0/fixthis-compose-sidekick-1.7.0.jar returned status 404

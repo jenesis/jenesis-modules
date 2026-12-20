@@ -1,0 +1,4 @@
+1.0.1		2026-12-19T07:59:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/gitee/baiyuas/motherboard/1.0.1/motherboard-1.0.1.jar returned status 404
+1.0.2		2026-12-19T07:59:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/gitee/baiyuas/motherboard/1.0.2/motherboard-1.0.2.jar returned status 404
+1.0.3		2026-12-19T07:59:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/gitee/baiyuas/motherboard/1.0.3/motherboard-1.0.3.jar returned status 404
+1.0.4		2026-12-19T07:59:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/gitee/baiyuas/motherboard/1.0.4/motherboard-1.0.4.jar returned status 404

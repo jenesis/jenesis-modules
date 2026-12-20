@@ -2,3 +2,5 @@
 0.0.6	metadata	2026-11-28T07:03:59Z	
 0.0.7		2026-12-12T07:45:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/aughtone/normalize/phone-macosarm64/0.0.7/phone-macosarm64-0.0.7.jar returned status 404
 0.0.7	metadata	2026-12-12T07:45:12Z	
+0.0.8		2026-12-19T08:03:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/aughtone/normalize/phone-macosarm64/0.0.8/phone-macosarm64-0.0.8.jar returned status 404
+0.0.8	metadata	2026-12-19T08:03:10Z	
