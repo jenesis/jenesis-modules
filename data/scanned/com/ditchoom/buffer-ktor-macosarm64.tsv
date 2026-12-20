@@ -96,6 +96,8 @@
 6.31.5	metadata	2026-12-12T06:12:00Z	
 6.31.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-macosarm64/6.31.6/buffer-ktor-macosarm64-6.31.6.jar returned status 404
 6.31.6	metadata	2026-12-12T06:12:00Z	
+6.31.7		2026-12-19T06:22:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-macosarm64/6.31.7/buffer-ktor-macosarm64-6.31.7.jar returned status 404
+6.31.7	metadata	2026-12-19T06:22:33Z	
 6.6.0		2026-07-06T07:08:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-macosarm64/6.6.0/buffer-ktor-macosarm64-6.6.0.jar returned status 404
 6.6.0	metadata	2026-07-06T07:08:57Z	
 6.6.1		2026-07-06T18:28:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-macosarm64/6.6.1/buffer-ktor-macosarm64-6.6.1.jar returned status 404
@@ -127,3 +129,12 @@
 7.0.0-alpha02		2026-12-12T06:12:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-macosarm64/7.0.0-alpha02/buffer-ktor-macosarm64-7.0.0-alpha02.jar returned status 404
 7.0.0-alpha02	metadata	2026-12-12T06:12:00Z	
 7.0.0-alpha03			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-macosarm64/7.0.0-alpha03/buffer-ktor-macosarm64-7.0.0-alpha03.jar returned status 404
+7.0.0-alpha03	metadata	2026-12-19T06:22:33Z	
+7.0.0-alpha04		2026-12-19T06:22:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-macosarm64/7.0.0-alpha04/buffer-ktor-macosarm64-7.0.0-alpha04.jar returned status 404
+7.0.0-alpha04	metadata	2026-12-19T06:22:33Z	
+7.0.0-alpha05		2026-12-19T06:22:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-macosarm64/7.0.0-alpha05/buffer-ktor-macosarm64-7.0.0-alpha05.jar returned status 404
+7.0.0-alpha05	metadata	2026-12-19T06:22:33Z	
+7.0.0-alpha06		2026-12-19T06:22:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-macosarm64/7.0.0-alpha06/buffer-ktor-macosarm64-7.0.0-alpha06.jar returned status 404
+7.0.0-alpha06	metadata	2026-12-19T06:22:33Z	
+7.0.0-alpha07		2026-12-19T06:22:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-macosarm64/7.0.0-alpha07/buffer-ktor-macosarm64-7.0.0-alpha07.jar returned status 404
+7.0.0-alpha07	metadata	2026-12-19T06:22:33Z	

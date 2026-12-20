@@ -234,6 +234,8 @@
 6.31.5	metadata	2026-12-12T06:11:01Z	
 6.31.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-compression-macosx64/6.31.6/buffer-compression-macosx64-6.31.6.jar returned status 404
 6.31.6	metadata	2026-12-12T06:11:01Z	
+6.31.7		2026-12-19T06:21:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-compression-macosx64/6.31.7/buffer-compression-macosx64-6.31.7.jar returned status 404
+6.31.7	metadata	2026-12-19T06:21:55Z	
 6.4.0		2026-07-05T01:07:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-compression-macosx64/6.4.0/buffer-compression-macosx64-6.4.0.jar returned status 404
 6.4.0	metadata	2026-07-05T01:07:16Z	
 6.5.0		2026-07-05T23:04:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-compression-macosx64/6.5.0/buffer-compression-macosx64-6.5.0.jar returned status 404
@@ -271,3 +273,6 @@
 7.0.0-alpha02		2026-12-12T06:11:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-compression-macosx64/7.0.0-alpha02/buffer-compression-macosx64-7.0.0-alpha02.jar returned status 404
 7.0.0-alpha02	metadata	2026-12-12T06:11:01Z	
 7.0.0-alpha03			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-compression-macosx64/7.0.0-alpha03/buffer-compression-macosx64-7.0.0-alpha03.jar returned status 404
+7.0.0-alpha03	metadata	2026-12-19T06:21:55Z	
+7.0.0-alpha04		2026-12-19T06:21:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-compression-macosx64/7.0.0-alpha04/buffer-compression-macosx64-7.0.0-alpha04.jar returned status 404
+7.0.0-alpha04	metadata	2026-12-19T06:21:55Z	
