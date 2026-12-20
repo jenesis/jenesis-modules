@@ -2,3 +2,7 @@
 5.0.0-alpha04	metadata	2026-12-12T06:12:54Z	
 5.0.0-alpha05		2026-12-12T06:12:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/sans-io-testkit-iosarm64/5.0.0-alpha05/sans-io-testkit-iosarm64-5.0.0-alpha05.jar returned status 404
 5.0.0-alpha05	metadata	2026-12-12T06:12:54Z	
+5.0.0-alpha07		2026-12-19T06:23:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/sans-io-testkit-iosarm64/5.0.0-alpha07/sans-io-testkit-iosarm64-5.0.0-alpha07.jar returned status 404
+5.0.0-alpha07	metadata	2026-12-19T06:23:50Z	
+5.0.0-alpha08		2026-12-19T06:23:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/sans-io-testkit-iosarm64/5.0.0-alpha08/sans-io-testkit-iosarm64-5.0.0-alpha08.jar returned status 404
+5.0.0-alpha08	metadata	2026-12-19T06:23:50Z	
