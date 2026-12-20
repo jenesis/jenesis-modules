@@ -142,6 +142,7 @@
 23.8.0		2026-05-19T13:34:28Z	
 23.9.0		2026-06-23T14:43:11Z	
 24.0.0		2026-11-19T08:20:20Z	
+24.1.0		2026-12-19T06:58:44Z	
 3.0.0			IllegalArgumentException: End of central directory record not found in supplied tail buffer
 3.1.0			IllegalArgumentException: End of central directory record not found in supplied tail buffer
 3.1.1			IllegalArgumentException: End of central directory record not found in supplied tail buffer
