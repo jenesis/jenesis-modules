@@ -29,6 +29,7 @@
 1.0.126			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/mx/openpay/library-di/1.0.126/library-di-1.0.126.jar returned status 404
 1.0.127		2026-12-05T08:57:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/mx/openpay/library-di/1.0.127/library-di-1.0.127.jar returned status 404
 1.0.128		2026-12-12T08:28:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/mx/openpay/library-di/1.0.128/library-di-1.0.128.jar returned status 404
+1.0.129		2026-12-19T09:08:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/mx/openpay/library-di/1.0.129/library-di-1.0.129.jar returned status 404
 1.0.13			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/mx/openpay/library-di/1.0.13/library-di-1.0.13.jar returned status 404
 1.0.14			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/mx/openpay/library-di/1.0.14/library-di-1.0.14.jar returned status 404
 1.0.15			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/mx/openpay/library-di/1.0.15/library-di-1.0.15.jar returned status 404

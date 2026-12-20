@@ -1,2 +1,4 @@
 4.0.0		2026-12-05T08:58:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/nl/nl-portal/zaken/4.0.0/zaken-4.0.0.jar returned status 404
 4.0.0	plain	2026-12-05T08:58:59Z	
+4.0.1		2026-12-19T09:09:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/nl/nl-portal/zaken/4.0.1/zaken-4.0.1.jar returned status 404
+4.0.1	plain	2026-12-19T09:09:33Z	
