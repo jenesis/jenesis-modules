@@ -5577,4 +5577,5 @@ v1.5.0	named	com.affinidi.tdk	credential.verification.client	2025-05-20T15:54:08
 11.72.2	named	com.silanis.esl	tester	2026-12-10T03:30:03Z	2.21
 1.75.0	named	com.wingify.sdk	wingify-fme-java-sdk	2026-12-10T10:05:18Z	2.15.2
 1.75.0	named	com.vwo.sdk	vwo-fme-java-sdk	2026-12-10T10:15:01Z	2.15.2
+4.0.2	named	io.orangebeard	java-client	2026-12-15T13:20:32Z	2.22
 1.75.1	named	org.taxilang	taxi-lang-server-standalone	2026-12-16T16:30:33Z	2.17.2

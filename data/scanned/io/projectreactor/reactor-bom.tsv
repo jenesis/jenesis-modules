@@ -118,6 +118,7 @@
 2025.0.0-M7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/projectreactor/reactor-bom/2025.0.0-M7/reactor-bom-2025.0.0-M7.jar returned status 404
 2025.0.0-RC1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/projectreactor/reactor-bom/2025.0.0-RC1/reactor-bom-2025.0.0-RC1.jar returned status 404
 2025.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/projectreactor/reactor-bom/2025.0.1/reactor-bom-2025.0.1.jar returned status 404
+2025.0.10		2026-12-19T08:58:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/projectreactor/reactor-bom/2025.0.10/reactor-bom-2025.0.10.jar returned status 404
 2025.0.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/projectreactor/reactor-bom/2025.0.2/reactor-bom-2025.0.2.jar returned status 404
 2025.0.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/projectreactor/reactor-bom/2025.0.3/reactor-bom-2025.0.3.jar returned status 404
 2025.0.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/projectreactor/reactor-bom/2025.0.4/reactor-bom-2025.0.4.jar returned status 404
@@ -130,6 +131,7 @@
 2026.0.0-M1		2026-08-20T08:15:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/projectreactor/reactor-bom/2026.0.0-M1/reactor-bom-2026.0.0-M1.jar returned status 404
 2026.0.0-M2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/projectreactor/reactor-bom/2026.0.0-M2/reactor-bom-2026.0.0-M2.jar returned status 404
 2026.0.0-RC1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/projectreactor/reactor-bom/2026.0.0-RC1/reactor-bom-2026.0.0-RC1.jar returned status 404
+2026.0.1		2026-12-19T08:58:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/projectreactor/reactor-bom/2026.0.1/reactor-bom-2026.0.1.jar returned status 404
 Aluminium-RELEASE		2017-02-22T09:05:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/projectreactor/reactor-bom/Aluminium-RELEASE/reactor-bom-Aluminium-RELEASE.jar returned status 404
 Aluminium-SR1		2017-02-22T10:17:29Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/projectreactor/reactor-bom/Aluminium-SR1/reactor-bom-Aluminium-SR1.jar returned status 404
 Aluminium-SR2		2017-04-04T11:26:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/projectreactor/reactor-bom/Aluminium-SR2/reactor-bom-Aluminium-SR2.jar returned status 404

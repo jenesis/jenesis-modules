@@ -265,3 +265,4 @@
 5.2.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/micronaut-core-bom/5.2.9/micronaut-core-bom-5.2.9.jar returned status 404
 5.3.0		2026-12-05T08:41:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/micronaut-core-bom/5.3.0/micronaut-core-bom-5.3.0.jar returned status 404
 5.3.1		2026-12-12T08:15:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/micronaut-core-bom/5.3.1/micronaut-core-bom-5.3.1.jar returned status 404
+5.3.2		2026-12-19T08:56:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/micronaut-core-bom/5.3.2/micronaut-core-bom-5.3.2.jar returned status 404

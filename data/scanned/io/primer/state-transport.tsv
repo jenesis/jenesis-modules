@@ -9,6 +9,8 @@
 2.53.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/primer/state-transport/2.53.1/state-transport-2.53.1.jar returned status 404
 2.54.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/primer/state-transport/2.54.0/state-transport-2.54.0.jar returned status 404
 2.55.0		2026-12-12T08:17:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/primer/state-transport/2.55.0/state-transport-2.55.0.jar returned status 404
+2.55.1		2026-12-19T08:58:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/primer/state-transport/2.55.1/state-transport-2.55.1.jar returned status 404
+3.0.0-beta.10		2026-12-19T08:58:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/primer/state-transport/3.0.0-beta.10/state-transport-3.0.0-beta.10.jar returned status 404
 3.0.0-beta.3		2026-06-25T13:13:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/primer/state-transport/3.0.0-beta.3/state-transport-3.0.0-beta.3.jar returned status 404
 3.0.0-beta.4		2026-07-03T10:23:44Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/primer/state-transport/3.0.0-beta.4/state-transport-3.0.0-beta.4.jar returned status 404
 3.0.0-beta.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/primer/state-transport/3.0.0-beta.5/state-transport-3.0.0-beta.5.jar returned status 404

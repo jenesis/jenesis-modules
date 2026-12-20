@@ -2,5 +2,7 @@
 0.10.0	metadata	2026-11-05T16:22:27Z	
 0.11.0		2026-11-28T07:31:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/opentelemetry/kotlin/exporters-json-iosarm64/0.11.0/exporters-json-iosarm64-0.11.0.jar returned status 404
 0.11.0	metadata	2026-11-28T07:31:35Z	
+0.12.0		2026-12-19T08:57:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/opentelemetry/kotlin/exporters-json-iosarm64/0.12.0/exporters-json-iosarm64-0.12.0.jar returned status 404
+0.12.0	metadata	2026-12-19T08:57:27Z	
 0.9.0		2026-10-09T15:21:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/opentelemetry/kotlin/exporters-json-iosarm64/0.9.0/exporters-json-iosarm64-0.9.0.jar returned status 404
 0.9.0	metadata	2026-10-09T15:21:11Z	

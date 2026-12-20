@@ -658,3 +658,4 @@
 2.18.13	named	com.fasterxml.jackson.datatype	jackson-datatype-jdk8	2026-12-13T00:10:09Z	2.18.13
 2.21.10	named	com.fasterxml.jackson.datatype	jackson-datatype-jdk8	2026-12-13T02:50:52Z	2.21.10
 2.23.1	named	com.fasterxml.jackson.datatype	jackson-datatype-jdk8	2026-12-13T04:10:50Z	2.23.1
+1.56.0	named	io.openlineage	spark-extension-interfaces	2026-12-15T09:24:57Z	2.23.0

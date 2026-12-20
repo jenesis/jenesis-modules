@@ -40,3 +40,4 @@
 6.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/kafka/micronaut-kafka-bom/6.2.0/micronaut-kafka-bom-6.2.0.jar returned status 404
 6.3.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/kafka/micronaut-kafka-bom/6.3.0/micronaut-kafka-bom-6.3.0.jar returned status 404
 6.3.1		2026-11-19T10:10:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/kafka/micronaut-kafka-bom/6.3.1/micronaut-kafka-bom-6.3.1.jar returned status 404
+6.3.2		2026-12-19T08:56:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/kafka/micronaut-kafka-bom/6.3.2/micronaut-kafka-bom-6.3.2.jar returned status 404
