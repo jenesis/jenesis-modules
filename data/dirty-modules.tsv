@@ -3149,3 +3149,12 @@ io.ktor.client.gson
 io.ktor.client.engine.defaults
 io.ktor.client.encoding
 io.ktor.client.core
+io.ktor.client.content.negotiation
+io.ktor.client.cio
+io.ktor.client.call.id
+io.ktor.client.bom.remover
+io.ktor.client.auth
+io.ktor.client.apache5
+io.ktor.client.apache
+io.ktor.client.android
+io.ktor.call.id

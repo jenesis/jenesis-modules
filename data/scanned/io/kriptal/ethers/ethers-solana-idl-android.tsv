@@ -1,3 +1,4 @@
 2.2.0		2026-11-23T12:45:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/kriptal/ethers/ethers-solana-idl-android/2.2.0/ethers-solana-idl-android-2.2.0.jar returned status 404
 2.3.0		2026-11-28T07:21:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/kriptal/ethers/ethers-solana-idl-android/2.3.0/ethers-solana-idl-android-2.3.0.jar returned status 404
 2.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/kriptal/ethers/ethers-solana-idl-android/2.4.0/ethers-solana-idl-android-2.4.0.jar returned status 404
+2.5.0		2026-12-19T08:44:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/kriptal/ethers/ethers-solana-idl-android/2.5.0/ethers-solana-idl-android-2.5.0.jar returned status 404
