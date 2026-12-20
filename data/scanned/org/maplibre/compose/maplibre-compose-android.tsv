@@ -12,3 +12,4 @@
 0.19.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/maplibre/compose/maplibre-compose-android/0.19.0/maplibre-compose-android-0.19.0.jar returned status 404
 0.20.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/maplibre/compose/maplibre-compose-android/0.20.0/maplibre-compose-android-0.20.0.jar returned status 404
 0.21.0		2026-12-05T09:41:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/maplibre/compose/maplibre-compose-android/0.21.0/maplibre-compose-android-0.21.0.jar returned status 404
+0.22.0		2026-12-19T09:47:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/maplibre/compose/maplibre-compose-android/0.22.0/maplibre-compose-android-0.22.0.jar returned status 404

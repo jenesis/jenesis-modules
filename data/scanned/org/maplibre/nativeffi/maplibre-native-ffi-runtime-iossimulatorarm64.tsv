@@ -5,3 +5,8 @@
 0.202612.2		2026-12-05T09:42:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/maplibre/nativeffi/maplibre-native-ffi-runtime-iossimulatorarm64/0.202612.2/maplibre-native-ffi-runtime-iossimulatorarm64-0.202612.2.jar returned status 404
 0.202612.2	metadata	2026-12-05T09:42:30Z	
 0.202612.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/maplibre/nativeffi/maplibre-native-ffi-runtime-iossimulatorarm64/0.202612.3/maplibre-native-ffi-runtime-iossimulatorarm64-0.202612.3.jar returned status 404
+0.202612.3	metadata	2026-12-19T09:48:21Z	
+0.202612.4		2026-12-19T09:48:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/maplibre/nativeffi/maplibre-native-ffi-runtime-iossimulatorarm64/0.202612.4/maplibre-native-ffi-runtime-iossimulatorarm64-0.202612.4.jar returned status 404
+0.202612.4	metadata	2026-12-19T09:48:22Z	
+0.202612.5		2026-12-19T09:48:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/maplibre/nativeffi/maplibre-native-ffi-runtime-iossimulatorarm64/0.202612.5/maplibre-native-ffi-runtime-iossimulatorarm64-0.202612.5.jar returned status 404
+0.202612.5	metadata	2026-12-19T09:48:22Z	

@@ -5,3 +5,4 @@
 0.19.0			
 0.20.0			
 0.21.0		2026-12-05T09:41:50Z	
+0.22.0		2026-12-19T09:47:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/maplibre/compose/location-runtime-hms/0.22.0/location-runtime-hms-0.22.0.jar returned status 404

@@ -1,3 +1,4 @@
 0.8.0		2026-12-12T09:06:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/meshtastic/sdk-firmware-update-js/0.8.0/sdk-firmware-update-js-0.8.0.jar returned status 404
 0.9.0		2026-12-12T09:06:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/meshtastic/sdk-firmware-update-js/0.9.0/sdk-firmware-update-js-0.9.0.jar returned status 404
 0.9.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/meshtastic/sdk-firmware-update-js/0.9.1/sdk-firmware-update-js-0.9.1.jar returned status 404
+0.9.2		2026-12-19T09:49:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/meshtastic/sdk-firmware-update-js/0.9.2/sdk-firmware-update-js-0.9.2.jar returned status 404
