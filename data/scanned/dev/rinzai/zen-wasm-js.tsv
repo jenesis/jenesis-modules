@@ -1,2 +1,16 @@
 0.18.0		2026-11-15T06:54:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-wasm-js/0.18.0/zen-wasm-js-0.18.0.jar returned status 404
 0.19.0		2026-11-19T09:01:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-wasm-js/0.19.0/zen-wasm-js-0.19.0.jar returned status 404
+0.20.0		2026-12-19T07:29:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-wasm-js/0.20.0/zen-wasm-js-0.20.0.jar returned status 404
+0.20.1		2026-12-19T07:29:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-wasm-js/0.20.1/zen-wasm-js-0.20.1.jar returned status 404
+0.21.0		2026-12-19T07:29:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-wasm-js/0.21.0/zen-wasm-js-0.21.0.jar returned status 404
+0.21.1		2026-12-19T07:29:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-wasm-js/0.21.1/zen-wasm-js-0.21.1.jar returned status 404
+0.21.2		2026-12-19T07:29:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-wasm-js/0.21.2/zen-wasm-js-0.21.2.jar returned status 404
+0.21.3		2026-12-19T07:29:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-wasm-js/0.21.3/zen-wasm-js-0.21.3.jar returned status 404
+0.21.4		2026-12-19T07:29:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-wasm-js/0.21.4/zen-wasm-js-0.21.4.jar returned status 404
+0.21.5		2026-12-19T07:29:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-wasm-js/0.21.5/zen-wasm-js-0.21.5.jar returned status 404
+0.22.0		2026-12-19T07:29:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-wasm-js/0.22.0/zen-wasm-js-0.22.0.jar returned status 404
+0.23.0		2026-12-19T07:29:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-wasm-js/0.23.0/zen-wasm-js-0.23.0.jar returned status 404
+0.24.0		2026-12-19T07:29:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-wasm-js/0.24.0/zen-wasm-js-0.24.0.jar returned status 404
+0.24.1		2026-12-19T07:29:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-wasm-js/0.24.1/zen-wasm-js-0.24.1.jar returned status 404
+0.25.0		2026-12-19T07:29:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-wasm-js/0.25.0/zen-wasm-js-0.25.0.jar returned status 404
+0.25.1		2026-12-19T07:29:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-wasm-js/0.25.1/zen-wasm-js-0.25.1.jar returned status 404

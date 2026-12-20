@@ -29,3 +29,4 @@
 5.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/testify/testify-compose/5.0.1/testify-compose-5.0.1.jar returned status 404
 5.0.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/testify/testify-compose/5.0.2/testify-compose-5.0.2.jar returned status 404
 6.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/testify/testify-compose/6.0.0/testify-compose-6.0.0.jar returned status 404
+7.0.0		2026-12-19T07:29:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/testify/testify-compose/7.0.0/testify-compose-7.0.0.jar returned status 404

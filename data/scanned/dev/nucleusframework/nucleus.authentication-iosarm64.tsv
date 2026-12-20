@@ -42,5 +42,11 @@
 3.0.5	metadata	2026-12-12T07:21:51Z	
 3.0.6		2026-12-12T07:21:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/nucleus.authentication-iosarm64/3.0.6/nucleus.authentication-iosarm64-3.0.6.jar returned status 404
 3.0.6	metadata	2026-12-12T07:21:51Z	
+3.0.7		2026-12-19T07:28:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/nucleus.authentication-iosarm64/3.0.7/nucleus.authentication-iosarm64-3.0.7.jar returned status 404
+3.0.7	metadata	2026-12-19T07:28:01Z	
+3.0.8		2026-12-19T07:28:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/nucleus.authentication-iosarm64/3.0.8/nucleus.authentication-iosarm64-3.0.8.jar returned status 404
+3.0.8	metadata	2026-12-19T07:28:01Z	
+3.0.9		2026-12-19T07:28:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/nucleus.authentication-iosarm64/3.0.9/nucleus.authentication-iosarm64-3.0.9.jar returned status 404
+3.0.9	metadata	2026-12-19T07:28:01Z	
 3.1.0-dev-202612111349		2026-12-12T07:21:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/nucleusframework/nucleus.authentication-iosarm64/3.1.0-dev-202612111349/nucleus.authentication-iosarm64-3.1.0-dev-202612111349.jar returned status 404
 3.1.0-dev-202612111349	metadata	2026-12-12T07:21:51Z	

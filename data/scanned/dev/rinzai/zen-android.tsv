@@ -1,2 +1,16 @@
 0.18.0		2026-11-15T06:54:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-android/0.18.0/zen-android-0.18.0.jar returned status 404
 0.19.0		2026-11-19T09:01:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-android/0.19.0/zen-android-0.19.0.jar returned status 404
+0.20.0		2026-12-19T07:28:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-android/0.20.0/zen-android-0.20.0.jar returned status 404
+0.20.1		2026-12-19T07:28:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-android/0.20.1/zen-android-0.20.1.jar returned status 404
+0.21.0		2026-12-19T07:28:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-android/0.21.0/zen-android-0.21.0.jar returned status 404
+0.21.1		2026-12-19T07:28:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-android/0.21.1/zen-android-0.21.1.jar returned status 404
+0.21.2		2026-12-19T07:28:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-android/0.21.2/zen-android-0.21.2.jar returned status 404
+0.21.3		2026-12-19T07:28:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-android/0.21.3/zen-android-0.21.3.jar returned status 404
+0.21.4		2026-12-19T07:28:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-android/0.21.4/zen-android-0.21.4.jar returned status 404
+0.21.5		2026-12-19T07:28:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-android/0.21.5/zen-android-0.21.5.jar returned status 404
+0.22.0		2026-12-19T07:28:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-android/0.22.0/zen-android-0.22.0.jar returned status 404
+0.23.0		2026-12-19T07:28:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-android/0.23.0/zen-android-0.23.0.jar returned status 404
+0.24.0		2026-12-19T07:29:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-android/0.24.0/zen-android-0.24.0.jar returned status 404
+0.24.1		2026-12-19T07:29:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-android/0.24.1/zen-android-0.24.1.jar returned status 404
+0.25.0		2026-12-19T07:29:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-android/0.25.0/zen-android-0.25.0.jar returned status 404
+0.25.1		2026-12-19T07:29:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/rinzai/zen-android/0.25.1/zen-android-0.25.1.jar returned status 404
