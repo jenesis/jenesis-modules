@@ -1055,3 +1055,4 @@ RELEASE113	named	org.netbeans.external	asm-7.2	2020-02-21T16:30:24Z	7.2.0
 0.17.0-jr.1	named	io.github.jarrunner.teavm	teavm-relocated-libs-asm	2026-12-04T12:10:03Z	9.10.1
 0.17.1	named	org.teavm	teavm-relocated-libs-asm	2026-12-04T18:00:20Z	9.10.1
 0.18.1	named	org.ngengine	mokavm-relocated-libs-asm	2026-12-10T11:54:42Z	9.10.1
+1.20.0	named	org.virtuslab.scala-cli	cliBootstrapped	2026-12-16T11:25:24Z	9.11.1

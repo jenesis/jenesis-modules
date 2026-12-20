@@ -18,3 +18,5 @@
 0.7.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/unifiedpush/android/distributor-ui/0.7.4/distributor-ui-0.7.4.jar returned status 404
 0.7.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/unifiedpush/android/distributor-ui/0.7.5/distributor-ui-0.7.5.jar returned status 404
 0.7.6		2026-08-26T13:10:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/unifiedpush/android/distributor-ui/0.7.6/distributor-ui-0.7.6.jar returned status 404
+0.8.0		2026-12-19T10:06:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/unifiedpush/android/distributor-ui/0.8.0/distributor-ui-0.8.0.jar returned status 404
+0.8.1		2026-12-19T10:06:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/unifiedpush/android/distributor-ui/0.8.1/distributor-ui-0.8.1.jar returned status 404

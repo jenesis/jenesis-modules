@@ -102,3 +102,4 @@
 28.0.1.11-bravura-11	named	io.github.martinhickson	wildfly-cli	2026-12-10T06:11:20Z	2.0.16
 28.0.1.12-bravura-12	named	io.github.martinhickson	wildfly-cli	2026-12-11T06:35:05Z	2.0.16
 28.0.1.14-bravura-14	named	io.github.martinhickson	wildfly-cli	2026-12-11T19:41:08Z	2.0.16
+35.0.0.Beta5	named	org.wildfly.core	wildfly-cli	2026-12-15T12:25:22Z	2.0.20
