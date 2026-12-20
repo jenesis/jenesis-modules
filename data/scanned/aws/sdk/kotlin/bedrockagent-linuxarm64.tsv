@@ -17,3 +17,8 @@
 1.9.55		2026-12-12T05:16:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/bedrockagent-linuxarm64/1.9.55/bedrockagent-linuxarm64-1.9.55.jar returned status 404
 1.9.56		2026-12-12T05:16:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/bedrockagent-linuxarm64/1.9.56/bedrockagent-linuxarm64-1.9.56.jar returned status 404
 1.9.57		2026-12-12T05:16:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/bedrockagent-linuxarm64/1.9.57/bedrockagent-linuxarm64-1.9.57.jar returned status 404
+1.9.58		2026-12-19T05:15:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/bedrockagent-linuxarm64/1.9.58/bedrockagent-linuxarm64-1.9.58.jar returned status 404
+1.9.59		2026-12-19T05:15:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/bedrockagent-linuxarm64/1.9.59/bedrockagent-linuxarm64-1.9.59.jar returned status 404
+1.9.60		2026-12-19T05:15:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/bedrockagent-linuxarm64/1.9.60/bedrockagent-linuxarm64-1.9.60.jar returned status 404
+1.9.61		2026-12-19T05:15:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/bedrockagent-linuxarm64/1.9.61/bedrockagent-linuxarm64-1.9.61.jar returned status 404
+1.9.62		2026-12-19T05:15:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/bedrockagent-linuxarm64/1.9.62/bedrockagent-linuxarm64-1.9.62.jar returned status 404
