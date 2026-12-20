@@ -14,6 +14,16 @@
 4.0.0	metadata	2026-06-06T12:32:39Z	
 4.0.1		2026-07-04T12:37:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-storeflow-iossimulatorarm64/4.0.1/worker-storeflow-iossimulatorarm64-4.0.1.jar returned status 404
 4.0.1	metadata	2026-07-04T12:37:48Z	
+4.0.10		2026-12-19T08:15:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-storeflow-iossimulatorarm64/4.0.10/worker-storeflow-iossimulatorarm64-4.0.10.jar returned status 404
+4.0.10	metadata	2026-12-19T08:15:20Z	
+4.0.11		2026-12-19T08:15:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-storeflow-iossimulatorarm64/4.0.11/worker-storeflow-iossimulatorarm64-4.0.11.jar returned status 404
+4.0.11	metadata	2026-12-19T08:15:20Z	
+4.0.12		2026-12-19T08:15:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-storeflow-iossimulatorarm64/4.0.12/worker-storeflow-iossimulatorarm64-4.0.12.jar returned status 404
+4.0.12	metadata	2026-12-19T08:15:20Z	
+4.0.13		2026-12-19T08:15:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-storeflow-iossimulatorarm64/4.0.13/worker-storeflow-iossimulatorarm64-4.0.13.jar returned status 404
+4.0.13	metadata	2026-12-19T08:15:20Z	
+4.0.14		2026-12-19T08:15:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-storeflow-iossimulatorarm64/4.0.14/worker-storeflow-iossimulatorarm64-4.0.14.jar returned status 404
+4.0.14	metadata	2026-12-19T08:15:20Z	
 4.0.2		2026-07-04T13:07:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-storeflow-iossimulatorarm64/4.0.2/worker-storeflow-iossimulatorarm64-4.0.2.jar returned status 404
 4.0.2	metadata	2026-07-04T13:07:27Z	
 4.0.3		2026-07-04T17:17:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-storeflow-iossimulatorarm64/4.0.3/worker-storeflow-iossimulatorarm64-4.0.3.jar returned status 404
@@ -28,3 +38,5 @@
 4.0.7	metadata	2026-09-17T11:21:25Z	
 4.0.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-storeflow-iossimulatorarm64/4.0.8/worker-storeflow-iossimulatorarm64-4.0.8.jar returned status 404
 4.0.8	metadata	2026-11-05T08:20:50Z	
+4.0.9		2026-12-19T08:15:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-storeflow-iossimulatorarm64/4.0.9/worker-storeflow-iossimulatorarm64-4.0.9.jar returned status 404
+4.0.9	metadata	2026-12-19T08:15:21Z	

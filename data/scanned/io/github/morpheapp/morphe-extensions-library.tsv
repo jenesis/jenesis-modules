@@ -3,3 +3,4 @@
 2.4.1		2026-12-12T07:58:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/morpheapp/morphe-extensions-library/2.4.1/morphe-extensions-library-2.4.1.jar returned status 404
 2.5.0-dev.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/morpheapp/morphe-extensions-library/2.5.0-dev.1/morphe-extensions-library-2.5.0-dev.1.jar returned status 404
 2.5.0-dev.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/morpheapp/morphe-extensions-library/2.5.0-dev.2/morphe-extensions-library-2.5.0-dev.2.jar returned status 404
+2.5.0-dev.3		2026-12-19T08:15:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/morpheapp/morphe-extensions-library/2.5.0-dev.3/morphe-extensions-library-2.5.0-dev.3.jar returned status 404

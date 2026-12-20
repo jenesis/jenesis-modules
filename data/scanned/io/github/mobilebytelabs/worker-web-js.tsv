@@ -9,6 +9,10 @@
 3.1.2		2026-06-01T16:10:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-web-js/3.1.2/worker-web-js-3.1.2.jar returned status 404
 4.0.0		2026-06-06T12:35:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-web-js/4.0.0/worker-web-js-4.0.0.jar returned status 404
 4.0.1		2026-07-04T12:38:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-web-js/4.0.1/worker-web-js-4.0.1.jar returned status 404
+4.0.11		2026-12-19T08:15:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-web-js/4.0.11/worker-web-js-4.0.11.jar returned status 404
+4.0.12		2026-12-19T08:15:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-web-js/4.0.12/worker-web-js-4.0.12.jar returned status 404
+4.0.13		2026-12-19T08:15:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-web-js/4.0.13/worker-web-js-4.0.13.jar returned status 404
+4.0.14		2026-12-19T08:15:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-web-js/4.0.14/worker-web-js-4.0.14.jar returned status 404
 4.0.2		2026-07-04T13:09:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-web-js/4.0.2/worker-web-js-4.0.2.jar returned status 404
 4.0.3		2026-07-04T17:21:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-web-js/4.0.3/worker-web-js-4.0.3.jar returned status 404
 4.0.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-web-js/4.0.4/worker-web-js-4.0.4.jar returned status 404
@@ -16,3 +20,4 @@
 4.0.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-web-js/4.0.6/worker-web-js-4.0.6.jar returned status 404
 4.0.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-web-js/4.0.7/worker-web-js-4.0.7.jar returned status 404
 4.0.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-web-js/4.0.8/worker-web-js-4.0.8.jar returned status 404
+4.0.9		2026-12-19T08:15:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-web-js/4.0.9/worker-web-js-4.0.9.jar returned status 404

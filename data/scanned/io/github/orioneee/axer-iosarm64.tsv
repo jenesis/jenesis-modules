@@ -146,5 +146,13 @@
 1.2.6	metadata	2026-02-22T18:15:06Z	
 1.2.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/orioneee/axer-iosarm64/1.2.9/axer-iosarm64-1.2.9.jar returned status 404
 1.2.9	metadata	2026-03-30T22:42:19Z	
+2.0.0-beta02		2026-12-19T08:17:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/orioneee/axer-iosarm64/2.0.0-beta02/axer-iosarm64-2.0.0-beta02.jar returned status 404
+2.0.0-beta02	metadata	2026-12-19T08:17:58Z	
+2.0.0-beta03		2026-12-19T08:17:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/orioneee/axer-iosarm64/2.0.0-beta03/axer-iosarm64-2.0.0-beta03.jar returned status 404
+2.0.0-beta03	metadata	2026-12-19T08:17:58Z	
+2.0.0-beta08		2026-12-19T08:17:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/orioneee/axer-iosarm64/2.0.0-beta08/axer-iosarm64-2.0.0-beta08.jar returned status 404
+2.0.0-beta08	metadata	2026-12-19T08:17:59Z	
+2.0.0-beta09		2026-12-19T08:17:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/orioneee/axer-iosarm64/2.0.0-beta09/axer-iosarm64-2.0.0-beta09.jar returned status 404
+2.0.0-beta09	metadata	2026-12-19T08:17:59Z	
 main			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/orioneee/axer-iosarm64/main/axer-iosarm64-main.jar returned status 404
 main	metadata	2025-07-03T10:01:11Z	

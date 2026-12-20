@@ -4,3 +4,5 @@
 0.2.0	metadata	2026-12-05T08:27:06Z	
 0.2.1		2026-12-12T07:58:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/omkardharmesh/liquidsilicon-iossimulatorarm64/0.2.1/liquidsilicon-iossimulatorarm64-0.2.1.jar returned status 404
 0.2.1	metadata	2026-12-12T07:58:46Z	
+0.2.2		2026-12-19T08:17:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/omkardharmesh/liquidsilicon-iossimulatorarm64/0.2.2/liquidsilicon-iossimulatorarm64-0.2.2.jar returned status 404
+0.2.2	metadata	2026-12-19T08:17:49Z	
