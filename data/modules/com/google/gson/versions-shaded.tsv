@@ -7681,3 +7681,6 @@
 1.14.0	named	com.aliyun	winnexo20260512	2026-12-11T17:30:57Z	2.11.0
 3.8.0	named	com.aliyun	cas20200407	2026-12-11T17:34:44Z	2.11.0
 2.10.0	named	com.aliyun	hbr20170908	2026-12-11T17:34:44Z	2.11.0
+3.40.2.1	named	io.quarkus	quarkus-grpc-protoc-plugin	2026-12-14T23:25:06Z	2.10
+3.33.5.1	named	io.quarkus	quarkus-grpc-protoc-plugin	2026-12-14T23:45:58Z	2.10
+4.0.2.1	named	io.quarkus	quarkus-grpc-protoc-plugin	2026-12-15T19:20:10Z	2.10

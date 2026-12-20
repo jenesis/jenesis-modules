@@ -398,3 +398,5 @@
 11.0.30	named	org.apache.tomcat	tomcat-annotations-api	2026-12-03T00:26:02Z	3.0
 10.1.63	named	org.apache.tomcat	tomcat-annotations-api	2026-12-04T15:01:30Z	2.1
 1.2.2	named	org.eclipse.hawkbit	hawkbit-repository-jpa-init	2026-12-14T12:25:15Z	3.0.0
+3.40.2.1	named	io.quarkus	quarkus-grpc-cli	2026-12-14T23:25:07Z	3.0.0
+3.33.5.1	named	io.quarkus	quarkus-grpc-cli	2026-12-14T23:45:58Z	3.0.0
