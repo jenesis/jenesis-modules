@@ -1140,3 +1140,4 @@
 0.21.7	named	org.opendaylight.aaa	aaa-cli-jar	2026-12-07T10:16:09Z	33.6.0-jre
 1.30.0	named	org.apache.calcite.avatica	avatica-tck	2026-12-08T01:47:47Z	33.4.8-jre
 0.1.0-beta.2	named	io.github.rroyoo.mockjdbc	mockjdbc-wiremock	2026-12-11T06:04:59Z	33.5.0-jre
+9.0.0	named	org.openmicroscopy	bioformats_package	2026-12-14T14:50:18Z	33.7.2-jre

@@ -2068,3 +2068,5 @@
 2.18.13	named	com.fasterxml.jackson.dataformat	jackson-dataformat-yaml	2026-12-13T00:06:19Z	2.18.13
 2.21.10	named	com.fasterxml.jackson.dataformat	jackson-dataformat-yaml	2026-12-13T02:44:58Z	2.21.10
 2.23.1	named	com.fasterxml.jackson.dataformat	jackson-dataformat-yaml	2026-12-13T04:06:11Z	2.23.1
+6.2.1-s_2.13	named	org.neo4j.connectors	spark-ingest	2026-12-14T09:36:38Z	2.23.0
+6.3.0-s_2.13	named	org.neo4j.connectors	spark-ingest	2026-12-17T17:04:28Z	2.23.1

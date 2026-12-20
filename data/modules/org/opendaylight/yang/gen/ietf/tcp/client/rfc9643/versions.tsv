@@ -34,3 +34,6 @@
 3.0.1	automatic	org.opendaylight.ietf.model	rfc9643-ietf-tcp-client	2026-09-16T20:38:45Z	
 14.0.23	automatic	org.opendaylight.mdsal.binding.model.ietf	rfc9643-ietf-tcp-client	2026-12-02T10:13:08Z	
 1.0.7	automatic	org.opendaylight.ietf.model	rfc9643-ietf-tcp-client	2026-12-09T09:33:18Z	
+2.0.7	automatic	org.opendaylight.ietf.model	rfc9643-ietf-tcp-client	2026-12-15T08:42:53Z	
+3.1.0	automatic	org.opendaylight.ietf.model	rfc9643-ietf-tcp-client	2026-12-16T16:52:01Z	
+3.1.1	automatic	org.opendaylight.ietf.model	rfc9643-ietf-tcp-client	2026-12-17T00:33:25Z	

@@ -7603,3 +7603,5 @@ v0.0.22	named	com.grafana	grafana-foundation-sdk	2026-10-29T15:09:56Z	2.19.1
 2.18.13	named	com.fasterxml.jackson.core	jackson-core	2026-12-12T23:35:23Z	2.18.13
 2.21.10	named	com.fasterxml.jackson.core	jackson-core	2026-12-13T01:05:41Z	2.21.10
 2.23.1	named	com.fasterxml.jackson.core	jackson-core	2026-12-13T03:25:19Z	2.23.1
+2.2.3	named	org.operaton.spin	operaton-spin-dataformat-all	2026-12-18T10:40:18Z	2.22.4
+2.3.0-M1	named	org.operaton.spin	operaton-spin-dataformat-all	2026-12-18T15:23:14Z	2.23.1

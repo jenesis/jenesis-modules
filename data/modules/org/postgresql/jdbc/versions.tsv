@@ -158,3 +158,5 @@
 2.5.1	named	com.guicedee.modules.services	postgresql	2026-11-08T19:04:47Z	2.5.1
 42.7.15	automatic	org.postgresql	postgresql	2026-11-23T14:11:07Z	
 42.7.15.1	automatic	com.enterprisedb	edb-pge-jdbc	2026-12-10T15:59:54Z	
+42.2.30	automatic	org.postgresql	postgresql	2026-12-14T12:55:11Z	
+42.5.7	automatic	org.postgresql	postgresql	2026-12-14T13:10:36Z	

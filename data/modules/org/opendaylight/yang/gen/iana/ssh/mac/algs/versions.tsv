@@ -34,3 +34,6 @@
 3.0.1	automatic	org.opendaylight.ietf.model	iana-ssh-mac-algs	2026-09-16T20:39:36Z	
 14.0.23	automatic	org.opendaylight.mdsal.binding.model.iana	iana-ssh-mac-algs	2026-12-02T10:13:01Z	
 1.0.7	automatic	org.opendaylight.ietf.model	iana-ssh-mac-algs	2026-12-09T09:33:39Z	
+2.0.7	automatic	org.opendaylight.ietf.model	iana-ssh-mac-algs	2026-12-15T08:43:14Z	
+3.1.0	automatic	org.opendaylight.ietf.model	iana-ssh-mac-algs	2026-12-16T16:52:23Z	
+3.1.1	automatic	org.opendaylight.ietf.model	iana-ssh-mac-algs	2026-12-17T00:33:47Z	

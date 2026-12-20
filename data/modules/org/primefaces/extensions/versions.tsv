@@ -309,3 +309,9 @@
 13.0.22	automatic	org.primefaces.extensions	resources-monacoeditor	2026-12-04T12:59:47Z	
 13.0.23	automatic	org.primefaces.extensions	primefaces-extensions	2026-12-07T22:05:11Z	
 13.0.23	automatic	org.primefaces.extensions	resources-monacoeditor	2026-12-07T22:05:11Z	
+16.0.5	automatic	org.primefaces.extensions	primefaces-extensions-selenium-components	2026-12-15T13:24:57Z	
+16.0.5	automatic	org.primefaces.extensions	primefaces-extensions	2026-12-15T13:24:58Z	
+16.0.5	automatic	org.primefaces.extensions	resources-monacoeditor	2026-12-15T13:24:58Z	
+17.0.0-M2	automatic	org.primefaces.extensions	primefaces-extensions	2026-12-15T13:40:23Z	
+17.0.0-M2	automatic	org.primefaces.extensions	primefaces-extensions-selenium-components	2026-12-15T13:40:23Z	
+17.0.0-M2	automatic	org.primefaces.extensions	resources-monacoeditor	2026-12-15T13:40:23Z	
