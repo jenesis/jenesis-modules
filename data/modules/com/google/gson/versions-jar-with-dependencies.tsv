@@ -42797,3 +42797,4 @@
 0.6.168-non-fastjson.1	named	com.aliyun.openservices	aliyun-log	2026-12-07T08:00:30Z	2.13.2
 0.3.32	named	com.aliyun.openservices	aliyun-log-producer	2026-12-07T08:40:26Z	2.13.2
 0.1.32	named	com.aliyun.openservices	aliyun-log-logback-appender	2026-12-08T04:05:11Z	2.13.2
+1.5.1-filter	named	com.aliyun.dts	dts-new-subscribe-sdk	2026-12-18T03:34:36Z	2.8.6

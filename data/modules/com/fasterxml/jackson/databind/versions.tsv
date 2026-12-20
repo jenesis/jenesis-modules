@@ -4665,3 +4665,4 @@ master-rc-daily	named	io.streamnative	pulsar-client-2x-shaded	2023-02-08T12:24:5
 2.1.18	named	com.icegreen	greenmail-standalone	2026-12-13T13:16:44Z	2.23.0
 3.3.0	named	com.debugbundle	debugbundle-java-agent	2026-12-13T18:03:11Z	2.19.0
 3.3.1	named	com.debugbundle	debugbundle-java-agent	2026-12-14T13:49:51Z	2.19.0
+1.5.0	named	com.amazonaws	aws-lambda-java-serialization	2026-12-18T11:19:14Z	2.18.9

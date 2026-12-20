@@ -30,4 +30,18 @@
 2.4.5		2026-12-12T05:57:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/appactor/appactor-plugin/2.4.5/appactor-plugin-2.4.5.jar returned status 404
 3.0.0		2026-12-12T05:57:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/appactor/appactor-plugin/3.0.0/appactor-plugin-3.0.0.jar returned status 404
 3.0.1		2026-12-12T05:57:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/appactor/appactor-plugin/3.0.1/appactor-plugin-3.0.1.jar returned status 404
+3.0.10		2026-12-19T06:04:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/appactor/appactor-plugin/3.0.10/appactor-plugin-3.0.10.jar returned status 404
+3.0.11		2026-12-19T06:04:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/appactor/appactor-plugin/3.0.11/appactor-plugin-3.0.11.jar returned status 404
 3.0.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/appactor/appactor-plugin/3.0.2/appactor-plugin-3.0.2.jar returned status 404
+3.0.3		2026-12-19T06:04:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/appactor/appactor-plugin/3.0.3/appactor-plugin-3.0.3.jar returned status 404
+3.0.4		2026-12-19T06:04:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/appactor/appactor-plugin/3.0.4/appactor-plugin-3.0.4.jar returned status 404
+3.0.5		2026-12-19T06:04:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/appactor/appactor-plugin/3.0.5/appactor-plugin-3.0.5.jar returned status 404
+3.0.6		2026-12-19T06:04:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/appactor/appactor-plugin/3.0.6/appactor-plugin-3.0.6.jar returned status 404
+3.0.7		2026-12-19T06:04:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/appactor/appactor-plugin/3.0.7/appactor-plugin-3.0.7.jar returned status 404
+3.0.8		2026-12-19T06:04:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/appactor/appactor-plugin/3.0.8/appactor-plugin-3.0.8.jar returned status 404
+3.0.9		2026-12-19T06:04:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/appactor/appactor-plugin/3.0.9/appactor-plugin-3.0.9.jar returned status 404
+4.0.0		2026-12-19T06:04:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/appactor/appactor-plugin/4.0.0/appactor-plugin-4.0.0.jar returned status 404
+4.0.1		2026-12-19T06:04:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/appactor/appactor-plugin/4.0.1/appactor-plugin-4.0.1.jar returned status 404
+4.0.2		2026-12-19T06:04:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/appactor/appactor-plugin/4.0.2/appactor-plugin-4.0.2.jar returned status 404
+4.0.3		2026-12-19T06:04:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/appactor/appactor-plugin/4.0.3/appactor-plugin-4.0.3.jar returned status 404
+4.0.4		2026-12-19T06:04:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/appactor/appactor-plugin/4.0.4/appactor-plugin-4.0.4.jar returned status 404

@@ -1,4 +1,9 @@
 0.100.0		2026-12-12T06:00:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/lod/0.100.0/lod-0.100.0.jar returned status 404
+0.101.0		2026-12-19T06:06:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/lod/0.101.0/lod-0.101.0.jar returned status 404
+0.102.0		2026-12-19T06:06:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/lod/0.102.0/lod-0.102.0.jar returned status 404
+0.103.0		2026-12-19T06:06:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/lod/0.103.0/lod-0.103.0.jar returned status 404
+0.103.1		2026-12-19T06:06:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/lod/0.103.1/lod-0.103.1.jar returned status 404
+0.104.0		2026-12-19T06:06:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/lod/0.104.0/lod-0.104.0.jar returned status 404
 0.31.0		2026-11-01T06:15:20Z	
 0.32.0		2026-11-02T04:25:02Z	
 0.33.0		2026-11-02T11:02:51Z	
