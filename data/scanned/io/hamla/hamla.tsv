@@ -1,0 +1,4 @@
+0.1.0		2026-12-19T08:31:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/hamla/hamla/0.1.0/hamla-0.1.0.jar returned status 404
+0.1.1		2026-12-19T08:31:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/hamla/hamla/0.1.1/hamla-0.1.1.jar returned status 404
+0.2.0		2026-12-19T08:31:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/hamla/hamla/0.2.0/hamla-0.2.0.jar returned status 404
+0.2.1		2026-12-19T08:31:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/hamla/hamla/0.2.1/hamla-0.2.1.jar returned status 404

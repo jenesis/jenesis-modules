@@ -87,6 +87,7 @@
 27.0.0-M1			
 27.0.1			InvalidModuleDescriptorException: Unsupported major.minor version 71.0
 27.0.2		2026-11-19T09:58:17Z	InvalidModuleDescriptorException: Unsupported major.minor version 71.0
+27.0.3		2026-12-19T08:31:59Z	InvalidModuleDescriptorException: Unsupported major.minor version 71.0
 3.0.0		2022-07-26T00:58:03Z	
 3.0.0-M1		2022-02-12T07:24:47Z	
 3.0.0-M2		2022-05-06T17:44:52Z	
@@ -114,6 +115,7 @@
 3.2.21			
 3.2.22			
 3.2.23		2026-11-19T09:58:17Z	
+3.2.24		2026-12-19T08:31:59Z	
 3.2.3		2023-10-26T15:09:14Z	
 3.2.4		2023-11-30T21:59:57Z	
 3.2.5		2023-12-19T00:29:41Z	
@@ -184,3 +186,4 @@
 4.5.5			
 4.5.6			
 4.5.7		2026-11-19T09:58:17Z	
+4.5.8		2026-12-19T08:32:00Z	

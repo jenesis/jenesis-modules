@@ -1,8 +1,8 @@
 # Crawl status
 
-- Updated: 2026-12-20T04:57:52.630445999Z
+- Updated: 2026-12-20T04:58:16.177726365Z
 - Sync mode: INCREMENTAL
-- This run: processed=47105, named=1082, automatic=6641, failed=22
+- This run: processed=49153, named=1657, automatic=6646, failed=234
 - Throughput: 96 coordinates/sec
 - Current chunk started: 2026-12-20T04:49:42.905902588Z
 - Last applied index chunk: 947
