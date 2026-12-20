@@ -22,6 +22,8 @@
 0.156.0	metadata	2026-10-23T09:32:53Z	
 0.156.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/skiko/skiko-iosx64/0.156.1/skiko-iosx64-0.156.1.jar returned status 404
 0.156.1	metadata	2026-11-04T12:10:49Z	
+0.158.0		2026-12-19T09:43:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/skiko/skiko-iosx64/0.158.0/skiko-iosx64-0.158.0.jar returned status 404
+0.158.0	metadata	2026-12-19T09:43:47Z	
 0.6.11			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/skiko/skiko-iosx64/0.6.11/skiko-iosx64-0.6.11.jar returned status 404
 0.6.11	metadata	2021-12-24T15:32:23Z	
 0.6.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/skiko/skiko-iosx64/0.6.6/skiko-iosx64-0.6.6.jar returned status 404

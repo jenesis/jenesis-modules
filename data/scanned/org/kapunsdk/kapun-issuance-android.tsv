@@ -37,3 +37,6 @@
 1.1.0-RC.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/kapunsdk/kapun-issuance-android/1.1.0-RC.1/kapun-issuance-android-1.1.0-RC.1.jar returned status 404
 1.1.0-RC.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/kapunsdk/kapun-issuance-android/1.1.0-RC.2/kapun-issuance-android-1.1.0-RC.2.jar returned status 404
 1.1.0-no-bbs		2026-12-05T09:38:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/kapunsdk/kapun-issuance-android/1.1.0-no-bbs/kapun-issuance-android-1.1.0-no-bbs.jar returned status 404
+1.1.1		2026-12-19T09:45:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/kapunsdk/kapun-issuance-android/1.1.1/kapun-issuance-android-1.1.1.jar returned status 404
+2.0.0-alpha.1		2026-12-19T09:45:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/kapunsdk/kapun-issuance-android/2.0.0-alpha.1/kapun-issuance-android-2.0.0-alpha.1.jar returned status 404
+2.0.0-alpha.2		2026-12-19T09:45:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/kapunsdk/kapun-issuance-android/2.0.0-alpha.2/kapun-issuance-android-2.0.0-alpha.2.jar returned status 404

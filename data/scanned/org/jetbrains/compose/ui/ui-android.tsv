@@ -11,3 +11,4 @@
 1.13.0-beta01			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/compose/ui/ui-android/1.13.0-beta01/ui-android-1.13.0-beta01.jar returned status 404
 1.13.0-beta02			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/compose/ui/ui-android/1.13.0-beta02/ui-android-1.13.0-beta02.jar returned status 404
 1.13.0-rc01		2026-11-19T11:18:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/compose/ui/ui-android/1.13.0-rc01/ui-android-1.13.0-rc01.jar returned status 404
+1.14.0-alpha01		2026-12-19T09:42:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/compose/ui/ui-android/1.14.0-alpha01/ui-android-1.14.0-alpha01.jar returned status 404

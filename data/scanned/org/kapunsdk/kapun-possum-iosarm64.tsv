@@ -4,3 +4,9 @@
 1.1.0-RC.2	metadata	2026-11-09T14:44:54Z	
 1.1.0-no-bbs		2026-12-05T09:38:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/kapunsdk/kapun-possum-iosarm64/1.1.0-no-bbs/kapun-possum-iosarm64-1.1.0-no-bbs.jar returned status 404
 1.1.0-no-bbs	metadata	2026-12-05T09:38:32Z	
+1.1.1		2026-12-19T09:45:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/kapunsdk/kapun-possum-iosarm64/1.1.1/kapun-possum-iosarm64-1.1.1.jar returned status 404
+1.1.1	metadata	2026-12-19T09:45:53Z	
+2.0.0-alpha.1		2026-12-19T09:45:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/kapunsdk/kapun-possum-iosarm64/2.0.0-alpha.1/kapun-possum-iosarm64-2.0.0-alpha.1.jar returned status 404
+2.0.0-alpha.1	metadata	2026-12-19T09:45:53Z	
+2.0.0-alpha.2		2026-12-19T09:45:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/kapunsdk/kapun-possum-iosarm64/2.0.0-alpha.2/kapun-possum-iosarm64-2.0.0-alpha.2.jar returned status 404
+2.0.0-alpha.2	metadata	2026-12-19T09:45:54Z	
