@@ -18,6 +18,8 @@
 0.108.0	metadata	2026-12-12T08:45:39Z	
 0.109.0		2026-12-12T08:45:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/apoapsis/ortserver/components/snippetfindings/snippet-findings-api-model-macosarm64/0.109.0/snippet-findings-api-model-macosarm64-0.109.0.jar returned status 404
 0.109.0	metadata	2026-12-12T08:45:39Z	
+0.110.0		2026-12-19T09:23:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/apoapsis/ortserver/components/snippetfindings/snippet-findings-api-model-macosarm64/0.110.0/snippet-findings-api-model-macosarm64-0.110.0.jar returned status 404
+0.110.0	metadata	2026-12-19T09:23:28Z	
 0.75.0		2026-06-17T08:54:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/apoapsis/ortserver/components/snippetfindings/snippet-findings-api-model-macosarm64/0.75.0/snippet-findings-api-model-macosarm64-0.75.0.jar returned status 404
 0.75.0	metadata	2026-06-17T08:54:54Z	
 0.76.0		2026-06-19T12:22:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/apoapsis/ortserver/components/snippetfindings/snippet-findings-api-model-macosarm64/0.76.0/snippet-findings-api-model-macosarm64-0.76.0.jar returned status 404

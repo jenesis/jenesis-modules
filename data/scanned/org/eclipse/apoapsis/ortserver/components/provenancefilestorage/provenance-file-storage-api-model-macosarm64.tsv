@@ -6,3 +6,5 @@
 0.108.0	metadata	2026-12-12T08:45:36Z	
 0.109.0		2026-12-12T08:45:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/apoapsis/ortserver/components/provenancefilestorage/provenance-file-storage-api-model-macosarm64/0.109.0/provenance-file-storage-api-model-macosarm64-0.109.0.jar returned status 404
 0.109.0	metadata	2026-12-12T08:45:36Z	
+0.110.0		2026-12-19T09:23:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/eclipse/apoapsis/ortserver/components/provenancefilestorage/provenance-file-storage-api-model-macosarm64/0.110.0/provenance-file-storage-api-model-macosarm64-0.110.0.jar returned status 404
+0.110.0	metadata	2026-12-19T09:23:27Z	

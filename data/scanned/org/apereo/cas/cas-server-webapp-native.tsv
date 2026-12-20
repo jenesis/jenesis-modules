@@ -160,6 +160,9 @@
 7.3.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/apereo/cas/cas-server-webapp-native/7.3.1/cas-server-webapp-native-7.3.1.jar returned status 404
 7.3.1	plain	2025-11-09T07:35:25Z	
 7.3.1	resources	2025-11-09T07:35:35Z	
+7.3.10		2026-12-19T09:17:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/apereo/cas/cas-server-webapp-native/7.3.10/cas-server-webapp-native-7.3.10.jar returned status 404
+7.3.10	plain	2026-12-19T09:17:39Z	
+7.3.10	resources	2026-12-19T09:17:39Z	
 7.3.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/apereo/cas/cas-server-webapp-native/7.3.2/cas-server-webapp-native-7.3.2.jar returned status 404
 7.3.2	plain	2025-12-06T05:34:00Z	
 7.3.2	resources	2025-12-06T05:34:13Z	
@@ -236,6 +239,8 @@
 8.0.4	resources	2026-11-23T13:09:35Z	
 8.0.5		2026-12-05T09:12:43Z	
 8.0.5	resources	2026-12-05T09:12:42Z	
+8.0.6		2026-12-19T09:17:40Z	
+8.0.6	resources	2026-12-19T09:17:39Z	
 8.1.0-RC1		2026-08-28T04:23:12Z	
 8.1.0-RC1	resources	2026-08-28T04:23:06Z	
 8.1.0-RC2			

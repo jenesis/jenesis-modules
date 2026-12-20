@@ -84,3 +84,13 @@
 0.61.0	metadata	2026-12-12T08:45:22Z	
 0.61.1		2026-12-12T08:45:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/drivine/drivine-cypher-compiler-macosarm64/0.61.1/drivine-cypher-compiler-macosarm64-0.61.1.jar returned status 404
 0.61.1	metadata	2026-12-12T08:45:22Z	
+0.62.0		2026-12-19T09:20:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/drivine/drivine-cypher-compiler-macosarm64/0.62.0/drivine-cypher-compiler-macosarm64-0.62.0.jar returned status 404
+0.62.0	metadata	2026-12-19T09:20:57Z	
+0.63.0		2026-12-19T09:20:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/drivine/drivine-cypher-compiler-macosarm64/0.63.0/drivine-cypher-compiler-macosarm64-0.63.0.jar returned status 404
+0.63.0	metadata	2026-12-19T09:20:58Z	
+0.64.0		2026-12-19T09:20:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/drivine/drivine-cypher-compiler-macosarm64/0.64.0/drivine-cypher-compiler-macosarm64-0.64.0.jar returned status 404
+0.64.0	metadata	2026-12-19T09:20:58Z	
+0.65.0		2026-12-19T09:20:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/drivine/drivine-cypher-compiler-macosarm64/0.65.0/drivine-cypher-compiler-macosarm64-0.65.0.jar returned status 404
+0.65.0	metadata	2026-12-19T09:20:59Z	
+0.66.0		2026-12-19T09:20:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/drivine/drivine-cypher-compiler-macosarm64/0.66.0/drivine-cypher-compiler-macosarm64-0.66.0.jar returned status 404
+0.66.0	metadata	2026-12-19T09:20:59Z	
