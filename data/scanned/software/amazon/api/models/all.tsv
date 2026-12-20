@@ -301,6 +301,11 @@
 1.0.371		2026-12-12T09:26:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/api/models/all/1.0.371/all-1.0.371.jar returned status 404
 1.0.372		2026-12-12T09:26:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/api/models/all/1.0.372/all-1.0.372.jar returned status 404
 1.0.373		2026-12-12T09:26:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/api/models/all/1.0.373/all-1.0.373.jar returned status 404
+1.0.374		2026-12-19T10:11:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/api/models/all/1.0.374/all-1.0.374.jar returned status 404
+1.0.375		2026-12-19T10:11:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/api/models/all/1.0.375/all-1.0.375.jar returned status 404
+1.0.376		2026-12-19T10:11:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/api/models/all/1.0.376/all-1.0.376.jar returned status 404
+1.0.377		2026-12-19T10:11:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/api/models/all/1.0.377/all-1.0.377.jar returned status 404
+1.0.378		2026-12-19T10:11:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/api/models/all/1.0.378/all-1.0.378.jar returned status 404
 1.0.38			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/api/models/all/1.0.38/all-1.0.38.jar returned status 404
 1.0.39			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/api/models/all/1.0.39/all-1.0.39.jar returned status 404
 1.0.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/api/models/all/1.0.4/all-1.0.4.jar returned status 404

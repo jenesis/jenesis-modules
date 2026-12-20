@@ -2245,3 +2245,13 @@ mavenFixUp	named	com.ibm.cloud	continuous-delivery-examples	2026-03-09T17:03:04Z
 2.60.3	named	software.amazon.awssdk	bundle	2026-12-09T23:13:05Z	1.17.1
 2.60.4	named	software.amazon.awssdk	bundle	2026-12-10T23:11:05Z	1.17.1
 2.60.4	named	software.amazon.awssdk	bundle-sdk	2026-12-10T23:11:05Z	1.17.1
+2.61.0	named	software.amazon.awssdk	bundle	2026-12-14T23:12:15Z	1.17.1
+2.61.0	named	software.amazon.awssdk	bundle-sdk	2026-12-14T23:12:33Z	1.17.1
+2.61.1	named	software.amazon.awssdk	bundle	2026-12-15T23:24:36Z	1.17.1
+2.61.1	named	software.amazon.awssdk	bundle-sdk	2026-12-15T23:24:37Z	1.17.1
+2.61.2	named	software.amazon.awssdk	bundle-sdk	2026-12-16T22:53:23Z	1.17.1
+2.61.2	named	software.amazon.awssdk	bundle	2026-12-16T22:53:24Z	1.17.1
+2.61.3	named	software.amazon.awssdk	bundle	2026-12-17T22:47:44Z	1.17.1
+2.61.3	named	software.amazon.awssdk	bundle-sdk	2026-12-17T22:47:44Z	1.17.1
+2.61.4	named	software.amazon.awssdk	bundle	2026-12-18T22:09:30Z	1.17.1
+2.61.4	named	software.amazon.awssdk	bundle-sdk	2026-12-18T22:09:31Z	1.17.1

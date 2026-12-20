@@ -2,6 +2,10 @@
 0.1.1		2026-11-28T08:47:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/run/thespot/weft/weft-push-android/0.1.1/weft-push-android-0.1.1.jar returned status 404
 0.10.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/run/thespot/weft/weft-push-android/0.10.0/weft-push-android-0.10.0.jar returned status 404
 0.10.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/run/thespot/weft/weft-push-android/0.10.1/weft-push-android-0.10.1.jar returned status 404
+0.11.0		2026-12-19T10:11:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/run/thespot/weft/weft-push-android/0.11.0/weft-push-android-0.11.0.jar returned status 404
+0.12.0		2026-12-19T10:11:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/run/thespot/weft/weft-push-android/0.12.0/weft-push-android-0.12.0.jar returned status 404
+0.12.1		2026-12-19T10:11:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/run/thespot/weft/weft-push-android/0.12.1/weft-push-android-0.12.1.jar returned status 404
+0.12.2		2026-12-19T10:11:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/run/thespot/weft/weft-push-android/0.12.2/weft-push-android-0.12.2.jar returned status 404
 0.2.0		2026-12-05T10:04:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/run/thespot/weft/weft-push-android/0.2.0/weft-push-android-0.2.0.jar returned status 404
 0.3.0		2026-12-05T10:04:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/run/thespot/weft/weft-push-android/0.3.0/weft-push-android-0.3.0.jar returned status 404
 0.4.0		2026-12-12T09:24:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/run/thespot/weft/weft-push-android/0.4.0/weft-push-android-0.4.0.jar returned status 404
