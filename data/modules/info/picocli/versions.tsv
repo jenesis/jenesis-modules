@@ -1114,6 +1114,9 @@
 1.5.0	named	io.carml.jar	carml-app-rdf4j	2026-12-08T19:16:28Z	4.7.7
 1.3.1	named	run.endive	cli-experimental	2026-12-10T12:00:09Z	4.7.7
 1.3.1	named	run.endive	build-time-compiler-cli-experimental	2026-12-10T12:00:10Z	4.7.7
+0.0.1	named	io.github.kubyk01	JNative	2026-12-13T00:52:20Z	4.7.5
+0.0.2	named	io.github.kubyk01	JNative	2026-12-13T11:59:54Z	4.7.5
+0.0.3	named	io.github.kubyk01	JNative	2026-12-13T23:00:45Z	4.7.5
 12.0.18	named	org.primefaces	primefaces-cli	2026-12-14T21:44:20Z	
 11.0.25	named	org.primefaces	primefaces-cli	2026-12-14T21:44:20Z	
 14.0.19	named	org.primefaces	primefaces-cli	2026-12-14T21:58:49Z	4.7.5

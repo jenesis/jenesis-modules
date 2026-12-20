@@ -4,3 +4,5 @@
 4.1.0		2026-11-19T09:44:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jpersist/tools/persistence-tools-bom/4.1.0/persistence-tools-bom-4.1.0.jar returned status 404
 4.2.0		2026-11-28T07:08:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jpersist/tools/persistence-tools-bom/4.2.0/persistence-tools-bom-4.2.0.jar returned status 404
 4.3.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jpersist/tools/persistence-tools-bom/4.3.0/persistence-tools-bom-4.3.0.jar returned status 404
+4.4.0		2026-12-19T08:09:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jpersist/tools/persistence-tools-bom/4.4.0/persistence-tools-bom-4.4.0.jar returned status 404
+4.4.1		2026-12-19T08:09:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jpersist/tools/persistence-tools-bom/4.4.1/persistence-tools-bom-4.4.1.jar returned status 404

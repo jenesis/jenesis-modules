@@ -8,6 +8,10 @@
 10.6.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kikin81/atproto/compose-material3/10.6.0/compose-material3-10.6.0.jar returned status 404
 10.6.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kikin81/atproto/compose-material3/10.6.1/compose-material3-10.6.1.jar returned status 404
 10.7.0		2026-12-12T07:51:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kikin81/atproto/compose-material3/10.7.0/compose-material3-10.7.0.jar returned status 404
+10.8.0		2026-12-19T08:09:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kikin81/atproto/compose-material3/10.8.0/compose-material3-10.8.0.jar returned status 404
+10.8.1		2026-12-19T08:09:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kikin81/atproto/compose-material3/10.8.1/compose-material3-10.8.1.jar returned status 404
+10.9.0		2026-12-19T08:09:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kikin81/atproto/compose-material3/10.9.0/compose-material3-10.9.0.jar returned status 404
+10.9.1		2026-12-19T08:09:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kikin81/atproto/compose-material3/10.9.1/compose-material3-10.9.1.jar returned status 404
 5.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kikin81/atproto/compose-material3/5.1.0/compose-material3-5.1.0.jar returned status 404
 5.1.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kikin81/atproto/compose-material3/5.1.1/compose-material3-5.1.1.jar returned status 404
 5.1.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/kikin81/atproto/compose-material3/5.1.2/compose-material3-5.1.2.jar returned status 404

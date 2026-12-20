@@ -4,3 +4,5 @@
 0.5.1	metadata	2026-11-12T14:31:03Z	
 0.5.2		2026-12-05T08:19:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/dxycw/zwkfb-iosarm64/0.5.2/zwkfb-iosarm64-0.5.2.jar returned status 404
 0.5.2	metadata	2026-12-05T08:19:32Z	
+0.5.3		2026-12-19T08:06:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/dxycw/zwkfb-iosarm64/0.5.3/zwkfb-iosarm64-0.5.3.jar returned status 404
+0.5.3	metadata	2026-12-19T08:06:12Z	

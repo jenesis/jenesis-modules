@@ -3,3 +3,4 @@
 1.6.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jichuo1/lumen-controls/1.6.3/lumen-controls-1.6.3.jar returned status 404
 1.6.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jichuo1/lumen-controls/1.6.4/lumen-controls-1.6.4.jar returned status 404
 1.6.5		2026-12-12T07:51:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jichuo1/lumen-controls/1.6.5/lumen-controls-1.6.5.jar returned status 404
+1.6.6		2026-12-19T08:08:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jichuo1/lumen-controls/1.6.6/lumen-controls-1.6.6.jar returned status 404

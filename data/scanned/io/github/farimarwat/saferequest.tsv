@@ -1,1 +1,2 @@
 1.0.0		2026-11-28T07:06:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/farimarwat/saferequest/1.0.0/saferequest-1.0.0.jar returned status 404
+1.1.0		2026-12-19T08:06:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/farimarwat/saferequest/1.1.0/saferequest-1.1.0.jar returned status 404

@@ -9,3 +9,5 @@
 0.6.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jasoniltok/tweeslyclient-android/0.6.2/tweeslyclient-android-0.6.2.jar returned status 404
 0.7.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jasoniltok/tweeslyclient-android/0.7.0/tweeslyclient-android-0.7.0.jar returned status 404
 0.7.1		2026-12-05T08:22:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jasoniltok/tweeslyclient-android/0.7.1/tweeslyclient-android-0.7.1.jar returned status 404
+0.8.0		2026-12-19T08:08:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jasoniltok/tweeslyclient-android/0.8.0/tweeslyclient-android-0.8.0.jar returned status 404
+0.8.1		2026-12-19T08:08:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jasoniltok/tweeslyclient-android/0.8.1/tweeslyclient-android-0.8.1.jar returned status 404

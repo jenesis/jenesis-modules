@@ -1987,6 +1987,7 @@ wire-hashing	named	io.github.graphdsl	graphdsl-gradle-plugin	2026-09-25T18:21:16
 4.13.6	named	net.corda	corda-opentelemetry-driver	2026-12-08T17:11:13Z	
 1.0.4	named	cn.ctyun	ctyun-java-sdk-rds220220714	2026-12-09T02:39:31Z	
 2.9.0	named	com.google.genai	google-genai	2026-12-10T16:48:10Z	
+2.12.0	named	io.github.falllazy	lazychat	2026-12-14T12:51:35Z	
 0.1.7	named	pl.wtx.symfonia	symfonia-erp-webapi-client	2026-12-17T13:53:02Z	
 0.1.8	named	pl.wtx.symfonia	symfonia-erp-webapi-client	2026-12-17T14:12:51Z	
 0.1.9	named	pl.wtx.symfonia	symfonia-erp-webapi-client	2026-12-17T15:16:56Z	

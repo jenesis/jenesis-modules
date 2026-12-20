@@ -1,0 +1,2 @@
+1.0.0		2026-12-19T08:05:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/darkspace76/sms-push-sdk-android-richpush/1.0.0/sms-push-sdk-android-richpush-1.0.0.jar returned status 404
+unspecified		2026-12-19T08:05:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/darkspace76/sms-push-sdk-android-richpush/unspecified/sms-push-sdk-android-richpush-unspecified.jar returned status 404

@@ -16,3 +16,4 @@
 3.0.4	client	2026-01-01T21:10:52Z	
 3.1.0		2026-06-01T03:20:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/davidwhitlock/joy/original/airline-web/3.1.0/airline-web-3.1.0.jar returned status 404
 3.1.0	client	2026-06-01T03:20:15Z	
+3.1.1	client	2026-12-19T08:05:23Z	

@@ -47,3 +47,8 @@ experimental-1.13.1	named	com.datastrato	iceberg-bundled-guava	2026-12-02T13:06:
 0.24.5	named	org.opendaylight.aaa	aaa-cli-jar	2026-12-17T14:38:12Z	1.0.3
 5.35.0.51447	named	org.sonarsource.python	sonar-python-plugin	2026-12-17T18:30:58Z	1.0.3
 1.202701.0	named	lv.ailab.morphotranscriber	MorphoTranscriber	2026-12-18T15:10:27Z	1.0.3
+2.2.7	named	io.github.davidwhitlock.joy.original	airline	2026-12-19T00:40:44Z	1.0.3
+2.2.7	named	io.github.davidwhitlock.joy.original	apptbook	2026-12-19T00:40:44Z	1.0.3
+2.2.7	named	io.github.davidwhitlock.joy.original	kata	2026-12-19T00:40:44Z	1.0.3
+2.3.2	named	io.github.davidwhitlock.joy.original	phonebill	2026-12-19T00:40:44Z	1.0.3
+2.3.7	named	io.github.davidwhitlock.joy.original	student	2026-12-19T00:40:45Z	1.0.3

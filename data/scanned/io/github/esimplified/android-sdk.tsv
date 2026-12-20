@@ -23,3 +23,4 @@
 3.8.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/esimplified/android-sdk/3.8.0/android-sdk-3.8.0.jar returned status 404
 3.8.1		2026-12-05T08:19:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/esimplified/android-sdk/3.8.1/android-sdk-3.8.1.jar returned status 404
 4.0.0		2026-12-12T07:49:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/esimplified/android-sdk/4.0.0/android-sdk-4.0.0.jar returned status 404
+5.0.0		2026-12-19T08:06:44Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/esimplified/android-sdk/5.0.0/android-sdk-5.0.0.jar returned status 404

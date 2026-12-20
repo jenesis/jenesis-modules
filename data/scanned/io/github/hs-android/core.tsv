@@ -1,5 +1,8 @@
+1.2.38		2026-12-19T08:08:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/hs-android/core/1.2.38/core-1.2.38.jar returned status 404
 1.2.51		2026-09-24T10:25:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/hs-android/core/1.2.51/core-1.2.51.jar returned status 404
 1.2.57			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/hs-android/core/1.2.57/core-1.2.57.jar returned status 404
 1.2.59		2026-11-28T07:06:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/hs-android/core/1.2.59/core-1.2.59.jar returned status 404
 1.2.66		2026-11-28T07:06:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/hs-android/core/1.2.66/core-1.2.66.jar returned status 404
 1.2.67			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/hs-android/core/1.2.67/core-1.2.67.jar returned status 404
+1.2.68		2026-12-19T08:08:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/hs-android/core/1.2.68/core-1.2.68.jar returned status 404
+1.2.69		2026-12-19T08:08:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/hs-android/core/1.2.69/core-1.2.69.jar returned status 404
