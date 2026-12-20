@@ -1,5 +1,10 @@
 0.10.0		2026-10-13T05:16:17Z	
 0.100.0		2026-12-12T06:01:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/terrain/0.100.0/terrain-0.100.0.jar returned status 404
+0.101.0		2026-12-19T06:07:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/terrain/0.101.0/terrain-0.101.0.jar returned status 404
+0.102.0		2026-12-19T06:07:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/terrain/0.102.0/terrain-0.102.0.jar returned status 404
+0.103.0		2026-12-19T06:07:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/terrain/0.103.0/terrain-0.103.0.jar returned status 404
+0.103.1		2026-12-19T06:07:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/terrain/0.103.1/terrain-0.103.1.jar returned status 404
+0.104.0		2026-12-19T06:07:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/terrain/0.104.0/terrain-0.104.0.jar returned status 404
 0.11.0		2026-10-13T09:56:15Z	
 0.11.1		2026-10-13T11:21:10Z	
 0.12.0			

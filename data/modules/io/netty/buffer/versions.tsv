@@ -299,3 +299,4 @@ experimental-1.13.1	named	com.datastrato	iceberg-spark-runtime-4.0_2.13	2026-12-
 1.13.0	named	org.apache.kyuubi	kyuubi-hive-jdbc-shaded	2026-12-03T10:53:13Z	4.2.7.Final
 4.2.22.Final	named	io.netty	netty-buffer	2026-12-08T01:49:42Z	4.2.22.Final
 4.1.142.Final	automatic	io.netty	netty-buffer	2026-12-08T02:13:30Z	
+3.3.1	named	com.buralotech.oss.identifier	buralotech-identifier-micronaut	2026-12-18T06:50:35Z	4.2.21.Final
