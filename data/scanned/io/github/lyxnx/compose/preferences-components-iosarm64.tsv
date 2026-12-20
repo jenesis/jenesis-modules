@@ -1,2 +1,4 @@
 1.0.1		2026-12-12T07:56:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/lyxnx/compose/preferences-components-iosarm64/1.0.1/preferences-components-iosarm64-1.0.1.jar returned status 404
 1.0.1	metadata	2026-12-12T07:56:35Z	
+1.0.2		2026-12-19T08:13:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/lyxnx/compose/preferences-components-iosarm64/1.0.2/preferences-components-iosarm64-1.0.2.jar returned status 404
+1.0.2	metadata	2026-12-19T08:13:02Z	

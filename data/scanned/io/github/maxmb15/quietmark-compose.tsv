@@ -1,0 +1,2 @@
+0.3.1		2026-12-19T08:13:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/maxmb15/quietmark-compose/0.3.1/quietmark-compose-0.3.1.jar returned status 404
+0.4.0		2026-12-19T08:13:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/maxmb15/quietmark-compose/0.4.0/quietmark-compose-0.4.0.jar returned status 404

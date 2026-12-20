@@ -3,3 +3,7 @@
 0.1.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ljcamargo/llamacpp-kotlin/0.1.2/llamacpp-kotlin-0.1.2.jar returned status 404
 0.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ljcamargo/llamacpp-kotlin/0.2.0/llamacpp-kotlin-0.2.0.jar returned status 404
 0.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ljcamargo/llamacpp-kotlin/0.4.0/llamacpp-kotlin-0.4.0.jar returned status 404
+0.5.0		2026-12-19T08:10:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ljcamargo/llamacpp-kotlin/0.5.0/llamacpp-kotlin-0.5.0.jar returned status 404
+0.5.1		2026-12-19T08:10:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ljcamargo/llamacpp-kotlin/0.5.1/llamacpp-kotlin-0.5.1.jar returned status 404
+0.5.2		2026-12-19T08:10:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ljcamargo/llamacpp-kotlin/0.5.2/llamacpp-kotlin-0.5.2.jar returned status 404
+0.5.3		2026-12-19T08:10:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/ljcamargo/llamacpp-kotlin/0.5.3/llamacpp-kotlin-0.5.3.jar returned status 404
