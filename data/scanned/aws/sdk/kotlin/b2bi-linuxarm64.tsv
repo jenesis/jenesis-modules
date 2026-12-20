@@ -17,3 +17,8 @@
 1.9.55		2026-12-12T05:15:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/b2bi-linuxarm64/1.9.55/b2bi-linuxarm64-1.9.55.jar returned status 404
 1.9.56		2026-12-12T05:15:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/b2bi-linuxarm64/1.9.56/b2bi-linuxarm64-1.9.56.jar returned status 404
 1.9.57		2026-12-12T05:15:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/b2bi-linuxarm64/1.9.57/b2bi-linuxarm64-1.9.57.jar returned status 404
+1.9.58		2026-12-19T05:14:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/b2bi-linuxarm64/1.9.58/b2bi-linuxarm64-1.9.58.jar returned status 404
+1.9.59		2026-12-19T05:14:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/b2bi-linuxarm64/1.9.59/b2bi-linuxarm64-1.9.59.jar returned status 404
+1.9.60		2026-12-19T05:14:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/b2bi-linuxarm64/1.9.60/b2bi-linuxarm64-1.9.60.jar returned status 404
+1.9.61		2026-12-19T05:14:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/b2bi-linuxarm64/1.9.61/b2bi-linuxarm64-1.9.61.jar returned status 404
+1.9.62		2026-12-19T05:14:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/b2bi-linuxarm64/1.9.62/b2bi-linuxarm64-1.9.62.jar returned status 404

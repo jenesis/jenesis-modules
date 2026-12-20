@@ -17,3 +17,8 @@
 1.9.55		2026-12-12T05:15:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/appsync-linuxarm64/1.9.55/appsync-linuxarm64-1.9.55.jar returned status 404
 1.9.56		2026-12-12T05:15:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/appsync-linuxarm64/1.9.56/appsync-linuxarm64-1.9.56.jar returned status 404
 1.9.57		2026-12-12T05:15:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/appsync-linuxarm64/1.9.57/appsync-linuxarm64-1.9.57.jar returned status 404
+1.9.58		2026-12-19T05:13:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/appsync-linuxarm64/1.9.58/appsync-linuxarm64-1.9.58.jar returned status 404
+1.9.59		2026-12-19T05:13:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/appsync-linuxarm64/1.9.59/appsync-linuxarm64-1.9.59.jar returned status 404
+1.9.60		2026-12-19T05:13:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/appsync-linuxarm64/1.9.60/appsync-linuxarm64-1.9.60.jar returned status 404
+1.9.61		2026-12-19T05:13:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/appsync-linuxarm64/1.9.61/appsync-linuxarm64-1.9.61.jar returned status 404
+1.9.62		2026-12-19T05:13:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/appsync-linuxarm64/1.9.62/appsync-linuxarm64-1.9.62.jar returned status 404
