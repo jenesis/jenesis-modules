@@ -411,3 +411,5 @@
 1.6.7	named	ch.qos.logback	logback-core	2026-11-14T16:05:06Z	1.6.7
 1.6.8	named	ch.qos.logback	logback-core	2026-11-19T11:14:56Z	1.6.8
 9.0.0-rc5	named	org.openmicroscopy	bioformats_package	2026-11-20T14:50:21Z	1.5.37
+1.6.9	named	ch.qos.logback	logback-core	2026-12-17T12:09:17Z	1.6.9
+1.6.10	named	ch.qos.logback	logback-core	2026-12-17T21:37:50Z	1.6.10
