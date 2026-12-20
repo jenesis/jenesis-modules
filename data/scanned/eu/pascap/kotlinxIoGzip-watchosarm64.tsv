@@ -1,5 +1,6 @@
 0.1.0		2026-12-12T07:26:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/eu/pascap/kotlinxIoGzip-watchosarm64/0.1.0/kotlinxIoGzip-watchosarm64-0.1.0.jar returned status 404
 0.1.0	metadata	2026-12-12T07:26:28Z	
 0.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/eu/pascap/kotlinxIoGzip-watchosarm64/0.2.0/kotlinxIoGzip-watchosarm64-0.2.0.jar returned status 404
+0.2.0	metadata	2026-12-19T07:39:19Z	
 v0.1.0		2026-12-12T07:26:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/eu/pascap/kotlinxIoGzip-watchosarm64/v0.1.0/kotlinxIoGzip-watchosarm64-v0.1.0.jar returned status 404
 v0.1.0	metadata	2026-12-12T07:26:28Z	

@@ -18,5 +18,8 @@
 1.13.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/fr/acinq/lightning/lightning-kmp-core-linuxx64/1.13.1/lightning-kmp-core-linuxx64-1.13.1.jar returned status 404
 1.13.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/fr/acinq/lightning/lightning-kmp-core-linuxx64/1.13.2/lightning-kmp-core-linuxx64-1.13.2.jar returned status 404
 1.14.0		2026-12-12T07:28:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/fr/acinq/lightning/lightning-kmp-core-linuxx64/1.14.0/lightning-kmp-core-linuxx64-1.14.0.jar returned status 404
+1.14.1		2026-12-19T07:39:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/fr/acinq/lightning/lightning-kmp-core-linuxx64/1.14.1/lightning-kmp-core-linuxx64-1.14.1.jar returned status 404
+1.14.2		2026-12-19T07:39:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/fr/acinq/lightning/lightning-kmp-core-linuxx64/1.14.2/lightning-kmp-core-linuxx64-1.14.2.jar returned status 404
+1.14.3		2026-12-19T07:40:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/fr/acinq/lightning/lightning-kmp-core-linuxx64/1.14.3/lightning-kmp-core-linuxx64-1.14.3.jar returned status 404
 1.9.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/fr/acinq/lightning/lightning-kmp-core-linuxx64/1.9.0/lightning-kmp-core-linuxx64-1.9.0.jar returned status 404
 1.9.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/fr/acinq/lightning/lightning-kmp-core-linuxx64/1.9.1/lightning-kmp-core-linuxx64-1.9.1.jar returned status 404

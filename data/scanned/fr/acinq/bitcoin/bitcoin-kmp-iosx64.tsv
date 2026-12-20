@@ -60,6 +60,8 @@
 0.34.0	metadata	2026-12-12T07:28:06Z	
 0.34.1		2026-12-12T07:28:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/fr/acinq/bitcoin/bitcoin-kmp-iosx64/0.34.1/bitcoin-kmp-iosx64-0.34.1.jar returned status 404
 0.34.1	metadata	2026-12-12T07:28:06Z	
+0.34.2		2026-12-19T07:39:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/fr/acinq/bitcoin/bitcoin-kmp-iosx64/0.34.2/bitcoin-kmp-iosx64-0.34.2.jar returned status 404
+0.34.2	metadata	2026-12-19T07:39:38Z	
 0.7.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/fr/acinq/bitcoin/bitcoin-kmp-iosx64/0.7.0/bitcoin-kmp-iosx64-0.7.0.jar returned status 404
 0.7.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/fr/acinq/bitcoin/bitcoin-kmp-iosx64/0.7.1/bitcoin-kmp-iosx64-0.7.1.jar returned status 404
 0.8.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/fr/acinq/bitcoin/bitcoin-kmp-iosx64/0.8.0/bitcoin-kmp-iosx64-0.8.0.jar returned status 404
