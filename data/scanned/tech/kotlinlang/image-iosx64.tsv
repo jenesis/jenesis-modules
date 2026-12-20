@@ -12,3 +12,9 @@
 0.14.0	metadata	2025-10-05T15:47:38Z	
 0.15.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/kotlinlang/image-iosx64/0.15.0/image-iosx64-0.15.0.jar returned status 404
 0.15.0	metadata	2025-10-05T17:12:13Z	
+0.16.0		2026-12-19T10:27:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/kotlinlang/image-iosx64/0.16.0/image-iosx64-0.16.0.jar returned status 404
+0.16.0	metadata	2026-12-19T10:27:01Z	
+0.17.2		2026-12-19T10:27:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/kotlinlang/image-iosx64/0.17.2/image-iosx64-0.17.2.jar returned status 404
+0.17.2	metadata	2026-12-19T10:27:01Z	
+0.17.3		2026-12-19T10:27:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/kotlinlang/image-iosx64/0.17.3/image-iosx64-0.17.3.jar returned status 404
+0.17.3	metadata	2026-12-19T10:27:01Z	

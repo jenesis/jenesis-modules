@@ -64,6 +64,8 @@
 2.11.0	plain	2026-12-05T10:27:12Z	
 2.12.0		2026-12-05T10:27:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/uk/gov/justice/service/hmpps/hmpps-subject-access-request-lib/2.12.0/hmpps-subject-access-request-lib-2.12.0.jar returned status 404
 2.12.0	plain	2026-12-05T10:27:12Z	
+2.12.2		2026-12-19T10:28:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/uk/gov/justice/service/hmpps/hmpps-subject-access-request-lib/2.12.2/hmpps-subject-access-request-lib-2.12.2.jar returned status 404
+2.12.2	plain	2026-12-19T10:28:01Z	
 2.2.0-beta			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/uk/gov/justice/service/hmpps/hmpps-subject-access-request-lib/2.2.0-beta/hmpps-subject-access-request-lib-2.2.0-beta.jar returned status 404
 2.2.0-beta	plain	2026-04-14T12:09:41Z	
 2.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/uk/gov/justice/service/hmpps/hmpps-subject-access-request-lib/2.2.1/hmpps-subject-access-request-lib-2.2.1.jar returned status 404

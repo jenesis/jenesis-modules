@@ -20,6 +20,7 @@
 3.3.11		2026-07-19T01:55:24Z	
 3.3.12		2026-07-19T02:12:45Z	
 3.3.13		2026-08-06T00:29:25Z	
+3.3.14		2026-12-19T10:27:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tz/co/asoft/response-ktor-client/3.3.14/response-ktor-client-3.3.14.jar returned status 404
 3.3.2		2025-12-27T21:47:30Z	
 3.3.3		2025-12-27T22:09:47Z	
 3.3.4		2026-01-11T10:27:35Z	

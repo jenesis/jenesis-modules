@@ -13,3 +13,4 @@
 2.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tr/com/inventiv/multipaysdk/multipaysdk/2.2.1/multipaysdk-2.2.1.jar returned status 404
 2.2.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tr/com/inventiv/multipaysdk/multipaysdk/2.2.2/multipaysdk-2.2.2.jar returned status 404
 2.2.3		2026-12-12T09:40:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tr/com/inventiv/multipaysdk/multipaysdk/2.2.3/multipaysdk-2.2.3.jar returned status 404
+2.2.4		2026-12-19T10:27:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tr/com/inventiv/multipaysdk/multipaysdk/2.2.4/multipaysdk-2.2.4.jar returned status 404

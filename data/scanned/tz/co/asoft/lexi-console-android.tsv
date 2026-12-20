@@ -32,6 +32,7 @@
 3.3.11		2026-07-19T01:54:44Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tz/co/asoft/lexi-console-android/3.3.11/lexi-console-android-3.3.11.jar returned status 404
 3.3.12		2026-07-19T02:12:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tz/co/asoft/lexi-console-android/3.3.12/lexi-console-android-3.3.12.jar returned status 404
 3.3.13		2026-08-06T00:28:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tz/co/asoft/lexi-console-android/3.3.13/lexi-console-android-3.3.13.jar returned status 404
+3.3.14		2026-12-19T10:27:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tz/co/asoft/lexi-console-android/3.3.14/lexi-console-android-3.3.14.jar returned status 404
 3.3.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tz/co/asoft/lexi-console-android/3.3.2/lexi-console-android-3.3.2.jar returned status 404
 3.3.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tz/co/asoft/lexi-console-android/3.3.3/lexi-console-android-3.3.3.jar returned status 404
 3.3.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tz/co/asoft/lexi-console-android/3.3.4/lexi-console-android-3.3.4.jar returned status 404

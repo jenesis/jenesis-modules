@@ -2,3 +2,4 @@
 1.2.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/travel/gate2/core-pashabank/1.2.4/core-pashabank-1.2.4.jar returned status 404
 1.2.6		2026-12-05T10:27:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/travel/gate2/core-pashabank/1.2.6/core-pashabank-1.2.6.jar returned status 404
 1.2.7		2026-12-12T09:40:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/travel/gate2/core-pashabank/1.2.7/core-pashabank-1.2.7.jar returned status 404
+1.2.8		2026-12-19T10:27:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/travel/gate2/core-pashabank/1.2.8/core-pashabank-1.2.8.jar returned status 404
