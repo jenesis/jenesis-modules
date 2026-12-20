@@ -129,6 +129,8 @@
 3.2.3	metadata	2025-07-29T11:59:47Z	
 3.2.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-server-data-conversion-watchosarm32/3.2.4/ktor-server-data-conversion-watchosarm32-3.2.4.jar returned status 404
 3.2.4	metadata	2026-03-11T13:56:27Z	
+3.2.5		2026-12-19T08:51:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-server-data-conversion-watchosarm32/3.2.5/ktor-server-data-conversion-watchosarm32-3.2.5.jar returned status 404
+3.2.5	metadata	2026-12-19T08:51:33Z	
 3.3.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-server-data-conversion-watchosarm32/3.3.0/ktor-server-data-conversion-watchosarm32-3.3.0.jar returned status 404
 3.3.0	metadata	2025-09-11T12:06:55Z	
 3.3.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-server-data-conversion-watchosarm32/3.3.1/ktor-server-data-conversion-watchosarm32-3.3.1.jar returned status 404
@@ -139,6 +141,8 @@
 3.3.3	metadata	2025-11-26T13:48:36Z	
 3.3.4		2026-11-28T07:27:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-server-data-conversion-watchosarm32/3.3.4/ktor-server-data-conversion-watchosarm32-3.3.4.jar returned status 404
 3.3.4	metadata	2026-11-28T07:27:19Z	
+3.3.5		2026-12-19T08:51:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-server-data-conversion-watchosarm32/3.3.5/ktor-server-data-conversion-watchosarm32-3.3.5.jar returned status 404
+3.3.5	metadata	2026-12-19T08:51:33Z	
 3.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-server-data-conversion-watchosarm32/3.4.0/ktor-server-data-conversion-watchosarm32-3.4.0.jar returned status 404
 3.4.0	metadata	2026-01-22T10:39:42Z	
 3.4.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-server-data-conversion-watchosarm32/3.4.1/ktor-server-data-conversion-watchosarm32-3.4.1.jar returned status 404
@@ -149,6 +153,8 @@
 3.4.3	metadata	2026-04-22T09:13:48Z	
 3.4.4		2026-11-28T07:27:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-server-data-conversion-watchosarm32/3.4.4/ktor-server-data-conversion-watchosarm32-3.4.4.jar returned status 404
 3.4.4	metadata	2026-11-28T07:27:19Z	
+3.4.5		2026-12-19T08:51:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-server-data-conversion-watchosarm32/3.4.5/ktor-server-data-conversion-watchosarm32-3.4.5.jar returned status 404
+3.4.5	metadata	2026-12-19T08:51:33Z	
 3.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-server-data-conversion-watchosarm32/3.5.0/ktor-server-data-conversion-watchosarm32-3.5.0.jar returned status 404
 3.5.0	metadata	2026-05-14T14:34:43Z	
 3.5.1		2026-06-25T11:29:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-server-data-conversion-watchosarm32/3.5.1/ktor-server-data-conversion-watchosarm32-3.5.1.jar returned status 404
@@ -157,9 +163,13 @@
 3.5.2	metadata	2026-07-31T12:34:10Z	
 3.5.3		2026-11-28T07:27:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-server-data-conversion-watchosarm32/3.5.3/ktor-server-data-conversion-watchosarm32-3.5.3.jar returned status 404
 3.5.3	metadata	2026-11-28T07:27:19Z	
+3.5.4		2026-12-19T08:51:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-server-data-conversion-watchosarm32/3.5.4/ktor-server-data-conversion-watchosarm32-3.5.4.jar returned status 404
+3.5.4	metadata	2026-12-19T08:51:33Z	
 3.6.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-server-data-conversion-watchosarm32/3.6.0/ktor-server-data-conversion-watchosarm32-3.6.0.jar returned status 404
 3.6.0	metadata	2026-09-16T12:03:30Z	
 3.6.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-server-data-conversion-watchosarm32/3.6.1/ktor-server-data-conversion-watchosarm32-3.6.1.jar returned status 404
 3.6.1	metadata	2026-10-29T16:14:06Z	
 3.6.2		2026-11-28T07:27:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-server-data-conversion-watchosarm32/3.6.2/ktor-server-data-conversion-watchosarm32-3.6.2.jar returned status 404
 3.6.2	metadata	2026-11-28T07:27:19Z	
+3.6.3		2026-12-19T08:51:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/ktor/ktor-server-data-conversion-watchosarm32/3.6.3/ktor-server-data-conversion-watchosarm32-3.6.3.jar returned status 404
+3.6.3	metadata	2026-12-19T08:51:33Z	
