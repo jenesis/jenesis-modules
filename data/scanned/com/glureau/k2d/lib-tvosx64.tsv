@@ -8,3 +8,5 @@
 0.4.8	metadata	2026-02-10T22:04:15Z	
 0.4.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/glureau/k2d/lib-tvosx64/0.4.9/lib-tvosx64-0.4.9.jar returned status 404
 0.4.9	metadata	2026-02-11T17:08:14Z	
+0.5.0		2026-12-19T06:33:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/glureau/k2d/lib-tvosx64/0.5.0/lib-tvosx64-0.5.0.jar returned status 404
+0.5.0	metadata	2026-12-19T06:33:14Z	

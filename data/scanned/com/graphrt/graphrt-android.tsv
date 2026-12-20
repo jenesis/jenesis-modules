@@ -1,5 +1,14 @@
+0.13.0		2026-12-19T06:37:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/graphrt/graphrt-android/0.13.0/graphrt-android-0.13.0.jar returned status 404
+0.14.0		2026-12-19T06:37:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/graphrt/graphrt-android/0.14.0/graphrt-android-0.14.0.jar returned status 404
+0.15.0		2026-12-19T06:37:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/graphrt/graphrt-android/0.15.0/graphrt-android-0.15.0.jar returned status 404
+0.16.0		2026-12-19T06:37:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/graphrt/graphrt-android/0.16.0/graphrt-android-0.16.0.jar returned status 404
+0.17.0		2026-12-19T06:37:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/graphrt/graphrt-android/0.17.0/graphrt-android-0.17.0.jar returned status 404
+0.18.0		2026-12-19T06:37:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/graphrt/graphrt-android/0.18.0/graphrt-android-0.18.0.jar returned status 404
 0.6.3		2026-11-28T05:55:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/graphrt/graphrt-android/0.6.3/graphrt-android-0.6.3.jar returned status 404
 0.6.4		2026-12-05T06:36:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/graphrt/graphrt-android/0.6.4/graphrt-android-0.6.4.jar returned status 404
 0.6.5		2026-12-05T06:36:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/graphrt/graphrt-android/0.6.5/graphrt-android-0.6.5.jar returned status 404
 0.7.0		2026-12-05T06:36:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/graphrt/graphrt-android/0.7.0/graphrt-android-0.7.0.jar returned status 404
 0.8.0		2026-12-05T06:36:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/graphrt/graphrt-android/0.8.0/graphrt-android-0.8.0.jar returned status 404
+1.0.0		2026-12-19T06:37:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/graphrt/graphrt-android/1.0.0/graphrt-android-1.0.0.jar returned status 404
+1.0.0-rc.0		2026-12-19T06:37:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/graphrt/graphrt-android/1.0.0-rc.0/graphrt-android-1.0.0-rc.0.jar returned status 404
+1.1.0		2026-12-19T06:37:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/graphrt/graphrt-android/1.1.0/graphrt-android-1.1.0.jar returned status 404

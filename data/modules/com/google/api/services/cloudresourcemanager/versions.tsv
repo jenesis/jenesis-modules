@@ -376,3 +376,8 @@ v2-rev20261011-2.9.3	automatic	com.google.apis	google-api-services-cloudresource
 v2beta1-rev20261011-2.9.3	automatic	com.google.apis	google-api-services-cloudresourcemanager	2026-12-09T01:54:50Z	
 v1-rev20261107-2.9.3	automatic	com.google.apis	google-api-services-cloudresourcemanager	2026-12-09T01:54:50Z	
 v1beta1-rev20261026-2.9.3	automatic	com.google.apis	google-api-services-cloudresourcemanager	2026-12-09T01:54:50Z	
+v2-rev20261011-2.9.4	automatic	com.google.apis	google-api-services-cloudresourcemanager	2026-12-15T01:55:09Z	
+v2beta1-rev20261011-2.9.4	automatic	com.google.apis	google-api-services-cloudresourcemanager	2026-12-15T01:55:09Z	
+v1-rev20261107-2.9.4	automatic	com.google.apis	google-api-services-cloudresourcemanager	2026-12-15T01:55:09Z	
+v1beta1-rev20261026-2.9.4	automatic	com.google.apis	google-api-services-cloudresourcemanager	2026-12-15T01:55:09Z	
+v3-rev20261115-2.9.4	automatic	com.google.apis	google-api-services-cloudresourcemanager	2026-12-15T01:55:10Z	

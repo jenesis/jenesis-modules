@@ -1096,4 +1096,6 @@ experimental-1.13.1	named	com.datastrato	iceberg-gcp-bundle	2026-12-02T13:06:19Z
 5.5.3	named	org.finos.legend.engine	legend-engine-xt-relationalStore-spanner-jdbc-shaded	2026-12-12T13:05:27Z	2.0.72.Final
 5.6.1	named	org.finos.legend.engine	legend-engine-xt-relationalStore-spanner-jdbc-shaded	2026-12-14T18:19:03Z	2.0.72.Final
 0.23.5	named	com.spotify.confidence	openfeature-provider-local	2026-12-15T14:54:49Z	2.0.72.Final
+1.5.5	named	com.graftcode	graftcode-gateway-sdk	2026-12-16T11:15:35Z	2.0.84.Final
 5.6.2	named	org.finos.legend.engine	legend-engine-xt-relationalStore-spanner-jdbc-shaded	2026-12-16T17:51:04Z	2.0.72.Final
+2.86.0	named	com.google.api	gapic-generator-java	2026-12-17T04:20:48Z	2.0.81.Final

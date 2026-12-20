@@ -75,6 +75,7 @@
 11.0.0		2026-10-12T11:06:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/gu/source/source-android/11.0.0/source-android-11.0.0.jar returned status 404
 11.1.0		2026-10-12T15:17:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/gu/source/source-android/11.1.0/source-android-11.1.0.jar returned status 404
 11.1.1-PREVIEW.SiAdcock-patch-1.2026-11-24T1747.8f53001a		2026-11-28T05:56:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/gu/source/source-android/11.1.1-PREVIEW.SiAdcock-patch-1.2026-11-24T1747.8f53001a/source-android-11.1.1-PREVIEW.SiAdcock-patch-1.2026-11-24T1747.8f53001a.jar returned status 404
+11.2.0		2026-12-19T06:37:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/gu/source/source-android/11.2.0/source-android-11.2.0.jar returned status 404
 2.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/gu/source/source-android/2.0.0/source-android-2.0.0.jar returned status 404
 3.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/gu/source/source-android/3.0.0/source-android-3.0.0.jar returned status 404
 4.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/gu/source/source-android/4.0.0/source-android-4.0.0.jar returned status 404
