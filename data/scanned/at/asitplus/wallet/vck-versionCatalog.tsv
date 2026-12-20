@@ -1,3 +1,5 @@
+10.0.0		2026-12-19T05:09:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/wallet/vck-versionCatalog/10.0.0/vck-versionCatalog-10.0.0.jar returned status 404
+10.0.0-RC1		2026-12-19T05:09:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/wallet/vck-versionCatalog/10.0.0-RC1/vck-versionCatalog-10.0.0-RC1.jar returned status 404
 4.1.0		2024-08-02T15:00:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/wallet/vck-versionCatalog/4.1.0/vck-versionCatalog-4.1.0.jar returned status 404
 4.1.1		2024-08-04T08:50:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/wallet/vck-versionCatalog/4.1.1/vck-versionCatalog-4.1.1.jar returned status 404
 5.0.0		2024-10-02T12:07:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/wallet/vck-versionCatalog/5.0.0/vck-versionCatalog-5.0.0.jar returned status 404

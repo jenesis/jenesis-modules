@@ -55,3 +55,5 @@
 1.1.4	metadata	2026-09-03T11:46:14Z	
 1.2.0		2026-09-28T20:11:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/warden/supreme-common-iossimulatorarm64/1.2.0/supreme-common-iossimulatorarm64-1.2.0.jar returned status 404
 1.2.0	metadata	2026-09-28T20:11:21Z	
+2.0.0-alpha		2026-12-19T05:10:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/at/asitplus/warden/supreme-common-iossimulatorarm64/2.0.0-alpha/supreme-common-iossimulatorarm64-2.0.0-alpha.jar returned status 404
+2.0.0-alpha	metadata	2026-12-19T05:10:02Z	
