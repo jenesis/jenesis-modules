@@ -17,3 +17,8 @@
 1.9.55		2026-12-12T05:20:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/codedeploy-linuxarm64/1.9.55/codedeploy-linuxarm64-1.9.55.jar returned status 404
 1.9.56		2026-12-12T05:20:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/codedeploy-linuxarm64/1.9.56/codedeploy-linuxarm64-1.9.56.jar returned status 404
 1.9.57		2026-12-12T05:20:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/codedeploy-linuxarm64/1.9.57/codedeploy-linuxarm64-1.9.57.jar returned status 404
+1.9.58		2026-12-19T05:19:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/codedeploy-linuxarm64/1.9.58/codedeploy-linuxarm64-1.9.58.jar returned status 404
+1.9.59		2026-12-19T05:19:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/codedeploy-linuxarm64/1.9.59/codedeploy-linuxarm64-1.9.59.jar returned status 404
+1.9.60		2026-12-19T05:19:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/codedeploy-linuxarm64/1.9.60/codedeploy-linuxarm64-1.9.60.jar returned status 404
+1.9.61		2026-12-19T05:19:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/codedeploy-linuxarm64/1.9.61/codedeploy-linuxarm64-1.9.61.jar returned status 404
+1.9.62		2026-12-19T05:19:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/codedeploy-linuxarm64/1.9.62/codedeploy-linuxarm64-1.9.62.jar returned status 404

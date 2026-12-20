@@ -36,3 +36,6 @@
 1.9.56	metadata	2026-12-12T05:20:02Z	
 1.9.57		2026-12-12T05:20:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/codecommit-macosx64/1.9.57/codecommit-macosx64-1.9.57.jar returned status 404
 1.9.57	metadata	2026-12-12T05:20:03Z	
+1.9.61		2026-12-19T05:19:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/codecommit-macosx64/1.9.61/codecommit-macosx64-1.9.61.jar returned status 404
+1.9.62		2026-12-19T05:19:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/codecommit-macosx64/1.9.62/codecommit-macosx64-1.9.62.jar returned status 404
+1.9.62	metadata	2026-12-19T05:19:04Z	
