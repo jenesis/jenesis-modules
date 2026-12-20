@@ -88,6 +88,8 @@
 1.7.19	metadata	2026-12-12T05:47:37Z	
 1.7.2		2026-07-08T19:14:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/logging-crt-iosx64/1.7.2/logging-crt-iosx64-1.7.2.jar returned status 404
 1.7.2	metadata	2026-07-08T19:14:38Z	
+1.7.20		2026-12-19T05:52:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/logging-crt-iosx64/1.7.20/logging-crt-iosx64-1.7.20.jar returned status 404
+1.7.20	metadata	2026-12-19T05:52:27Z	
 1.7.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/logging-crt-iosx64/1.7.3/logging-crt-iosx64-1.7.3.jar returned status 404
 1.7.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/logging-crt-iosx64/1.7.4/logging-crt-iosx64-1.7.4.jar returned status 404
 1.7.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/logging-crt-iosx64/1.7.5/logging-crt-iosx64-1.7.5.jar returned status 404

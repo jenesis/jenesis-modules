@@ -16,3 +16,5 @@
 1.7.18	metadata	2026-12-05T06:00:45Z	
 1.7.19		2026-12-12T05:47:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/telemetry-metrics-aggregation-iosarm64/1.7.19/telemetry-metrics-aggregation-iosarm64-1.7.19.jar returned status 404
 1.7.19	metadata	2026-12-12T05:47:46Z	
+1.7.20		2026-12-19T05:52:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/telemetry-metrics-aggregation-iosarm64/1.7.20/telemetry-metrics-aggregation-iosarm64-1.7.20.jar returned status 404
+1.7.20	metadata	2026-12-19T05:52:33Z	

@@ -88,6 +88,8 @@
 1.7.19	metadata	2026-12-12T05:47:40Z	
 1.7.2		2026-07-08T19:14:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/serde-form-url-macosarm64/1.7.2/serde-form-url-macosarm64-1.7.2.jar returned status 404
 1.7.2	metadata	2026-07-08T19:15:00Z	
+1.7.20		2026-12-19T05:52:29Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/serde-form-url-macosarm64/1.7.20/serde-form-url-macosarm64-1.7.20.jar returned status 404
+1.7.20	metadata	2026-12-19T05:52:29Z	
 1.7.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/serde-form-url-macosarm64/1.7.3/serde-form-url-macosarm64-1.7.3.jar returned status 404
 1.7.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/serde-form-url-macosarm64/1.7.4/serde-form-url-macosarm64-1.7.4.jar returned status 404
 1.7.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/serde-form-url-macosarm64/1.7.5/serde-form-url-macosarm64-1.7.5.jar returned status 404

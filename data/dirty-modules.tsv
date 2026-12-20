@@ -5245,3 +5245,8 @@ ch.epfl.lara.scala3.presentation.compiler
 ch.epfl.lara.scala3.library_sjs1
 ch.epfl.lara.scala3.library
 ch.epfl.lara.scala3.interfaces
+javax.jmdns
+br.com.tefip.sdk
+be.yildizgames.common.client
+az.twopay.sdk
+codegen

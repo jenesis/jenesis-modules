@@ -88,6 +88,8 @@
 1.7.19	metadata	2026-12-12T05:47:31Z	
 1.7.2		2026-07-08T19:14:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/aws-signing-crt-macosx64/1.7.2/aws-signing-crt-macosx64-1.7.2.jar returned status 404
 1.7.2	metadata	2026-07-08T19:14:39Z	
+1.7.20		2026-12-19T05:52:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/aws-signing-crt-macosx64/1.7.20/aws-signing-crt-macosx64-1.7.20.jar returned status 404
+1.7.20	metadata	2026-12-19T05:52:20Z	
 1.7.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/aws-signing-crt-macosx64/1.7.3/aws-signing-crt-macosx64-1.7.3.jar returned status 404
 1.7.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/aws-signing-crt-macosx64/1.7.4/aws-signing-crt-macosx64-1.7.4.jar returned status 404
 1.7.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/aws-signing-crt-macosx64/1.7.5/aws-signing-crt-macosx64-1.7.5.jar returned status 404

@@ -43,6 +43,7 @@
 1.7.18		2026-12-05T06:00:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/serde-cbor-mingwx64/1.7.18/serde-cbor-mingwx64-1.7.18.jar returned status 404
 1.7.19		2026-12-12T05:47:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/serde-cbor-mingwx64/1.7.19/serde-cbor-mingwx64-1.7.19.jar returned status 404
 1.7.2		2026-07-08T19:14:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/serde-cbor-mingwx64/1.7.2/serde-cbor-mingwx64-1.7.2.jar returned status 404
+1.7.20		2026-12-19T05:52:29Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/serde-cbor-mingwx64/1.7.20/serde-cbor-mingwx64-1.7.20.jar returned status 404
 1.7.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/serde-cbor-mingwx64/1.7.3/serde-cbor-mingwx64-1.7.3.jar returned status 404
 1.7.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/serde-cbor-mingwx64/1.7.4/serde-cbor-mingwx64-1.7.4.jar returned status 404
 1.7.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/serde-cbor-mingwx64/1.7.5/serde-cbor-mingwx64-1.7.5.jar returned status 404

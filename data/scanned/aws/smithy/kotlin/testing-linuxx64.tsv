@@ -43,6 +43,7 @@
 1.7.18		2026-12-05T06:00:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/testing-linuxx64/1.7.18/testing-linuxx64-1.7.18.jar returned status 404
 1.7.19		2026-12-12T05:47:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/testing-linuxx64/1.7.19/testing-linuxx64-1.7.19.jar returned status 404
 1.7.2		2026-07-08T19:15:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/testing-linuxx64/1.7.2/testing-linuxx64-1.7.2.jar returned status 404
+1.7.20		2026-12-19T05:52:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/testing-linuxx64/1.7.20/testing-linuxx64-1.7.20.jar returned status 404
 1.7.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/testing-linuxx64/1.7.3/testing-linuxx64-1.7.3.jar returned status 404
 1.7.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/testing-linuxx64/1.7.4/testing-linuxx64-1.7.4.jar returned status 404
 1.7.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/testing-linuxx64/1.7.5/testing-linuxx64-1.7.5.jar returned status 404
