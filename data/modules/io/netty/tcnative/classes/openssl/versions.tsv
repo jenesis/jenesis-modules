@@ -52,3 +52,4 @@
 2.0.86.Final	named	io.netty	netty-tcnative-classes	2026-11-16T13:31:26Z	2.0.86.Final
 2.0.87.Final	named	io.netty	netty-tcnative-classes	2026-12-07T14:07:32Z	2.0.87.Final
 4.4.28	named	org.neo4j.driver	neo4j-java-driver	2026-12-11T17:34:43Z	2.0.86.Final
+7.9.1	named	io.fabric8	java-generator-cli	2026-12-14T06:15:44Z	2.0.85.Final

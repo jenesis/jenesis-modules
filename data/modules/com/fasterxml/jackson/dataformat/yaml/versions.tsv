@@ -2068,6 +2068,7 @@
 2.18.13	named	com.fasterxml.jackson.dataformat	jackson-dataformat-yaml	2026-12-13T00:06:19Z	2.18.13
 2.21.10	named	com.fasterxml.jackson.dataformat	jackson-dataformat-yaml	2026-12-13T02:44:58Z	2.21.10
 2.23.1	named	com.fasterxml.jackson.dataformat	jackson-dataformat-yaml	2026-12-13T04:06:11Z	2.23.1
+7.9.1	named	io.fabric8	crd-generator-cli	2026-12-14T06:15:44Z	2.21.9
 6.2.1-s_2.13	named	org.neo4j.connectors	spark-ingest	2026-12-14T09:36:38Z	2.23.0
 1.56.0	named	io.openlineage	openlineage-hive	2026-12-15T09:31:03Z	2.23.0
 6.3.0-s_2.13	named	org.neo4j.connectors	spark-ingest	2026-12-17T17:04:28Z	2.23.1
