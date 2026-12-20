@@ -27,3 +27,6 @@
 2.0.0	automatic	org.apache.pekko	pekko-http-testkit-munit_2.13	2026-11-09T19:01:20Z	
 2.0.1	automatic	org.apache.pekko	pekko-http-testkit-munit_2.13	2026-11-22T10:30:31Z	
 2.0.1	automatic	org.apache.pekko	pekko-http-testkit-munit_3	2026-11-22T10:30:45Z	
+1.5.0	automatic	org.apache.pekko	pekko-http-testkit-munit_2.12	2026-12-13T19:45:17Z	
+1.5.0	automatic	org.apache.pekko	pekko-http-testkit-munit_2.13	2026-12-13T19:45:33Z	
+1.5.0	automatic	org.apache.pekko	pekko-http-testkit-munit_3	2026-12-13T19:45:38Z	

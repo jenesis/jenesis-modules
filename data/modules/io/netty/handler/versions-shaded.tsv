@@ -1,0 +1,7 @@
+1.6.1	named	org.apache.pinot	pinot-common	2026-12-11T20:06:49Z	4.2.22.Final
+1.6.1	named	org.apache.pinot	pinot-adls	2026-12-11T20:19:24Z	4.2.22.Final
+1.6.1	named	org.apache.pinot	pinot-batch-ingestion-hadoop	2026-12-11T20:23:37Z	4.2.22.Final
+1.6.1	named	org.apache.pinot	pinot-kafka-base	2026-12-11T20:24:00Z	4.2.22.Final
+1.6.1	named	org.apache.pinot	pinot-kafka-3.0	2026-12-11T20:24:14Z	4.2.22.Final
+1.6.1	named	org.apache.pinot	pinot-kafka-4.0	2026-12-11T20:24:59Z	4.2.22.Final
+1.6.1	named	org.apache.pinot	pinot-kinesis	2026-12-11T20:25:22Z	4.2.22.Final

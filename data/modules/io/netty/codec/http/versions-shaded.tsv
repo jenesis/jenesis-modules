@@ -28,3 +28,4 @@
 2026.43.1	named	com.amazonaws	aws-athena-federation-sdk	2026-10-30T20:37:07Z	4.2.17.Final
 2026.49.1	named	com.amazonaws	athena-federation-integ-test	2026-12-08T16:09:35Z	4.2.17.Final
 2026.49.1	named	com.amazonaws	aws-athena-federation-sdk	2026-12-08T16:09:36Z	4.2.17.Final
+1.6.1	named	org.apache.pinot	pinot-s3	2026-12-11T20:21:58Z	4.2.22.Final

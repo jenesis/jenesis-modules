@@ -430,4 +430,5 @@
 2.27.0	named	org.mustangproject	library	2026-12-10T11:50:55Z	2.0.20
 2.27.0	named	org.mustangproject	validator	2026-12-10T11:50:56Z	2.0.20
 0.6.1	named	com.helger.phoxtrot	phoxtrot-cli	2026-12-11T19:00:11Z	2.0.20
+1.6.1	named	org.apache.pinot	pinot-confluent-avro	2026-12-11T20:13:42Z	2.0.19
 25.1.0	named	io.dgraph	dgraph4j	2026-12-12T00:20:30Z	2.0.17

@@ -33,3 +33,6 @@
 2.0.0	automatic	org.apache.pekko	pekko-http-spray-json_2.13	2026-11-09T19:01:21Z	
 2.0.1	automatic	org.apache.pekko	pekko-http-spray-json_2.13	2026-11-22T10:30:38Z	
 2.0.1	automatic	org.apache.pekko	pekko-http-spray-json_3	2026-11-22T10:30:47Z	
+1.5.0	automatic	org.apache.pekko	pekko-http-spray-json_2.12	2026-12-13T19:45:23Z	
+1.5.0	automatic	org.apache.pekko	pekko-http-spray-json_2.13	2026-12-13T19:45:27Z	
+1.5.0	automatic	org.apache.pekko	pekko-http-spray-json_3	2026-12-13T19:45:37Z	

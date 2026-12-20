@@ -33,3 +33,6 @@
 2.0.0	automatic	org.apache.pekko	pekko-http-core_3	2026-11-09T19:01:26Z	
 2.0.1	automatic	org.apache.pekko	pekko-http-core_3	2026-11-22T10:30:35Z	
 2.0.1	automatic	org.apache.pekko	pekko-http-core_2.13	2026-11-22T10:30:39Z	
+1.5.0	automatic	org.apache.pekko	pekko-http-core_2.12	2026-12-13T19:45:24Z	
+1.5.0	automatic	org.apache.pekko	pekko-http-core_2.13	2026-12-13T19:45:31Z	
+1.5.0	automatic	org.apache.pekko	pekko-http-core_3	2026-12-13T19:45:36Z	

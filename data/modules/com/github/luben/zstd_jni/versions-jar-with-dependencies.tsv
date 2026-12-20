@@ -151,3 +151,4 @@
 2.0.12	named	org.apache.iotdb	iotdb-jdbc	2026-11-17T09:44:23Z	1.5.6-3
 2.0.12	named	org.apache.iotdb	calc-commons	2026-11-17T09:50:42Z	1.5.6-3
 2.0.12	named	org.apache.iotdb	trigger-example	2026-11-17T09:58:28Z	1.5.6-3
+2.5.1	named	org.apache.tsfile	tsfile	2026-12-11T16:03:57Z	1.5.6-3
