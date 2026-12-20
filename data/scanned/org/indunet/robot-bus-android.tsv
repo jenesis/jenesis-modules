@@ -40,3 +40,4 @@
 3.4.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/indunet/robot-bus-android/3.4.2/robot-bus-android-3.4.2.jar returned status 404
 3.5.0		2026-12-12T09:03:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/indunet/robot-bus-android/3.5.0/robot-bus-android-3.5.0.jar returned status 404
 3.5.1		2026-12-12T09:03:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/indunet/robot-bus-android/3.5.1/robot-bus-android-3.5.1.jar returned status 404
+3.6.0		2026-12-19T09:41:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/indunet/robot-bus-android/3.6.0/robot-bus-android-3.6.0.jar returned status 404
