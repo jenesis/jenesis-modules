@@ -34,3 +34,5 @@
 1.0.0-rc.3	metadata	2026-11-14T23:50:07Z	
 1.0.0-rc.4		2026-12-05T08:32:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/thernal/console-details-core-iosarm64/1.0.0-rc.4/console-details-core-iosarm64-1.0.0-rc.4.jar returned status 404
 1.0.0-rc.4	metadata	2026-12-05T08:32:41Z	
+1.0.0-rc.5		2026-12-19T08:29:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/thernal/console-details-core-iosarm64/1.0.0-rc.5/console-details-core-iosarm64-1.0.0-rc.5.jar returned status 404
+1.0.0-rc.5	metadata	2026-12-19T08:29:15Z	

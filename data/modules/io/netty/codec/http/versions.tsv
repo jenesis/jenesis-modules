@@ -392,3 +392,5 @@
 2026.49.1	named	com.amazonaws	athena-oracle	2026-12-08T16:09:37Z	4.2.17.Final
 2026.49.1	named	com.amazonaws	athena-postgresql	2026-12-08T16:09:37Z	4.2.17.Final
 2.0.0	named	de.fraunhofer.iosb.ilt.faaast.service	starter	2026-12-08T16:30:28Z	4.2.21.Final
+0.1.0	named	io.github.weisanju	loopflow	2026-12-14T12:45:35Z	4.2.15.Final
+0.1.1	named	io.github.weisanju	loopflow	2026-12-14T19:55:43Z	4.2.15.Final

@@ -48,6 +48,14 @@
 1.28.0-composelive-hermes-0.22	metadata	2026-12-05T08:33:35Z	
 1.28.0-composelive-hermes-0.22-debuggable		2026-12-05T08:33:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/zipline-bridge-annotations-macosx64/1.28.0-composelive-hermes-0.22-debuggable/zipline-bridge-annotations-macosx64-1.28.0-composelive-hermes-0.22-debuggable.jar returned status 404
 1.28.0-composelive-hermes-0.22-debuggable	metadata	2026-12-05T08:33:35Z	
+1.28.0-composelive-hermes-0.25		2026-12-19T08:29:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/zipline-bridge-annotations-macosx64/1.28.0-composelive-hermes-0.25/zipline-bridge-annotations-macosx64-1.28.0-composelive-hermes-0.25.jar returned status 404
+1.28.0-composelive-hermes-0.25	metadata	2026-12-19T08:29:52Z	
+1.28.0-composelive-hermes-0.25-debuggable		2026-12-19T08:29:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/zipline-bridge-annotations-macosx64/1.28.0-composelive-hermes-0.25-debuggable/zipline-bridge-annotations-macosx64-1.28.0-composelive-hermes-0.25-debuggable.jar returned status 404
+1.28.0-composelive-hermes-0.25-debuggable	metadata	2026-12-19T08:29:52Z	
+1.28.0-composelive-hermes-0.27		2026-12-19T08:29:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/zipline-bridge-annotations-macosx64/1.28.0-composelive-hermes-0.27/zipline-bridge-annotations-macosx64-1.28.0-composelive-hermes-0.27.jar returned status 404
+1.28.0-composelive-hermes-0.27	metadata	2026-12-19T08:29:52Z	
+1.28.0-composelive-hermes-0.27-debuggable		2026-12-19T08:29:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/zipline-bridge-annotations-macosx64/1.28.0-composelive-hermes-0.27-debuggable/zipline-bridge-annotations-macosx64-1.28.0-composelive-hermes-0.27-debuggable.jar returned status 404
+1.28.0-composelive-hermes-0.27-debuggable	metadata	2026-12-19T08:29:52Z	
 1.28.0-composelive-hermes-0.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/zipline-bridge-annotations-macosx64/1.28.0-composelive-hermes-0.6/zipline-bridge-annotations-macosx64-1.28.0-composelive-hermes-0.6.jar returned status 404
 1.28.0-composelive-hermes-0.6	metadata	2026-09-08T15:51:57Z	
 1.28.0-composelive-hermes-0.6-debuggable			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/zipline-bridge-annotations-macosx64/1.28.0-composelive-hermes-0.6-debuggable/zipline-bridge-annotations-macosx64-1.28.0-composelive-hermes-0.6-debuggable.jar returned status 404

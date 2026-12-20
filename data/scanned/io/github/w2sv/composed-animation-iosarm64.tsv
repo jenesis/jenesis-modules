@@ -6,3 +6,5 @@
 0.6.0	metadata	2026-10-07T19:01:21Z	
 0.7.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/w2sv/composed-animation-iosarm64/0.7.0/composed-animation-iosarm64-0.7.0.jar returned status 404
 0.7.0	metadata	2026-10-09T20:24:58Z	
+0.8.0		2026-12-19T08:30:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/w2sv/composed-animation-iosarm64/0.8.0/composed-animation-iosarm64-0.8.0.jar returned status 404
+0.8.0	metadata	2026-12-19T08:30:31Z	
