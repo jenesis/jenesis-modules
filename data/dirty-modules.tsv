@@ -4454,3 +4454,4 @@ com.squareup.kotlinpoet
 com.sqlapp.gradle.plugin
 com.sqlapp.core
 com.sqlapp.command
+com.h2database
