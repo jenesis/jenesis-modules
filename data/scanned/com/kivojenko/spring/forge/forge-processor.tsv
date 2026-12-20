@@ -55,6 +55,9 @@
 0.1.35	plain	2026-12-05T06:44:25Z	
 0.1.36			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/kivojenko/spring/forge/forge-processor/0.1.36/forge-processor-0.1.36.jar returned status 404
 0.1.36	plain	2026-12-12T06:33:26Z	
+0.1.37		2026-12-19T06:42:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/kivojenko/spring/forge/forge-processor/0.1.37/forge-processor-0.1.37.jar returned status 404
+0.1.37	plain	2026-12-19T06:42:33Z	
+0.1.38		2026-12-19T06:42:33Z	
 0.1.4		2026-01-17T21:30:26Z	
 0.1.5		2026-01-18T17:20:18Z	
 0.1.6		2026-01-18T23:19:44Z	

@@ -244,3 +244,5 @@
 11.0.30	named	org.apache.tomcat	tomcat-juli	2026-12-03T00:25:59Z	11.0.30
 9.0.125	named	org.apache.tomcat	tomcat-juli	2026-12-03T08:43:17Z	9.0.125
 10.1.63	named	org.apache.tomcat	tomcat-juli	2026-12-04T15:01:25Z	10.1.63
+9.0.125.0	named	com.heroku	webapp-runner-main	2026-12-14T09:21:24Z	9.0.125
+9.0.125.0	named	com.heroku	webapp-runner	2026-12-14T09:21:25Z	9.0.125

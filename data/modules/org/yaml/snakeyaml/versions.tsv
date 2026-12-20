@@ -1466,6 +1466,7 @@ ain	named	org.conductoross	conductor-os-persistence-v3	2026-10-27T17:47:33Z	2.6
 0.2.2-RC3	named	com.sparkutils	quality_testshade_4.1.0.oss_4.1_2.13	2026-12-14T00:40:14Z	2.0
 0.2.2-RC3	named	com.sparkutils	quality_connect_testshade_17.3.dbr_4.0_2.13	2026-12-14T00:40:18Z	2.0
 0.2.2-RC3	named	com.sparkutils	quality_connect_testshade_4.2.0.oss_4.2_2.13	2026-12-14T00:55:48Z	2.0
+3.1.227	named	com.huaweicloud.sdk	huaweicloud-sdk-bundle	2026-12-17T09:59:52Z	2.3
 4.5.38	named	io.vertx	vertx-web-api-contract	2026-12-17T13:03:02Z	2.0
 0.3.0-lazyCSE_inc_0_2_2_RC3	named	com.sparkutils	quality_connect_testshade_17.3.dbr_4.0_2.13	2026-12-18T15:40:59Z	2.0
 0.3.0-lazyCSE_inc_0_2_2_RC3	named	com.sparkutils	quality_connect_testshade_18.3.dbr_4.1_2.13	2026-12-18T15:40:59Z	2.0

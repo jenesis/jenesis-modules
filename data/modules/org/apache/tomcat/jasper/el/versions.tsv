@@ -224,3 +224,4 @@
 11.0.30	named	org.apache.tomcat	tomcat-jasper-el	2026-12-03T00:26:25Z	11.0.30
 9.0.125	named	org.apache.tomcat	tomcat-jasper-el	2026-12-03T08:43:46Z	9.0.125
 10.1.63	named	org.apache.tomcat	tomcat-jasper-el	2026-12-04T15:02:21Z	10.1.63
+10.1.63.0	named	com.heroku	webapp-runner-main	2026-12-14T09:25:02Z	10.1.63

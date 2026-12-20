@@ -240,3 +240,4 @@
 11.0.30	named	org.apache.tomcat.embed	tomcat-embed-jasper	2026-12-03T00:27:19Z	11.0.30
 9.0.125	named	org.apache.tomcat.embed	tomcat-embed-jasper	2026-12-03T08:44:46Z	9.0.125
 10.1.63	named	org.apache.tomcat.embed	tomcat-embed-jasper	2026-12-04T15:04:25Z	10.1.63
+10.1.63.0	named	com.heroku	webapp-runner	2026-12-14T09:25:02Z	10.1.63

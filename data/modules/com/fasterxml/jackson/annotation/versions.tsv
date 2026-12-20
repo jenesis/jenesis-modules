@@ -6683,3 +6683,4 @@ master-rc-daily	named	io.streamnative	pulsar-functions-runtime-all	2023-02-08T12
 2.18.13	named	com.fasterxml.jackson.core	jackson-annotations	2026-12-12T23:29:54Z	2.18.13
 1.0.0-RC4	named	za.co.absa.spline	test-data-generator	2026-12-16T09:23:50Z	2.17.1
 1.0.0-RC4	named	za.co.absa.spline	admin	2026-12-16T09:23:51Z	2.17.1
+0.4.38	named	com.here.account	here-oauth-client-example	2026-12-18T11:50:24Z	2.19.2

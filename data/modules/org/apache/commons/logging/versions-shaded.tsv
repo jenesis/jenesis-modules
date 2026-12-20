@@ -40,3 +40,5 @@
 1.0.0	named	com.helger.peppol2zugferd	peppol-bis-to-zugferd-cli	2026-12-09T16:24:30Z	2.0.20
 2.0.0	named	com.helger.scuba	ph-scuba-cli	2026-12-09T17:56:02Z	2.0.20
 0.7.0	named	com.helger.phlox	phlox-cli	2026-12-09T21:24:56Z	1.4.0
+2.0.0	named	com.helger.zugferd2peppol	zugferd-to-peppol-bis-cli	2026-12-14T13:40:22Z	1.4.0
+2.0.0	named	com.helger.peppol2zugferd	peppol-bis-to-zugferd-cli	2026-12-14T13:49:52Z	2.0.20

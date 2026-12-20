@@ -503,3 +503,4 @@
 13.25.0.7217	named	org.sonarsource.scanner.engine	sonar-scanner-engine-community	2026-12-09T07:10:17Z	1.14.1
 13.26.0.7246	named	org.sonarsource.scanner.engine	sonar-scanner-engine-community	2026-12-10T13:15:48Z	1.14.1
 13.27.0.7386	named	org.sonarsource.scanner.engine	sonar-scanner-engine-community	2026-12-17T13:26:27Z	1.14.1
+2.7.0	named	com.guicedee.services	commons-csv	2026-12-17T17:04:31Z	2.7.0

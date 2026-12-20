@@ -5579,3 +5579,4 @@ v1.5.0	named	com.affinidi.tdk	credential.verification.client	2025-05-20T15:54:08
 1.75.0	named	com.vwo.sdk	vwo-fme-java-sdk	2026-12-10T10:15:01Z	2.15.2
 4.0.2	named	io.orangebeard	java-client	2026-12-15T13:20:32Z	2.22
 1.75.1	named	org.taxilang	taxi-lang-server-standalone	2026-12-16T16:30:33Z	2.17.2
+7.2.3.36	named	com.kinetica	kinetica-jdbc	2026-12-17T21:15:21Z	2.22

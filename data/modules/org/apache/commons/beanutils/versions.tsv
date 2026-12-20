@@ -295,3 +295,4 @@
 36.0.1.11-bravura-11	named	io.github.martinhickson	wildfly-client-all	2026-12-11T05:34:50Z	1.11.0
 36.0.1.12-bravura-12	named	io.github.martinhickson	wildfly-client-all	2026-12-11T07:52:10Z	1.11.0
 43.0.0.Beta1	named	org.wildfly	wildfly-client-all	2026-12-16T18:30:08Z	1.11.0
+2.7.0	named	com.guicedee.services	commons-beanutils	2026-12-17T17:04:31Z	2.7.0
