@@ -1,6 +1,6 @@
 # Module ownership drifters
 
-Generated 2026-12-20. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
+Generated 2026-12-21. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
 
 | Category | Unresolved | Resolved via owners.tsv |
 |---|---:|---:|
@@ -1504,7 +1504,7 @@ org.reactivestreams  [fork: keep `org.reactivestreams`, `com.guicedee.services` 
   A * org.reactivestreams                  2017-12..2022-05 1.0.4                |..=========.........|
   ?   com.guicedee.services                2026-12..2026-12 2.7.0                |...................=|
   ?   com.guicedee.modules.services        2026-07..2026-11 2.5.1                |..................==|
-  R   dev.ikm.jpms                         2024-01..2024-08 1.0.3-r6             |.............===....|
+  R   dev.ikm.jpms                         2024-01..2024-08 1.0.3-r6             |.............==.....|
 com.google.guice  [fork: keep `com.google.inject`, `com.guicedee.services` still publishes the name]
   A * com.google.inject                    2018-02..2023-05 7.0.0                |..===========.......|
   R   com.guicedee.services                2019-11..2026-12 2.7.0                |.....===============|
@@ -1593,7 +1593,7 @@ org.graalvm.js  [fork: keep `org.graalvm.js`, `io.vertx` still publishes the nam
   A * org.graalvm.js                       2018-10..2026-11 25.6.5.1             |...=================|
   R   io.vertx                             2026-05..2026-12 5.2.5                |..................==|
   R   de.caluga                            2026-01..2026-12 6.3.18               |.................===|
-  R   org.hl7.fhir.publisher               2025-02..2026-12 3.0.11               |................====|
+  R   org.hl7.fhir.publisher               2025-02..2026-12 3.0.11               |...............=====|
   ?   io.youtrackdb                        2026-10..2026-12 0.5.0-beta-2026-12-05 |...................=|
   R   ca.ibodrov.concord                   2023-10..2026-10 2.0.6                |.............=======|
     + 15 more: lat.sofis.biobpm, com.walmartlabs.concord.runtime.v2, com.walmartlabs.concord, com.walmartlabs.concord.k8s, com.walmartlabs.concord.runtime.v1, org.cibseven.bpm, dev.ybrig.ck8s.cli, org.noear, io.hyperfoil.tools, com.soartech, io.github.neofreko, org.graphwalker, (+3 more)
@@ -1770,7 +1770,7 @@ org.jsoup  [fork: keep `org.jsoup`, `org.scala-sbt` still publishes the name]
 io.netty.codec.unused  [fork: keep `io.netty`, `com.github.marks-yag` still publishes the name]
   A * io.netty                             2024-10..2026-12 4.2.22.Final         |...............=====|
   ?   com.github.marks-yag                 2026-09..2026-12 0.34.0               |...................=|
-  ?   io.github.oewntk                     2026-09..2026-09 3.0.2                |...................=|
+  ?   io.github.oewntk                     2026-09..2026-09 3.0.2                |..................=.|
   R   io.acryl                             2026-05..2026-07 1.6.0.16rc7          |..................=.|
   R   com.arcadedb                         2025-07..2026-02 26.2.2               |................==..|
   R   org.apache.ignite                    2025-10..2025-10 3.1.0                |.................=..|
@@ -2445,7 +2445,7 @@ io.vertx.core.logging  [owned by `io.vertx`; 1 other group(s) shade the name]
   ?   io.quarkus                           2026-10..2026-10 4.0.0.Beta2          |...................=|
 io.vertx.circuitbreaker  [owned by `io.vertx`; 1 other group(s) shade the name]
   ? * io.vertx                             2020-05..2026-12 4.5.38               |......==============|
-  ?   io.github.the-infinite               2026-07..2026-09 1.0.53               |..................==|
+  ?   io.github.the-infinite               2026-07..2026-09 1.0.53               |..................=.|
 io.vertx.codegen.api  [owned by `io.vertx`; 1 other group(s) shade the name]
   ? * io.vertx                             2024-11..2026-12 5.2.5                |...............=====|
   ?   io.smallrye.reactive                 2026-09..2026-09 4.0.2                |..................=.|
@@ -2763,7 +2763,7 @@ io.smallrye.common.annotation  [owned by `io.smallrye.common`; 5 other group(s) 
   ?   org.tinystruct                       2026-10..2026-12 1.1.6                |...................=|
   ?   io.smallrye.reactive                 2026-11..2026-12 4.1.2                |...................=|
   R   io.quarkus                           2024-11..2025-07 3.25.0               |...............==...|
-  R   dev.ikm.jpms                         2024-01..2024-08 1.8.0-r5             |.............===....|
+  R   dev.ikm.jpms                         2024-01..2024-08 1.8.0-r5             |.............==.....|
   R   ch.nerdin                            2023-03..2023-03 1.0.0-alpha2         |............=.......|
     + 1 more: com.abavilla
 org.neo4j.cypherdsl.core  [owned by `org.neo4j`; 0 other group(s) shade the name]
@@ -2953,22 +2953,22 @@ org.locationtech.proj4j.geoapi  [owned by `org.locationtech.proj4j`; 1 other gro
   ?   io.github.emilevictor.neoproj4j      2026-08..2026-08 2.3.0                |..................=.|
 org.apache.arrow.flight.core  [owned by `org.apache.arrow`; 1 other group(s) shade the name]
   ? * org.apache.arrow                     2024-04..2026-11 20.0.0               |..............======|
-  ?   io.mishmash.stacks.patches           2026-03..2026-11 19.0.0-mmio.1.4      |..................==|
+  ?   io.mishmash.stacks.patches           2026-03..2026-11 19.0.0-mmio.1.4      |.................===|
 org.apache.arrow.vector  [owned by `org.apache.arrow`; 3 other group(s) shade the name]
   A * org.apache.arrow                     2024-04..2026-11 20.0.0               |..............======|
-  ?   io.mishmash.stacks.patches           2026-03..2026-11 19.0.0-mmio.1.4      |..................==|
+  ?   io.mishmash.stacks.patches           2026-03..2026-11 19.0.0-mmio.1.4      |.................===|
   ?   io.indextables                       2026-07..2026-07 0.6.0-rc2_spark_4.1.2 |..................=.|
   A   org.apache.pinot                     2025-09..2025-09 1.4.0                |.................=..|
   R   com.salesforce.datacloud             2025-05..2025-08 0.34.0               |................=...|
 org.apache.arrow.memory.unsafe  [owned by `org.apache.arrow`; 1 other group(s) shade the name]
   ? * org.apache.arrow                     2024-04..2026-11 20.0.0               |..............======|
-  ?   io.mishmash.stacks.patches           2026-03..2026-11 19.0.0-mmio.1.4      |..................==|
+  ?   io.mishmash.stacks.patches           2026-03..2026-11 19.0.0-mmio.1.4      |.................===|
 org.apache.arrow.memory.core  [owned by `org.apache.arrow`; 1 other group(s) shade the name]
   ? * org.apache.arrow                     2024-04..2026-11 20.0.0               |..............======|
-  ?   io.mishmash.stacks.patches           2026-03..2026-11 19.0.0-mmio.1.4      |..................==|
+  ?   io.mishmash.stacks.patches           2026-03..2026-11 19.0.0-mmio.1.4      |.................===|
 org.apache.arrow.format  [owned by `org.apache.arrow`; 1 other group(s) shade the name]
   ? * org.apache.arrow                     2024-04..2026-11 20.0.0               |..............======|
-  ?   io.mishmash.stacks.patches           2026-03..2026-11 19.0.0-mmio.1.4      |..................==|
+  ?   io.mishmash.stacks.patches           2026-03..2026-11 19.0.0-mmio.1.4      |.................===|
 com.microsoft.onnxruntime  [owned by `com.microsoft.onnxruntime`; 1 other group(s) shade the name]
   ? * com.microsoft.onnxruntime            2020-06..2026-11 1.32.0               |......==============|
   ?   io.github.eduramiba                  2026-06..2026-06 1.26.0               |..................=.|
@@ -3026,7 +3026,7 @@ org.tinylog.impl  [owned by `org.tinylog`; 1 other group(s) shade the name]
   ? * org.tinylog                          2019-07..2026-10 2.8.1                |.....===============|
   ?   cn.enaium.cafully                    2023-02..2023-03 1.1.1                |............=.......|
 com.apollographql.apollo.gradle.tasks  [owned by `com.apollographql.apollo`; 1 other group(s) shade the name]
-  ? * com.apollographql.apollo             2025-06..2026-09 5.2.0                |................====|
+  ? * com.apollographql.apollo             2025-06..2026-09 5.2.0                |................===.|
   ?   no.beint.apollo                      2026-09..2026-09 5.1.0-beint.2        |..................=.|
 io.vavr.test  [owned by `io.vavr`; 1 other group(s) shade the name]
   ? * io.vavr                              2017-11..2026-09 1.0.0                |..=================.|
@@ -3306,13 +3306,13 @@ mosaic.tty.terminal  [owned by `com.jakewharton.mosaic` (groupId minus two segme
   ? * com.jakewharton.mosaic               2025-08..2025-08 0.18.0               |................=...|
   ?   ee.schimke.composeai.mosaic          2026-05..2026-05 0.18.0-1             |..................=.|
 tucache.core  [owned by `co.tunan.tucache` (groupId minus two segments is the module prefix); 1 other group(s) shade the name]
-  ? * co.tunan.tucache                     2024-02..2024-02 1.0.4.RELEASE        |..............=.....|
+  ? * co.tunan.tucache                     2024-02..2024-02 1.0.4.RELEASE        |.............==.....|
   ?   io.github.tri5m                      2024-12..2026-04 1.0.6                |...............====.|
 tucache.spring.boot.autoconfigure  [owned by `co.tunan.tucache` (groupId minus two segments is the module prefix); 1 other group(s) shade the name]
-  ? * co.tunan.tucache                     2024-02..2024-02 1.0.4.RELEASE        |..............=.....|
+  ? * co.tunan.tucache                     2024-02..2024-02 1.0.4.RELEASE        |.............==.....|
   ?   io.github.tri5m                      2024-12..2026-04 1.0.6                |...............====.|
 tucache.spring.boot.starter  [owned by `co.tunan.tucache` (groupId minus two segments is the module prefix); 1 other group(s) shade the name]
-  ? * co.tunan.tucache                     2024-02..2024-02 1.0.4.RELEASE        |..............=.....|
+  ? * co.tunan.tucache                     2024-02..2024-02 1.0.4.RELEASE        |.............==.....|
   ?   io.github.tri5m                      2024-12..2026-04 1.0.6                |...............====.|
 afterburner.fx  [owned by `com.dlsc.afterburner` (groupId minus two segments is the module prefix); 1 other group(s) shade the name]
   ? * com.dlsc.afterburner                 2019-10..2023-07 2.3.0                |.....========.......|
