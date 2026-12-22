@@ -1,6 +1,6 @@
 # Module ownership drifters
 
-Generated 2026-12-21. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
+Generated 2026-12-22. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
 
 | Category | Unresolved | Resolved via owners.tsv |
 |---|---:|---:|
@@ -2298,7 +2298,7 @@ org.seleniumhq.selenium.devtools_v151  [fork: keep `org.seleniumhq.selenium`, `c
   ?   com.github.aquality-automation       2026-08..2026-09 4.26.0               |..................==|
 com.microsoft.credentialstorage  [fork: keep `com.microsoft`, `io.alapierre` still publishes the name]
   ? * com.microsoft                        2022-05..2024-09 1.0.3                |..........======....|
-  ?   io.alapierre                         2026-09..2026-09 1.0.4                |...................=|
+  ?   io.alapierre                         2026-09..2026-09 1.0.4                |..................=.|
 org.locationtech.jts  [fork: keep `org.locationtech.jts`, `org.datasyslab` still publishes the name]
   ? * org.locationtech.jts                 2018-06..2024-08 1.20.0               |...=============....|
   ?   org.datasyslab                       2026-09..2026-09 1.21.0-datasyslab-1  |..................=.|
@@ -4193,7 +4193,7 @@ org.newsclub.net.unix  [no clear owner; `com.kohlschutter.junixsocket` is earlie
   ?   io.nosqlbench                        2020-02..2020-03 3.12.47              |......=.............|
     + 1 more: io.engineblock
 jam.common  [no clear owner; `sk.annotation.library.jam` is earliest and most recent]
-  ? * sk.annotation.library.jam            2022-01..2026-12 0.9.22               |..........==========|
+  ? * sk.annotation.library.jam            2022-01..2026-12 0.9.22               |.........===========|
   ?   sk.annotation.projects.signito       2022-12..2022-12 0.9.53               |...........=........|
 ```
 
