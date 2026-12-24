@@ -1,6 +1,6 @@
 # Module ownership drifters
 
-Generated 2026-12-23. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
+Generated 2026-12-24. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
 
 | Category | Unresolved | Resolved via owners.tsv |
 |---|---:|---:|
@@ -1862,7 +1862,7 @@ io.netty.transport.epoll.linux.x86_64  [fork: keep `io.netty`, `org.apache.pinot
   R   org.apache.storm                     2025-05..2026-11 3.2.0                |................====|
   ?   io.camunda.connector                 2026-06..2026-08 8.7.23               |..................=.|
   R   com.atscale.opensource               2026-01..2026-01 1.14                 |.................=..|
-  R   org.readutf.orchestrator             2025-02..2025-02 2.0.0                |................=...|
+  R   org.readutf.orchestrator             2025-02..2025-02 2.0.0                |...............=....|
 org.bouncycastle.provider  [fork: keep `org.bouncycastle`, `org.apache.pinot` still publishes the name]
   A * org.bouncycastle                     2018-07..2026-11 1.87                 |...=================|
   R   org.apache.pinot                     2025-02..2026-12 1.6.1                |...............=====|
@@ -2821,7 +2821,7 @@ jakarta.ws.rs  [owned by `jakarta.ws.rs`; 19 other group(s) shade the name]
   R   nl.mirila.cli                        2025-11..2026-11 3.22.0               |.................===|
   R   org.jboss.narayana.lra               2024-12..2026-10 2.0.1.Final          |...............=====|
   ?   com.exasol                           2026-06..2026-09 5.7.5                |..................=.|
-  R   com.bluecirclesoft.open              2025-09..2026-08 1.11                 |.................==.|
+  R   com.bluecirclesoft.open              2025-09..2026-08 1.11                 |................===.|
     + 14 more: com.inteligr8.activiti, com.affinidi.tdk, me.chrissw-r1, com.biit-solutions, com.github.xeroapi, com.liferay, no.telenor.sdk, org.opengis.cite, com.documents4j, com.github.estuaryoss, com.jcabi, com.datadoghq, (+2 more)
 org.mockbukkit.mockbukkit  [owned by `org.mockbukkit.mockbukkit`; 2 other group(s) shade the name]
   A * org.mockbukkit.mockbukkit            2024-11..2026-12 4.134.1              |...............=====|
@@ -2849,7 +2849,7 @@ org.xerial.sqlitejdbc  [owned by `org.xerial`; 27 other group(s) shade the name]
 io.netty.common  [owned by `io.netty`; 11 other group(s) shade the name]
   A * io.netty                             2017-12..2026-12 4.1.142.Final        |..==================|
   ?   org.apache.tinkerpop                 2026-11..2026-11 4.0.0-beta.4         |...................=|
-  R   org.apache.arrow                     2026-03..2026-11 20.0.0               |..................==|
+  R   org.apache.arrow                     2026-03..2026-11 20.0.0               |.................===|
   R   org.frankframework                   2026-04..2026-10 10.2.1               |..................==|
   R   org.opendaylight.netconf             2026-04..2026-10 12.0.2               |..................==|
   ?   io.gravitee.singularitee             2026-08..2026-09 1.6.0                |..................==|
