@@ -1,6 +1,6 @@
 # Module ownership drifters
 
-Generated 2026-12-24. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
+Generated 2026-12-25. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
 
 | Category | Unresolved | Resolved via owners.tsv |
 |---|---:|---:|
@@ -836,7 +836,7 @@ javafx.swingEmpty  [explicit rule: owned by `org.openjfx`; 3 other group(s) reje
 okhttp3  [explicit rule: owned by `com.squareup.okhttp3`; 11 other group(s) rejected]
   R * com.github.ljun20160606              2018-02..2018-02 3.10.0               |..=.................|
   ?   com.arcadedb                         2026-09..2026-12 26.12.1              |..................==|
-  R   org.eclipse.csi                      2026-03..2026-11 0.11.0               |..................==|
+  R   org.eclipse.csi                      2026-03..2026-11 0.11.0               |.................===|
   ?   ai.suvir                             2026-11..2026-11 1.0.3                |...................=|
   A   com.squareup.okhttp3                 2018-02..2026-10 4.12.1               |..==================|
   ?   com.huaweicloud                      2026-10..2026-10 3.26.9               |...................=|
@@ -1082,7 +1082,7 @@ org.apache.cxf.rt.security  [renamed `com.guicedee.modules.services` -> `com.gui
   ? * com.guicedee.modules.services        2026-04..2026-11 2.5.1                |..................==|
   ?   com.guicedee.services                2026-12..2026-12 2.7.0                |...................=|
 com.pambrose.jev4k  [renamed `com.pambrose` -> `com.pambrose.jev4k` (latest 0.5.1)]
-  ? * com.pambrose                         2026-09..2026-09 0.1.0                |...................=|
+  ? * com.pambrose                         2026-09..2026-09 0.1.0                |..................=.|
   ?   com.pambrose.jev4k                   2026-09..2026-12 0.5.1                |...................=|
 io.ekbatan.graalvm  [renamed `io.github.zyraz-io` -> `io.github.ekbatan-io` (latest 1.3.0)]
   ? * io.github.zyraz-io                   2026-05..2026-08 1.0.0                |..................=.|
@@ -1388,7 +1388,7 @@ com.fasterxml.jackson.databind  [fork: keep `com.fasterxml.jackson.core`, `com.a
 org.jetbrains.annotations  [fork: keep `org.jetbrains`, `com.qcloud.cos` still publishes the name]
   A * org.jetbrains                        2018-09..2026-02 26.1.0               |...===============..|
   R   com.qcloud.cos                       2024-03..2026-12 2.0.1.1              |..............======|
-  R   com.kinetica                         2025-09..2026-12 7.2.3.36             |.................===|
+  R   com.kinetica                         2025-09..2026-12 7.2.3.36             |................====|
   ?   io.split                             2026-06..2026-11 1.0.0-beta4          |..................==|
   ?   net.finmath                          2026-08..2026-11 4.0.4                |..................==|
   R   com.microsoft.azure.kusto            2025-10..2026-11 7.1.5                |.................===|
@@ -2161,7 +2161,7 @@ org.apache.commons.pool2  [fork: keep `org.apache.commons`, `com.liquibase.ext` 
   ?   com.liquibase.ext                    2026-06..2026-11 6.0.3                |..................==|
   R   org.apache.druid.extensions.contrib  2024-06..2026-11 39.0.0               |..............======|
   R   org.apache.directory.api             2023-10..2026-09 2.1.9                |.............=======|
-  R   org.openjproxy                       2026-03..2026-07 0.5.3-beta           |..................=.|
+  R   org.openjproxy                       2026-03..2026-07 0.5.3-beta           |.................==.|
   R   io.github.caobahuong                 2026-05..2026-05 0.1.1                |..................=.|
     + 5 more: com.redis, org.noear, io.github.hexsook, org.apache.storm, com.vlkan.log4j2
 com.github.jinahya.assertj.validation  [fork: keep `com.github.jinahya`, `io.github.jinahya` still publishes the name]
@@ -4186,7 +4186,7 @@ com.amazon.corretto.crypto.provider  [no clear owner; `software.amazon.cryptools
   ?   org.jfrog.buildinfo                  2022-01..2022-01 2.33.2               |.........==.........|
 org.newsclub.net.unix  [no clear owner; `com.kohlschutter.junixsocket` is earliest and most recent]
   ? * com.kohlschutter.junixsocket         2018-12..2026-08 2.11.1               |....===============.|
-  ?   net.corda                            2025-09..2026-12 4.13.6               |.................===|
+  ?   net.corda                            2025-09..2026-12 4.13.6               |................====|
   ?   com.sbbsystems.flink                 2026-01..2026-08 3.5.0                |.................==.|
   ?   net.blahajcloud                      2026-06..2026-06 1.0                  |..................=.|
   ?   org.jam4s                            2025-10..2026-06 0.7.2-M1             |.................==.|
