@@ -86,6 +86,9 @@
 0.0.46		2026-12-19T08:09:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jinganix/webpb/webpb-protoc-ts/0.0.46/webpb-protoc-ts-0.0.46.jar returned status 404
 0.0.46	all	2026-12-19T08:09:18Z	
 0.0.46	plain	2026-12-19T08:09:06Z	
+0.0.47		2026-12-26T07:28:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jinganix/webpb/webpb-protoc-ts/0.0.47/webpb-protoc-ts-0.0.47.jar returned status 404
+0.0.47	all	2026-12-26T07:28:12Z	
+0.0.47	plain	2026-12-26T07:28:02Z	
 0.0.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jinganix/webpb/webpb-protoc-ts/0.0.5/webpb-protoc-ts-0.0.5.jar returned status 404
 0.0.5	all	2024-01-16T22:42:01Z	
 0.0.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/jinganix/webpb/webpb-protoc-ts/0.0.6/webpb-protoc-ts-0.0.6.jar returned status 404

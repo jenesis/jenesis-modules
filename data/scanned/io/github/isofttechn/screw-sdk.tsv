@@ -23,6 +23,8 @@
 6.0.29		2026-11-28T07:06:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/isofttechn/screw-sdk/6.0.29/screw-sdk-6.0.29.jar returned status 404
 6.0.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/isofttechn/screw-sdk/6.0.3/screw-sdk-6.0.3.jar returned status 404
 6.0.30		2026-12-12T07:50:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/isofttechn/screw-sdk/6.0.30/screw-sdk-6.0.30.jar returned status 404
+6.0.31		2026-12-26T07:27:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/isofttechn/screw-sdk/6.0.31/screw-sdk-6.0.31.jar returned status 404
+6.0.32		2026-12-26T07:27:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/isofttechn/screw-sdk/6.0.32/screw-sdk-6.0.32.jar returned status 404
 6.0.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/isofttechn/screw-sdk/6.0.4/screw-sdk-6.0.4.jar returned status 404
 6.0.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/isofttechn/screw-sdk/6.0.5/screw-sdk-6.0.5.jar returned status 404
 6.0.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/isofttechn/screw-sdk/6.0.7/screw-sdk-6.0.7.jar returned status 404

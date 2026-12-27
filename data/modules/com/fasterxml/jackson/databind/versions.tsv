@@ -4667,4 +4667,6 @@ master-rc-daily	named	io.streamnative	pulsar-client-2x-shaded	2023-02-08T12:24:5
 3.3.1	named	com.debugbundle	debugbundle-java-agent	2026-12-14T13:49:51Z	2.19.0
 1.5.0	named	com.amazonaws	aws-lambda-java-serialization	2026-12-18T11:19:14Z	2.18.9
 6.4.1	named	org.apache.activemq.tooling	activemq-jakarta-messaging-tck	2026-12-20T06:00:58Z	2.23.1
+2.0.0	named	io.github.jarredhj0214	linesql-cli	2026-12-21T01:26:09Z	2.17.2
+2.0.1	named	io.github.jarredhj0214	linesql-cli	2026-12-21T05:14:40Z	2.17.2
 4.1.0	named	org.jboot	jboot-example	2026-12-22T09:35:20Z	2.17.2
