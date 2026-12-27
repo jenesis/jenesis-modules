@@ -1,3 +1,7 @@
+1.10.0		2026-12-26T05:28:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/startups-iossimulatorarm64/1.10.0/startups-iossimulatorarm64-1.10.0.jar returned status 404
+1.10.0	metadata	2026-12-26T05:28:26Z	
+1.10.1		2026-12-26T05:28:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/startups-iossimulatorarm64/1.10.1/startups-iossimulatorarm64-1.10.1.jar returned status 404
+1.10.1	metadata	2026-12-26T05:28:26Z	
 1.9.55		2026-12-12T05:44:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/startups-iossimulatorarm64/1.9.55/startups-iossimulatorarm64-1.9.55.jar returned status 404
 1.9.55	metadata	2026-12-12T05:44:55Z	
 1.9.56		2026-12-12T05:44:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/startups-iossimulatorarm64/1.9.56/startups-iossimulatorarm64-1.9.56.jar returned status 404
@@ -14,3 +18,5 @@
 1.9.61	metadata	2026-12-19T05:49:16Z	
 1.9.62		2026-12-19T05:49:16Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/startups-iossimulatorarm64/1.9.62/startups-iossimulatorarm64-1.9.62.jar returned status 404
 1.9.62	metadata	2026-12-19T05:49:16Z	
+1.9.63		2026-12-26T05:28:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/startups-iossimulatorarm64/1.9.63/startups-iossimulatorarm64-1.9.63.jar returned status 404
+1.9.63	metadata	2026-12-26T05:28:26Z	
