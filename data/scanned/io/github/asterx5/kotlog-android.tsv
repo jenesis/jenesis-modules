@@ -4,3 +4,4 @@
 1.0.0-beta10		2026-10-22T15:47:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/asterx5/kotlog-android/1.0.0-beta10/kotlog-android-1.0.0-beta10.jar returned status 404
 1.0.0-beta11		2026-10-22T18:18:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/asterx5/kotlog-android/1.0.0-beta11/kotlog-android-1.0.0-beta11.jar returned status 404
 1.0.0-beta12		2026-10-22T20:38:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/asterx5/kotlog-android/1.0.0-beta12/kotlog-android-1.0.0-beta12.jar returned status 404
+1.0.0-beta13		2026-12-26T07:21:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/asterx5/kotlog-android/1.0.0-beta13/kotlog-android-1.0.0-beta13.jar returned status 404

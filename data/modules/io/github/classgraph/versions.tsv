@@ -995,3 +995,5 @@ edge	named	com.purbon.kafka.topology	julie-ops-cli	2022-07-29T14:46:42Z	4.8.21
 6.0.3	named	io.github.classgraph	classgraph	2026-12-04T10:33:05Z	6.0.3
 5.0.3	named	io.github.classgraph	classgraph	2026-12-04T10:39:55Z	5.0.3
 4.8.201	named	io.github.classgraph	classgraph	2026-12-04T10:46:07Z	
+5.0.4	named	io.github.classgraph	classgraph	2026-12-23T20:10:22Z	5.0.4
+6.0.4	named	io.github.classgraph	classgraph	2026-12-23T20:25:19Z	6.0.4
