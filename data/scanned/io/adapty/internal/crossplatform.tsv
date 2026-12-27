@@ -62,3 +62,4 @@
 4.5.0		2026-11-28T06:48:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/adapty/internal/crossplatform/4.5.0/crossplatform-4.5.0.jar returned status 404
 4.6.0		2026-12-05T07:57:11Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/adapty/internal/crossplatform/4.6.0/crossplatform-4.6.0.jar returned status 404
 4.8.0		2026-12-19T07:41:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/adapty/internal/crossplatform/4.8.0/crossplatform-4.8.0.jar returned status 404
+4.8.1		2026-12-26T07:07:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/adapty/internal/crossplatform/4.8.1/crossplatform-4.8.1.jar returned status 404

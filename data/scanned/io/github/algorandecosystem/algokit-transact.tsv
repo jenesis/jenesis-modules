@@ -3,3 +3,4 @@
 1.0.0-alpha.82		2026-06-11T14:39:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/algorandecosystem/algokit-transact/1.0.0-alpha.82/algokit-transact-1.0.0-alpha.82.jar returned status 404
 1.0.0-alpha.84		2026-06-11T17:16:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/algorandecosystem/algokit-transact/1.0.0-alpha.84/algokit-transact-1.0.0-alpha.84.jar returned status 404
 1.0.0-alpha.85			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/algorandecosystem/algokit-transact/1.0.0-alpha.85/algokit-transact-1.0.0-alpha.85.jar returned status 404
+1.0.0-alpha.86		2026-12-26T07:19:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/algorandecosystem/algokit-transact/1.0.0-alpha.86/algokit-transact-1.0.0-alpha.86.jar returned status 404

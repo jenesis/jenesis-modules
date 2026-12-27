@@ -53,3 +53,5 @@ experimental-1.13.1	named	com.datastrato	iceberg-bundled-guava	2026-12-02T13:06:
 2.2.7	named	io.github.davidwhitlock.joy.original	kata	2026-12-19T00:40:44Z	1.0.3
 2.3.2	named	io.github.davidwhitlock.joy.original	phonebill	2026-12-19T00:40:44Z	1.0.3
 2.3.7	named	io.github.davidwhitlock.joy.original	student	2026-12-19T00:40:45Z	1.0.3
+0.14	named	io.crysknife.extensions	crysknife-rest-generator	2026-12-24T00:59:11Z	1.0.3
+0.14	named	io.crysknife.extensions	crysknife-websocket-generator	2026-12-24T00:59:11Z	1.0.3

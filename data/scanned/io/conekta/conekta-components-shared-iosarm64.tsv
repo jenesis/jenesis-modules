@@ -12,3 +12,7 @@
 1.4.0	metadata	2026-12-19T07:52:14Z	
 1.4.1		2026-12-19T07:52:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/conekta/conekta-components-shared-iosarm64/1.4.1/conekta-components-shared-iosarm64-1.4.1.jar returned status 404
 1.4.1	metadata	2026-12-19T07:52:14Z	
+1.4.2		2026-12-26T07:16:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/conekta/conekta-components-shared-iosarm64/1.4.2/conekta-components-shared-iosarm64-1.4.2.jar returned status 404
+1.4.2	metadata	2026-12-26T07:16:43Z	
+1.4.3		2026-12-26T07:16:44Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/conekta/conekta-components-shared-iosarm64/1.4.3/conekta-components-shared-iosarm64-1.4.3.jar returned status 404
+1.4.3	metadata	2026-12-26T07:16:43Z	

@@ -1,1 +1,3 @@
+0.3.1-beta.1		2026-12-26T07:19:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/aau-iq/scanmynet-core/0.3.1-beta.1/scanmynet-core-0.3.1-beta.1.jar returned status 404
+0.3.1-beta.2		2026-12-26T07:19:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/aau-iq/scanmynet-core/0.3.1-beta.2/scanmynet-core-0.3.1-beta.2.jar returned status 404
 0.3.1-rc.2		2026-12-19T07:59:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/aau-iq/scanmynet-core/0.3.1-rc.2/scanmynet-core-0.3.1-rc.2.jar returned status 404

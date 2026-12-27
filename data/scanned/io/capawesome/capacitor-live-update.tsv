@@ -6,3 +6,4 @@
 9.0.0		2026-12-19T07:51:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/capawesome/capacitor-live-update/9.0.0/capacitor-live-update-9.0.0.jar returned status 404
 9.0.1		2026-12-19T07:51:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/capawesome/capacitor-live-update/9.0.1/capacitor-live-update-9.0.1.jar returned status 404
 9.0.2		2026-12-19T07:51:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/capawesome/capacitor-live-update/9.0.2/capacitor-live-update-9.0.2.jar returned status 404
+9.1.0		2026-12-26T07:12:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/capawesome/capacitor-live-update/9.1.0/capacitor-live-update-9.1.0.jar returned status 404
