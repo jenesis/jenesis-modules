@@ -1,3 +1,7 @@
+1.10.0		2026-12-26T05:24:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/quicksight-iosx64/1.10.0/quicksight-iosx64-1.10.0.jar returned status 404
+1.10.0	metadata	2026-12-26T05:24:24Z	
+1.10.1		2026-12-26T05:24:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/quicksight-iosx64/1.10.1/quicksight-iosx64-1.10.1.jar returned status 404
+1.10.1	metadata	2026-12-26T05:24:24Z	
 1.9.39		2026-11-23T11:13:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/quicksight-iosx64/1.9.39/quicksight-iosx64-1.9.39.jar returned status 404
 1.9.39	metadata	2026-11-23T11:13:31Z	
 1.9.40		2026-11-23T11:13:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/quicksight-iosx64/1.9.40/quicksight-iosx64-1.9.40.jar returned status 404
@@ -46,3 +50,5 @@
 1.9.61	metadata	2026-12-19T05:41:54Z	
 1.9.62		2026-12-19T05:41:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/quicksight-iosx64/1.9.62/quicksight-iosx64-1.9.62.jar returned status 404
 1.9.62	metadata	2026-12-19T05:41:55Z	
+1.9.63		2026-12-26T05:24:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/quicksight-iosx64/1.9.63/quicksight-iosx64-1.9.63.jar returned status 404
+1.9.63	metadata	2026-12-26T05:24:26Z	

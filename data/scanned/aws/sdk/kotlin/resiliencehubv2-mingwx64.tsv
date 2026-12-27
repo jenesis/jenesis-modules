@@ -1,3 +1,5 @@
+1.10.0		2026-12-26T05:25:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/resiliencehubv2-mingwx64/1.10.0/resiliencehubv2-mingwx64-1.10.0.jar returned status 404
+1.10.1		2026-12-26T05:25:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/resiliencehubv2-mingwx64/1.10.1/resiliencehubv2-mingwx64-1.10.1.jar returned status 404
 1.9.39		2026-11-23T11:15:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/resiliencehubv2-mingwx64/1.9.39/resiliencehubv2-mingwx64-1.9.39.jar returned status 404
 1.9.40		2026-11-23T11:15:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/resiliencehubv2-mingwx64/1.9.40/resiliencehubv2-mingwx64-1.9.40.jar returned status 404
 1.9.41		2026-11-23T11:15:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/resiliencehubv2-mingwx64/1.9.41/resiliencehubv2-mingwx64-1.9.41.jar returned status 404
@@ -22,3 +24,4 @@
 1.9.60		2026-12-19T05:43:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/resiliencehubv2-mingwx64/1.9.60/resiliencehubv2-mingwx64-1.9.60.jar returned status 404
 1.9.61		2026-12-19T05:43:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/resiliencehubv2-mingwx64/1.9.61/resiliencehubv2-mingwx64-1.9.61.jar returned status 404
 1.9.62		2026-12-19T05:43:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/resiliencehubv2-mingwx64/1.9.62/resiliencehubv2-mingwx64-1.9.62.jar returned status 404
+1.9.63		2026-12-26T05:25:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/resiliencehubv2-mingwx64/1.9.63/resiliencehubv2-mingwx64-1.9.63.jar returned status 404

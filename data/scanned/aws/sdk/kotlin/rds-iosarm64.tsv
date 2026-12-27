@@ -1,3 +1,7 @@
+1.10.0		2026-12-26T05:24:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/rds-iosarm64/1.10.0/rds-iosarm64-1.10.0.jar returned status 404
+1.10.0	metadata	2026-12-26T05:24:47Z	
+1.10.1		2026-12-26T05:24:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/rds-iosarm64/1.10.1/rds-iosarm64-1.10.1.jar returned status 404
+1.10.1	metadata	2026-12-26T05:24:47Z	
 1.9.39		2026-11-23T11:14:11Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/rds-iosarm64/1.9.39/rds-iosarm64-1.9.39.jar returned status 404
 1.9.39	metadata	2026-11-23T11:14:11Z	
 1.9.40		2026-11-23T11:14:11Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/rds-iosarm64/1.9.40/rds-iosarm64-1.9.40.jar returned status 404
@@ -46,3 +50,5 @@
 1.9.61	metadata	2026-12-19T05:42:32Z	
 1.9.62		2026-12-19T05:42:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/rds-iosarm64/1.9.62/rds-iosarm64-1.9.62.jar returned status 404
 1.9.62	metadata	2026-12-19T05:42:32Z	
+1.9.63		2026-12-26T05:24:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/rds-iosarm64/1.9.63/rds-iosarm64-1.9.63.jar returned status 404
+1.9.63	metadata	2026-12-26T05:24:47Z	

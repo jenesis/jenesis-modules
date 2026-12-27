@@ -1,3 +1,7 @@
+1.10.0		2026-12-26T05:23:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/partnercentralanalytics-macosarm64/1.10.0/partnercentralanalytics-macosarm64-1.10.0.jar returned status 404
+1.10.0	metadata	2026-12-26T05:23:13Z	
+1.10.1		2026-12-26T05:23:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/partnercentralanalytics-macosarm64/1.10.1/partnercentralanalytics-macosarm64-1.10.1.jar returned status 404
+1.10.1	metadata	2026-12-26T05:23:13Z	
 1.9.53		2026-12-05T05:45:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/partnercentralanalytics-macosarm64/1.9.53/partnercentralanalytics-macosarm64-1.9.53.jar returned status 404
 1.9.53	metadata	2026-12-05T05:45:18Z	
 1.9.54		2026-12-12T05:36:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/partnercentralanalytics-macosarm64/1.9.54/partnercentralanalytics-macosarm64-1.9.54.jar returned status 404
@@ -18,3 +22,5 @@
 1.9.61	metadata	2026-12-19T05:39:39Z	
 1.9.62		2026-12-19T05:39:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/partnercentralanalytics-macosarm64/1.9.62/partnercentralanalytics-macosarm64-1.9.62.jar returned status 404
 1.9.62	metadata	2026-12-19T05:39:39Z	
+1.9.63		2026-12-26T05:23:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/partnercentralanalytics-macosarm64/1.9.63/partnercentralanalytics-macosarm64-1.9.63.jar returned status 404
+1.9.63	metadata	2026-12-26T05:23:13Z	
