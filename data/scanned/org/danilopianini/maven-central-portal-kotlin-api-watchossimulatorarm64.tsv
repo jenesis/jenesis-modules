@@ -414,6 +414,20 @@
 4.10.2-dev06+a3a13cf	metadata	2026-12-19T09:20:22Z	
 4.11.0		2026-12-19T09:20:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/maven-central-portal-kotlin-api-watchossimulatorarm64/4.11.0/maven-central-portal-kotlin-api-watchossimulatorarm64-4.11.0.jar returned status 404
 4.11.0	metadata	2026-12-19T09:20:23Z	
+4.11.1-dev01+d78c19c		2026-12-26T08:18:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/maven-central-portal-kotlin-api-watchossimulatorarm64/4.11.1-dev01+d78c19c/maven-central-portal-kotlin-api-watchossimulatorarm64-4.11.1-dev01+d78c19c.jar returned status 404
+4.11.1-dev01+d78c19c	metadata	2026-12-26T08:18:58Z	
+4.11.1-dev02+2787f37		2026-12-26T08:18:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/maven-central-portal-kotlin-api-watchossimulatorarm64/4.11.1-dev02+2787f37/maven-central-portal-kotlin-api-watchossimulatorarm64-4.11.1-dev02+2787f37.jar returned status 404
+4.11.1-dev02+2787f37	metadata	2026-12-26T08:18:58Z	
+4.11.1-dev03+f1b2a0f		2026-12-26T08:18:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/maven-central-portal-kotlin-api-watchossimulatorarm64/4.11.1-dev03+f1b2a0f/maven-central-portal-kotlin-api-watchossimulatorarm64-4.11.1-dev03+f1b2a0f.jar returned status 404
+4.11.1-dev03+f1b2a0f	metadata	2026-12-26T08:18:58Z	
+4.11.1-dev04+42344c0		2026-12-26T08:18:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/maven-central-portal-kotlin-api-watchossimulatorarm64/4.11.1-dev04+42344c0/maven-central-portal-kotlin-api-watchossimulatorarm64-4.11.1-dev04+42344c0.jar returned status 404
+4.11.1-dev04+42344c0	metadata	2026-12-26T08:18:58Z	
+4.11.1-dev05+f6e72a0		2026-12-26T08:18:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/maven-central-portal-kotlin-api-watchossimulatorarm64/4.11.1-dev05+f6e72a0/maven-central-portal-kotlin-api-watchossimulatorarm64-4.11.1-dev05+f6e72a0.jar returned status 404
+4.11.1-dev05+f6e72a0	metadata	2026-12-26T08:18:58Z	
+4.11.1-dev06+b16a5af		2026-12-26T08:18:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/maven-central-portal-kotlin-api-watchossimulatorarm64/4.11.1-dev06+b16a5af/maven-central-portal-kotlin-api-watchossimulatorarm64-4.11.1-dev06+b16a5af.jar returned status 404
+4.11.1-dev06+b16a5af	metadata	2026-12-26T08:18:58Z	
+4.11.1-dev07+b79d991		2026-12-26T08:18:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/maven-central-portal-kotlin-api-watchossimulatorarm64/4.11.1-dev07+b79d991/maven-central-portal-kotlin-api-watchossimulatorarm64-4.11.1-dev07+b79d991.jar returned status 404
+4.11.1-dev07+b79d991	metadata	2026-12-26T08:18:58Z	
 4.2.1		2026-06-16T20:27:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/maven-central-portal-kotlin-api-watchossimulatorarm64/4.2.1/maven-central-portal-kotlin-api-watchossimulatorarm64-4.2.1.jar returned status 404
 4.2.1	metadata	2026-06-16T20:27:31Z	
 4.2.1-dev01+74cfe69		2026-06-14T12:17:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/maven-central-portal-kotlin-api-watchossimulatorarm64/4.2.1-dev01+74cfe69/maven-central-portal-kotlin-api-watchossimulatorarm64-4.2.1-dev01+74cfe69.jar returned status 404

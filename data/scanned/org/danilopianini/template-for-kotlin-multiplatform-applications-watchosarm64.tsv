@@ -164,3 +164,5 @@
 1.0.9-dev0p+533cce3	metadata	2025-08-14T10:26:07Z	
 1.0.9-dev0q+2716ee3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/template-for-kotlin-multiplatform-applications-watchosarm64/1.0.9-dev0q+2716ee3/template-for-kotlin-multiplatform-applications-watchosarm64-1.0.9-dev0q+2716ee3.jar returned status 404
 1.0.9-dev0q+2716ee3	metadata	2025-08-14T10:56:22Z	
+2.0.0		2026-12-26T08:19:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/danilopianini/template-for-kotlin-multiplatform-applications-watchosarm64/2.0.0/template-for-kotlin-multiplatform-applications-watchosarm64-2.0.0.jar returned status 404
+2.0.0	metadata	2026-12-26T08:19:04Z	
