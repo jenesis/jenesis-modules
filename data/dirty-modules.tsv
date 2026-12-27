@@ -1300,3 +1300,7 @@ zeroecho.pki
 zeroecho.lib
 zeroecho.ext
 zeroecho.app
+org.eclipse.jnosql.communication.semistructured
+org.eclipse.jnosql.communication.query
+org.eclipse.jnosql.communication.key.value
+org.eclipse.jnosql.communication.core
