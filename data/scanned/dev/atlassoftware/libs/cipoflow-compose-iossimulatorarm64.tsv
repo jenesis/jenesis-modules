@@ -1,2 +1,4 @@
 1.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/atlassoftware/libs/cipoflow-compose-iossimulatorarm64/1.0.0/cipoflow-compose-iossimulatorarm64-1.0.0.jar returned status 404
 1.0.0	metadata	2025-07-21T05:56:51Z	
+2.0.0		2026-12-26T06:49:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/atlassoftware/libs/cipoflow-compose-iossimulatorarm64/2.0.0/cipoflow-compose-iossimulatorarm64-2.0.0.jar returned status 404
+2.0.0	metadata	2026-12-26T06:49:49Z	

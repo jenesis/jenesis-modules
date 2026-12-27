@@ -6,3 +6,5 @@
 2.13.2-alpha02	metadata	2026-09-27T18:57:13Z	
 2.13.5		2026-12-05T07:40:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/brahmkshatriya/landscapist/landscapist-zoomable-macosarm64/2.13.5/landscapist-zoomable-macosarm64-2.13.5.jar returned status 404
 2.13.5	metadata	2026-12-05T07:40:52Z	
+2.13.6		2026-12-26T06:50:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/brahmkshatriya/landscapist/landscapist-zoomable-macosarm64/2.13.6/landscapist-zoomable-macosarm64-2.13.6.jar returned status 404
+2.13.6	metadata	2026-12-26T06:50:57Z	
