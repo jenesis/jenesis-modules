@@ -51,3 +51,4 @@
 1.7.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/aws-event-stream-mingwx64/1.7.7/aws-event-stream-mingwx64-1.7.7.jar returned status 404
 1.7.8		2026-08-18T16:43:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/aws-event-stream-mingwx64/1.7.8/aws-event-stream-mingwx64-1.7.8.jar returned status 404
 1.7.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/aws-event-stream-mingwx64/1.7.9/aws-event-stream-mingwx64-1.7.9.jar returned status 404
+1.8.0		2026-12-26T05:30:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/smithy/kotlin/aws-event-stream-mingwx64/1.8.0/aws-event-stream-mingwx64-1.8.0.jar returned status 404

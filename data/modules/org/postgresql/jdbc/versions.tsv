@@ -161,4 +161,5 @@
 42.2.30	automatic	org.postgresql	postgresql	2026-12-14T12:55:11Z	
 42.5.7	automatic	org.postgresql	postgresql	2026-12-14T13:10:36Z	
 2.7.0	named	com.guicedee.services	postgresql	2026-12-17T17:04:33Z	2.7.0
+5.0.2p	automatic	cn.com.vastdata	vastbase-jdbc-v5	2026-12-21T07:55:00Z	
 2.8.0	named	com.guicedee.services	postgresql	2026-12-21T22:05:46Z	2.8.0

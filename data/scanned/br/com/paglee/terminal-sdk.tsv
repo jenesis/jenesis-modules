@@ -1,3 +1,4 @@
+1.0.0		2026-12-26T05:30:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/br/com/paglee/terminal-sdk/1.0.0/terminal-sdk-1.0.0.jar returned status 404
 1.0.0-rc1		2026-12-12T05:47:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/br/com/paglee/terminal-sdk/1.0.0-rc1/terminal-sdk-1.0.0-rc1.jar returned status 404
 1.0.0-rc2		2026-12-12T05:47:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/br/com/paglee/terminal-sdk/1.0.0-rc2/terminal-sdk-1.0.0-rc2.jar returned status 404
 1.0.0-rc3		2026-12-12T05:47:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/br/com/paglee/terminal-sdk/1.0.0-rc3/terminal-sdk-1.0.0-rc3.jar returned status 404
