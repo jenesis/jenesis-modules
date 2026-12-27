@@ -132,6 +132,10 @@
 4.3.2	metadata	2026-08-12T00:09:08Z	
 4.30.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/network-monitor-macosarm64/4.30.0/network-monitor-macosarm64-4.30.0.jar returned status 404
 4.30.0	metadata	2026-11-12T14:01:49Z	
+4.30.1		2026-12-26T05:58:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/network-monitor-macosarm64/4.30.1/network-monitor-macosarm64-4.30.1.jar returned status 404
+4.30.1	metadata	2026-12-26T05:58:45Z	
+4.30.2		2026-12-26T05:58:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/network-monitor-macosarm64/4.30.2/network-monitor-macosarm64-4.30.2.jar returned status 404
+4.30.2	metadata	2026-12-26T05:58:45Z	
 4.4.0		2026-08-12T14:18:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/network-monitor-macosarm64/4.4.0/network-monitor-macosarm64-4.4.0.jar returned status 404
 4.4.0	metadata	2026-08-12T14:18:21Z	
 4.4.1		2026-08-12T18:03:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/network-monitor-macosarm64/4.4.1/network-monitor-macosarm64-4.4.1.jar returned status 404
@@ -168,3 +172,15 @@
 5.0.0-alpha07	metadata	2026-12-19T06:23:33Z	
 5.0.0-alpha08		2026-12-19T06:23:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/network-monitor-macosarm64/5.0.0-alpha08/network-monitor-macosarm64-5.0.0-alpha08.jar returned status 404
 5.0.0-alpha08	metadata	2026-12-19T06:23:33Z	
+5.0.0-alpha09		2026-12-26T05:58:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/network-monitor-macosarm64/5.0.0-alpha09/network-monitor-macosarm64-5.0.0-alpha09.jar returned status 404
+5.0.0-alpha09	metadata	2026-12-26T05:58:45Z	
+5.0.0-alpha10		2026-12-26T05:58:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/network-monitor-macosarm64/5.0.0-alpha10/network-monitor-macosarm64-5.0.0-alpha10.jar returned status 404
+5.0.0-alpha10	metadata	2026-12-26T05:58:45Z	
+5.0.0-alpha11		2026-12-26T05:58:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/network-monitor-macosarm64/5.0.0-alpha11/network-monitor-macosarm64-5.0.0-alpha11.jar returned status 404
+5.0.0-alpha11	metadata	2026-12-26T05:58:45Z	
+5.0.0-alpha12		2026-12-26T05:58:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/network-monitor-macosarm64/5.0.0-alpha12/network-monitor-macosarm64-5.0.0-alpha12.jar returned status 404
+5.0.0-alpha12	metadata	2026-12-26T05:58:45Z	
+5.0.0-alpha13		2026-12-26T05:58:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/network-monitor-macosarm64/5.0.0-alpha13/network-monitor-macosarm64-5.0.0-alpha13.jar returned status 404
+5.0.0-alpha13	metadata	2026-12-26T05:58:46Z	
+5.0.0-alpha14		2026-12-26T05:58:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/network-monitor-macosarm64/5.0.0-alpha14/network-monitor-macosarm64-5.0.0-alpha14.jar returned status 404
+5.0.0-alpha14	metadata	2026-12-26T05:58:46Z	

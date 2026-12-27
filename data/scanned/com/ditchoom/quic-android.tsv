@@ -1,2 +1,8 @@
 5.0.0-alpha07		2026-12-19T06:23:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/quic-android/5.0.0-alpha07/quic-android-5.0.0-alpha07.jar returned status 404
 5.0.0-alpha08		2026-12-19T06:23:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/quic-android/5.0.0-alpha08/quic-android-5.0.0-alpha08.jar returned status 404
+5.0.0-alpha09		2026-12-26T05:58:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/quic-android/5.0.0-alpha09/quic-android-5.0.0-alpha09.jar returned status 404
+5.0.0-alpha10		2026-12-26T05:58:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/quic-android/5.0.0-alpha10/quic-android-5.0.0-alpha10.jar returned status 404
+5.0.0-alpha11		2026-12-26T05:58:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/quic-android/5.0.0-alpha11/quic-android-5.0.0-alpha11.jar returned status 404
+5.0.0-alpha12		2026-12-26T05:58:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/quic-android/5.0.0-alpha12/quic-android-5.0.0-alpha12.jar returned status 404
+5.0.0-alpha13		2026-12-26T05:58:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/quic-android/5.0.0-alpha13/quic-android-5.0.0-alpha13.jar returned status 404
+5.0.0-alpha14		2026-12-26T05:58:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/quic-android/5.0.0-alpha14/quic-android-5.0.0-alpha14.jar returned status 404

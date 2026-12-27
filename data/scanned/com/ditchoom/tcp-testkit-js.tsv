@@ -1,0 +1,5 @@
+5.0.0-alpha10		2026-12-26T06:00:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/tcp-testkit-js/5.0.0-alpha10/tcp-testkit-js-5.0.0-alpha10.jar returned status 404
+5.0.0-alpha11		2026-12-26T06:00:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/tcp-testkit-js/5.0.0-alpha11/tcp-testkit-js-5.0.0-alpha11.jar returned status 404
+5.0.0-alpha12		2026-12-26T06:00:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/tcp-testkit-js/5.0.0-alpha12/tcp-testkit-js-5.0.0-alpha12.jar returned status 404
+5.0.0-alpha13		2026-12-26T06:00:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/tcp-testkit-js/5.0.0-alpha13/tcp-testkit-js-5.0.0-alpha13.jar returned status 404
+5.0.0-alpha14		2026-12-26T06:00:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/tcp-testkit-js/5.0.0-alpha14/tcp-testkit-js-5.0.0-alpha14.jar returned status 404
