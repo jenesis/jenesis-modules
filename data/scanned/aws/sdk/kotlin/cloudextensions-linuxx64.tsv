@@ -1,3 +1,5 @@
+1.10.0		2026-12-26T05:10:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/cloudextensions-linuxx64/1.10.0/cloudextensions-linuxx64-1.10.0.jar returned status 404
+1.10.1		2026-12-26T05:10:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/cloudextensions-linuxx64/1.10.1/cloudextensions-linuxx64-1.10.1.jar returned status 404
 1.9.48		2026-12-05T05:18:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/cloudextensions-linuxx64/1.9.48/cloudextensions-linuxx64-1.9.48.jar returned status 404
 1.9.49		2026-12-05T05:18:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/cloudextensions-linuxx64/1.9.49/cloudextensions-linuxx64-1.9.49.jar returned status 404
 1.9.50		2026-12-05T05:18:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/cloudextensions-linuxx64/1.9.50/cloudextensions-linuxx64-1.9.50.jar returned status 404
@@ -13,3 +15,4 @@
 1.9.60		2026-12-19T05:17:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/cloudextensions-linuxx64/1.9.60/cloudextensions-linuxx64-1.9.60.jar returned status 404
 1.9.61		2026-12-19T05:17:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/cloudextensions-linuxx64/1.9.61/cloudextensions-linuxx64-1.9.61.jar returned status 404
 1.9.62		2026-12-19T05:17:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/cloudextensions-linuxx64/1.9.62/cloudextensions-linuxx64-1.9.62.jar returned status 404
+1.9.63		2026-12-26T05:10:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/cloudextensions-linuxx64/1.9.63/cloudextensions-linuxx64-1.9.63.jar returned status 404
