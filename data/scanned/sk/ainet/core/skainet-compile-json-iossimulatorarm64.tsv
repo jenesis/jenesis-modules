@@ -136,10 +136,14 @@
 0.67.0	metadata	2026-12-05T10:05:27Z	
 0.68.0		2026-12-12T09:25:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-compile-json-iossimulatorarm64/0.68.0/skainet-compile-json-iossimulatorarm64-0.68.0.jar returned status 404
 0.68.0	metadata	2026-12-12T09:25:32Z	
+0.69.0		2026-12-26T08:54:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-compile-json-iossimulatorarm64/0.69.0/skainet-compile-json-iossimulatorarm64-0.69.0.jar returned status 404
+0.69.0	metadata	2026-12-26T08:54:49Z	
 0.7.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-compile-json-iossimulatorarm64/0.7.0/skainet-compile-json-iossimulatorarm64-0.7.0.jar returned status 404
 0.7.0	metadata	2026-01-14T06:13:12Z	
 0.7.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-compile-json-iossimulatorarm64/0.7.1/skainet-compile-json-iossimulatorarm64-0.7.1.jar returned status 404
 0.7.1	metadata	2026-01-14T22:31:06Z	
+0.70.0		2026-12-26T08:54:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-compile-json-iossimulatorarm64/0.70.0/skainet-compile-json-iossimulatorarm64-0.70.0.jar returned status 404
+0.70.0	metadata	2026-12-26T08:54:49Z	
 0.8.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-compile-json-iossimulatorarm64/0.8.3/skainet-compile-json-iossimulatorarm64-0.8.3.jar returned status 404
 0.8.3	metadata	2026-01-18T20:12:11Z	
 0.9.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-compile-json-iossimulatorarm64/0.9.0/skainet-compile-json-iossimulatorarm64-0.9.0.jar returned status 404
@@ -148,3 +152,5 @@
 0.9.1	metadata	2026-01-26T20:19:46Z	
 0.9.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-compile-json-iossimulatorarm64/0.9.2/skainet-compile-json-iossimulatorarm64-0.9.2.jar returned status 404
 0.9.2	metadata	2026-01-27T20:03:26Z	
+1.0.0-beta01		2026-12-26T08:54:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-compile-json-iossimulatorarm64/1.0.0-beta01/skainet-compile-json-iossimulatorarm64-1.0.0-beta01.jar returned status 404
+1.0.0-beta01	metadata	2026-12-26T08:54:49Z	

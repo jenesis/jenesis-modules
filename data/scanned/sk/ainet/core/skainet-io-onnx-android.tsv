@@ -66,9 +66,12 @@
 0.66.0		2026-12-05T10:05:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-io-onnx-android/0.66.0/skainet-io-onnx-android-0.66.0.jar returned status 404
 0.67.0		2026-12-05T10:05:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-io-onnx-android/0.67.0/skainet-io-onnx-android-0.67.0.jar returned status 404
 0.68.0		2026-12-12T09:25:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-io-onnx-android/0.68.0/skainet-io-onnx-android-0.68.0.jar returned status 404
+0.69.0		2026-12-26T08:55:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-io-onnx-android/0.69.0/skainet-io-onnx-android-0.69.0.jar returned status 404
 0.7.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-io-onnx-android/0.7.0/skainet-io-onnx-android-0.7.0.jar returned status 404
 0.7.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-io-onnx-android/0.7.1/skainet-io-onnx-android-0.7.1.jar returned status 404
+0.70.0		2026-12-26T08:55:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-io-onnx-android/0.70.0/skainet-io-onnx-android-0.70.0.jar returned status 404
 0.8.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-io-onnx-android/0.8.3/skainet-io-onnx-android-0.8.3.jar returned status 404
 0.9.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-io-onnx-android/0.9.0/skainet-io-onnx-android-0.9.0.jar returned status 404
 0.9.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-io-onnx-android/0.9.1/skainet-io-onnx-android-0.9.1.jar returned status 404
 0.9.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-io-onnx-android/0.9.2/skainet-io-onnx-android-0.9.2.jar returned status 404
+1.0.0-beta01		2026-12-26T08:55:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-io-onnx-android/1.0.0-beta01/skainet-io-onnx-android-1.0.0-beta01.jar returned status 404

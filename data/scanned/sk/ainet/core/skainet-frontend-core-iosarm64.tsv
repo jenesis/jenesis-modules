@@ -28,3 +28,9 @@
 0.67.0	metadata	2026-12-05T10:05:40Z	
 0.68.0		2026-12-12T09:25:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-frontend-core-iosarm64/0.68.0/skainet-frontend-core-iosarm64-0.68.0.jar returned status 404
 0.68.0	metadata	2026-12-12T09:25:38Z	
+0.69.0		2026-12-26T08:55:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-frontend-core-iosarm64/0.69.0/skainet-frontend-core-iosarm64-0.69.0.jar returned status 404
+0.69.0	metadata	2026-12-26T08:55:01Z	
+0.70.0		2026-12-26T08:55:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-frontend-core-iosarm64/0.70.0/skainet-frontend-core-iosarm64-0.70.0.jar returned status 404
+0.70.0	metadata	2026-12-26T08:55:02Z	
+1.0.0-beta01		2026-12-26T08:55:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-frontend-core-iosarm64/1.0.0-beta01/skainet-frontend-core-iosarm64-1.0.0-beta01.jar returned status 404
+1.0.0-beta01	metadata	2026-12-26T08:55:02Z	
