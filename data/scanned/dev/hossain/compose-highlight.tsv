@@ -36,3 +36,4 @@
 0.40.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/hossain/compose-highlight/0.40.0/compose-highlight-0.40.0.jar returned status 404
 0.41.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/hossain/compose-highlight/0.41.0/compose-highlight-0.41.0.jar returned status 404
 0.41.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/hossain/compose-highlight/0.41.1/compose-highlight-0.41.1.jar returned status 404
+0.42.0		2026-12-26T06:53:17Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/hossain/compose-highlight/0.42.0/compose-highlight-0.42.0.jar returned status 404

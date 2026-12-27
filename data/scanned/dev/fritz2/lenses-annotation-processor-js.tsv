@@ -13,6 +13,7 @@
 0.9		2021-03-05T11:36:28Z	
 0.9.1		2021-03-16T14:15:14Z	
 0.9.2		2021-04-13T13:15:09Z	
+1.0		2026-12-26T06:52:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/fritz2/lenses-annotation-processor-js/1.0/lenses-annotation-processor-js-1.0.jar returned status 404
 1.0-RC1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/fritz2/lenses-annotation-processor-js/1.0-RC1/lenses-annotation-processor-js-1.0-RC1.jar returned status 404
 1.0-RC10			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/fritz2/lenses-annotation-processor-js/1.0-RC10/lenses-annotation-processor-js-1.0-RC10.jar returned status 404
 1.0-RC11			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/fritz2/lenses-annotation-processor-js/1.0-RC11/lenses-annotation-processor-js-1.0-RC11.jar returned status 404
@@ -31,6 +32,7 @@
 1.0-RC2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/fritz2/lenses-annotation-processor-js/1.0-RC2/lenses-annotation-processor-js-1.0-RC2.jar returned status 404
 1.0-RC20			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/fritz2/lenses-annotation-processor-js/1.0-RC20/lenses-annotation-processor-js-1.0-RC20.jar returned status 404
 1.0-RC21			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/fritz2/lenses-annotation-processor-js/1.0-RC21/lenses-annotation-processor-js-1.0-RC21.jar returned status 404
+1.0-RC22		2026-12-26T06:52:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/fritz2/lenses-annotation-processor-js/1.0-RC22/lenses-annotation-processor-js-1.0-RC22.jar returned status 404
 1.0-RC3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/fritz2/lenses-annotation-processor-js/1.0-RC3/lenses-annotation-processor-js-1.0-RC3.jar returned status 404
 1.0-RC4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/fritz2/lenses-annotation-processor-js/1.0-RC4/lenses-annotation-processor-js-1.0-RC4.jar returned status 404
 1.0-RC5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/fritz2/lenses-annotation-processor-js/1.0-RC5/lenses-annotation-processor-js-1.0-RC5.jar returned status 404

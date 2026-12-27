@@ -1,1 +1,2 @@
 3.0.0		2026-11-16T02:14:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/brewkits/grant-gallery-wasm-js/3.0.0/grant-gallery-wasm-js-3.0.0.jar returned status 404
+3.0.2		2026-12-26T06:51:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/brewkits/grant-gallery-wasm-js/3.0.2/grant-gallery-wasm-js-3.0.2.jar returned status 404

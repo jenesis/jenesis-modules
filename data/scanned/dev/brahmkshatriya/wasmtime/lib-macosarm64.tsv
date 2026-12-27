@@ -10,3 +10,11 @@
 0.4.0	metadata	2026-12-12T07:15:24Z	
 0.4.1		2026-12-12T07:15:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/brahmkshatriya/wasmtime/lib-macosarm64/0.4.1/lib-macosarm64-0.4.1.jar returned status 404
 0.4.1	metadata	2026-12-12T07:15:24Z	
+0.4.2		2026-12-26T06:51:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/brahmkshatriya/wasmtime/lib-macosarm64/0.4.2/lib-macosarm64-0.4.2.jar returned status 404
+0.4.2	metadata	2026-12-26T06:51:07Z	
+0.4.3		2026-12-26T06:51:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/brahmkshatriya/wasmtime/lib-macosarm64/0.4.3/lib-macosarm64-0.4.3.jar returned status 404
+0.4.3	metadata	2026-12-26T06:51:07Z	
+0.4.4		2026-12-26T06:51:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/brahmkshatriya/wasmtime/lib-macosarm64/0.4.4/lib-macosarm64-0.4.4.jar returned status 404
+0.4.4	metadata	2026-12-26T06:51:07Z	
+0.4.5		2026-12-26T06:51:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/brahmkshatriya/wasmtime/lib-macosarm64/0.4.5/lib-macosarm64-0.4.5.jar returned status 404
+0.4.5	metadata	2026-12-26T06:51:07Z	
