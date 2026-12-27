@@ -1,3 +1,4 @@
 2.4.1		2026-12-19T05:05:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ae/network/ni-card-management-sdk-ui/2.4.1/ni-card-management-sdk-ui-2.4.1.jar returned status 404
 2.6.0		2026-12-19T05:05:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ae/network/ni-card-management-sdk-ui/2.6.0/ni-card-management-sdk-ui-2.6.0.jar returned status 404
 2.6.1		2026-12-19T05:05:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ae/network/ni-card-management-sdk-ui/2.6.1/ni-card-management-sdk-ui-2.6.1.jar returned status 404
+2.6.2		2026-12-26T05:05:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ae/network/ni-card-management-sdk-ui/2.6.2/ni-card-management-sdk-ui-2.6.2.jar returned status 404

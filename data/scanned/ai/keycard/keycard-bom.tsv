@@ -17,6 +17,7 @@
 0.18.0		2026-12-19T05:06:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/keycard/keycard-bom/0.18.0/keycard-bom-0.18.0.jar returned status 404
 0.18.1		2026-12-19T05:06:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/keycard/keycard-bom/0.18.1/keycard-bom-0.18.1.jar returned status 404
 0.19.0		2026-12-19T05:06:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/keycard/keycard-bom/0.19.0/keycard-bom-0.19.0.jar returned status 404
+0.19.1		2026-12-26T05:05:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/keycard/keycard-bom/0.19.1/keycard-bom-0.19.1.jar returned status 404
 0.2.0		2026-11-28T05:03:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/keycard/keycard-bom/0.2.0/keycard-bom-0.2.0.jar returned status 404
 0.2.1		2026-11-28T05:03:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/keycard/keycard-bom/0.2.1/keycard-bom-0.2.1.jar returned status 404
 0.3.0		2026-11-28T05:03:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/keycard/keycard-bom/0.3.0/keycard-bom-0.3.0.jar returned status 404
