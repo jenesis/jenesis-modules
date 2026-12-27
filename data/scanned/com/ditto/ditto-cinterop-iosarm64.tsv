@@ -328,6 +328,8 @@
 5.3.0-rc.4	metadata	2026-12-05T06:22:41Z	
 5.3.0-rc.5		2026-12-12T06:14:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditto/ditto-cinterop-iosarm64/5.3.0-rc.5/ditto-cinterop-iosarm64-5.3.0-rc.5.jar returned status 404
 5.3.0-rc.5	metadata	2026-12-12T06:14:06Z	
+5.3.1		2026-12-26T06:02:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditto/ditto-cinterop-iosarm64/5.3.1/ditto-cinterop-iosarm64-5.3.1.jar returned status 404
+5.3.1	metadata	2026-12-26T06:02:10Z	
 5.3.1-rc.1		2026-12-19T06:24:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditto/ditto-cinterop-iosarm64/5.3.1-rc.1/ditto-cinterop-iosarm64-5.3.1-rc.1.jar returned status 404
 5.3.1-rc.1	metadata	2026-12-19T06:24:24Z	
 5.4.0-dev-weekly.20261129.3410		2026-12-05T06:22:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditto/ditto-cinterop-iosarm64/5.4.0-dev-weekly.20261129.3410/ditto-cinterop-iosarm64-5.4.0-dev-weekly.20261129.3410.jar returned status 404
@@ -344,3 +346,7 @@
 5.4.0-preview.1	metadata	2026-12-12T06:14:07Z	
 5.4.0-small-wasm-test		2026-12-05T06:22:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditto/ditto-cinterop-iosarm64/5.4.0-small-wasm-test/ditto-cinterop-iosarm64-5.4.0-small-wasm-test.jar returned status 404
 5.4.0-small-wasm-test	metadata	2026-12-05T06:22:42Z	
+5.5.0-dev-weekly.20261220.3701		2026-12-26T06:02:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditto/ditto-cinterop-iosarm64/5.5.0-dev-weekly.20261220.3701/ditto-cinterop-iosarm64-5.5.0-dev-weekly.20261220.3701.jar returned status 404
+5.5.0-dev-weekly.20261220.3701	metadata	2026-12-26T06:02:10Z	
+5.5.0-preview-kotlin-delta-observers.1		2026-12-26T06:02:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditto/ditto-cinterop-iosarm64/5.5.0-preview-kotlin-delta-observers.1/ditto-cinterop-iosarm64-5.5.0-preview-kotlin-delta-observers.1.jar returned status 404
+5.5.0-preview-kotlin-delta-observers.1	metadata	2026-12-26T06:02:10Z	
