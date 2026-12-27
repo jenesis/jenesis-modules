@@ -1,3 +1,7 @@
+1.10.0		2026-12-26T05:09:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/bedrockagentcorecontrol-iosx64/1.10.0/bedrockagentcorecontrol-iosx64-1.10.0.jar returned status 404
+1.10.0	metadata	2026-12-26T05:09:55Z	
+1.10.1		2026-12-26T05:09:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/bedrockagentcorecontrol-iosx64/1.10.1/bedrockagentcorecontrol-iosx64-1.10.1.jar returned status 404
+1.10.1	metadata	2026-12-26T05:09:55Z	
 1.9.39		2026-11-23T10:46:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/bedrockagentcorecontrol-iosx64/1.9.39/bedrockagentcorecontrol-iosx64-1.9.39.jar returned status 404
 1.9.39	metadata	2026-11-23T10:46:56Z	
 1.9.40		2026-11-23T10:46:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/bedrockagentcorecontrol-iosx64/1.9.40/bedrockagentcorecontrol-iosx64-1.9.40.jar returned status 404
@@ -46,3 +50,5 @@
 1.9.61	metadata	2026-12-19T05:15:22Z	
 1.9.62		2026-12-19T05:15:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/bedrockagentcorecontrol-iosx64/1.9.62/bedrockagentcorecontrol-iosx64-1.9.62.jar returned status 404
 1.9.62	metadata	2026-12-19T05:15:23Z	
+1.9.63		2026-12-26T05:09:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/bedrockagentcorecontrol-iosx64/1.9.63/bedrockagentcorecontrol-iosx64-1.9.63.jar returned status 404
+1.9.63	metadata	2026-12-26T05:09:55Z	

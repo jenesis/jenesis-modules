@@ -1,3 +1,7 @@
+1.10.0		2026-12-26T05:08:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/appmonetization-macosarm64/1.10.0/appmonetization-macosarm64-1.10.0.jar returned status 404
+1.10.0	metadata	2026-12-26T05:08:30Z	
+1.10.1		2026-12-26T05:08:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/appmonetization-macosarm64/1.10.1/appmonetization-macosarm64-1.10.1.jar returned status 404
+1.10.1	metadata	2026-12-26T05:08:30Z	
 1.9.48		2026-12-05T05:13:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/appmonetization-macosarm64/1.9.48/appmonetization-macosarm64-1.9.48.jar returned status 404
 1.9.48	metadata	2026-12-05T05:13:23Z	
 1.9.49		2026-12-05T05:13:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/appmonetization-macosarm64/1.9.49/appmonetization-macosarm64-1.9.49.jar returned status 404
@@ -28,3 +32,5 @@
 1.9.61	metadata	2026-12-19T05:12:48Z	
 1.9.62		2026-12-19T05:12:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/appmonetization-macosarm64/1.9.62/appmonetization-macosarm64-1.9.62.jar returned status 404
 1.9.62	metadata	2026-12-19T05:12:48Z	
+1.9.63		2026-12-26T05:08:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/appmonetization-macosarm64/1.9.63/appmonetization-macosarm64-1.9.63.jar returned status 404
+1.9.63	metadata	2026-12-26T05:08:30Z	

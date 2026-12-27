@@ -1,3 +1,5 @@
+1.10.0		2026-12-26T05:08:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/assurance-linuxx64/1.10.0/assurance-linuxx64-1.10.0.jar returned status 404
+1.10.1		2026-12-26T05:08:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/assurance-linuxx64/1.10.1/assurance-linuxx64-1.10.1.jar returned status 404
 1.9.51		2026-12-05T05:14:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/assurance-linuxx64/1.9.51/assurance-linuxx64-1.9.51.jar returned status 404
 1.9.52		2026-12-05T05:14:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/assurance-linuxx64/1.9.52/assurance-linuxx64-1.9.52.jar returned status 404
 1.9.53		2026-12-05T05:14:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/assurance-linuxx64/1.9.53/assurance-linuxx64-1.9.53.jar returned status 404
@@ -10,3 +12,4 @@
 1.9.60		2026-12-19T05:13:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/assurance-linuxx64/1.9.60/assurance-linuxx64-1.9.60.jar returned status 404
 1.9.61		2026-12-19T05:13:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/assurance-linuxx64/1.9.61/assurance-linuxx64-1.9.61.jar returned status 404
 1.9.62		2026-12-19T05:13:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/assurance-linuxx64/1.9.62/assurance-linuxx64-1.9.62.jar returned status 404
+1.9.63		2026-12-26T05:08:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/assurance-linuxx64/1.9.63/assurance-linuxx64-1.9.63.jar returned status 404

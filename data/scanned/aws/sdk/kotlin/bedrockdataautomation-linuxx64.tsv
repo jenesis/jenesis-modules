@@ -1,3 +1,5 @@
+1.10.0		2026-12-26T05:10:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/bedrockdataautomation-linuxx64/1.10.0/bedrockdataautomation-linuxx64-1.10.0.jar returned status 404
+1.10.1		2026-12-26T05:10:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/bedrockdataautomation-linuxx64/1.10.1/bedrockdataautomation-linuxx64-1.10.1.jar returned status 404
 1.9.39		2026-11-23T10:47:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/bedrockdataautomation-linuxx64/1.9.39/bedrockdataautomation-linuxx64-1.9.39.jar returned status 404
 1.9.40		2026-11-23T10:47:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/bedrockdataautomation-linuxx64/1.9.40/bedrockdataautomation-linuxx64-1.9.40.jar returned status 404
 1.9.41		2026-11-23T10:47:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/bedrockdataautomation-linuxx64/1.9.41/bedrockdataautomation-linuxx64-1.9.41.jar returned status 404
@@ -22,3 +24,4 @@
 1.9.60		2026-12-19T05:15:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/bedrockdataautomation-linuxx64/1.9.60/bedrockdataautomation-linuxx64-1.9.60.jar returned status 404
 1.9.61		2026-12-19T05:15:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/bedrockdataautomation-linuxx64/1.9.61/bedrockdataautomation-linuxx64-1.9.61.jar returned status 404
 1.9.62		2026-12-19T05:15:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/bedrockdataautomation-linuxx64/1.9.62/bedrockdataautomation-linuxx64-1.9.62.jar returned status 404
+1.9.63		2026-12-26T05:10:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/bedrockdataautomation-linuxx64/1.9.63/bedrockdataautomation-linuxx64-1.9.63.jar returned status 404
