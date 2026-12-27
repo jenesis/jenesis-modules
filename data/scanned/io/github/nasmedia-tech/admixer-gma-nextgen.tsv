@@ -9,3 +9,4 @@
 2.1.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/nasmedia-tech/admixer-gma-nextgen/2.1.4/admixer-gma-nextgen-2.1.4.jar returned status 404
 2.1.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/nasmedia-tech/admixer-gma-nextgen/2.1.5/admixer-gma-nextgen-2.1.5.jar returned status 404
 2.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/nasmedia-tech/admixer-gma-nextgen/2.2.0/admixer-gma-nextgen-2.2.0.jar returned status 404
+2.2.1		2026-12-26T07:32:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/nasmedia-tech/admixer-gma-nextgen/2.2.1/admixer-gma-nextgen-2.2.1.jar returned status 404

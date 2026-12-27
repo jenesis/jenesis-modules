@@ -54,3 +54,4 @@
 2.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/nasmedia-tech/admixer-ssp/2.5.0/admixer-ssp-2.5.0.jar returned status 404
 2.5.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/nasmedia-tech/admixer-ssp/2.5.1/admixer-ssp-2.5.1.jar returned status 404
 2.7.0		2026-12-19T08:15:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/nasmedia-tech/admixer-ssp/2.7.0/admixer-ssp-2.7.0.jar returned status 404
+2.7.1		2026-12-26T07:32:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/nasmedia-tech/admixer-ssp/2.7.1/admixer-ssp-2.7.1.jar returned status 404

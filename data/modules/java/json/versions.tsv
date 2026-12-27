@@ -76,6 +76,7 @@
 0.101.0	named	org.finra.herd	herd-retention-expiration-destroyer	2019-08-12T21:21:21Z	
 0.101.0	named	org.finra.herd	herd-retention-expiration-exporter	2019-08-12T21:26:32Z	
 1.1.6	named	jakarta.json	jakarta.json-api	2019-08-20T06:31:37Z	
+1.1.6	automatic	org.glassfish	jakarta.json	2019-08-20T06:32:23Z	
 0.103.0	named	org.finra.herd	herd-retention-expiration-destroyer	2019-08-23T23:40:47Z	
 0.103.0	named	org.finra.herd	herd-retention-expiration-exporter	2019-08-23T23:41:58Z	
 0.103.0	named	org.finra.herd	herd-downloader	2019-08-23T23:44:36Z	
@@ -191,6 +192,7 @@
 0.124.0	named	org.finra.herd	herd-downloader	2020-06-12T19:45:18Z	
 0.124.0	named	org.finra.herd	herd-retention-expiration-destroyer	2020-06-12T19:46:02Z	
 2.0.8	named	com.scalar-labs	scalardl-java-client-sdk	2020-06-15T05:04:44Z	
+2.0.0-RC3	automatic	org.glassfish	jakarta.json	2020-06-18T10:14:25Z	
 0.125.0	named	org.finra.herd	herd-access-validator	2020-07-16T21:48:03Z	
 0.125.0	named	org.finra.herd	herd-uploader	2020-07-16T21:48:45Z	
 0.125.0	named	org.finra.herd	herd-retention-expiration-exporter	2020-07-16T21:49:50Z	
@@ -273,8 +275,6 @@
 0.155.0	named	org.finra.herd	herd-access-validator	2021-09-30T18:32:17Z	
 0.155.0	named	org.finra.herd	herd-downloader	2021-09-30T18:32:43Z	
 0.155.0	named	org.finra.herd	herd-retention-expiration-exporter	2021-09-30T18:34:48Z	
-2.0.0-RC3	automatic	org.glassfish	jakarta.json	2020-06-18T10:14:25Z	
-1.1.6	automatic	org.glassfish	jakarta.json	2019-08-20T06:32:23Z	
 0.156.0	named	org.finra.herd	herd-uploader	2021-10-20T22:08:16Z	
 0.156.0	named	org.finra.herd	herd-access-validator	2021-10-20T22:08:45Z	
 0.156.0	named	org.finra.herd	herd-retention-expiration-destroyer	2021-10-20T22:09:11Z	
@@ -300,8 +300,8 @@
 0.160.0	named	org.finra.herd	herd-retention-expiration-destroyer	2021-11-23T01:22:32Z	
 0.160.0	named	org.finra.herd	herd-downloader	2021-11-23T01:22:51Z	
 0.160.0	named	org.finra.herd	herd-uploader	2021-11-23T01:23:09Z	
-1.26.0-RC2	named	org.openpreservation.jhove	jhove-apps	2022-04-22T13:58:52Z	
 1.26.0-RC2	named	org.openpreservation.jhove	jhove-ext-modules	2022-04-22T13:58:39Z	
+1.26.0-RC2	named	org.openpreservation.jhove	jhove-apps	2022-04-22T13:58:52Z	
 1.26.0	named	org.openpreservation.jhove	jhove-ext-modules	2022-06-09T13:23:26Z	
 1.26.0	named	org.openpreservation.jhove	jhove-apps	2022-06-09T13:23:39Z	
 1.26.1	named	org.openpreservation.jhove	jhove-ext-modules	2022-09-30T09:27:49Z	
@@ -312,3 +312,9 @@
 1.28.0	named	org.openpreservation.jhove	jhove-ext-modules	2023-07-11T08:40:51Z	
 1.28.0	named	org.openpreservation.jhove	jhove-apps	2023-07-11T08:41:01Z	
 1.1.8	named	org.apache.sling	org.apache.sling.cms.feature	2023-11-05T03:27:23Z	
+1.1.6.4-bravura-4	automatic	io.github.martinhickson	jakarta.json	2026-12-20T20:50:00Z	
+1.1.6.4-bravura-4	named	io.github.martinhickson	jakarta.json-api	2026-12-20T20:50:00Z	1.1.6.4-bravura-4
+1.1.6.4-bravura-5	automatic	io.github.martinhickson	jakarta.json	2026-12-20T21:10:09Z	
+1.1.6.4-bravura-5	named	io.github.martinhickson	jakarta.json-api	2026-12-20T21:10:09Z	1.1.6.4-bravura-5
+1.1.6.7-bravura-7	automatic	io.github.martinhickson	jakarta.json	2026-12-21T01:10:37Z	
+1.1.6.7-bravura-7	named	io.github.martinhickson	jakarta.json-api	2026-12-21T01:10:37Z	1.1.6.7-bravura-7

@@ -58,3 +58,4 @@
 3.1.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/cmp-paycraft-js/3.1.3/cmp-paycraft-js-3.1.3.jar returned status 404
 3.1.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/cmp-paycraft-js/3.1.4/cmp-paycraft-js-3.1.4.jar returned status 404
 3.1.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/cmp-paycraft-js/3.1.5/cmp-paycraft-js-3.1.5.jar returned status 404
+3.1.6		2026-12-26T07:31:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/cmp-paycraft-js/3.1.6/cmp-paycraft-js-3.1.6.jar returned status 404

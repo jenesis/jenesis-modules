@@ -12,6 +12,9 @@
 4.0.12		2026-12-19T08:15:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-koin-js/4.0.12/worker-koin-js-4.0.12.jar returned status 404
 4.0.13		2026-12-19T08:15:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-koin-js/4.0.13/worker-koin-js-4.0.13.jar returned status 404
 4.0.14		2026-12-19T08:15:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-koin-js/4.0.14/worker-koin-js-4.0.14.jar returned status 404
+4.0.15		2026-12-26T07:31:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-koin-js/4.0.15/worker-koin-js-4.0.15.jar returned status 404
+4.0.16		2026-12-26T07:31:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-koin-js/4.0.16/worker-koin-js-4.0.16.jar returned status 404
+4.0.17		2026-12-26T07:31:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-koin-js/4.0.17/worker-koin-js-4.0.17.jar returned status 404
 4.0.2		2026-07-04T13:11:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-koin-js/4.0.2/worker-koin-js-4.0.2.jar returned status 404
 4.0.3		2026-07-04T17:14:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-koin-js/4.0.3/worker-koin-js-4.0.3.jar returned status 404
 4.0.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-koin-js/4.0.4/worker-koin-js-4.0.4.jar returned status 404

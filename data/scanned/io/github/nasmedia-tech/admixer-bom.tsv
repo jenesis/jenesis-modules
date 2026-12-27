@@ -16,3 +16,4 @@
 2026.11.01			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/nasmedia-tech/admixer-bom/2026.11.01/admixer-bom-2026.11.01.jar returned status 404
 2026.11.02			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/nasmedia-tech/admixer-bom/2026.11.02/admixer-bom-2026.11.02.jar returned status 404
 2026.12.01		2026-12-19T08:15:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/nasmedia-tech/admixer-bom/2026.12.01/admixer-bom-2026.12.01.jar returned status 404
+2026.12.02		2026-12-26T07:32:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/nasmedia-tech/admixer-bom/2026.12.02/admixer-bom-2026.12.02.jar returned status 404

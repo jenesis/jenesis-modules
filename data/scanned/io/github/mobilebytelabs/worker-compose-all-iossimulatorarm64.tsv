@@ -20,6 +20,12 @@
 4.0.13	metadata	2026-12-19T08:15:01Z	
 4.0.14		2026-12-19T08:15:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-compose-all-iossimulatorarm64/4.0.14/worker-compose-all-iossimulatorarm64-4.0.14.jar returned status 404
 4.0.14	metadata	2026-12-19T08:15:01Z	
+4.0.15		2026-12-26T07:31:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-compose-all-iossimulatorarm64/4.0.15/worker-compose-all-iossimulatorarm64-4.0.15.jar returned status 404
+4.0.15	metadata	2026-12-26T07:31:18Z	
+4.0.16		2026-12-26T07:31:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-compose-all-iossimulatorarm64/4.0.16/worker-compose-all-iossimulatorarm64-4.0.16.jar returned status 404
+4.0.16	metadata	2026-12-26T07:31:18Z	
+4.0.17		2026-12-26T07:31:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-compose-all-iossimulatorarm64/4.0.17/worker-compose-all-iossimulatorarm64-4.0.17.jar returned status 404
+4.0.17	metadata	2026-12-26T07:31:18Z	
 4.0.2		2026-07-04T13:08:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-compose-all-iossimulatorarm64/4.0.2/worker-compose-all-iossimulatorarm64-4.0.2.jar returned status 404
 4.0.2	metadata	2026-07-04T13:08:22Z	
 4.0.3		2026-07-04T17:19:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/mobilebytelabs/worker-compose-all-iossimulatorarm64/4.0.3/worker-compose-all-iossimulatorarm64-4.0.3.jar returned status 404
