@@ -350,6 +350,7 @@
 8.0.0-dev.19		2026-12-12T08:51:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/finos/cdm/cdm-excel/8.0.0-dev.19/cdm-excel-8.0.0-dev.19.jar returned status 404
 8.0.0-dev.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/finos/cdm/cdm-excel/8.0.0-dev.2/cdm-excel-8.0.0-dev.2.jar returned status 404
 8.0.0-dev.20		2026-12-19T09:28:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/finos/cdm/cdm-excel/8.0.0-dev.20/cdm-excel-8.0.0-dev.20.jar returned status 404
+8.0.0-dev.21		2026-12-26T08:26:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/finos/cdm/cdm-excel/8.0.0-dev.21/cdm-excel-8.0.0-dev.21.jar returned status 404
 8.0.0-dev.3		2026-08-07T11:52:44Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/finos/cdm/cdm-excel/8.0.0-dev.3/cdm-excel-8.0.0-dev.3.jar returned status 404
 8.0.0-dev.4		2026-08-21T16:19:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/finos/cdm/cdm-excel/8.0.0-dev.4/cdm-excel-8.0.0-dev.4.jar returned status 404
 8.0.0-dev.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/finos/cdm/cdm-excel/8.0.0-dev.5/cdm-excel-8.0.0-dev.5.jar returned status 404

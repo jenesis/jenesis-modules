@@ -2073,3 +2073,5 @@
 1.56.0	named	io.openlineage	openlineage-hive	2026-12-15T09:31:03Z	2.23.0
 6.3.0-s_2.13	named	org.neo4j.connectors	spark-ingest	2026-12-17T17:04:28Z	2.23.1
 1.3.57	named	dev.skyramp	skyramp-library	2026-12-18T00:47:42Z	2.22.3
+1.0.5	named	org.incenp	kgcl-cli	2026-12-21T17:25:25Z	2.22.3
+1.1.1	named	org.incenp	kgcl-cli	2026-12-21T17:35:04Z	2.22.3
