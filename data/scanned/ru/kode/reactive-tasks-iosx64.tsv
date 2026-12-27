@@ -12,3 +12,5 @@
 2.0.0	metadata	2026-11-12T08:55:11Z	
 2.0.1		2026-11-12T11:40:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ru/kode/reactive-tasks-iosx64/2.0.1/reactive-tasks-iosx64-2.0.1.jar returned status 404
 2.0.1	metadata	2026-11-12T11:40:04Z	
+2.1.0		2026-12-26T08:53:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ru/kode/reactive-tasks-iosx64/2.1.0/reactive-tasks-iosx64-2.1.0.jar returned status 404
+2.1.0	metadata	2026-12-26T08:53:46Z	

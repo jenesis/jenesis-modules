@@ -1,4 +1,8 @@
+0.1.12		2026-12-26T08:53:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/pw/binom/db/ksqlite-iosx64/0.1.12/ksqlite-iosx64-0.1.12.jar returned status 404
+0.1.12	metadata	2026-12-26T08:53:05Z	
 0.2.0		2026-12-12T09:23:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/pw/binom/db/ksqlite-iosx64/0.2.0/ksqlite-iosx64-0.2.0.jar returned status 404
 0.2.0	metadata	2026-12-12T09:23:20Z	
 0.2.1		2026-12-12T09:23:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/pw/binom/db/ksqlite-iosx64/0.2.1/ksqlite-iosx64-0.2.1.jar returned status 404
 0.2.1	metadata	2026-12-12T09:23:21Z	
+main		2026-12-26T08:53:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/pw/binom/db/ksqlite-iosx64/main/ksqlite-iosx64-main.jar returned status 404
+main	metadata	2026-12-26T08:53:06Z	

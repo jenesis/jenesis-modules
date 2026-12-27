@@ -53,3 +53,6 @@
 0.66.0		2026-12-05T10:05:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-backend-api-js/0.66.0/skainet-backend-api-js-0.66.0.jar returned status 404
 0.67.0		2026-12-05T10:05:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-backend-api-js/0.67.0/skainet-backend-api-js-0.67.0.jar returned status 404
 0.68.0		2026-12-12T09:25:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-backend-api-js/0.68.0/skainet-backend-api-js-0.68.0.jar returned status 404
+0.69.0		2026-12-26T08:54:29Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-backend-api-js/0.69.0/skainet-backend-api-js-0.69.0.jar returned status 404
+0.70.0		2026-12-26T08:54:29Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-backend-api-js/0.70.0/skainet-backend-api-js-0.70.0.jar returned status 404
+1.0.0-beta01		2026-12-26T08:54:29Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-backend-api-js/1.0.0-beta01/skainet-backend-api-js-1.0.0-beta01.jar returned status 404

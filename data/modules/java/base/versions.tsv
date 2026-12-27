@@ -84,3 +84,7 @@ v20260906-1	named	org.treblereel.j2cl	javac-bootstrap-classpath	2026-09-07T19:54
 v20260906-1	named	org.treblereel.j2cl	javac-bootstrap-classpath-wasm	2026-09-07T19:54:28Z	
 v20260906-1	named	org.treblereel.j2cl	jre-j2wasm	2026-09-07T19:54:28Z	
 v20260906-1	named	org.treblereel.j2cl	jre	2026-09-07T19:54:29Z	
+v20261224-1	named	org.treblereel.j2cl	javac-bootstrap-classpath	2026-12-25T01:32:02Z	
+v20261224-1	named	org.treblereel.j2cl	javac-bootstrap-classpath-wasm	2026-12-25T01:32:02Z	
+v20261224-1	named	org.treblereel.j2cl	jre	2026-12-25T01:32:02Z	
+v20261224-1	named	org.treblereel.j2cl	jre-j2wasm	2026-12-25T01:32:02Z	

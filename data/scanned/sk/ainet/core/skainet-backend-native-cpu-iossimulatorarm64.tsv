@@ -48,3 +48,9 @@
 0.67.0	metadata	2026-12-05T10:05:15Z	
 0.68.0		2026-12-12T09:25:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-backend-native-cpu-iossimulatorarm64/0.68.0/skainet-backend-native-cpu-iossimulatorarm64-0.68.0.jar returned status 404
 0.68.0	metadata	2026-12-12T09:25:26Z	
+0.69.0		2026-12-26T08:54:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-backend-native-cpu-iossimulatorarm64/0.69.0/skainet-backend-native-cpu-iossimulatorarm64-0.69.0.jar returned status 404
+0.69.0	metadata	2026-12-26T08:54:36Z	
+0.70.0		2026-12-26T08:54:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-backend-native-cpu-iossimulatorarm64/0.70.0/skainet-backend-native-cpu-iossimulatorarm64-0.70.0.jar returned status 404
+0.70.0	metadata	2026-12-26T08:54:36Z	
+1.0.0-beta01		2026-12-26T08:54:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/sk/ainet/core/skainet-backend-native-cpu-iossimulatorarm64/1.0.0-beta01/skainet-backend-native-cpu-iossimulatorarm64-1.0.0-beta01.jar returned status 404
+1.0.0-beta01	metadata	2026-12-26T08:54:36Z	
