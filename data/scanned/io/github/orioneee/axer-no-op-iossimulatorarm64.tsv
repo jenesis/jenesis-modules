@@ -146,6 +146,8 @@
 1.2.6	metadata	2026-02-22T18:15:06Z	
 1.2.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/orioneee/axer-no-op-iossimulatorarm64/1.2.9/axer-no-op-iossimulatorarm64-1.2.9.jar returned status 404
 1.2.9	metadata	2026-03-30T22:42:20Z	
+2.0.0		2026-12-26T07:33:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/orioneee/axer-no-op-iossimulatorarm64/2.0.0/axer-no-op-iossimulatorarm64-2.0.0.jar returned status 404
+2.0.0	metadata	2026-12-26T07:33:18Z	
 2.0.0-beta02		2026-12-19T08:18:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/orioneee/axer-no-op-iossimulatorarm64/2.0.0-beta02/axer-no-op-iossimulatorarm64-2.0.0-beta02.jar returned status 404
 2.0.0-beta02	metadata	2026-12-19T08:18:01Z	
 2.0.0-beta03		2026-12-19T08:18:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/orioneee/axer-no-op-iossimulatorarm64/2.0.0-beta03/axer-no-op-iossimulatorarm64-2.0.0-beta03.jar returned status 404
@@ -154,5 +156,15 @@
 2.0.0-beta08	metadata	2026-12-19T08:18:02Z	
 2.0.0-beta09		2026-12-19T08:18:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/orioneee/axer-no-op-iossimulatorarm64/2.0.0-beta09/axer-no-op-iossimulatorarm64-2.0.0-beta09.jar returned status 404
 2.0.0-beta09	metadata	2026-12-19T08:18:02Z	
+2.0.0-beta10		2026-12-26T07:33:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/orioneee/axer-no-op-iossimulatorarm64/2.0.0-beta10/axer-no-op-iossimulatorarm64-2.0.0-beta10.jar returned status 404
+2.0.0-beta10	metadata	2026-12-26T07:33:18Z	
+2.0.0-beta11		2026-12-26T07:33:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/orioneee/axer-no-op-iossimulatorarm64/2.0.0-beta11/axer-no-op-iossimulatorarm64-2.0.0-beta11.jar returned status 404
+2.0.0-beta11	metadata	2026-12-26T07:33:18Z	
+2.0.0-rc1		2026-12-26T07:33:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/orioneee/axer-no-op-iossimulatorarm64/2.0.0-rc1/axer-no-op-iossimulatorarm64-2.0.0-rc1.jar returned status 404
+2.0.0-rc1	metadata	2026-12-26T07:33:18Z	
+2.0.0-rc2		2026-12-26T07:33:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/orioneee/axer-no-op-iossimulatorarm64/2.0.0-rc2/axer-no-op-iossimulatorarm64-2.0.0-rc2.jar returned status 404
+2.0.0-rc2	metadata	2026-12-26T07:33:18Z	
+2.0.0-rc3		2026-12-26T07:33:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/orioneee/axer-no-op-iossimulatorarm64/2.0.0-rc3/axer-no-op-iossimulatorarm64-2.0.0-rc3.jar returned status 404
+2.0.0-rc3	metadata	2026-12-26T07:33:18Z	
 main			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/orioneee/axer-no-op-iossimulatorarm64/main/axer-no-op-iossimulatorarm64-main.jar returned status 404
 main	metadata	2025-07-03T10:01:11Z	

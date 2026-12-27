@@ -1,0 +1,2 @@
+0.0.0		2026-12-26T07:34:30Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/rahmanhp/liteds-fonts/0.0.0/liteds-fonts-0.0.0.jar returned status 404
+0.0.1		2026-12-26T07:34:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/rahmanhp/liteds-fonts/0.0.1/liteds-fonts-0.0.1.jar returned status 404
