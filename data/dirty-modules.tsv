@@ -3176,3 +3176,13 @@ com.synerset.unitility.bom
 com.sungakopay
 okio
 okio.fakefilesystem
+com.sqlapp.jdbc.spring.boot
+com.sqlapp.jdbc.spring
+com.sqlapp.jdbc
+com.sqlapp.gradle.plugin
+com.sqlapp.core
+com.sqlapp.command
+com.soklet.servlet.javax
+com.soklet.servlet.jakarta
+com.soklet.otel
+com.soklet
