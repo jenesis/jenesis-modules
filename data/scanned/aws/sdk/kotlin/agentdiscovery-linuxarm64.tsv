@@ -1,3 +1,5 @@
+1.10.0		2026-12-26T05:07:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/agentdiscovery-linuxarm64/1.10.0/agentdiscovery-linuxarm64-1.10.0.jar returned status 404
+1.10.1		2026-12-26T05:07:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/agentdiscovery-linuxarm64/1.10.1/agentdiscovery-linuxarm64-1.10.1.jar returned status 404
 1.9.42		2026-11-23T10:42:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/agentdiscovery-linuxarm64/1.9.42/agentdiscovery-linuxarm64-1.9.42.jar returned status 404
 1.9.43		2026-11-23T10:42:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/agentdiscovery-linuxarm64/1.9.43/agentdiscovery-linuxarm64-1.9.43.jar returned status 404
 1.9.44		2026-11-28T05:07:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/agentdiscovery-linuxarm64/1.9.44/agentdiscovery-linuxarm64-1.9.44.jar returned status 404
@@ -19,3 +21,4 @@
 1.9.60		2026-12-19T05:10:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/agentdiscovery-linuxarm64/1.9.60/agentdiscovery-linuxarm64-1.9.60.jar returned status 404
 1.9.61		2026-12-19T05:10:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/agentdiscovery-linuxarm64/1.9.61/agentdiscovery-linuxarm64-1.9.61.jar returned status 404
 1.9.62		2026-12-19T05:10:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/agentdiscovery-linuxarm64/1.9.62/agentdiscovery-linuxarm64-1.9.62.jar returned status 404
+1.9.63		2026-12-26T05:07:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/agentdiscovery-linuxarm64/1.9.63/agentdiscovery-linuxarm64-1.9.63.jar returned status 404

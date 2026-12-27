@@ -8,7 +8,10 @@
 1.0.14			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-no-op-android/1.0.14/snapbug-no-op-android-1.0.14.jar returned status 404
 1.0.15			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-no-op-android/1.0.15/snapbug-no-op-android-1.0.15.jar returned status 404
 1.0.17		2026-12-19T05:06:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-no-op-android/1.0.17/snapbug-no-op-android-1.0.17.jar returned status 404
+1.0.18		2026-12-26T05:06:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-no-op-android/1.0.18/snapbug-no-op-android-1.0.18.jar returned status 404
 1.0.2		2026-11-28T05:05:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-no-op-android/1.0.2/snapbug-no-op-android-1.0.2.jar returned status 404
+1.0.20		2026-12-26T05:06:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-no-op-android/1.0.20/snapbug-no-op-android-1.0.20.jar returned status 404
+1.0.21		2026-12-26T05:06:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-no-op-android/1.0.21/snapbug-no-op-android-1.0.21.jar returned status 404
 1.0.3		2026-11-28T05:05:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-no-op-android/1.0.3/snapbug-no-op-android-1.0.3.jar returned status 404
 1.0.4		2026-11-28T05:05:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-no-op-android/1.0.4/snapbug-no-op-android-1.0.4.jar returned status 404
 1.0.6		2026-11-28T05:05:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-no-op-android/1.0.6/snapbug-no-op-android-1.0.6.jar returned status 404

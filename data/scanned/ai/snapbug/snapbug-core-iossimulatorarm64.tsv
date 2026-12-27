@@ -15,6 +15,8 @@
 1.0.15	metadata	2026-12-19T05:06:53Z	
 1.0.17		2026-12-19T05:06:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-core-iossimulatorarm64/1.0.17/snapbug-core-iossimulatorarm64-1.0.17.jar returned status 404
 1.0.17	metadata	2026-12-19T05:06:53Z	
+1.0.18		2026-12-26T05:06:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-core-iossimulatorarm64/1.0.18/snapbug-core-iossimulatorarm64-1.0.18.jar returned status 404
+1.0.18	metadata	2026-12-26T05:06:33Z	
 1.0.2		2026-11-28T05:04:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-core-iossimulatorarm64/1.0.2/snapbug-core-iossimulatorarm64-1.0.2.jar returned status 404
 1.0.2	metadata	2026-11-28T05:04:39Z	
 1.0.3		2026-11-28T05:04:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/snapbug/snapbug-core-iossimulatorarm64/1.0.3/snapbug-core-iossimulatorarm64-1.0.3.jar returned status 404

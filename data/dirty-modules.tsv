@@ -4018,3 +4018,16 @@ be.yildizgames.module.database.mapping.jooq
 be.yildizgames.common.file.xml
 be.twofold.tinybcdec
 codegen
+org.lz4.java
+at.aamio
+app.useinline.guard
+app.oreshkov.ktmcpx.testing
+app.oreshkov.ktmcpx.tasks
+app.oreshkov.ktmcpx.stdio
+app.oreshkov.ktmcpx.ktor
+app.oreshkov.ktmcpx
+app.hookbase
+ai.vber.sdk
+ai.sentisense
+ai.ordainer
+ai.oodle.sdk

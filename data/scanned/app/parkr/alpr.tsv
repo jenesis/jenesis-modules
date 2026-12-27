@@ -7,3 +7,5 @@
 0.4.6		2026-11-28T05:05:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/parkr/alpr/0.4.6/alpr-0.4.6.jar returned status 404
 0.5.0		2026-11-28T05:05:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/parkr/alpr/0.5.0/alpr-0.5.0.jar returned status 404
 0.5.1		2026-11-28T05:05:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/parkr/alpr/0.5.1/alpr-0.5.1.jar returned status 404
+0.5.2		2026-12-26T05:06:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/parkr/alpr/0.5.2/alpr-0.5.2.jar returned status 404
+0.5.3		2026-12-26T05:06:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/app/parkr/alpr/0.5.3/alpr-0.5.3.jar returned status 404

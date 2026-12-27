@@ -1,3 +1,5 @@
+1.10.0		2026-12-26T05:08:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/appconfigcloudextension-linuxx64/1.10.0/appconfigcloudextension-linuxx64-1.10.0.jar returned status 404
+1.10.1		2026-12-26T05:08:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/appconfigcloudextension-linuxx64/1.10.1/appconfigcloudextension-linuxx64-1.10.1.jar returned status 404
 1.9.48		2026-12-05T05:12:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/appconfigcloudextension-linuxx64/1.9.48/appconfigcloudextension-linuxx64-1.9.48.jar returned status 404
 1.9.49		2026-12-05T05:12:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/appconfigcloudextension-linuxx64/1.9.49/appconfigcloudextension-linuxx64-1.9.49.jar returned status 404
 1.9.50		2026-12-05T05:12:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/appconfigcloudextension-linuxx64/1.9.50/appconfigcloudextension-linuxx64-1.9.50.jar returned status 404
@@ -13,3 +15,4 @@
 1.9.60		2026-12-19T05:12:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/appconfigcloudextension-linuxx64/1.9.60/appconfigcloudextension-linuxx64-1.9.60.jar returned status 404
 1.9.61		2026-12-19T05:12:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/appconfigcloudextension-linuxx64/1.9.61/appconfigcloudextension-linuxx64-1.9.61.jar returned status 404
 1.9.62		2026-12-19T05:12:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/appconfigcloudextension-linuxx64/1.9.62/appconfigcloudextension-linuxx64-1.9.62.jar returned status 404
+1.9.63		2026-12-26T05:08:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/appconfigcloudextension-linuxx64/1.9.63/appconfigcloudextension-linuxx64-1.9.63.jar returned status 404

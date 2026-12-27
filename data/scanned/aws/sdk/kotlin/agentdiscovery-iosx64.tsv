@@ -1,3 +1,7 @@
+1.10.0		2026-12-26T05:07:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/agentdiscovery-iosx64/1.10.0/agentdiscovery-iosx64-1.10.0.jar returned status 404
+1.10.0	metadata	2026-12-26T05:07:19Z	
+1.10.1		2026-12-26T05:07:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/agentdiscovery-iosx64/1.10.1/agentdiscovery-iosx64-1.10.1.jar returned status 404
+1.10.1	metadata	2026-12-26T05:07:19Z	
 1.9.42		2026-11-23T10:42:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/agentdiscovery-iosx64/1.9.42/agentdiscovery-iosx64-1.9.42.jar returned status 404
 1.9.42	metadata	2026-11-23T10:42:23Z	
 1.9.43		2026-11-23T10:42:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/agentdiscovery-iosx64/1.9.43/agentdiscovery-iosx64-1.9.43.jar returned status 404
@@ -40,3 +44,5 @@
 1.9.61	metadata	2026-12-19T05:10:51Z	
 1.9.62		2026-12-19T05:10:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/agentdiscovery-iosx64/1.9.62/agentdiscovery-iosx64-1.9.62.jar returned status 404
 1.9.62	metadata	2026-12-19T05:10:51Z	
+1.9.63		2026-12-26T05:07:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/agentdiscovery-iosx64/1.9.63/agentdiscovery-iosx64-1.9.63.jar returned status 404
+1.9.63	metadata	2026-12-26T05:07:19Z	
