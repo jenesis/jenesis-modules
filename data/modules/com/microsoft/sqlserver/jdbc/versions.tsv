@@ -606,3 +606,4 @@
 13.6.3.jre11	automatic	com.microsoft.sqlserver	mssql-jdbc	2026-11-26T13:18:53Z	
 14.1.1.jre11-preview	automatic	com.microsoft.sqlserver	mssql-jdbc	2026-12-08T13:20:29Z	
 2.7.0	named	com.guicedee.services	mssql-jdbc	2026-12-17T17:04:33Z	2.7.0
+2.8.0	named	com.guicedee.services	mssql-jdbc	2026-12-21T22:05:46Z	2.8.0

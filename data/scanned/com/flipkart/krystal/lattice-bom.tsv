@@ -33,3 +33,6 @@
 0.6.7-cf-fixes			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flipkart/krystal/lattice-bom/0.6.7-cf-fixes/lattice-bom-0.6.7-cf-fixes.jar returned status 404
 0.6.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flipkart/krystal/lattice-bom/0.6.8/lattice-bom-0.6.8.jar returned status 404
 0.6.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flipkart/krystal/lattice-bom/0.6.9/lattice-bom-0.6.9.jar returned status 404
+0.7.1		2026-12-26T06:05:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flipkart/krystal/lattice-bom/0.7.1/lattice-bom-0.7.1.jar returned status 404
+0.7.2		2026-12-26T06:05:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flipkart/krystal/lattice-bom/0.7.2/lattice-bom-0.7.2.jar returned status 404
+0.7.3		2026-12-26T06:05:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/flipkart/krystal/lattice-bom/0.7.3/lattice-bom-0.7.3.jar returned status 404

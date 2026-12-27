@@ -875,3 +875,4 @@
 7.4.18.Final	automatic	org.hibernate.orm	hibernate-jcache	2026-12-07T13:20:28Z	
 8.0.0.CR3	automatic	org.hibernate.orm	hibernate-jcache	2026-12-11T16:06:17Z	
 2.7.0	named	com.guicedee.services	hibernate-jcache	2026-12-17T17:04:32Z	2.7.0
+2.8.0	named	com.guicedee.services	hibernate-jcache	2026-12-21T22:05:45Z	2.8.0
