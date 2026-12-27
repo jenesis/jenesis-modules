@@ -148,7 +148,19 @@
 0.0.25		2026-08-21T11:29:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/education/cccp/workspace-bom/0.0.25/workspace-bom-0.0.25.jar returned status 404
 0.0.250		2026-12-19T07:32:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/education/cccp/workspace-bom/0.0.250/workspace-bom-0.0.250.jar returned status 404
 0.0.251		2026-12-19T07:32:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/education/cccp/workspace-bom/0.0.251/workspace-bom-0.0.251.jar returned status 404
+0.0.252		2026-12-26T06:56:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/education/cccp/workspace-bom/0.0.252/workspace-bom-0.0.252.jar returned status 404
+0.0.253		2026-12-26T06:56:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/education/cccp/workspace-bom/0.0.253/workspace-bom-0.0.253.jar returned status 404
+0.0.254		2026-12-26T06:56:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/education/cccp/workspace-bom/0.0.254/workspace-bom-0.0.254.jar returned status 404
+0.0.255		2026-12-26T06:56:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/education/cccp/workspace-bom/0.0.255/workspace-bom-0.0.255.jar returned status 404
+0.0.256		2026-12-26T06:56:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/education/cccp/workspace-bom/0.0.256/workspace-bom-0.0.256.jar returned status 404
+0.0.257		2026-12-26T06:56:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/education/cccp/workspace-bom/0.0.257/workspace-bom-0.0.257.jar returned status 404
+0.0.258		2026-12-26T06:56:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/education/cccp/workspace-bom/0.0.258/workspace-bom-0.0.258.jar returned status 404
+0.0.259		2026-12-26T06:56:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/education/cccp/workspace-bom/0.0.259/workspace-bom-0.0.259.jar returned status 404
 0.0.26		2026-08-24T19:49:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/education/cccp/workspace-bom/0.0.26/workspace-bom-0.0.26.jar returned status 404
+0.0.260		2026-12-26T06:56:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/education/cccp/workspace-bom/0.0.260/workspace-bom-0.0.260.jar returned status 404
+0.0.261		2026-12-26T06:56:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/education/cccp/workspace-bom/0.0.261/workspace-bom-0.0.261.jar returned status 404
+0.0.262		2026-12-26T06:56:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/education/cccp/workspace-bom/0.0.262/workspace-bom-0.0.262.jar returned status 404
+0.0.263		2026-12-26T06:56:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/education/cccp/workspace-bom/0.0.263/workspace-bom-0.0.263.jar returned status 404
 0.0.27		2026-08-25T03:42:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/education/cccp/workspace-bom/0.0.27/workspace-bom-0.0.27.jar returned status 404
 0.0.29			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/education/cccp/workspace-bom/0.0.29/workspace-bom-0.0.29.jar returned status 404
 0.0.3		2026-06-25T15:24:29Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/education/cccp/workspace-bom/0.0.3/workspace-bom-0.0.3.jar returned status 404

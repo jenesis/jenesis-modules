@@ -1,0 +1,4 @@
+1.0.0-alpha.1		2026-12-26T06:54:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/mokksy/mokksy-kotlin-macosarm64/1.0.0-alpha.1/mokksy-kotlin-macosarm64-1.0.0-alpha.1.jar returned status 404
+1.0.0-alpha.1	metadata	2026-12-26T06:54:12Z	
+1.0.0-alpha.2		2026-12-26T06:54:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/dev/mokksy/mokksy-kotlin-macosarm64/1.0.0-alpha.2/mokksy-kotlin-macosarm64-1.0.0-alpha.2.jar returned status 404
+1.0.0-alpha.2	metadata	2026-12-26T06:54:12Z	

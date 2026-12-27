@@ -14,3 +14,7 @@
 0.30.0	metadata	2026-12-12T07:25:20Z	
 0.32.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/livery-sessions-core-iossimulatorarm64/0.32.0/livery-sessions-core-iossimulatorarm64-0.32.0.jar returned status 404
 0.32.0	metadata	2026-12-19T07:32:51Z	
+0.42.0		2026-12-26T07:04:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/livery-sessions-core-iossimulatorarm64/0.42.0/livery-sessions-core-iossimulatorarm64-0.42.0.jar returned status 404
+0.42.0	metadata	2026-12-26T07:04:04Z	
+0.43.0		2026-12-26T07:04:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/livery-sessions-core-iossimulatorarm64/0.43.0/livery-sessions-core-iossimulatorarm64-0.43.0.jar returned status 404
+0.43.0	metadata	2026-12-26T07:04:04Z	
