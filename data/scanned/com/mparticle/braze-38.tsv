@@ -23,3 +23,4 @@
 6.1.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mparticle/braze-38/6.1.9/braze-38-6.1.9.jar returned status 404
 6.2.0		2026-12-19T06:49:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mparticle/braze-38/6.2.0/braze-38-6.2.0.jar returned status 404
 6.2.1		2026-12-19T06:49:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mparticle/braze-38/6.2.1/braze-38-6.2.1.jar returned status 404
+6.3.0		2026-12-26T06:17:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mparticle/braze-38/6.3.0/braze-38-6.3.0.jar returned status 404

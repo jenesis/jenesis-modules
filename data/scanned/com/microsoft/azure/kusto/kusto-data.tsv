@@ -104,3 +104,5 @@ ${revision}			IllegalArgumentException: Illegal character in path at index 38: c
 8.0.3	jar-with-dependencies	2026-12-12T06:35:45Z	
 8.0.4		2026-12-19T06:46:42Z	
 8.0.4	jar-with-dependencies	2026-12-19T06:46:54Z	
+8.0.5		2026-12-26T06:17:12Z	
+8.0.5	jar-with-dependencies	2026-12-26T06:17:24Z	

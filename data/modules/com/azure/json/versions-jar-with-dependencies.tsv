@@ -13,3 +13,6 @@
 8.0.4	named	com.microsoft.azure.kusto	kusto-data	2026-12-18T16:59:43Z	1.5.1
 8.0.4	named	com.microsoft.azure.kusto	kusto-ingest	2026-12-18T16:59:44Z	1.5.1
 0.0.3-beta	named	com.microsoft.azure.kusto	kusto-ingest-v2	2026-12-18T16:59:44Z	1.5.1
+8.0.5	named	com.microsoft.azure.kusto	kusto-data	2026-12-23T14:48:02Z	1.5.1
+8.0.5	named	com.microsoft.azure.kusto	kusto-ingest	2026-12-23T14:48:02Z	1.5.1
+0.0.4-beta	named	com.microsoft.azure.kusto	kusto-ingest-v2	2026-12-23T14:48:02Z	1.5.1
