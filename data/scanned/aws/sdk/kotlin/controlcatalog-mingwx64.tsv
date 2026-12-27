@@ -1,3 +1,5 @@
+1.10.0		2026-12-26T05:13:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/controlcatalog-mingwx64/1.10.0/controlcatalog-mingwx64-1.10.0.jar returned status 404
+1.10.1		2026-12-26T05:13:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/controlcatalog-mingwx64/1.10.1/controlcatalog-mingwx64-1.10.1.jar returned status 404
 1.9.39		2026-11-23T10:53:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/controlcatalog-mingwx64/1.9.39/controlcatalog-mingwx64-1.9.39.jar returned status 404
 1.9.40		2026-11-23T10:53:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/controlcatalog-mingwx64/1.9.40/controlcatalog-mingwx64-1.9.40.jar returned status 404
 1.9.41		2026-11-23T10:53:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/controlcatalog-mingwx64/1.9.41/controlcatalog-mingwx64-1.9.41.jar returned status 404
@@ -22,3 +24,4 @@
 1.9.60		2026-12-19T05:21:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/controlcatalog-mingwx64/1.9.60/controlcatalog-mingwx64-1.9.60.jar returned status 404
 1.9.61		2026-12-19T05:21:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/controlcatalog-mingwx64/1.9.61/controlcatalog-mingwx64-1.9.61.jar returned status 404
 1.9.62		2026-12-19T05:21:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/controlcatalog-mingwx64/1.9.62/controlcatalog-mingwx64-1.9.62.jar returned status 404
+1.9.63		2026-12-26T05:13:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/controlcatalog-mingwx64/1.9.63/controlcatalog-mingwx64-1.9.63.jar returned status 404

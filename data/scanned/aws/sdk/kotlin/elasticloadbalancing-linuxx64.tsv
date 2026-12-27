@@ -1,3 +1,5 @@
+1.10.0		2026-12-26T05:15:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/elasticloadbalancing-linuxx64/1.10.0/elasticloadbalancing-linuxx64-1.10.0.jar returned status 404
+1.10.1		2026-12-26T05:15:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/elasticloadbalancing-linuxx64/1.10.1/elasticloadbalancing-linuxx64-1.10.1.jar returned status 404
 1.9.39		2026-11-23T10:57:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/elasticloadbalancing-linuxx64/1.9.39/elasticloadbalancing-linuxx64-1.9.39.jar returned status 404
 1.9.40		2026-11-23T10:57:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/elasticloadbalancing-linuxx64/1.9.40/elasticloadbalancing-linuxx64-1.9.40.jar returned status 404
 1.9.41		2026-11-23T10:57:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/elasticloadbalancing-linuxx64/1.9.41/elasticloadbalancing-linuxx64-1.9.41.jar returned status 404
@@ -22,3 +24,4 @@
 1.9.60		2026-12-19T05:26:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/elasticloadbalancing-linuxx64/1.9.60/elasticloadbalancing-linuxx64-1.9.60.jar returned status 404
 1.9.61		2026-12-19T05:26:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/elasticloadbalancing-linuxx64/1.9.61/elasticloadbalancing-linuxx64-1.9.61.jar returned status 404
 1.9.62		2026-12-19T05:26:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/elasticloadbalancing-linuxx64/1.9.62/elasticloadbalancing-linuxx64-1.9.62.jar returned status 404
+1.9.63		2026-12-26T05:15:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/elasticloadbalancing-linuxx64/1.9.63/elasticloadbalancing-linuxx64-1.9.63.jar returned status 404
