@@ -204,6 +204,8 @@
 12.50.0.RELEASE	plain	2026-11-19T08:30:54Z	
 12.51.0.RELEASE		2026-12-12T06:53:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ritense/valtimo/smartdocuments/12.51.0.RELEASE/smartdocuments-12.51.0.RELEASE.jar returned status 404
 12.51.0.RELEASE	plain	2026-12-12T06:53:37Z	
+12.52.0.RELEASE		2026-12-26T06:33:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ritense/valtimo/smartdocuments/12.52.0.RELEASE/smartdocuments-12.52.0.RELEASE.jar returned status 404
+12.52.0.RELEASE	plain	2026-12-26T06:33:00Z	
 12.6.0.RELEASE			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ritense/valtimo/smartdocuments/12.6.0.RELEASE/smartdocuments-12.6.0.RELEASE.jar returned status 404
 12.6.0.RELEASE	plain	2024-12-20T18:16:05Z	
 12.6.1.1.RC			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ritense/valtimo/smartdocuments/12.6.1.1.RC/smartdocuments-12.6.1.1.RC.jar returned status 404
@@ -414,6 +416,8 @@
 13.57.1.RELEASE	plain	2026-12-19T07:07:59Z	
 13.58.0.RELEASE		2026-12-19T07:07:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ritense/valtimo/smartdocuments/13.58.0.RELEASE/smartdocuments-13.58.0.RELEASE.jar returned status 404
 13.58.0.RELEASE	plain	2026-12-19T07:07:59Z	
+13.59.0.RELEASE		2026-12-26T06:33:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ritense/valtimo/smartdocuments/13.59.0.RELEASE/smartdocuments-13.59.0.RELEASE.jar returned status 404
+13.59.0.RELEASE	plain	2026-12-26T06:33:00Z	
 13.6.0.RELEASE			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ritense/valtimo/smartdocuments/13.6.0.RELEASE/smartdocuments-13.6.0.RELEASE.jar returned status 404
 13.6.0.RELEASE	plain	2025-11-26T16:34:46Z	
 13.7.0.RELEASE			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ritense/valtimo/smartdocuments/13.7.0.RELEASE/smartdocuments-13.7.0.RELEASE.jar returned status 404
