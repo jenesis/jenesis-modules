@@ -4,3 +4,4 @@
 2.8.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/meshtastic/protobufs-android/2.8.1/protobufs-android-2.8.1.jar returned status 404
 2.8.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/meshtastic/protobufs-android/2.8.2/protobufs-android-2.8.2.jar returned status 404
 2.8.3		2026-11-19T11:24:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/meshtastic/protobufs-android/2.8.3/protobufs-android-2.8.3.jar returned status 404
+2.8.4		2026-12-26T08:43:11Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/meshtastic/protobufs-android/2.8.4/protobufs-android-2.8.4.jar returned status 404

@@ -169,6 +169,8 @@
 0.2.78			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/matrix/rustcomponents/sdk-android/0.2.78/sdk-android-0.2.78.jar returned status 404
 0.2.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/matrix/rustcomponents/sdk-android/0.2.8/sdk-android-0.2.8.jar returned status 404
 0.2.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/matrix/rustcomponents/sdk-android/0.2.9/sdk-android-0.2.9.jar returned status 404
+2026.12.21		2026-12-26T08:43:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/matrix/rustcomponents/sdk-android/2026.12.21/sdk-android-2026.12.21.jar returned status 404
+2026.12.22		2026-12-26T08:43:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/matrix/rustcomponents/sdk-android/2026.12.22/sdk-android-2026.12.22.jar returned status 404
 25.04.29-SNAPSHOT-element-call			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/matrix/rustcomponents/sdk-android/25.04.29-SNAPSHOT-element-call/sdk-android-25.04.29-SNAPSHOT-element-call.jar returned status 404
 25.10.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/matrix/rustcomponents/sdk-android/25.10.1/sdk-android-25.10.1.jar returned status 404
 25.10.13			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/matrix/rustcomponents/sdk-android/25.10.13/sdk-android-25.10.13.jar returned status 404

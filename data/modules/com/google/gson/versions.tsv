@@ -5488,4 +5488,5 @@ ml-2.1.2	named	io.mapsmessaging	jms_selector_parser	2026-10-18T23:25:42Z	2.14.0
 12.6.0.88837	named	org.sonarsource.sonarlint.core	sonarlint-java-client-dependencies	2026-12-18T15:23:13Z	2.15.0
 12.6.0.88837	named	org.sonarsource.sonarlint.core	sonarlint-java-client-osgi	2026-12-18T15:23:13Z	2.15.0
 6.6.0.80105	named	org.sonarsource.sonarlint.ls	sonarlint-language-server	2026-12-18T16:50:03Z	2.15.0
+1.9.5	named	org.meyvn	meyvn	2026-12-24T11:15:45Z	2.13.2
 1.8.0	named	org.testng.testng-remote	testng-remote	2026-12-26T04:00:18Z	2.12.1
