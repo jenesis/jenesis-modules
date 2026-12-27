@@ -1,3 +1,5 @@
 0.1.1		2026-12-19T05:57:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/enaium/compencil/thorvg-android/0.1.1/thorvg-android-0.1.1.jar returned status 404
 0.1.2		2026-12-19T05:57:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/enaium/compencil/thorvg-android/0.1.2/thorvg-android-0.1.2.jar returned status 404
 0.1.3		2026-12-19T05:57:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/enaium/compencil/thorvg-android/0.1.3/thorvg-android-0.1.3.jar returned status 404
+0.1.4		2026-12-26T05:35:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/enaium/compencil/thorvg-android/0.1.4/thorvg-android-0.1.4.jar returned status 404
+0.1.5		2026-12-26T05:35:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/cn/enaium/compencil/thorvg-android/0.1.5/thorvg-android-0.1.5.jar returned status 404
