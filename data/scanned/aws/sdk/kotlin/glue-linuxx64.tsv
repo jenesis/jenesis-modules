@@ -1,3 +1,5 @@
+1.10.0		2026-12-26T05:17:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/glue-linuxx64/1.10.0/glue-linuxx64-1.10.0.jar returned status 404
+1.10.1		2026-12-26T05:17:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/glue-linuxx64/1.10.1/glue-linuxx64-1.10.1.jar returned status 404
 1.9.39		2026-11-23T11:00:11Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/glue-linuxx64/1.9.39/glue-linuxx64-1.9.39.jar returned status 404
 1.9.40		2026-11-23T11:00:11Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/glue-linuxx64/1.9.40/glue-linuxx64-1.9.40.jar returned status 404
 1.9.41		2026-11-23T11:00:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/glue-linuxx64/1.9.41/glue-linuxx64-1.9.41.jar returned status 404
@@ -22,3 +24,4 @@
 1.9.60		2026-12-19T05:28:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/glue-linuxx64/1.9.60/glue-linuxx64-1.9.60.jar returned status 404
 1.9.61		2026-12-19T05:28:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/glue-linuxx64/1.9.61/glue-linuxx64-1.9.61.jar returned status 404
 1.9.62		2026-12-19T05:28:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/glue-linuxx64/1.9.62/glue-linuxx64-1.9.62.jar returned status 404
+1.9.63		2026-12-26T05:17:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/glue-linuxx64/1.9.63/glue-linuxx64-1.9.63.jar returned status 404
