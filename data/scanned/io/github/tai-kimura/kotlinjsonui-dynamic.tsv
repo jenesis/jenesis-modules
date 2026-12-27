@@ -127,6 +127,11 @@
 2.67.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tai-kimura/kotlinjsonui-dynamic/2.67.1/kotlinjsonui-dynamic-2.67.1.jar returned status 404
 2.68.0		2026-12-19T08:28:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tai-kimura/kotlinjsonui-dynamic/2.68.0/kotlinjsonui-dynamic-2.68.0.jar returned status 404
 2.68.1		2026-12-19T08:28:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tai-kimura/kotlinjsonui-dynamic/2.68.1/kotlinjsonui-dynamic-2.68.1.jar returned status 404
+2.68.2		2026-12-26T07:37:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tai-kimura/kotlinjsonui-dynamic/2.68.2/kotlinjsonui-dynamic-2.68.2.jar returned status 404
+2.68.3		2026-12-26T07:37:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tai-kimura/kotlinjsonui-dynamic/2.68.3/kotlinjsonui-dynamic-2.68.3.jar returned status 404
+2.68.4		2026-12-26T07:37:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tai-kimura/kotlinjsonui-dynamic/2.68.4/kotlinjsonui-dynamic-2.68.4.jar returned status 404
+2.68.5		2026-12-26T07:37:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tai-kimura/kotlinjsonui-dynamic/2.68.5/kotlinjsonui-dynamic-2.68.5.jar returned status 404
+2.69.0		2026-12-26T07:37:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tai-kimura/kotlinjsonui-dynamic/2.69.0/kotlinjsonui-dynamic-2.69.0.jar returned status 404
 2.7.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tai-kimura/kotlinjsonui-dynamic/2.7.0/kotlinjsonui-dynamic-2.7.0.jar returned status 404
 2.8.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tai-kimura/kotlinjsonui-dynamic/2.8.0/kotlinjsonui-dynamic-2.8.0.jar returned status 404
 2.8.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tai-kimura/kotlinjsonui-dynamic/2.8.1/kotlinjsonui-dynamic-2.8.1.jar returned status 404

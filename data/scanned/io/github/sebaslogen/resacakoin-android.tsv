@@ -44,3 +44,4 @@
 5.1.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sebaslogen/resacakoin-android/5.1.5/resacakoin-android-5.1.5.jar returned status 404
 5.1.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sebaslogen/resacakoin-android/5.1.6/resacakoin-android-5.1.6.jar returned status 404
 5.1.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sebaslogen/resacakoin-android/5.1.7/resacakoin-android-5.1.7.jar returned status 404
+5.1.8		2026-12-26T07:36:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sebaslogen/resacakoin-android/5.1.8/resacakoin-android-5.1.8.jar returned status 404

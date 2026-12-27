@@ -122,3 +122,7 @@
 4.81.0	metadata	2026-12-19T08:22:22Z	
 4.82.0		2026-12-19T08:22:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sceneview/sceneview-compose-iosarm64/4.82.0/sceneview-compose-iosarm64-4.82.0.jar returned status 404
 4.82.0	metadata	2026-12-19T08:22:22Z	
+4.82.1		2026-12-26T07:36:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sceneview/sceneview-compose-iosarm64/4.82.1/sceneview-compose-iosarm64-4.82.1.jar returned status 404
+4.82.1	metadata	2026-12-26T07:36:19Z	
+4.83.0		2026-12-26T07:36:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sceneview/sceneview-compose-iosarm64/4.83.0/sceneview-compose-iosarm64-4.83.0.jar returned status 404
+4.83.0	metadata	2026-12-26T07:36:19Z	

@@ -60,8 +60,12 @@
 0.20.0-composelive-hermes-0.22	metadata	2026-12-12T08:09:08Z	
 0.20.0-composelive-hermes-0.26		2026-12-19T08:29:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/redwood-lazylayout-uiview-iossimulatorarm64/0.20.0-composelive-hermes-0.26/redwood-lazylayout-uiview-iossimulatorarm64-0.20.0-composelive-hermes-0.26.jar returned status 404
 0.20.0-composelive-hermes-0.26	metadata	2026-12-19T08:29:40Z	
+0.20.0-composelive-hermes-0.28		2026-12-26T07:37:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/redwood-lazylayout-uiview-iossimulatorarm64/0.20.0-composelive-hermes-0.28/redwood-lazylayout-uiview-iossimulatorarm64-0.20.0-composelive-hermes-0.28.jar returned status 404
+0.20.0-composelive-hermes-0.28	metadata	2026-12-26T07:37:50Z	
 0.20.0-composelive-hermes-0.3		2026-08-19T08:50:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/redwood-lazylayout-uiview-iossimulatorarm64/0.20.0-composelive-hermes-0.3/redwood-lazylayout-uiview-iossimulatorarm64-0.20.0-composelive-hermes-0.3.jar returned status 404
 0.20.0-composelive-hermes-0.3	metadata	2026-08-19T08:50:20Z	
+0.20.0-composelive-hermes-0.31		2026-12-26T07:37:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/redwood-lazylayout-uiview-iossimulatorarm64/0.20.0-composelive-hermes-0.31/redwood-lazylayout-uiview-iossimulatorarm64-0.20.0-composelive-hermes-0.31.jar returned status 404
+0.20.0-composelive-hermes-0.31	metadata	2026-12-26T07:37:50Z	
 0.20.0-composelive-hermes-0.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/redwood-lazylayout-uiview-iossimulatorarm64/0.20.0-composelive-hermes-0.4/redwood-lazylayout-uiview-iossimulatorarm64-0.20.0-composelive-hermes-0.4.jar returned status 404
 0.20.0-composelive-hermes-0.4	metadata	2026-09-12T00:50:04Z	
 0.20.0-composelive-hermes-0.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/redwood-lazylayout-uiview-iossimulatorarm64/0.20.0-composelive-hermes-0.5/redwood-lazylayout-uiview-iossimulatorarm64-0.20.0-composelive-hermes-0.5.jar returned status 404

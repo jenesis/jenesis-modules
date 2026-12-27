@@ -2,3 +2,7 @@
 2026.11.29.0		2026-12-05T08:31:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/suppierk/shoostr-bom/2026.11.29.0/shoostr-bom-2026.11.29.0.jar returned status 404
 2026.12.16.0		2026-12-19T08:23:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/suppierk/shoostr-bom/2026.12.16.0/shoostr-bom-2026.12.16.0.jar returned status 404
 2026.12.17.0		2026-12-19T08:23:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/suppierk/shoostr-bom/2026.12.17.0/shoostr-bom-2026.12.17.0.jar returned status 404
+2026.12.22.0		2026-12-26T07:37:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/suppierk/shoostr-bom/2026.12.22.0/shoostr-bom-2026.12.22.0.jar returned status 404
+2026.12.22.1		2026-12-26T07:37:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/suppierk/shoostr-bom/2026.12.22.1/shoostr-bom-2026.12.22.1.jar returned status 404
+2026.12.25.0		2026-12-26T07:37:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/suppierk/shoostr-bom/2026.12.25.0/shoostr-bom-2026.12.25.0.jar returned status 404
+2026.12.25.1		2026-12-26T07:37:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/suppierk/shoostr-bom/2026.12.25.1/shoostr-bom-2026.12.25.1.jar returned status 404
