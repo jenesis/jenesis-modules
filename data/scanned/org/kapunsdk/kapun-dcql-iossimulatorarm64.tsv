@@ -88,3 +88,13 @@
 2.0.0-alpha.1	metadata	2026-12-19T09:44:36Z	
 2.0.0-alpha.2		2026-12-19T09:44:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/kapunsdk/kapun-dcql-iossimulatorarm64/2.0.0-alpha.2/kapun-dcql-iossimulatorarm64-2.0.0-alpha.2.jar returned status 404
 2.0.0-alpha.2	metadata	2026-12-19T09:44:37Z	
+2.0.0-alpha.3		2026-12-26T08:38:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/kapunsdk/kapun-dcql-iossimulatorarm64/2.0.0-alpha.3/kapun-dcql-iossimulatorarm64-2.0.0-alpha.3.jar returned status 404
+2.0.0-alpha.3	metadata	2026-12-26T08:38:54Z	
+2.0.0-alpha.4		2026-12-26T08:38:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/kapunsdk/kapun-dcql-iossimulatorarm64/2.0.0-alpha.4/kapun-dcql-iossimulatorarm64-2.0.0-alpha.4.jar returned status 404
+2.0.0-alpha.4	metadata	2026-12-26T08:38:54Z	
+2.0.0-alpha.5		2026-12-26T08:38:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/kapunsdk/kapun-dcql-iossimulatorarm64/2.0.0-alpha.5/kapun-dcql-iossimulatorarm64-2.0.0-alpha.5.jar returned status 404
+2.0.0-alpha.5	metadata	2026-12-26T08:38:54Z	
+2.0.0-alpha.6		2026-12-26T08:38:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/kapunsdk/kapun-dcql-iossimulatorarm64/2.0.0-alpha.6/kapun-dcql-iossimulatorarm64-2.0.0-alpha.6.jar returned status 404
+2.0.0-alpha.6	metadata	2026-12-26T08:38:54Z	
+2.0.0-alpha.7		2026-12-26T08:38:55Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/kapunsdk/kapun-dcql-iossimulatorarm64/2.0.0-alpha.7/kapun-dcql-iossimulatorarm64-2.0.0-alpha.7.jar returned status 404
+2.0.0-alpha.7	metadata	2026-12-26T08:38:55Z	

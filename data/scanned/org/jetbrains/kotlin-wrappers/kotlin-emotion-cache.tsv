@@ -169,6 +169,9 @@
 2026.12.0-11.14.0		2026-12-05T09:35:47Z	
 2026.12.1-11.14.0		2026-12-12T09:04:09Z	
 2026.12.2-11.14.0		2026-12-19T09:42:56Z	
+2026.12.3-11.14.0		2026-12-26T08:32:36Z	
+2026.12.4-11.14.0		2026-12-26T08:32:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlin-wrappers/kotlin-emotion-cache/2026.12.4-11.14.0/kotlin-emotion-cache-2026.12.4-11.14.0.jar returned status 404
+2026.12.5-11.14.0		2026-12-26T08:32:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/jetbrains/kotlin-wrappers/kotlin-emotion-cache/2026.12.5-11.14.0/kotlin-emotion-cache-2026.12.5-11.14.0.jar returned status 404
 2026.2.0-11.14.0		2026-02-01T12:57:34Z	
 2026.2.1-11.14.0		2026-02-01T20:36:15Z	
 2026.2.10-11.14.0		2026-02-12T07:36:01Z	
