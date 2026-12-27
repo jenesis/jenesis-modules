@@ -5585,7 +5585,14 @@ v1.5.0	named	com.affinidi.tdk	credential.verification.client	2025-05-20T15:54:08
 1.6.19	named	com.brightedge	be-ixf-java-sdk-11-aem	2026-12-17T10:55:05Z	2.18.0
 7.2.3.36	named	com.kinetica	kinetica-jdbc	2026-12-17T21:15:21Z	2.22
 3.00.6.2	named	com.dolphindb	dolphindb-javaapi	2026-12-18T07:30:04Z	2.15.2
+8.806.16	named	com.yahoo.vespa	config-application-package	2026-12-21T03:14:37Z	2.23
 0.25.1	named	top.bella	openai-service	2026-12-23T02:21:33Z	2.14.2
+1.0.0	named	com.yourock-bg	yourock-aem-cloud-tooling.it.tests	2026-12-23T12:35:58Z	2.19.1
+1.80.0	named	com.wingify.sdk	wingify-fme-java-sdk	2026-12-23T12:50:28Z	2.15.2
+1.80.0	named	com.vwo.sdk	vwo-fme-java-sdk	2026-12-23T13:03:12Z	2.15.2
+1.85.0	named	com.wingify.sdk	wingify-fme-java-sdk	2026-12-23T14:57:53Z	2.15.2
+1.85.0	named	com.vwo.sdk	vwo-fme-java-sdk	2026-12-23T15:09:55Z	2.15.2
 4.0.3	named	io.orangebeard	java-client	2026-12-23T16:00:55Z	2.22
 4.0.4	named	io.orangebeard	java-client	2026-12-23T21:55:58Z	2.22
 3.0.4	named	io.orangebeard	fitnesse-toolchain-listener	2026-12-23T22:35:09Z	2.22
+1.1.0	named	com.yourock-bg	yourock-aem-cloud-tooling.it.tests	2026-12-24T15:24:50Z	2.19.1
