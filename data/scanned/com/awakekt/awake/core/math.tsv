@@ -32,6 +32,8 @@
 0.103.0		2026-12-19T06:06:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/math/0.103.0/math-0.103.0.jar returned status 404
 0.103.1		2026-12-19T06:06:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/math/0.103.1/math-0.103.1.jar returned status 404
 0.104.0		2026-12-19T06:06:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/math/0.104.0/math-0.104.0.jar returned status 404
+0.105.0		2026-12-26T05:48:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/math/0.105.0/math-0.105.0.jar returned status 404
+0.106.0		2026-12-26T05:48:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/awakekt/awake/core/math/0.106.0/math-0.106.0.jar returned status 404
 0.11.0		2026-10-13T09:56:11Z	
 0.11.1		2026-10-13T11:21:06Z	
 0.12.0			
