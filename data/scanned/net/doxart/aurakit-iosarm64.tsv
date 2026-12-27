@@ -16,3 +16,5 @@
 0.0.1-alpha07	metadata	2026-12-05T08:57:40Z	
 0.0.1-alpha08		2026-12-05T08:57:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/net/doxart/aurakit-iosarm64/0.0.1-alpha08/aurakit-iosarm64-0.0.1-alpha08.jar returned status 404
 0.0.1-alpha08	metadata	2026-12-05T08:57:40Z	
+0.0.1-alpha09		2026-12-26T07:55:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/net/doxart/aurakit-iosarm64/0.0.1-alpha09/aurakit-iosarm64-0.0.1-alpha09.jar returned status 404
+0.0.1-alpha09	metadata	2026-12-26T07:55:23Z	

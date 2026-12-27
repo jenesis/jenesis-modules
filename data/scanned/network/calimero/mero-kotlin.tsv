@@ -13,3 +13,4 @@
 1.0.0-rc.44		2026-12-12T08:31:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/network/calimero/mero-kotlin/1.0.0-rc.44/mero-kotlin-1.0.0-rc.44.jar returned status 404
 1.0.0-rc.45		2026-12-12T08:31:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/network/calimero/mero-kotlin/1.0.0-rc.45/mero-kotlin-1.0.0-rc.45.jar returned status 404
 1.0.0-rc.46		2026-12-12T08:31:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/network/calimero/mero-kotlin/1.0.0-rc.46/mero-kotlin-1.0.0-rc.46.jar returned status 404
+1.0.0-rc.47		2026-12-26T07:57:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/network/calimero/mero-kotlin/1.0.0-rc.47/mero-kotlin-1.0.0-rc.47.jar returned status 404

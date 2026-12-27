@@ -10,3 +10,4 @@
 1.0.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/one/dibsy/softpos/dibsy-tap/1.0.5/dibsy-tap-1.0.5.jar returned status 404
 1.0.5-dev			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/one/dibsy/softpos/dibsy-tap/1.0.5-dev/dibsy-tap-1.0.5-dev.jar returned status 404
 1.0.5-stage			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/one/dibsy/softpos/dibsy-tap/1.0.5-stage/dibsy-tap-1.0.5-stage.jar returned status 404
+1.0.6		2026-12-26T07:58:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/one/dibsy/softpos/dibsy-tap/1.0.6/dibsy-tap-1.0.6.jar returned status 404
