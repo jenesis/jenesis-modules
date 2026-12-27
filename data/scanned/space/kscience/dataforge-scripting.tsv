@@ -5,6 +5,7 @@
 0.11.0			
 0.12.0			
 0.13.0			
+0.13.1		2026-12-26T09:05:17Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/space/kscience/dataforge-scripting/0.13.1/dataforge-scripting-0.13.1.jar returned status 404
 0.4.0		2021-04-27T08:50:49Z	
 0.4.0	all	2021-04-27T08:50:55Z	
 0.5.0		2021-08-13T18:30:37Z	

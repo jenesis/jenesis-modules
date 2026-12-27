@@ -46,6 +46,10 @@
 0.22.0	metadata	2026-12-12T09:40:04Z	
 0.23.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tools/amply/sdk-ios-simulator-arm64/0.23.0/sdk-ios-simulator-arm64-0.23.0.jar returned status 404
 0.23.0	metadata	2026-12-12T09:40:04Z	
+0.23.1		2026-12-26T09:05:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tools/amply/sdk-ios-simulator-arm64/0.23.1/sdk-ios-simulator-arm64-0.23.1.jar returned status 404
+0.23.1	metadata	2026-12-26T09:05:41Z	
+0.24.0		2026-12-26T09:05:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tools/amply/sdk-ios-simulator-arm64/0.24.0/sdk-ios-simulator-arm64-0.24.0.jar returned status 404
+0.24.0	metadata	2026-12-26T09:05:41Z	
 0.3.0		2026-05-20T13:48:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tools/amply/sdk-ios-simulator-arm64/0.3.0/sdk-ios-simulator-arm64-0.3.0.jar returned status 404
 0.3.0	metadata	2026-05-20T13:48:08Z	
 0.4.0		2026-05-28T08:17:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tools/amply/sdk-ios-simulator-arm64/0.4.0/sdk-ios-simulator-arm64-0.4.0.jar returned status 404

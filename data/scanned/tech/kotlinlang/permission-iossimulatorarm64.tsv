@@ -32,6 +32,8 @@
 0.17.2	metadata	2026-12-19T10:27:03Z	
 0.17.3		2026-12-19T10:27:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/kotlinlang/permission-iossimulatorarm64/0.17.3/permission-iossimulatorarm64-0.17.3.jar returned status 404
 0.17.3	metadata	2026-12-19T10:27:03Z	
+0.18.0		2026-12-26T09:05:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/kotlinlang/permission-iossimulatorarm64/0.18.0/permission-iossimulatorarm64-0.18.0.jar returned status 404
+0.18.0	metadata	2026-12-26T09:05:39Z	
 0.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/kotlinlang/permission-iossimulatorarm64/0.2.0/permission-iossimulatorarm64-0.2.0.jar returned status 404
 0.2.0	metadata	2025-04-18T16:42:32Z	
 0.3.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/kotlinlang/permission-iossimulatorarm64/0.3.0/permission-iossimulatorarm64-0.3.0.jar returned status 404

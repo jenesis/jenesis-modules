@@ -20,6 +20,8 @@
 0.17.2	metadata	2026-12-19T10:27:02Z	
 0.17.3		2026-12-19T10:27:02Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/kotlinlang/pdfviewer-iossimulatorarm64/0.17.3/pdfviewer-iossimulatorarm64-0.17.3.jar returned status 404
 0.17.3	metadata	2026-12-19T10:27:02Z	
+0.18.0		2026-12-26T09:05:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/kotlinlang/pdfviewer-iossimulatorarm64/0.18.0/pdfviewer-iossimulatorarm64-0.18.0.jar returned status 404
+0.18.0	metadata	2026-12-26T09:05:38Z	
 0.9.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/kotlinlang/pdfviewer-iossimulatorarm64/0.9.0/pdfviewer-iossimulatorarm64-0.9.0.jar returned status 404
 0.9.0	metadata	2025-05-22T10:57:22Z	
 0.9.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/kotlinlang/pdfviewer-iossimulatorarm64/0.9.1/pdfviewer-iossimulatorarm64-0.9.1.jar returned status 404

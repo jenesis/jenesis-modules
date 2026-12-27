@@ -9,3 +9,4 @@
 0.16.0		2026-12-19T10:27:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/kotlinlang/ui-wasm-js/0.16.0/ui-wasm-js-0.16.0.jar returned status 404
 0.17.2		2026-12-19T10:27:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/kotlinlang/ui-wasm-js/0.17.2/ui-wasm-js-0.17.2.jar returned status 404
 0.17.3		2026-12-19T10:27:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/kotlinlang/ui-wasm-js/0.17.3/ui-wasm-js-0.17.3.jar returned status 404
+0.18.0		2026-12-26T09:05:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/tech/kotlinlang/ui-wasm-js/0.18.0/ui-wasm-js-0.18.0.jar returned status 404

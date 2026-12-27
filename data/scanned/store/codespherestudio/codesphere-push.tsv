@@ -1,1 +1,3 @@
 0.2.0		2026-12-19T10:26:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/store/codespherestudio/codesphere-push/0.2.0/codesphere-push-0.2.0.jar returned status 404
+0.3.0		2026-12-26T09:05:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/store/codespherestudio/codesphere-push/0.3.0/codesphere-push-0.3.0.jar returned status 404
+0.4.0		2026-12-26T09:05:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/store/codespherestudio/codesphere-push/0.4.0/codesphere-push-0.4.0.jar returned status 404
