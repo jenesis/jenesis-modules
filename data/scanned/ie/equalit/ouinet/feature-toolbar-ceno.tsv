@@ -108,3 +108,5 @@
 158.0.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ie/equalit/ouinet/feature-toolbar-ceno/158.0.2/feature-toolbar-ceno-158.0.2.jar returned status 404
 159.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ie/equalit/ouinet/feature-toolbar-ceno/159.0.1/feature-toolbar-ceno-159.0.1.jar returned status 404
 162.0		2026-12-12T07:29:26Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ie/equalit/ouinet/feature-toolbar-ceno/162.0/feature-toolbar-ceno-162.0.jar returned status 404
+162.0.1		2026-12-26T07:06:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ie/equalit/ouinet/feature-toolbar-ceno/162.0.1/feature-toolbar-ceno-162.0.1.jar returned status 404
+162.0.2		2026-12-26T07:06:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ie/equalit/ouinet/feature-toolbar-ceno/162.0.2/feature-toolbar-ceno-162.0.2.jar returned status 404

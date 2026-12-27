@@ -14,3 +14,5 @@
 1.8.8	metadata	2026-12-12T07:28:53Z	
 1.8.9		2026-12-12T07:28:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/kepko/navigation-macosarm64/1.8.9/navigation-macosarm64-1.8.9.jar returned status 404
 1.8.9	metadata	2026-12-12T07:28:53Z	
+1.9.0		2026-12-26T07:06:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/kepko/navigation-macosarm64/1.9.0/navigation-macosarm64-1.9.0.jar returned status 404
+1.9.0	metadata	2026-12-26T07:06:27Z	

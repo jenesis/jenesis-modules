@@ -220,6 +220,14 @@
 4.14.0	metadata	2026-12-19T07:37:37Z	
 4.15.0		2026-12-19T07:37:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-protocol-iossimulatorarm64/4.15.0/rc-player-protocol-iossimulatorarm64-4.15.0.jar returned status 404
 4.15.0	metadata	2026-12-19T07:37:37Z	
+4.18.0		2026-12-26T07:04:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-protocol-iossimulatorarm64/4.18.0/rc-player-protocol-iossimulatorarm64-4.18.0.jar returned status 404
+4.18.0	metadata	2026-12-26T07:04:53Z	
+4.18.1		2026-12-26T07:04:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-protocol-iossimulatorarm64/4.18.1/rc-player-protocol-iossimulatorarm64-4.18.1.jar returned status 404
+4.18.1	metadata	2026-12-26T07:04:53Z	
+4.18.2		2026-12-26T07:04:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-protocol-iossimulatorarm64/4.18.2/rc-player-protocol-iossimulatorarm64-4.18.2.jar returned status 404
+4.18.2	metadata	2026-12-26T07:04:54Z	
+4.21.3		2026-12-26T07:04:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-protocol-iossimulatorarm64/4.21.3/rc-player-protocol-iossimulatorarm64-4.21.3.jar returned status 404
+4.21.3	metadata	2026-12-26T07:04:54Z	
 4.3.0		2026-12-05T07:54:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-protocol-iossimulatorarm64/4.3.0/rc-player-protocol-iossimulatorarm64-4.3.0.jar returned status 404
 4.3.0	metadata	2026-12-05T07:54:39Z	
 4.5.1		2026-12-05T07:54:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-protocol-iossimulatorarm64/4.5.1/rc-player-protocol-iossimulatorarm64-4.5.1.jar returned status 404

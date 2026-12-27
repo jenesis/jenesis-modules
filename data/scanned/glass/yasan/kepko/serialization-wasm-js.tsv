@@ -23,3 +23,4 @@
 1.8.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/kepko/serialization-wasm-js/1.8.7/serialization-wasm-js-1.8.7.jar returned status 404
 1.8.8		2026-12-12T07:29:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/kepko/serialization-wasm-js/1.8.8/serialization-wasm-js-1.8.8.jar returned status 404
 1.8.9		2026-12-12T07:29:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/kepko/serialization-wasm-js/1.8.9/serialization-wasm-js-1.8.9.jar returned status 404
+1.9.0		2026-12-26T07:06:31Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/glass/yasan/kepko/serialization-wasm-js/1.9.0/serialization-wasm-js-1.9.0.jar returned status 404

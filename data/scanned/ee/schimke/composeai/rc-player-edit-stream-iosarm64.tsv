@@ -6,6 +6,16 @@
 4.14.0	metadata	2026-12-19T07:37:33Z	
 4.15.0		2026-12-19T07:37:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-edit-stream-iosarm64/4.15.0/rc-player-edit-stream-iosarm64-4.15.0.jar returned status 404
 4.15.0	metadata	2026-12-19T07:37:33Z	
+4.18.0		2026-12-26T07:04:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-edit-stream-iosarm64/4.18.0/rc-player-edit-stream-iosarm64-4.18.0.jar returned status 404
+4.18.0	metadata	2026-12-26T07:04:46Z	
+4.18.1		2026-12-26T07:04:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-edit-stream-iosarm64/4.18.1/rc-player-edit-stream-iosarm64-4.18.1.jar returned status 404
+4.18.1	metadata	2026-12-26T07:04:46Z	
+4.18.2		2026-12-26T07:04:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-edit-stream-iosarm64/4.18.2/rc-player-edit-stream-iosarm64-4.18.2.jar returned status 404
+4.18.2	metadata	2026-12-26T07:04:46Z	
+4.19.0		2026-12-26T07:04:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-edit-stream-iosarm64/4.19.0/rc-player-edit-stream-iosarm64-4.19.0.jar returned status 404
+4.19.0	metadata	2026-12-26T07:04:46Z	
+4.21.3		2026-12-26T07:04:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-edit-stream-iosarm64/4.21.3/rc-player-edit-stream-iosarm64-4.21.3.jar returned status 404
+4.21.3	metadata	2026-12-26T07:04:46Z	
 4.7.0		2026-12-12T07:25:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-edit-stream-iosarm64/4.7.0/rc-player-edit-stream-iosarm64-4.7.0.jar returned status 404
 4.7.0	metadata	2026-12-12T07:25:46Z	
 4.8.0		2026-12-12T07:25:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-edit-stream-iosarm64/4.8.0/rc-player-edit-stream-iosarm64-4.8.0.jar returned status 404
