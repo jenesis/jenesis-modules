@@ -1,3 +1,5 @@
+1.10.0		2026-12-26T05:20:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/managedblockchain-mingwx64/1.10.0/managedblockchain-mingwx64-1.10.0.jar returned status 404
+1.10.1		2026-12-26T05:20:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/managedblockchain-mingwx64/1.10.1/managedblockchain-mingwx64-1.10.1.jar returned status 404
 1.9.39		2026-11-23T11:06:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/managedblockchain-mingwx64/1.9.39/managedblockchain-mingwx64-1.9.39.jar returned status 404
 1.9.40		2026-11-23T11:06:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/managedblockchain-mingwx64/1.9.40/managedblockchain-mingwx64-1.9.40.jar returned status 404
 1.9.41		2026-11-23T11:06:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/managedblockchain-mingwx64/1.9.41/managedblockchain-mingwx64-1.9.41.jar returned status 404
@@ -22,3 +24,4 @@
 1.9.60		2026-12-19T05:35:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/managedblockchain-mingwx64/1.9.60/managedblockchain-mingwx64-1.9.60.jar returned status 404
 1.9.61		2026-12-19T05:35:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/managedblockchain-mingwx64/1.9.61/managedblockchain-mingwx64-1.9.61.jar returned status 404
 1.9.62		2026-12-19T05:35:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/managedblockchain-mingwx64/1.9.62/managedblockchain-mingwx64-1.9.62.jar returned status 404
+1.9.63		2026-12-26T05:20:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/managedblockchain-mingwx64/1.9.63/managedblockchain-mingwx64-1.9.63.jar returned status 404

@@ -46,3 +46,5 @@
 1.9.61	metadata	2026-12-19T05:32:56Z	
 1.9.62		2026-12-19T05:32:56Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/kinesisvideoarchivedmedia-macosx64/1.9.62/kinesisvideoarchivedmedia-macosx64-1.9.62.jar returned status 404
 1.9.62	metadata	2026-12-19T05:32:56Z	
+1.9.63		2026-12-26T05:19:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/kinesisvideoarchivedmedia-macosx64/1.9.63/kinesisvideoarchivedmedia-macosx64-1.9.63.jar returned status 404
+1.9.63	metadata	2026-12-26T05:19:32Z	
