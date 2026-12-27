@@ -48,6 +48,8 @@
 6.31.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-wasm-js/6.31.5/buffer-ktor-wasm-js-6.31.5.jar returned status 404
 6.31.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-wasm-js/6.31.6/buffer-ktor-wasm-js-6.31.6.jar returned status 404
 6.31.7		2026-12-19T06:22:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-wasm-js/6.31.7/buffer-ktor-wasm-js-6.31.7.jar returned status 404
+6.31.8		2026-12-26T05:56:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-wasm-js/6.31.8/buffer-ktor-wasm-js-6.31.8.jar returned status 404
+6.31.9		2026-12-26T05:56:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-wasm-js/6.31.9/buffer-ktor-wasm-js-6.31.9.jar returned status 404
 6.6.0		2026-07-06T07:09:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-wasm-js/6.6.0/buffer-ktor-wasm-js-6.6.0.jar returned status 404
 6.6.1		2026-07-06T18:28:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-wasm-js/6.6.1/buffer-ktor-wasm-js-6.6.1.jar returned status 404
 6.7.0		2026-07-06T17:41:10Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-wasm-js/6.7.0/buffer-ktor-wasm-js-6.7.0.jar returned status 404
@@ -68,3 +70,10 @@
 7.0.0-alpha05		2026-12-19T06:22:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-wasm-js/7.0.0-alpha05/buffer-ktor-wasm-js-7.0.0-alpha05.jar returned status 404
 7.0.0-alpha06		2026-12-19T06:22:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-wasm-js/7.0.0-alpha06/buffer-ktor-wasm-js-7.0.0-alpha06.jar returned status 404
 7.0.0-alpha07		2026-12-19T06:22:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-wasm-js/7.0.0-alpha07/buffer-ktor-wasm-js-7.0.0-alpha07.jar returned status 404
+7.0.0-alpha08		2026-12-26T05:56:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-wasm-js/7.0.0-alpha08/buffer-ktor-wasm-js-7.0.0-alpha08.jar returned status 404
+7.0.0-alpha09		2026-12-26T05:56:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-wasm-js/7.0.0-alpha09/buffer-ktor-wasm-js-7.0.0-alpha09.jar returned status 404
+7.0.0-alpha10		2026-12-26T05:56:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-wasm-js/7.0.0-alpha10/buffer-ktor-wasm-js-7.0.0-alpha10.jar returned status 404
+7.0.0-alpha11		2026-12-26T05:56:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-wasm-js/7.0.0-alpha11/buffer-ktor-wasm-js-7.0.0-alpha11.jar returned status 404
+7.0.0-alpha12		2026-12-26T05:56:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-wasm-js/7.0.0-alpha12/buffer-ktor-wasm-js-7.0.0-alpha12.jar returned status 404
+7.0.0-alpha13		2026-12-26T05:56:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-wasm-js/7.0.0-alpha13/buffer-ktor-wasm-js-7.0.0-alpha13.jar returned status 404
+7.0.0-alpha14		2026-12-26T05:56:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/buffer-ktor-wasm-js/7.0.0-alpha14/buffer-ktor-wasm-js-7.0.0-alpha14.jar returned status 404

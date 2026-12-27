@@ -3831,3 +3831,14 @@ com.ditchoom.http.json
 com.ditchoom.http.core
 com.ditchoom.file
 com.ditchoom.buffer.text
+com.ditchoom.buffer.testkit
+com.ditchoom.buffer.sqldelight
+com.ditchoom.buffer.pool
+com.ditchoom.buffer.okio
+com.ditchoom.buffer.ktor
+com.ditchoom.buffer.kotlinxio
+com.ditchoom.buffer
+com.ditchoom.buffer.crypto
+com.ditchoom.buffer.compression
+com.ditchoom.buffer.codec.schema
+com.ditchoom.buffer.codec.processor
