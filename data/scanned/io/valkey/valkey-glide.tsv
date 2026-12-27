@@ -156,6 +156,13 @@
 2.1.3	linux_musl-x86_64	2026-12-19T09:03:38Z	
 2.1.3	osx-aarch_64	2026-12-19T09:03:38Z	
 2.1.3	osx-x86_64	2026-12-19T09:03:38Z	
+2.1.5-rc1		2026-12-26T07:50:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/valkey/valkey-glide/2.1.5-rc1/valkey-glide-2.1.5-rc1.jar returned status 404
+2.1.5-rc1	linux-aarch_64	2026-12-26T07:50:38Z	
+2.1.5-rc1	linux-x86_64	2026-12-26T07:50:38Z	
+2.1.5-rc1	linux_musl-aarch_64	2026-12-26T07:50:38Z	
+2.1.5-rc1	linux_musl-x86_64	2026-12-26T07:50:38Z	
+2.1.5-rc1	osx-aarch_64	2026-12-26T07:50:38Z	
+2.1.5-rc1	osx-x86_64	2026-12-26T07:50:38Z	
 2.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/valkey/valkey-glide/2.2.0/valkey-glide-2.2.0.jar returned status 404
 2.2.0	linux-aarch_64	2025-11-26T19:21:58Z	
 2.2.0	linux-x86_64	2025-11-26T19:21:58Z	
@@ -226,6 +233,14 @@
 2.2.11	osx-aarch_64	2026-12-19T09:03:37Z	
 2.2.11	osx-x86_64	2026-12-19T09:03:37Z	
 2.2.11	windows-x86_64	2026-12-19T09:03:37Z	
+2.2.12-rc1		2026-12-26T07:50:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/valkey/valkey-glide/2.2.12-rc1/valkey-glide-2.2.12-rc1.jar returned status 404
+2.2.12-rc1	linux-aarch_64	2026-12-26T07:50:37Z	
+2.2.12-rc1	linux-x86_64	2026-12-26T07:50:37Z	
+2.2.12-rc1	linux_musl-aarch_64	2026-12-26T07:50:37Z	
+2.2.12-rc1	linux_musl-x86_64	2026-12-26T07:50:37Z	
+2.2.12-rc1	osx-aarch_64	2026-12-26T07:50:37Z	
+2.2.12-rc1	osx-x86_64	2026-12-26T07:50:37Z	
+2.2.12-rc1	windows-x86_64	2026-12-26T07:50:37Z	
 2.2.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/valkey/valkey-glide/2.2.2/valkey-glide-2.2.2.jar returned status 404
 2.2.2	linux-aarch_64	2025-12-11T00:21:15Z	
 2.2.2	linux-x86_64	2025-12-11T00:21:15Z	
@@ -434,6 +449,14 @@
 2.3.2	osx-aarch_64	2026-12-19T09:03:41Z	
 2.3.2	osx-x86_64	2026-12-19T09:03:41Z	
 2.3.2	windows-x86_64	2026-12-19T09:03:41Z	
+2.3.3-rc1		2026-12-26T07:50:38Z	
+2.3.3-rc1	linux-aarch_64	2026-12-26T07:50:38Z	
+2.3.3-rc1	linux-x86_64	2026-12-26T07:50:41Z	
+2.3.3-rc1	linux_musl-aarch_64	2026-12-26T07:50:41Z	
+2.3.3-rc1	linux_musl-x86_64	2026-12-26T07:50:41Z	
+2.3.3-rc1	osx-aarch_64	2026-12-26T07:50:41Z	
+2.3.3-rc1	osx-x86_64	2026-12-26T07:50:41Z	
+2.3.3-rc1	windows-x86_64	2026-12-26T07:50:41Z	
 2.4.0		2026-05-15T16:09:14Z	
 2.4.0	linux-aarch_64	2026-05-15T16:09:14Z	
 2.4.0	linux-x86_64	2026-05-15T16:09:15Z	
@@ -514,6 +537,14 @@
 2.4.3	osx-aarch_64	2026-12-19T09:03:42Z	
 2.4.3	osx-x86_64	2026-12-19T09:03:42Z	
 2.4.3	windows-x86_64	2026-12-19T09:03:42Z	
+2.4.4-rc1		2026-12-26T07:50:41Z	
+2.4.4-rc1	linux-aarch_64	2026-12-26T07:50:42Z	
+2.4.4-rc1	linux-x86_64	2026-12-26T07:50:42Z	
+2.4.4-rc1	linux_musl-aarch_64	2026-12-26T07:50:42Z	
+2.4.4-rc1	linux_musl-x86_64	2026-12-26T07:50:42Z	
+2.4.4-rc1	osx-aarch_64	2026-12-26T07:50:42Z	
+2.4.4-rc1	osx-x86_64	2026-12-26T07:50:42Z	
+2.4.4-rc1	windows-x86_64	2026-12-26T07:50:42Z	
 2.5.0			
 2.5.0	linux-aarch_64	2026-07-14T20:44:31Z	
 2.5.0	linux-x86_64	2026-07-14T20:44:31Z	
@@ -634,6 +665,14 @@
 2.5.4	osx-aarch_64	2026-12-19T09:03:45Z	
 2.5.4	osx-x86_64	2026-12-19T09:03:45Z	
 2.5.4	windows-x86_64	2026-12-19T09:03:46Z	
+2.5.5-rc1		2026-12-26T07:50:42Z	
+2.5.5-rc1	linux-aarch_64	2026-12-26T07:50:45Z	
+2.5.5-rc1	linux-x86_64	2026-12-26T07:50:45Z	
+2.5.5-rc1	linux_musl-aarch_64	2026-12-26T07:50:45Z	
+2.5.5-rc1	linux_musl-x86_64	2026-12-26T07:50:45Z	
+2.5.5-rc1	osx-aarch_64	2026-12-26T07:50:45Z	
+2.5.5-rc1	osx-x86_64	2026-12-26T07:50:46Z	
+2.5.5-rc1	windows-x86_64	2026-12-26T07:50:45Z	
 2.6.0			
 2.6.0	linux-aarch_64	2026-11-10T21:39:55Z	
 2.6.0	linux-x86_64	2026-11-10T21:39:55Z	
@@ -690,6 +729,14 @@
 2.6.2	osx-aarch_64	2026-12-19T09:03:46Z	
 2.6.2	osx-x86_64	2026-12-19T09:03:47Z	
 2.6.2	windows-x86_64	2026-12-19T09:03:49Z	
+2.6.3-rc1		2026-12-26T07:50:45Z	
+2.6.3-rc1	linux-aarch_64	2026-12-26T07:50:46Z	
+2.6.3-rc1	linux-x86_64	2026-12-26T07:50:47Z	
+2.6.3-rc1	linux_musl-aarch_64	2026-12-26T07:50:46Z	
+2.6.3-rc1	linux_musl-x86_64	2026-12-26T07:50:47Z	
+2.6.3-rc1	osx-aarch_64	2026-12-26T07:50:49Z	
+2.6.3-rc1	osx-x86_64	2026-12-26T07:50:49Z	
+2.6.3-rc1	windows-x86_64	2026-12-26T07:50:49Z	
 2.7.0		2026-12-19T09:03:47Z	
 2.7.0	linux-aarch_64	2026-12-19T09:03:49Z	
 2.7.0	linux-x86_64	2026-12-19T09:03:50Z	
@@ -714,6 +761,14 @@
 2.7.0-rc2	osx-aarch_64	2026-12-12T08:21:46Z	
 2.7.0-rc2	osx-x86_64	2026-12-12T08:21:46Z	
 2.7.0-rc2	windows-x86_64	2026-12-12T08:21:46Z	
+2.7.1-rc1		2026-12-26T07:50:49Z	
+2.7.1-rc1	linux-aarch_64	2026-12-26T07:50:50Z	
+2.7.1-rc1	linux-x86_64	2026-12-26T07:50:50Z	
+2.7.1-rc1	linux_musl-aarch_64	2026-12-26T07:50:50Z	
+2.7.1-rc1	linux_musl-x86_64	2026-12-26T07:50:51Z	
+2.7.1-rc1	osx-aarch_64	2026-12-26T07:50:51Z	
+2.7.1-rc1	osx-x86_64	2026-12-26T07:50:51Z	
+2.7.1-rc1	windows-x86_64	2026-12-26T07:50:52Z	
 v2.7.0-rc1		2026-12-05T08:51:46Z	
 v2.7.0-rc1	linux-aarch_64	2026-12-05T08:51:46Z	
 v2.7.0-rc1	linux-x86_64	2026-12-05T08:51:46Z	

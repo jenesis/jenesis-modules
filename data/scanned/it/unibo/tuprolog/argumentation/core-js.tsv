@@ -63,6 +63,9 @@
 0.26.19		2026-12-19T09:05:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/unibo/tuprolog/argumentation/core-js/0.26.19/core-js-0.26.19.jar returned status 404
 0.26.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/unibo/tuprolog/argumentation/core-js/0.26.2/core-js-0.26.2.jar returned status 404
 0.26.20		2026-12-19T09:05:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/unibo/tuprolog/argumentation/core-js/0.26.20/core-js-0.26.20.jar returned status 404
+0.26.21		2026-12-26T07:51:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/unibo/tuprolog/argumentation/core-js/0.26.21/core-js-0.26.21.jar returned status 404
+0.26.22		2026-12-26T07:51:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/unibo/tuprolog/argumentation/core-js/0.26.22/core-js-0.26.22.jar returned status 404
+0.26.23		2026-12-26T07:51:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/unibo/tuprolog/argumentation/core-js/0.26.23/core-js-0.26.23.jar returned status 404
 0.26.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/unibo/tuprolog/argumentation/core-js/0.26.3/core-js-0.26.3.jar returned status 404
 0.26.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/unibo/tuprolog/argumentation/core-js/0.26.4/core-js-0.26.4.jar returned status 404
 0.26.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/unibo/tuprolog/argumentation/core-js/0.26.5/core-js-0.26.5.jar returned status 404

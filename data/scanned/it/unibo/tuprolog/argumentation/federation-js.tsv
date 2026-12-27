@@ -12,6 +12,9 @@
 0.26.19		2026-12-19T09:06:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/unibo/tuprolog/argumentation/federation-js/0.26.19/federation-js-0.26.19.jar returned status 404
 0.26.2		2026-11-11T12:57:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/unibo/tuprolog/argumentation/federation-js/0.26.2/federation-js-0.26.2.jar returned status 404
 0.26.20		2026-12-19T09:06:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/unibo/tuprolog/argumentation/federation-js/0.26.20/federation-js-0.26.20.jar returned status 404
+0.26.21		2026-12-26T07:51:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/unibo/tuprolog/argumentation/federation-js/0.26.21/federation-js-0.26.21.jar returned status 404
+0.26.22		2026-12-26T07:51:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/unibo/tuprolog/argumentation/federation-js/0.26.22/federation-js-0.26.22.jar returned status 404
+0.26.23		2026-12-26T07:51:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/unibo/tuprolog/argumentation/federation-js/0.26.23/federation-js-0.26.23.jar returned status 404
 0.26.3		2026-11-13T03:04:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/unibo/tuprolog/argumentation/federation-js/0.26.3/federation-js-0.26.3.jar returned status 404
 0.26.4		2026-11-13T10:03:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/unibo/tuprolog/argumentation/federation-js/0.26.4/federation-js-0.26.4.jar returned status 404
 0.26.5		2026-11-13T10:26:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/it/unibo/tuprolog/argumentation/federation-js/0.26.5/federation-js-0.26.5.jar returned status 404

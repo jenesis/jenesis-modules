@@ -1,2 +1,4 @@
 4.0.0-alpha-1		2026-11-28T07:48:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/supabase/realtime-kt-watchosarm64/4.0.0-alpha-1/realtime-kt-watchosarm64-4.0.0-alpha-1.jar returned status 404
 4.0.0-alpha-1	metadata	2026-11-28T07:48:38Z	
+4.0.0-alpha-2		2026-12-26T07:50:12Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/supabase/realtime-kt-watchosarm64/4.0.0-alpha-2/realtime-kt-watchosarm64-4.0.0-alpha-2.jar returned status 404
+4.0.0-alpha-2	metadata	2026-12-26T07:50:12Z	

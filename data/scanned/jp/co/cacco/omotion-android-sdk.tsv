@@ -3,3 +3,4 @@
 1.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/jp/co/cacco/omotion-android-sdk/1.0.0/omotion-android-sdk-1.0.0.jar returned status 404
 1.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/jp/co/cacco/omotion-android-sdk/1.0.1/omotion-android-sdk-1.0.1.jar returned status 404
 1.0.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/jp/co/cacco/omotion-android-sdk/1.0.2/omotion-android-sdk-1.0.2.jar returned status 404
+1.1.0		2026-12-26T07:51:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/jp/co/cacco/omotion-android-sdk/1.1.0/omotion-android-sdk-1.1.0.jar returned status 404
