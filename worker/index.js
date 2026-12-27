@@ -77,7 +77,8 @@
  *                     GitHub page.
  *   REDIRECT_TTL      Cache-Control max-age (seconds) on the 302 response. Defaults
  *                     to 3600 (1 hour). The Cloudflare edge cache also caches the
- *                     upstream `.tsv` fetches at the same TTL.
+ *                     upstream `.tsv` files at the same TTL, a missing one for five
+ *                     minutes, and any other upstream error not at all.
  */
 
 const DEFAULT_DATA_BASE =
@@ -86,6 +87,12 @@ const DEFAULT_ARTIFACT_BASE = "https://maven-central.storage-download.googleapis
 const DEFAULT_HOME_REDIRECT = "https://github.com/jenesis/jenesis-modules";
 const DEFAULT_REDIRECT_TTL = 3600;
 const STALE_WHILE_REVALIDATE = 86400;
+
+// Seconds the edge remembers that a `.tsv` does not exist, as long as the data host asks for.
+const MISSING_TTL = 300;
+
+// Milliseconds to wait before asking the data host once more after an error.
+const RETRY_DELAY = 250;
 
 // Per Java Language Spec: module name segments are Java identifiers (no hyphens).
 // We use this both to validate URL-supplied module names and to split a
@@ -217,9 +224,25 @@ async function handleRequest(request, env) {
         : `${config.tsv}.tsv`;
     const tsvPath = moduleName.replaceAll(".", "/") + "/" + tsvName;
 
-    const tsvResponse = await fetch(dataBase + tsvPath, {
-        cf: { cacheTtl: redirectTtl, cacheEverything: true },
+    // `cacheTtl` would keep an error as long as a file, so that a single rate-limited read answers
+    // 502 for the module until it expires. A negative TTL keeps the response out of the cache.
+    const readTsv = () => fetch(dataBase + tsvPath, {
+        cf: {
+            cacheEverything: true,
+            cacheTtlByStatus: {
+                "200-299": redirectTtl,
+                "300-403": -1,
+                "404": MISSING_TTL,
+                "405-599": -1,
+            },
+        },
     });
+    let tsvResponse = await readTsv();
+    if (!tsvResponse.ok && tsvResponse.status !== 404) {
+        await tsvResponse.body?.cancel();
+        await new Promise((resolve) => setTimeout(resolve, RETRY_DELAY));
+        tsvResponse = await readTsv();
+    }
     if (tsvResponse.status === 404) {
         return textResponse(
             404,
