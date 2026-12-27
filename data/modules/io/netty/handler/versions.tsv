@@ -234,3 +234,5 @@
 4.2.22.Final	named	io.netty	netty-handler	2026-12-08T01:49:42Z	4.2.22.Final
 4.1.142.Final	automatic	io.netty	netty-handler	2026-12-08T02:13:31Z	
 5.2.1	named	org.openidentityplatform.opendj	opendj-embedded-server-examples	2026-12-10T15:22:49Z	4.2.18.Final
+2.79.0	named	org.apache.beam	beam-sdks-java-io-messaging-expansion-service	2026-12-16T14:00:03Z	4.2.17.Final
+2.79.0	named	org.apache.beam	beam-sdks-java-io-debezium-expansion-service	2026-12-16T14:19:22Z	4.2.17.Final

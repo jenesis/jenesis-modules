@@ -1097,3 +1097,4 @@
 3.26.1252	named	com.cognite.spark.datasource	cdf-spark-datasource-fatjar_2.13	2026-12-03T09:14:52Z	
 0.9.9	named	com.eed3si9n	shaded-asynchttpclient	2026-12-06T00:30:02Z	
 2.2.0-M3	named	jakarta.activation	jakarta.activation-api	2026-12-06T18:45:05Z	2.2.0-M3
+1.2.0	automatic	org.apache.geronimo.specs	geronimo-activation_2.1_spec	2026-12-17T09:21:12Z	

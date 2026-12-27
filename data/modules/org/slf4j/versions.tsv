@@ -3462,3 +3462,6 @@ v0.0.1	named	com.ibm.cloud	drautomation-sdk-examples	2026-01-16T07:36:30Z	2.0.16
 7.9.0	named	com.github.oshi	oshi-benchmark	2026-12-14T02:55:17Z	2.0.20
 6.11.9	named	com.diffusiondata.diffusion	diffusion-client-with-dependencies	2026-12-14T11:08:07Z	2.0.12
 2.19.9.0	named	org.opensearch	opensearch-job-scheduler-spi	2026-12-16T01:43:16Z	2.0.17
+2.58.0	named	org.apache.artemis	artemis-core-client-all	2026-12-16T03:24:36Z	2.0.20
+2.58.0	named	org.apache.artemis	artemis-jms-client-all	2026-12-16T03:26:00Z	2.0.20
+2.58.0	named	org.apache.artemis	artemis-jakarta-client-all	2026-12-16T03:45:05Z	2.0.20

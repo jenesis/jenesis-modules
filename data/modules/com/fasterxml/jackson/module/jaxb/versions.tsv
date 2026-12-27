@@ -3964,3 +3964,4 @@ master-rc-daily	named	io.streamnative	pulsar-client-admin	2023-02-08T12:25:05Z	2
 2.18.13	named	com.fasterxml.jackson.module	jackson-module-jaxb-annotations	2026-12-13T00:00:34Z	2.18.13
 2.21.10	named	com.fasterxml.jackson.module	jackson-module-jaxb-annotations	2026-12-13T01:30:23Z	2.21.10
 2.23.1	named	com.fasterxml.jackson.module	jackson-module-jaxb-annotations	2026-12-13T04:00:42Z	2.23.1
+2.79.0	named	org.apache.beam	beam-runners-spark-3-job-server	2026-12-16T13:25:39Z	2.12.7

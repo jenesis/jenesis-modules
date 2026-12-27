@@ -7603,6 +7603,8 @@ v0.0.22	named	com.grafana	grafana-foundation-sdk	2026-10-29T15:09:56Z	2.19.1
 2.18.13	named	com.fasterxml.jackson.core	jackson-core	2026-12-12T23:35:23Z	2.18.13
 2.21.10	named	com.fasterxml.jackson.core	jackson-core	2026-12-13T01:05:41Z	2.21.10
 2.23.1	named	com.fasterxml.jackson.core	jackson-core	2026-12-13T03:25:19Z	2.23.1
+2.4.0	named	org.apache.flink	flink-sql-parquet	2026-12-15T08:09:00Z	2.18.1
+2.4.0	named	org.apache.flink	flink-azure-fs-hadoop	2026-12-15T08:15:36Z	2.22.2
 2.2.3	named	org.operaton.spin	operaton-spin-dataformat-all	2026-12-18T10:40:18Z	2.22.4
 2.3.0-M1	named	org.operaton.spin	operaton-spin-dataformat-all	2026-12-18T15:23:14Z	2.23.1
 1.13.3	named	org.incenp	sssom-cli	2026-12-19T14:10:05Z	2.16.1

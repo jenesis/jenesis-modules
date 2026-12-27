@@ -1095,8 +1095,13 @@ experimental-1.13.1	named	com.datastrato	iceberg-gcp-bundle	2026-12-02T13:06:19Z
 2.85.0	named	com.google.api	gapic-generator-java	2026-12-12T01:00:20Z	2.0.81.Final
 5.5.3	named	org.finos.legend.engine	legend-engine-xt-relationalStore-spanner-jdbc-shaded	2026-12-12T13:05:27Z	2.0.72.Final
 5.6.1	named	org.finos.legend.engine	legend-engine-xt-relationalStore-spanner-jdbc-shaded	2026-12-14T18:19:03Z	2.0.72.Final
+2.4.0	named	org.apache.flink	flink-gs-fs-hadoop	2026-12-15T08:16:04Z	2.0.75.Final
 0.23.5	named	com.spotify.confidence	openfeature-provider-local	2026-12-15T14:54:49Z	2.0.72.Final
 1.5.5	named	com.graftcode	graftcode-gateway-sdk	2026-12-16T11:15:35Z	2.0.84.Final
+2.79.0	named	org.apache.beam	beam-runners-spark-4-job-server	2026-12-16T13:28:28Z	2.0.81.Final
+2.79.0	named	org.apache.beam	beam-sdks-java-extensions-schemaio-expansion-service	2026-12-16T13:37:17Z	2.0.81.Final
+2.79.0	named	org.apache.beam	beam-sdks-java-io-google-cloud-platform-expansion-service	2026-12-16T14:20:35Z	2.0.81.Final
+2.79.0	named	org.apache.beam	beam-sdks-java-io-snowflake-expansion-service	2026-12-16T14:22:28Z	2.0.81.Final
 5.6.2	named	org.finos.legend.engine	legend-engine-xt-relationalStore-spanner-jdbc-shaded	2026-12-16T17:51:04Z	2.0.72.Final
 2.86.0	named	com.google.api	gapic-generator-java	2026-12-17T04:20:48Z	2.0.81.Final
 5.7.0	named	org.finos.legend.engine	legend-engine-xt-relationalStore-spanner-jdbc-shaded	2026-12-22T08:49:48Z	2.0.72.Final

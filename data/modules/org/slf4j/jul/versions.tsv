@@ -78,3 +78,5 @@
 2.77.0	named	org.apache.beam	beam-sdks-java-transform-service-app	2026-10-01T11:22:22Z	2.0.16
 2.78.0	named	org.apache.beam	beam-runners-google-cloud-dataflow-java-legacy-worker	2026-11-13T15:54:53Z	2.0.16
 2.78.0	named	org.apache.beam	beam-sdks-java-transform-service-app	2026-11-13T16:57:33Z	2.0.16
+2.79.0	named	org.apache.beam	beam-runners-google-cloud-dataflow-java-legacy-worker	2026-12-16T12:55:03Z	2.0.16
+2.79.0	named	org.apache.beam	beam-sdks-java-transform-service-app	2026-12-16T14:09:22Z	2.0.16
