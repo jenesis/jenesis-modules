@@ -758,3 +758,4 @@
 2.79.0	named	org.apache.beam	beam-runners-flink-2.2-job-server	2026-12-16T13:23:03Z	3.6.1
 2.79.0	named	org.apache.beam	beam-sdks-java-io-expansion-service	2026-12-16T13:50:33Z	3.6.1
 2.79.0	named	org.apache.beam	beam-sdks-java-extensions-sql-expansion-service	2026-12-16T14:11:40Z	3.6.1
+2.2.18	named	com.alibaba.polardbx	polardbx-connector-java	2026-12-24T04:35:21Z	3.6.3

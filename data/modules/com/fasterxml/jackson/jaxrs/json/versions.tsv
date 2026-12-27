@@ -1335,3 +1335,5 @@ v0.24.1	named	io.kestra	kestra-api-client	2025-10-03T07:53:57Z	2.17.1
 2.23.1	named	com.fasterxml.jackson.jaxrs	jackson-jaxrs-json-provider	2026-12-13T04:20:06Z	2.23.1
 4.2.6	named	org.apache.pulsar	pulsar-functions-local-runner	2026-12-15T15:34:52Z	2.18.12
 4.0.15	named	org.apache.pulsar	pulsar-functions-local-runner	2026-12-15T16:54:35Z	2.18.12
+1.20-vvr-11.10.0-1-jdk11	named	com.alibaba.ververica	flink-connector-mongodb	2026-12-22T11:35:36Z	2.14.3
+1.20-vvr-11.10.0-1-jdk11	named	com.alibaba.ververica	ververica-connector-mongodb	2026-12-22T11:35:37Z	2.14.3
