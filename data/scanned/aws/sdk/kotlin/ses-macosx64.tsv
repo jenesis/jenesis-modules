@@ -46,3 +46,5 @@
 1.9.61	metadata	2026-12-19T05:47:40Z	
 1.9.62		2026-12-19T05:47:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/ses-macosx64/1.9.62/ses-macosx64-1.9.62.jar returned status 404
 1.9.62	metadata	2026-12-19T05:47:40Z	
+1.9.63		2026-12-26T05:27:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/ses-macosx64/1.9.63/ses-macosx64-1.9.63.jar returned status 404
+1.9.63	metadata	2026-12-26T05:27:33Z	

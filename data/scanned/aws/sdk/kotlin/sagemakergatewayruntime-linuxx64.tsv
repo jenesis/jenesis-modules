@@ -1,3 +1,5 @@
+1.10.0		2026-12-26T05:26:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/sagemakergatewayruntime-linuxx64/1.10.0/sagemakergatewayruntime-linuxx64-1.10.0.jar returned status 404
+1.10.1		2026-12-26T05:26:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/sagemakergatewayruntime-linuxx64/1.10.1/sagemakergatewayruntime-linuxx64-1.10.1.jar returned status 404
 1.9.42		2026-11-23T11:17:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/sagemakergatewayruntime-linuxx64/1.9.42/sagemakergatewayruntime-linuxx64-1.9.42.jar returned status 404
 1.9.43		2026-11-23T11:17:37Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/sagemakergatewayruntime-linuxx64/1.9.43/sagemakergatewayruntime-linuxx64-1.9.43.jar returned status 404
 1.9.44		2026-11-28T05:33:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/sagemakergatewayruntime-linuxx64/1.9.44/sagemakergatewayruntime-linuxx64-1.9.44.jar returned status 404
@@ -19,3 +21,4 @@
 1.9.60		2026-12-19T05:45:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/sagemakergatewayruntime-linuxx64/1.9.60/sagemakergatewayruntime-linuxx64-1.9.60.jar returned status 404
 1.9.61		2026-12-19T05:45:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/sagemakergatewayruntime-linuxx64/1.9.61/sagemakergatewayruntime-linuxx64-1.9.61.jar returned status 404
 1.9.62		2026-12-19T05:45:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/sagemakergatewayruntime-linuxx64/1.9.62/sagemakergatewayruntime-linuxx64-1.9.62.jar returned status 404
+1.9.63		2026-12-26T05:26:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/sagemakergatewayruntime-linuxx64/1.9.63/sagemakergatewayruntime-linuxx64-1.9.63.jar returned status 404
