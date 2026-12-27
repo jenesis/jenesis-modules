@@ -1,3 +1,5 @@
+1.10.0		2026-12-26T05:21:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/medicalimaging-linuxarm64/1.10.0/medicalimaging-linuxarm64-1.10.0.jar returned status 404
+1.10.1		2026-12-26T05:21:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/medicalimaging-linuxarm64/1.10.1/medicalimaging-linuxarm64-1.10.1.jar returned status 404
 1.9.39		2026-11-23T11:08:14Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/medicalimaging-linuxarm64/1.9.39/medicalimaging-linuxarm64-1.9.39.jar returned status 404
 1.9.40		2026-11-23T11:08:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/medicalimaging-linuxarm64/1.9.40/medicalimaging-linuxarm64-1.9.40.jar returned status 404
 1.9.41		2026-11-23T11:08:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/medicalimaging-linuxarm64/1.9.41/medicalimaging-linuxarm64-1.9.41.jar returned status 404
@@ -22,3 +24,4 @@
 1.9.60		2026-12-19T05:36:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/medicalimaging-linuxarm64/1.9.60/medicalimaging-linuxarm64-1.9.60.jar returned status 404
 1.9.61		2026-12-19T05:36:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/medicalimaging-linuxarm64/1.9.61/medicalimaging-linuxarm64-1.9.61.jar returned status 404
 1.9.62		2026-12-19T05:36:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/medicalimaging-linuxarm64/1.9.62/medicalimaging-linuxarm64-1.9.62.jar returned status 404
+1.9.63		2026-12-26T05:21:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/aws/sdk/kotlin/medicalimaging-linuxarm64/1.9.63/medicalimaging-linuxarm64-1.9.63.jar returned status 404
