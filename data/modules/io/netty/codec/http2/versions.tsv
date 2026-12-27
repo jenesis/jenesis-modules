@@ -269,3 +269,7 @@ experimental-1.13.1	named	com.datastrato	iceberg-aws-bundle	2026-12-02T13:06:18Z
 4.2.22.Final	named	io.netty	netty-codec-http2	2026-12-08T01:49:42Z	4.2.22.Final
 4.1.142.Final	automatic	io.netty	netty-codec-http2	2026-12-08T02:13:30Z	
 5.96.3	named	com.applitools	eyes-sdk-core-java5	2026-12-13T10:49:57Z	4.2.17.Final
+1.2.0-M3	named	org.openjproxy	ojp-jdbc-driver	2026-12-24T20:30:15Z	4.2.18.Final
+1.2.0-M3	named	org.openjproxy	ojp-server	2026-12-24T20:30:15Z	4.2.18.Final
+1.2.0-M4	named	org.openjproxy	ojp-jdbc-driver	2026-12-24T23:15:23Z	4.2.18.Final
+1.2.0-M4	named	org.openjproxy	ojp-server	2026-12-24T23:15:24Z	4.2.18.Final

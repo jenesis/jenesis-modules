@@ -1182,3 +1182,4 @@ vv1.2.0.1-1-gadc43b8-1-gf5bc75b	named	com.linkedin.iceberg	iceberg-spark-runtime
 2.18.13	named	com.fasterxml.jackson.datatype	jackson-datatype-jsr310	2026-12-13T00:10:09Z	2.18.13
 2.21.10	named	com.fasterxml.jackson.datatype	jackson-datatype-jsr310	2026-12-13T02:50:52Z	2.21.10
 2.23.1	named	com.fasterxml.jackson.datatype	jackson-datatype-jsr310	2026-12-13T04:10:50Z	2.23.1
+7.29.0	named	org.openapitools	openapi-generator-cli	2026-12-24T07:10:35Z	2.22.1
