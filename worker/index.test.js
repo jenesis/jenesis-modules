@@ -506,6 +506,61 @@ test("a non-404 upstream error maps to 502", async () => {
     assert.equal(response.status, 502);
 });
 
+/**
+ * Drive the worker against an upstream that answers one status after the other, repeating the
+ * last. Hands back the response and the options of every upstream fetch.
+ */
+async function callUpstream(...statuses) {
+    const saved = globalThis.fetch;
+    const reads = [];
+    globalThis.fetch = async (_, options) => {
+        const status = statuses[Math.min(reads.length, statuses.length - 1)];
+        reads.push(options);
+        return new Response(status === 200 ? SLF4J_ARTIFACTS : "upstream", { status });
+    };
+    try {
+        return { response: await worker.fetch(new Request("https://worker.test/artifact/org.slf4j/org.slf4j.jar"), ENV), reads };
+    } finally {
+        globalThis.fetch = saved;
+    }
+}
+
+for (const status of [429, 503]) {
+    test(`an upstream ${status} is asked once more and then resolves`, async () => {
+        const { response, reads } = await callUpstream(status, 200);
+        assert.equal(response.status, 302);
+        assert.equal(reads.length, 2);
+    });
+}
+
+test("an upstream error that persists is asked twice and names the upstream status", async () => {
+    const { response, reads } = await callUpstream(429);
+    assert.equal(response.status, 502);
+    assert.equal(await response.text(), "Upstream 429 fetching org/slf4j/artifacts.tsv\n");
+    assert.equal(reads.length, 2);
+});
+
+test("a missing TSV is not asked for again", async () => {
+    const { response, reads } = await callUpstream(404);
+    assert.equal(response.status, 404);
+    assert.equal(reads.length, 1);
+});
+
+test("the edge keeps a file for the redirect's TTL, a missing one briefly and no other error", async () => {
+    const { reads } = await callUpstream(200);
+    const { cacheTtl, cacheTtlByStatus } = reads[0].cf;
+    const ttl = (status) => Object.entries(cacheTtlByStatus).find(([range]) => {
+        const [from, to = from] = range.split("-").map(Number);
+        return from <= status && status <= to;
+    })?.[1];
+    assert.equal(cacheTtl, undefined, "a plain cacheTtl would apply to errors as well");
+    assert.equal(ttl(200), 3600);
+    assert.equal(ttl(404), 300);
+    for (const status of [301, 400, 403, 408, 429, 500, 502, 503, 599]) {
+        assert.ok(ttl(status) < 0, `${status} must not be cached`);
+    }
+});
+
 test("path segments before the mode marker are ignored", async () => {
     const response = await call("/jenesis/v1/artifact/org.slf4j/org.slf4j.jar");
     assert.equal(response.status, 302);
