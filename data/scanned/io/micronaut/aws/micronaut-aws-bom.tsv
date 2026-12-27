@@ -110,6 +110,7 @@
 4.1.6		2024-01-22T14:24:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/aws/micronaut-aws-bom/4.1.6/micronaut-aws-bom-4.1.6.jar returned status 404
 4.10.0		2025-03-26T09:46:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/aws/micronaut-aws-bom/4.10.0/micronaut-aws-bom-4.10.0.jar returned status 404
 4.11.0		2025-06-19T19:28:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/aws/micronaut-aws-bom/4.11.0/micronaut-aws-bom-4.11.0.jar returned status 404
+4.11.1		2026-12-26T07:48:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/aws/micronaut-aws-bom/4.11.1/micronaut-aws-bom-4.11.1.jar returned status 404
 4.2.0		2023-12-12T14:41:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/aws/micronaut-aws-bom/4.2.0/micronaut-aws-bom-4.2.0.jar returned status 404
 4.2.1		2023-12-12T20:45:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/aws/micronaut-aws-bom/4.2.1/micronaut-aws-bom-4.2.1.jar returned status 404
 4.2.2		2024-01-04T16:14:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/aws/micronaut-aws-bom/4.2.2/micronaut-aws-bom-4.2.2.jar returned status 404
@@ -134,3 +135,4 @@
 5.0.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/aws/micronaut-aws-bom/5.0.2/micronaut-aws-bom-5.0.2.jar returned status 404
 5.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/aws/micronaut-aws-bom/5.1.0/micronaut-aws-bom-5.1.0.jar returned status 404
 5.1.1		2026-08-25T13:36:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/aws/micronaut-aws-bom/5.1.1/micronaut-aws-bom-5.1.1.jar returned status 404
+5.1.2		2026-12-26T07:48:05Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/aws/micronaut-aws-bom/5.1.2/micronaut-aws-bom-5.1.2.jar returned status 404

@@ -49,3 +49,4 @@
 2.1.96.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/nearpay/nearpay-sdk-shared-internal/2.1.96.1/nearpay-sdk-shared-internal-2.1.96.1.jar returned status 404
 2.1.97			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/nearpay/nearpay-sdk-shared-internal/2.1.97/nearpay-sdk-shared-internal-2.1.97.jar returned status 404
 2.1.98			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/nearpay/nearpay-sdk-shared-internal/2.1.98/nearpay-sdk-shared-internal-2.1.98.jar returned status 404
+2.1.99		2026-12-26T07:48:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/nearpay/nearpay-sdk-shared-internal/2.1.99/nearpay-sdk-shared-internal-2.1.99.jar returned status 404

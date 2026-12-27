@@ -317,3 +317,12 @@ RELEASE113	named	org.netbeans.external	asm-commons-7.2	2020-02-21T16:30:26Z	7.2.
 0.17.0-jr.1	named	io.github.jarrunner.teavm	teavm-relocated-libs-asm-commons	2026-12-04T12:10:03Z	9.10.1
 0.17.1	named	org.teavm	teavm-relocated-libs-asm-commons	2026-12-04T18:00:20Z	9.10.1
 0.18.1	named	org.ngengine	mokavm-relocated-libs-asm-commons	2026-12-10T11:54:42Z	9.10.1
+1.0.0-M3	named	io.micronaut.scala	micronaut-inject-scala_3.10.1	2026-12-22T17:25:30Z	9.10.1
+1.0.0-M3	named	io.micronaut.scala	micronaut-inject-scala_3.3.9	2026-12-22T17:25:30Z	9.10.1
+1.0.0-M3	named	io.micronaut.scala	micronaut-inject-scala_3.9.0	2026-12-22T17:25:30Z	9.10.1
+1.0.0-M4	named	io.micronaut.scala	micronaut-inject-scala_3.10.1	2026-12-24T11:15:45Z	9.10.1
+1.0.0-M4	named	io.micronaut.scala	micronaut-inject-scala_3.3.9	2026-12-24T11:15:45Z	9.10.1
+1.0.0-M4	named	io.micronaut.scala	micronaut-inject-scala_3.9.0	2026-12-24T11:15:45Z	9.10.1
+1.0.0-M5	named	io.micronaut.scala	micronaut-inject-scala_3.10.1	2026-12-25T09:05:37Z	9.10.1
+1.0.0-M5	named	io.micronaut.scala	micronaut-inject-scala_3.3.9	2026-12-25T09:05:37Z	9.10.1
+1.0.0-M5	named	io.micronaut.scala	micronaut-inject-scala_3.9.0	2026-12-25T09:05:37Z	9.10.1
