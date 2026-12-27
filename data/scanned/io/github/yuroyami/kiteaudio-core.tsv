@@ -1,2 +1,3 @@
 0.3.0		2026-11-28T07:18:13Z	
 0.4.0			
+0.5.0		2026-12-26T07:39:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/yuroyami/kiteaudio-core/0.5.0/kiteaudio-core-0.5.0.jar returned status 404

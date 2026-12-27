@@ -108,8 +108,16 @@
 1.28.0-composelive-hermes-0.27	metadata	2026-12-19T08:29:59Z	
 1.28.0-composelive-hermes-0.27-debuggable		2026-12-19T08:29:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/zipline-loader-iosarm64/1.28.0-composelive-hermes-0.27-debuggable/zipline-loader-iosarm64-1.28.0-composelive-hermes-0.27-debuggable.jar returned status 404
 1.28.0-composelive-hermes-0.27-debuggable	metadata	2026-12-19T08:29:59Z	
+1.28.0-composelive-hermes-0.29		2026-12-26T07:38:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/zipline-loader-iosarm64/1.28.0-composelive-hermes-0.29/zipline-loader-iosarm64-1.28.0-composelive-hermes-0.29.jar returned status 404
+1.28.0-composelive-hermes-0.29	metadata	2026-12-26T07:38:20Z	
+1.28.0-composelive-hermes-0.29-debuggable		2026-12-26T07:38:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/zipline-loader-iosarm64/1.28.0-composelive-hermes-0.29-debuggable/zipline-loader-iosarm64-1.28.0-composelive-hermes-0.29-debuggable.jar returned status 404
+1.28.0-composelive-hermes-0.29-debuggable	metadata	2026-12-26T07:38:19Z	
 1.28.0-composelive-hermes-0.3		2026-08-18T18:00:24Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/zipline-loader-iosarm64/1.28.0-composelive-hermes-0.3/zipline-loader-iosarm64-1.28.0-composelive-hermes-0.3.jar returned status 404
 1.28.0-composelive-hermes-0.3	metadata	2026-08-18T18:00:22Z	
+1.28.0-composelive-hermes-0.30		2026-12-26T07:38:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/zipline-loader-iosarm64/1.28.0-composelive-hermes-0.30/zipline-loader-iosarm64-1.28.0-composelive-hermes-0.30.jar returned status 404
+1.28.0-composelive-hermes-0.30	metadata	2026-12-26T07:38:20Z	
+1.28.0-composelive-hermes-0.30-debuggable		2026-12-26T07:38:20Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/zipline-loader-iosarm64/1.28.0-composelive-hermes-0.30-debuggable/zipline-loader-iosarm64-1.28.0-composelive-hermes-0.30-debuggable.jar returned status 404
+1.28.0-composelive-hermes-0.30-debuggable	metadata	2026-12-26T07:38:20Z	
 1.28.0-composelive-hermes-0.4		2026-08-19T07:53:40Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/zipline-loader-iosarm64/1.28.0-composelive-hermes-0.4/zipline-loader-iosarm64-1.28.0-composelive-hermes-0.4.jar returned status 404
 1.28.0-composelive-hermes-0.4	metadata	2026-08-19T07:53:41Z	
 1.28.0-composelive-hermes-0.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/tret9/zipline-loader-iosarm64/1.28.0-composelive-hermes-0.5/zipline-loader-iosarm64-1.28.0-composelive-hermes-0.5.jar returned status 404

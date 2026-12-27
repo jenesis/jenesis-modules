@@ -21,3 +21,5 @@
 0.9.38			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/yamsergey/dta-sidekick/0.9.38/dta-sidekick-0.9.38.jar returned status 404
 0.9.40		2026-06-04T15:36:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/yamsergey/dta-sidekick/0.9.40/dta-sidekick-0.9.40.jar returned status 404
 1.0.0		2026-12-19T08:30:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/yamsergey/dta-sidekick/1.0.0/dta-sidekick-1.0.0.jar returned status 404
+1.0.1		2026-12-26T07:38:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/yamsergey/dta-sidekick/1.0.1/dta-sidekick-1.0.1.jar returned status 404
+1.0.2		2026-12-26T07:38:46Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/yamsergey/dta-sidekick/1.0.2/dta-sidekick-1.0.2.jar returned status 404

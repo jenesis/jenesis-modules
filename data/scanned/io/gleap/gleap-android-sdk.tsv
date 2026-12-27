@@ -95,6 +95,7 @@
 19.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/gleap/gleap-android-sdk/19.0.0/gleap-android-sdk-19.0.0.jar returned status 404
 19.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/gleap/gleap-android-sdk/19.1.0/gleap-android-sdk-19.1.0.jar returned status 404
 19.12.0		2026-12-19T08:31:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/gleap/gleap-android-sdk/19.12.0/gleap-android-sdk-19.12.0.jar returned status 404
+19.13.0		2026-12-26T07:39:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/gleap/gleap-android-sdk/19.13.0/gleap-android-sdk-19.13.0.jar returned status 404
 19.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/gleap/gleap-android-sdk/19.2.0/gleap-android-sdk-19.2.0.jar returned status 404
 19.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/gleap/gleap-android-sdk/19.2.1/gleap-android-sdk-19.2.1.jar returned status 404
 19.2.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/gleap/gleap-android-sdk/19.2.2/gleap-android-sdk-19.2.2.jar returned status 404
@@ -106,6 +107,8 @@
 19.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/gleap/gleap-android-sdk/19.4.0/gleap-android-sdk-19.4.0.jar returned status 404
 19.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/gleap/gleap-android-sdk/19.5.0/gleap-android-sdk-19.5.0.jar returned status 404
 19.5.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/gleap/gleap-android-sdk/19.5.1/gleap-android-sdk-19.5.1.jar returned status 404
+20.0.0		2026-12-26T07:39:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/gleap/gleap-android-sdk/20.0.0/gleap-android-sdk-20.0.0.jar returned status 404
+20.0.1		2026-12-26T07:39:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/gleap/gleap-android-sdk/20.0.1/gleap-android-sdk-20.0.1.jar returned status 404
 6.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/gleap/gleap-android-sdk/6.0.0/gleap-android-sdk-6.0.0.jar returned status 404
 6.0.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/gleap/gleap-android-sdk/6.0.2/gleap-android-sdk-6.0.2.jar returned status 404
 6.0.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/gleap/gleap-android-sdk/6.0.3/gleap-android-sdk-6.0.3.jar returned status 404

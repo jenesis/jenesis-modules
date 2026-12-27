@@ -3467,3 +3467,6 @@ v0.0.1	named	com.ibm.cloud	drautomation-sdk-examples	2026-01-16T07:36:30Z	2.0.16
 2.58.0	named	org.apache.artemis	artemis-jakarta-client-all	2026-12-16T03:45:05Z	2.0.20
 6.4.1	named	org.apache.activemq	activemq-all	2026-12-20T05:59:19Z	2.0.20
 5.19.13	named	org.apache.activemq	activemq-all	2026-12-20T07:35:14Z	2.0.20
+3.0.2	named	io.github.vaquarkhan	aiv-cli	2026-12-21T05:35:21Z	2.0.9
+3.0.3	named	io.github.vaquarkhan	aiv-cli	2026-12-21T17:55:04Z	2.0.9
+3.0.4	named	io.github.vaquarkhan	aiv-cli	2026-12-23T06:36:14Z	2.0.9

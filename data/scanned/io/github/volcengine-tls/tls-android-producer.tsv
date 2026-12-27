@@ -20,3 +20,4 @@
 2.1.6		2026-11-19T09:54:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/volcengine-tls/tls-android-producer/2.1.6/tls-android-producer-2.1.6.jar returned status 404
 2.1.7		2026-11-19T09:54:34Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/volcengine-tls/tls-android-producer/2.1.7/tls-android-producer-2.1.7.jar returned status 404
 2.1.8		2026-12-05T08:34:36Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/volcengine-tls/tls-android-producer/2.1.8/tls-android-producer-2.1.8.jar returned status 404
+2.1.9		2026-12-26T07:38:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/volcengine-tls/tls-android-producer/2.1.9/tls-android-producer-2.1.9.jar returned status 404

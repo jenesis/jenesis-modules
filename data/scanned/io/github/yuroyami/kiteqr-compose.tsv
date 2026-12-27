@@ -1,1 +1,2 @@
 0.1.0		2026-07-25T10:13:10Z	
+0.2.0		2026-12-26T07:39:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/yuroyami/kiteqr-compose/0.2.0/kiteqr-compose-0.2.0.jar returned status 404
