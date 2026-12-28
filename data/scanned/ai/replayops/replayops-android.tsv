@@ -5,3 +5,5 @@
 0.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/replayops/replayops-android/0.4.0/replayops-android-0.4.0.jar returned status 404
 0.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/replayops/replayops-android/0.5.0/replayops-android-0.5.0.jar returned status 404
 0.6.0		2026-12-19T05:06:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/replayops/replayops-android/0.6.0/replayops-android-0.6.0.jar returned status 404
+0.6.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/replayops/replayops-android/0.6.1/replayops-android-0.6.1.jar returned status 404
+0.6.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ai/replayops/replayops-android/0.6.2/replayops-android-0.6.2.jar returned status 404

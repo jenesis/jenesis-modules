@@ -38,6 +38,8 @@
 4.10.24			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/platform/micronaut-parent/4.10.24/micronaut-parent-4.10.24.jar returned status 404
 4.10.25			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/platform/micronaut-parent/4.10.25/micronaut-parent-4.10.25.jar returned status 404
 4.10.26			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/platform/micronaut-parent/4.10.26/micronaut-parent-4.10.26.jar returned status 404
+4.10.27			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/platform/micronaut-parent/4.10.27/micronaut-parent-4.10.27.jar returned status 404
+4.10.28			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/platform/micronaut-parent/4.10.28/micronaut-parent-4.10.28.jar returned status 404
 4.10.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/platform/micronaut-parent/4.10.3/micronaut-parent-4.10.3.jar returned status 404
 4.10.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/platform/micronaut-parent/4.10.4/micronaut-parent-4.10.4.jar returned status 404
 4.10.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/platform/micronaut-parent/4.10.5/micronaut-parent-4.10.5.jar returned status 404
@@ -105,6 +107,7 @@
 5.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/platform/micronaut-parent/5.2.0/micronaut-parent-5.2.0.jar returned status 404
 5.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/platform/micronaut-parent/5.2.1/micronaut-parent-5.2.1.jar returned status 404
 5.2.10			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/platform/micronaut-parent/5.2.10/micronaut-parent-5.2.10.jar returned status 404
+5.2.11			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/platform/micronaut-parent/5.2.11/micronaut-parent-5.2.11.jar returned status 404
 5.2.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/platform/micronaut-parent/5.2.2/micronaut-parent-5.2.2.jar returned status 404
 5.2.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/platform/micronaut-parent/5.2.3/micronaut-parent-5.2.3.jar returned status 404
 5.2.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/micronaut/platform/micronaut-parent/5.2.4/micronaut-parent-5.2.4.jar returned status 404

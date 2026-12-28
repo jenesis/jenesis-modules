@@ -23,6 +23,8 @@
 8.10.10			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.10.10/document-parent-8.10.10.jar returned status 404
 8.10.12			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.10.12/document-parent-8.10.12.jar returned status 404
 8.10.13			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.10.13/document-parent-8.10.13.jar returned status 404
+8.10.14			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.10.14/document-parent-8.10.14.jar returned status 404
+8.10.15			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.10.15/document-parent-8.10.15.jar returned status 404
 8.10.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.10.2/document-parent-8.10.2.jar returned status 404
 8.10.2-rc1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.10.2-rc1/document-parent-8.10.2-rc1.jar returned status 404
 8.10.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.10.3/document-parent-8.10.3.jar returned status 404
@@ -39,6 +41,7 @@
 8.11.0-alpha2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.11.0-alpha2/document-parent-8.11.0-alpha2.jar returned status 404
 8.11.0-alpha2-rc2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.11.0-alpha2-rc2/document-parent-8.11.0-alpha2-rc2.jar returned status 404
 8.11.0-alpha2-rc3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.11.0-alpha2-rc3/document-parent-8.11.0-alpha2-rc3.jar returned status 404
+8.11.0-alpha3-rc1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.11.0-alpha3-rc1/document-parent-8.11.0-alpha3-rc1.jar returned status 404
 8.6.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.6.0/document-parent-8.6.0.jar returned status 404
 8.6.0-rc1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.6.0-rc1/document-parent-8.6.0-rc1.jar returned status 404
 8.6.0-rc2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.6.0-rc2/document-parent-8.6.0-rc2.jar returned status 404
@@ -89,6 +92,8 @@
 8.6.43			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.6.43/document-parent-8.6.43.jar returned status 404
 8.6.44			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.6.44/document-parent-8.6.44.jar returned status 404
 8.6.45			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.6.45/document-parent-8.6.45.jar returned status 404
+8.6.46			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.6.46/document-parent-8.6.46.jar returned status 404
+8.6.47			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.6.47/document-parent-8.6.47.jar returned status 404
 8.6.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.6.5/document-parent-8.6.5.jar returned status 404
 8.6.5-rc1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.6.5-rc1/document-parent-8.6.5-rc1.jar returned status 404
 8.6.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.6.6/document-parent-8.6.6.jar returned status 404
@@ -163,6 +168,8 @@
 8.7.45			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.7.45/document-parent-8.7.45.jar returned status 404
 8.7.46			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.7.46/document-parent-8.7.46.jar returned status 404
 8.7.47			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.7.47/document-parent-8.7.47.jar returned status 404
+8.7.48			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.7.48/document-parent-8.7.48.jar returned status 404
+8.7.49			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.7.49/document-parent-8.7.49.jar returned status 404
 8.7.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.7.5/document-parent-8.7.5.jar returned status 404
 8.7.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.7.6/document-parent-8.7.6.jar returned status 404
 8.7.6-rc1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.7.6-rc1/document-parent-8.7.6-rc1.jar returned status 404
@@ -242,6 +249,8 @@
 8.8.48			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.8.48/document-parent-8.8.48.jar returned status 404
 8.8.49			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.8.49/document-parent-8.8.49.jar returned status 404
 8.8.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.8.5/document-parent-8.8.5.jar returned status 404
+8.8.50			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.8.50/document-parent-8.8.50.jar returned status 404
+8.8.51			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.8.51/document-parent-8.8.51.jar returned status 404
 8.8.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.8.6/document-parent-8.8.6.jar returned status 404
 8.8.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.8.7/document-parent-8.8.7.jar returned status 404
 8.8.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.8.8/document-parent-8.8.8.jar returned status 404
@@ -288,6 +297,7 @@
 8.9.29			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.9.29/document-parent-8.9.29.jar returned status 404
 8.9.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.9.3/document-parent-8.9.3.jar returned status 404
 8.9.31			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.9.31/document-parent-8.9.31.jar returned status 404
+8.9.32			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.9.32/document-parent-8.9.32.jar returned status 404
 8.9.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.9.4/document-parent-8.9.4.jar returned status 404
 8.9.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.9.5/document-parent-8.9.5.jar returned status 404
 8.9.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/document-parent/8.9.6/document-parent-8.9.6.jar returned status 404

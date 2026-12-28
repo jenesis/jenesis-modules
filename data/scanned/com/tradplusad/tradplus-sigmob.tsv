@@ -466,3 +466,5 @@
 21.9.9.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/tradplusad/tradplus-sigmob/21.9.9.0.1/tradplus-sigmob-21.9.9.0.1.jar returned status 404
 21.9.9.10			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/tradplusad/tradplus-sigmob/21.9.9.10/tradplus-sigmob-21.9.9.10.jar returned status 404
 21.9.9.10.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/tradplusad/tradplus-sigmob/21.9.9.10.1/tradplus-sigmob-21.9.9.10.1.jar returned status 404
+4.25.87.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/tradplusad/tradplus-sigmob/4.25.87.1/tradplus-sigmob-4.25.87.1.jar returned status 404
+4.25.87.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/tradplusad/tradplus-sigmob/4.25.87.2/tradplus-sigmob-4.25.87.2.jar returned status 404

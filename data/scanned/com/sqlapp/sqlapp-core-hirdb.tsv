@@ -138,3 +138,4 @@
 0.9.9		2021-03-18T02:28:28Z	
 0.94.0		2026-12-19T07:12:03Z	
 0.95.0		2026-12-26T06:36:52Z	
+0.96.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/sqlapp/sqlapp-core-hirdb/0.96.0/sqlapp-core-hirdb-0.96.0.jar returned status 404

@@ -1,3 +1,4 @@
+0.10.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/logres/tarva/tarva-bom/0.10.0/tarva-bom-0.10.0.jar returned status 404
 0.6.0		2026-12-26T07:46:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/logres/tarva/tarva-bom/0.6.0/tarva-bom-0.6.0.jar returned status 404
 0.6.1		2026-12-26T07:46:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/logres/tarva/tarva-bom/0.6.1/tarva-bom-0.6.1.jar returned status 404
 0.7.0		2026-12-26T07:46:52Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/logres/tarva/tarva-bom/0.7.0/tarva-bom-0.7.0.jar returned status 404

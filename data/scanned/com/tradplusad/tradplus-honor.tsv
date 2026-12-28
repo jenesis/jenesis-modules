@@ -1,3 +1,5 @@
+1.0.29.300.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/tradplusad/tradplus-honor/1.0.29.300.1/tradplus-honor-1.0.29.300.1.jar returned status 404
+1.0.29.300.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/tradplusad/tradplus-honor/1.0.29.300.2/tradplus-honor-1.0.29.300.2.jar returned status 404
 80.13.4.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/tradplusad/tradplus-honor/80.13.4.0.1/tradplus-honor-80.13.4.0.1.jar returned status 404
 80.13.4.10.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/tradplusad/tradplus-honor/80.13.4.10.1/tradplus-honor-80.13.4.10.1.jar returned status 404
 80.13.4.20.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/tradplusad/tradplus-honor/80.13.4.20.1/tradplus-honor-80.13.4.20.1.jar returned status 404

@@ -1,3 +1,4 @@
 0.5.0		2026-12-26T07:48:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/openbone/openbone-compose/0.5.0/openbone-compose-0.5.0.jar returned status 404
 0.6.0		2026-12-26T07:48:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/openbone/openbone-compose/0.6.0/openbone-compose-0.6.0.jar returned status 404
 0.6.1		2026-12-26T07:48:47Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/openbone/openbone-compose/0.6.1/openbone-compose-0.6.1.jar returned status 404
+0.6.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/openbone/openbone-compose/0.6.2/openbone-compose-0.6.2.jar returned status 404

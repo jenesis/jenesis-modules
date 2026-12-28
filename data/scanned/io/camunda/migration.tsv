@@ -1,3 +1,4 @@
+8.11.0-alpha3-rc1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/migration/8.11.0-alpha3-rc1/migration-8.11.0-alpha3-rc1.jar returned status 404
 8.7.0-alpha2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/migration/8.7.0-alpha2/migration-8.7.0-alpha2.jar returned status 404
 8.7.0-alpha2-rc1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/migration/8.7.0-alpha2-rc1/migration-8.7.0-alpha2-rc1.jar returned status 404
 8.7.0-alpha3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/migration/8.7.0-alpha3/migration-8.7.0-alpha3.jar returned status 404
@@ -79,6 +80,8 @@
 8.8.48			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/migration/8.8.48/migration-8.8.48.jar returned status 404
 8.8.49			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/migration/8.8.49/migration-8.8.49.jar returned status 404
 8.8.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/migration/8.8.5/migration-8.8.5.jar returned status 404
+8.8.50			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/migration/8.8.50/migration-8.8.50.jar returned status 404
+8.8.51			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/migration/8.8.51/migration-8.8.51.jar returned status 404
 8.8.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/migration/8.8.6/migration-8.8.6.jar returned status 404
 8.8.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/migration/8.8.7/migration-8.8.7.jar returned status 404
 8.8.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/migration/8.8.8/migration-8.8.8.jar returned status 404

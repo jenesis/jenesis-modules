@@ -7,6 +7,7 @@
 8.10.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/connector/connectors-parent/8.10.1/connectors-parent-8.10.1.jar returned status 404
 8.10.10			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/connector/connectors-parent/8.10.10/connectors-parent-8.10.10.jar returned status 404
 8.10.11			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/connector/connectors-parent/8.10.11/connectors-parent-8.10.11.jar returned status 404
+8.10.12			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/connector/connectors-parent/8.10.12/connectors-parent-8.10.12.jar returned status 404
 8.10.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/connector/connectors-parent/8.10.2/connectors-parent-8.10.2.jar returned status 404
 8.10.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/connector/connectors-parent/8.10.3/connectors-parent-8.10.3.jar returned status 404
 8.10.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/connector/connectors-parent/8.10.4/connectors-parent-8.10.4.jar returned status 404
@@ -200,6 +201,7 @@
 8.8.30			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/connector/connectors-parent/8.8.30/connectors-parent-8.8.30.jar returned status 404
 8.8.31			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/connector/connectors-parent/8.8.31/connectors-parent-8.8.31.jar returned status 404
 8.8.32			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/connector/connectors-parent/8.8.32/connectors-parent-8.8.32.jar returned status 404
+8.8.33			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/connector/connectors-parent/8.8.33/connectors-parent-8.8.33.jar returned status 404
 8.8.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/connector/connectors-parent/8.8.4/connectors-parent-8.8.4.jar returned status 404
 8.8.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/connector/connectors-parent/8.8.5/connectors-parent-8.8.5.jar returned status 404
 8.8.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/camunda/connector/connectors-parent/8.8.6/connectors-parent-8.8.6.jar returned status 404

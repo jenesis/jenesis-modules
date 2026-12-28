@@ -16,3 +16,4 @@
 2.7.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/pl/metaprogramming/codegen/pl.metaprogramming.codegen.gradle.plugin/2.7.0/pl.metaprogramming.codegen.gradle.plugin-2.7.0.jar returned status 404
 2.8.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/pl/metaprogramming/codegen/pl.metaprogramming.codegen.gradle.plugin/2.8.0/pl.metaprogramming.codegen.gradle.plugin-2.8.0.jar returned status 404
 2.9.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/pl/metaprogramming/codegen/pl.metaprogramming.codegen.gradle.plugin/2.9.0/pl.metaprogramming.codegen.gradle.plugin-2.9.0.jar returned status 404
+3.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/pl/metaprogramming/codegen/pl.metaprogramming.codegen.gradle.plugin/3.0.0/pl.metaprogramming.codegen.gradle.plugin-3.0.0.jar returned status 404

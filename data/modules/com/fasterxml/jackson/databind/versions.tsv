@@ -4672,4 +4672,5 @@ master-rc-daily	named	io.streamnative	pulsar-client-2x-shaded	2023-02-08T12:24:5
 4.1.0	named	org.jboot	jboot-example	2026-12-22T09:35:20Z	2.17.2
 3.4.0	named	com.debugbundle	debugbundle-java-agent	2026-12-25T10:15:51Z	2.19.0
 5.7.4	named	com.sngular	kloadgen	2026-12-26T09:55:02Z	2.14.3
+2.1.19	named	com.icegreen	greenmail-standalone	2026-12-26T13:30:01Z	2.23.1
 5.8.0	named	com.sngular	kloadgen	2026-12-26T20:20:11Z	2.14.3
