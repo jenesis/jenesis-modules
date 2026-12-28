@@ -14,3 +14,5 @@
 5.0.0-alpha13	metadata	2026-12-26T05:58:51Z	
 5.0.0-alpha14		2026-12-26T05:58:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/outcome-tvossimulatorarm64/5.0.0-alpha14/outcome-tvossimulatorarm64-5.0.0-alpha14.jar returned status 404
 5.0.0-alpha14	metadata	2026-12-26T05:58:51Z	
+5.0.0-alpha15			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/outcome-tvossimulatorarm64/5.0.0-alpha15/outcome-tvossimulatorarm64-5.0.0-alpha15.jar returned status 404
+5.0.0-alpha16			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/outcome-tvossimulatorarm64/5.0.0-alpha16/outcome-tvossimulatorarm64-5.0.0-alpha16.jar returned status 404

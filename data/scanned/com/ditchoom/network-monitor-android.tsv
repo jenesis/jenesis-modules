@@ -91,3 +91,5 @@
 5.0.0-alpha12		2026-12-26T05:58:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/network-monitor-android/5.0.0-alpha12/network-monitor-android-5.0.0-alpha12.jar returned status 404
 5.0.0-alpha13		2026-12-26T05:58:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/network-monitor-android/5.0.0-alpha13/network-monitor-android-5.0.0-alpha13.jar returned status 404
 5.0.0-alpha14		2026-12-26T05:58:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/network-monitor-android/5.0.0-alpha14/network-monitor-android-5.0.0-alpha14.jar returned status 404
+5.0.0-alpha15			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/network-monitor-android/5.0.0-alpha15/network-monitor-android-5.0.0-alpha15.jar returned status 404
+5.0.0-alpha16			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/network-monitor-android/5.0.0-alpha16/network-monitor-android-5.0.0-alpha16.jar returned status 404

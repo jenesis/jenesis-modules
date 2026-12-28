@@ -348,5 +348,6 @@
 5.4.0-small-wasm-test	metadata	2026-12-05T06:23:11Z	
 5.5.0-dev-weekly.20261220.3701		2026-12-26T06:02:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditto/ditto-internal-iosarm64/5.5.0-dev-weekly.20261220.3701/ditto-internal-iosarm64-5.5.0-dev-weekly.20261220.3701.jar returned status 404
 5.5.0-dev-weekly.20261220.3701	metadata	2026-12-26T06:02:15Z	
+5.5.0-dev-weekly.20261227.3797			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditto/ditto-internal-iosarm64/5.5.0-dev-weekly.20261227.3797/ditto-internal-iosarm64-5.5.0-dev-weekly.20261227.3797.jar returned status 404
 5.5.0-preview-kotlin-delta-observers.1		2026-12-26T06:02:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditto/ditto-internal-iosarm64/5.5.0-preview-kotlin-delta-observers.1/ditto-internal-iosarm64-5.5.0-preview-kotlin-delta-observers.1.jar returned status 404
 5.5.0-preview-kotlin-delta-observers.1	metadata	2026-12-26T06:02:15Z	

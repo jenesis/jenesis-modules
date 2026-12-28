@@ -1827,3 +1827,6 @@
 3.6.0-dev.2278		2026-12-26T06:17:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.6.0-dev.2278/lc3Lib-3.6.0-dev.2278.jar returned status 404
 3.6.0-dev.2279		2026-12-26T06:17:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.6.0-dev.2279/lc3Lib-3.6.0-dev.2279.jar returned status 404
 3.6.0-dev.2287		2026-12-26T06:17:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.6.0-dev.2287/lc3Lib-3.6.0-dev.2287.jar returned status 404
+3.6.0-dev.2289			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.6.0-dev.2289/lc3Lib-3.6.0-dev.2289.jar returned status 404
+3.6.0-dev.2290			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.6.0-dev.2290/lc3Lib-3.6.0-dev.2290.jar returned status 404
+3.6.0-dev.2291			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/lc3Lib/3.6.0-dev.2291/lc3Lib-3.6.0-dev.2291.jar returned status 404

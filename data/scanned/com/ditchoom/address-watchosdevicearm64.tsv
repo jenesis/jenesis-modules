@@ -10,3 +10,5 @@
 5.0.0-alpha13	metadata	2026-12-26T05:54:57Z	
 5.0.0-alpha14		2026-12-26T05:54:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/address-watchosdevicearm64/5.0.0-alpha14/address-watchosdevicearm64-5.0.0-alpha14.jar returned status 404
 5.0.0-alpha14	metadata	2026-12-26T05:54:57Z	
+5.0.0-alpha15			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/address-watchosdevicearm64/5.0.0-alpha15/address-watchosdevicearm64-5.0.0-alpha15.jar returned status 404
+5.0.0-alpha16			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/address-watchosdevicearm64/5.0.0-alpha16/address-watchosdevicearm64-5.0.0-alpha16.jar returned status 404

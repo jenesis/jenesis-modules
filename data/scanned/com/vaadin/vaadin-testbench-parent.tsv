@@ -20,6 +20,7 @@
 10.1.2		2026-05-22T08:06:57Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-testbench-parent/10.1.2/vaadin-testbench-parent-10.1.2.jar returned status 404
 10.1.3		2026-08-06T09:38:28Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-testbench-parent/10.1.3/vaadin-testbench-parent-10.1.3.jar returned status 404
 10.1.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-testbench-parent/10.1.4/vaadin-testbench-parent-10.1.4.jar returned status 404
+10.1.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-testbench-parent/10.1.5/vaadin-testbench-parent-10.1.5.jar returned status 404
 10.2.0-beta1		2026-05-26T08:43:54Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-testbench-parent/10.2.0-beta1/vaadin-testbench-parent-10.2.0-beta1.jar returned status 404
 25.2.0		2026-06-23T08:24:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-testbench-parent/25.2.0/vaadin-testbench-parent-25.2.0.jar returned status 404
 25.2.0-beta1		2026-05-26T08:27:01Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-testbench-parent/25.2.0-beta1/vaadin-testbench-parent-25.2.0-beta1.jar returned status 404
@@ -35,6 +36,8 @@
 25.3.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-testbench-parent/25.3.2/vaadin-testbench-parent-25.3.2.jar returned status 404
 25.3.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-testbench-parent/25.3.3/vaadin-testbench-parent-25.3.3.jar returned status 404
 25.3.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-testbench-parent/25.3.4/vaadin-testbench-parent-25.3.4.jar returned status 404
+25.3.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-testbench-parent/25.3.5/vaadin-testbench-parent-25.3.5.jar returned status 404
+25.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-testbench-parent/25.4.0/vaadin-testbench-parent-25.4.0.jar returned status 404
 25.4.0-beta1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-testbench-parent/25.4.0-beta1/vaadin-testbench-parent-25.4.0-beta1.jar returned status 404
 25.4.0-beta2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-testbench-parent/25.4.0-beta2/vaadin-testbench-parent-25.4.0-beta2.jar returned status 404
 25.4.0-beta3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-testbench-parent/25.4.0-beta3/vaadin-testbench-parent-25.4.0-beta3.jar returned status 404
@@ -78,6 +81,7 @@
 8.3.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-testbench-parent/8.3.4/vaadin-testbench-parent-8.3.4.jar returned status 404
 8.3.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-testbench-parent/8.3.5/vaadin-testbench-parent-8.3.5.jar returned status 404
 8.3.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-testbench-parent/8.3.6/vaadin-testbench-parent-8.3.6.jar returned status 404
+8.3.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-testbench-parent/8.3.7/vaadin-testbench-parent-8.3.7.jar returned status 404
 9.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-testbench-parent/9.0.0/vaadin-testbench-parent-9.0.0.jar returned status 404
 9.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-testbench-parent/9.0.1/vaadin-testbench-parent-9.0.1.jar returned status 404
 9.0.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-testbench-parent/9.0.2/vaadin-testbench-parent-9.0.2.jar returned status 404

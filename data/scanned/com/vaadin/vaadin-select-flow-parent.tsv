@@ -44,6 +44,7 @@
 14.14.10			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/14.14.10/vaadin-select-flow-parent-14.14.10.jar returned status 404
 14.14.11			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/14.14.11/vaadin-select-flow-parent-14.14.11.jar returned status 404
 14.14.12			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/14.14.12/vaadin-select-flow-parent-14.14.12.jar returned status 404
+14.14.13			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/14.14.13/vaadin-select-flow-parent-14.14.13.jar returned status 404
 14.14.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/14.14.2/vaadin-select-flow-parent-14.14.2.jar returned status 404
 14.14.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/14.14.3/vaadin-select-flow-parent-14.14.3.jar returned status 404
 14.14.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/14.14.4/vaadin-select-flow-parent-14.14.4.jar returned status 404
@@ -320,6 +321,7 @@
 23.6.20			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/23.6.20/vaadin-select-flow-parent-23.6.20.jar returned status 404
 23.6.21			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/23.6.21/vaadin-select-flow-parent-23.6.21.jar returned status 404
 23.6.22			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/23.6.22/vaadin-select-flow-parent-23.6.22.jar returned status 404
+23.6.23			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/23.6.23/vaadin-select-flow-parent-23.6.23.jar returned status 404
 23.6.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/23.6.3/vaadin-select-flow-parent-23.6.3.jar returned status 404
 23.6.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/23.6.4/vaadin-select-flow-parent-23.6.4.jar returned status 404
 23.6.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/23.6.5/vaadin-select-flow-parent-23.6.5.jar returned status 404
@@ -438,6 +440,7 @@
 24.4.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/24.4.3/vaadin-select-flow-parent-24.4.3.jar returned status 404
 24.4.30			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/24.4.30/vaadin-select-flow-parent-24.4.30.jar returned status 404
 24.4.31			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/24.4.31/vaadin-select-flow-parent-24.4.31.jar returned status 404
+24.4.32			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/24.4.32/vaadin-select-flow-parent-24.4.32.jar returned status 404
 24.4.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/24.4.4/vaadin-select-flow-parent-24.4.4.jar returned status 404
 24.4.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/24.4.5/vaadin-select-flow-parent-24.4.5.jar returned status 404
 24.4.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/24.4.6/vaadin-select-flow-parent-24.4.6.jar returned status 404
@@ -488,6 +491,7 @@
 24.7.20			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/24.7.20/vaadin-select-flow-parent-24.7.20.jar returned status 404
 24.7.21			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/24.7.21/vaadin-select-flow-parent-24.7.21.jar returned status 404
 24.7.22			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/24.7.22/vaadin-select-flow-parent-24.7.22.jar returned status 404
+24.7.23			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/24.7.23/vaadin-select-flow-parent-24.7.23.jar returned status 404
 24.7.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/24.7.3/vaadin-select-flow-parent-24.7.3.jar returned status 404
 24.7.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/24.7.4/vaadin-select-flow-parent-24.7.4.jar returned status 404
 24.7.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/24.7.5/vaadin-select-flow-parent-24.7.5.jar returned status 404
@@ -582,6 +586,7 @@
 25.1.11		2026-08-10T06:29:03Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.1.11/vaadin-select-flow-parent-25.1.11.jar returned status 404
 25.1.12			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.1.12/vaadin-select-flow-parent-25.1.12.jar returned status 404
 25.1.13			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.1.13/vaadin-select-flow-parent-25.1.13.jar returned status 404
+25.1.14			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.1.14/vaadin-select-flow-parent-25.1.14.jar returned status 404
 25.1.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.1.2/vaadin-select-flow-parent-25.1.2.jar returned status 404
 25.1.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.1.3/vaadin-select-flow-parent-25.1.3.jar returned status 404
 25.1.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.1.4/vaadin-select-flow-parent-25.1.4.jar returned status 404
@@ -600,6 +605,8 @@
 25.2.11			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.2.11/vaadin-select-flow-parent-25.2.11.jar returned status 404
 25.2.12			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.2.12/vaadin-select-flow-parent-25.2.12.jar returned status 404
 25.2.13			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.2.13/vaadin-select-flow-parent-25.2.13.jar returned status 404
+25.2.14			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.2.14/vaadin-select-flow-parent-25.2.14.jar returned status 404
+25.2.15			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.2.15/vaadin-select-flow-parent-25.2.15.jar returned status 404
 25.2.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.2.2/vaadin-select-flow-parent-25.2.2.jar returned status 404
 25.2.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.2.3/vaadin-select-flow-parent-25.2.3.jar returned status 404
 25.2.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.2.4/vaadin-select-flow-parent-25.2.4.jar returned status 404
@@ -615,6 +622,7 @@
 25.3.0-rc1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.3.0-rc1/vaadin-select-flow-parent-25.3.0-rc1.jar returned status 404
 25.3.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.3.1/vaadin-select-flow-parent-25.3.1.jar returned status 404
 25.3.10			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.3.10/vaadin-select-flow-parent-25.3.10.jar returned status 404
+25.3.11			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.3.11/vaadin-select-flow-parent-25.3.11.jar returned status 404
 25.3.2		2026-10-12T08:11:25Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.3.2/vaadin-select-flow-parent-25.3.2.jar returned status 404
 25.3.3		2026-10-19T06:37:08Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.3.3/vaadin-select-flow-parent-25.3.3.jar returned status 404
 25.3.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.3.4/vaadin-select-flow-parent-25.3.4.jar returned status 404
@@ -623,6 +631,7 @@
 25.3.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.3.7/vaadin-select-flow-parent-25.3.7.jar returned status 404
 25.3.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.3.8/vaadin-select-flow-parent-25.3.8.jar returned status 404
 25.3.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.3.9/vaadin-select-flow-parent-25.3.9.jar returned status 404
+25.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.4.0/vaadin-select-flow-parent-25.4.0.jar returned status 404
 25.4.0-beta1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.4.0-beta1/vaadin-select-flow-parent-25.4.0-beta1.jar returned status 404
 25.4.0-beta2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.4.0-beta2/vaadin-select-flow-parent-25.4.0-beta2.jar returned status 404
 25.4.0-beta3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.4.0-beta3/vaadin-select-flow-parent-25.4.0-beta3.jar returned status 404
@@ -631,6 +640,7 @@
 25.4.0-rc3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.4.0-rc3/vaadin-select-flow-parent-25.4.0-rc3.jar returned status 404
 25.4.0-rc4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.4.0-rc4/vaadin-select-flow-parent-25.4.0-rc4.jar returned status 404
 25.4.0-rc5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.4.0-rc5/vaadin-select-flow-parent-25.4.0-rc5.jar returned status 404
+25.4.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/25.4.1/vaadin-select-flow-parent-25.4.1.jar returned status 404
 3.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/3.0.0/vaadin-select-flow-parent-3.0.0.jar returned status 404
 3.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/3.1.0/vaadin-select-flow-parent-3.1.0.jar returned status 404
 4.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/vaadin/vaadin-select-flow-parent/4.0.0/vaadin-select-flow-parent-4.0.0.jar returned status 404

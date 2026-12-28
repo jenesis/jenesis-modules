@@ -6,3 +6,5 @@
 5.0.0-alpha12		2026-12-26T06:01:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/webtransport-js/5.0.0-alpha12/webtransport-js-5.0.0-alpha12.jar returned status 404
 5.0.0-alpha13		2026-12-26T06:01:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/webtransport-js/5.0.0-alpha13/webtransport-js-5.0.0-alpha13.jar returned status 404
 5.0.0-alpha14		2026-12-26T06:01:53Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/webtransport-js/5.0.0-alpha14/webtransport-js-5.0.0-alpha14.jar returned status 404
+5.0.0-alpha15			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/webtransport-js/5.0.0-alpha15/webtransport-js-5.0.0-alpha15.jar returned status 404
+5.0.0-alpha16			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/ditchoom/webtransport-js/5.0.0-alpha16/webtransport-js-5.0.0-alpha16.jar returned status 404

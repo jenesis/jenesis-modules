@@ -1827,3 +1827,6 @@
 3.6.0-dev.2278		2026-12-26T06:16:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/bluetooth-sdk/3.6.0-dev.2278/bluetooth-sdk-3.6.0-dev.2278.jar returned status 404
 3.6.0-dev.2279		2026-12-26T06:16:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/bluetooth-sdk/3.6.0-dev.2279/bluetooth-sdk-3.6.0-dev.2279.jar returned status 404
 3.6.0-dev.2287		2026-12-26T06:16:50Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/bluetooth-sdk/3.6.0-dev.2287/bluetooth-sdk-3.6.0-dev.2287.jar returned status 404
+3.6.0-dev.2289			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/bluetooth-sdk/3.6.0-dev.2289/bluetooth-sdk-3.6.0-dev.2289.jar returned status 404
+3.6.0-dev.2290			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/bluetooth-sdk/3.6.0-dev.2290/bluetooth-sdk-3.6.0-dev.2290.jar returned status 404
+3.6.0-dev.2291			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/mentraglass/bluetooth-sdk/3.6.0-dev.2291/bluetooth-sdk-3.6.0-dev.2291.jar returned status 404
