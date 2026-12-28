@@ -249,3 +249,4 @@
 5.5.2-rc2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/split/client/android-client/5.5.2-rc2/android-client-5.5.2-rc2.jar returned status 404
 5.5.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/split/client/android-client/5.5.3/android-client-5.5.3.jar returned status 404
 5.5.3-rc1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/split/client/android-client/5.5.3-rc1/android-client-5.5.3-rc1.jar returned status 404
+5.5.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/split/client/android-client/5.5.4/android-client-5.5.4.jar returned status 404

@@ -4,3 +4,5 @@
 0.6.0		2026-12-26T07:23:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/feice11/mochi-icons-android/0.6.0/mochi-icons-android-0.6.0.jar returned status 404
 0.6.6		2026-12-26T07:23:42Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/feice11/mochi-icons-android/0.6.6/mochi-icons-android-0.6.6.jar returned status 404
 0.7.0		2026-12-26T07:23:43Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/feice11/mochi-icons-android/0.7.0/mochi-icons-android-0.7.0.jar returned status 404
+0.8.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/feice11/mochi-icons-android/0.8.0/mochi-icons-android-0.8.0.jar returned status 404
+0.8.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/feice11/mochi-icons-android/0.8.1/mochi-icons-android-0.8.1.jar returned status 404

@@ -2,3 +2,5 @@
 2.0.0	metadata	2026-12-26T07:33:16Z	
 2.0.0-rc3		2026-12-26T07:33:16Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/orioneee/axer-mapbox-iossimulatorarm64/2.0.0-rc3/axer-mapbox-iossimulatorarm64-2.0.0-rc3.jar returned status 404
 2.0.0-rc3	metadata	2026-12-26T07:33:16Z	
+2.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/orioneee/axer-mapbox-iossimulatorarm64/2.0.1/axer-mapbox-iossimulatorarm64-2.0.1.jar returned status 404
+2.0.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/orioneee/axer-mapbox-iossimulatorarm64/2.0.2/axer-mapbox-iossimulatorarm64-2.0.2.jar returned status 404

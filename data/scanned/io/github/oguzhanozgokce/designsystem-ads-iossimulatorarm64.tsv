@@ -32,6 +32,7 @@
 0.17.2	metadata	2026-11-05T21:19:46Z	
 0.18.0		2026-11-09T13:20:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/oguzhanozgokce/designsystem-ads-iossimulatorarm64/0.18.0/designsystem-ads-iossimulatorarm64-0.18.0.jar returned status 404
 0.18.0	metadata	2026-11-09T13:20:19Z	
+0.20.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/oguzhanozgokce/designsystem-ads-iossimulatorarm64/0.20.0/designsystem-ads-iossimulatorarm64-0.20.0.jar returned status 404
 0.5.0		2026-10-25T21:12:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/oguzhanozgokce/designsystem-ads-iossimulatorarm64/0.5.0/designsystem-ads-iossimulatorarm64-0.5.0.jar returned status 404
 0.5.0	metadata	2026-10-25T21:12:27Z	
 0.6.0		2026-10-26T05:02:17Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/oguzhanozgokce/designsystem-ads-iossimulatorarm64/0.6.0/designsystem-ads-iossimulatorarm64-0.6.0.jar returned status 404

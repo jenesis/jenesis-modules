@@ -166,5 +166,7 @@
 2.0.0-rc2	metadata	2026-12-26T07:33:18Z	
 2.0.0-rc3		2026-12-26T07:33:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/orioneee/axer-no-op-iosarm64/2.0.0-rc3/axer-no-op-iosarm64-2.0.0-rc3.jar returned status 404
 2.0.0-rc3	metadata	2026-12-26T07:33:18Z	
+2.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/orioneee/axer-no-op-iosarm64/2.0.1/axer-no-op-iosarm64-2.0.1.jar returned status 404
+2.0.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/orioneee/axer-no-op-iosarm64/2.0.2/axer-no-op-iosarm64-2.0.2.jar returned status 404
 main			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/orioneee/axer-no-op-iosarm64/main/axer-no-op-iosarm64-main.jar returned status 404
 main	metadata	2025-07-03T10:01:12Z	

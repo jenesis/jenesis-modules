@@ -51,3 +51,4 @@
 3.0.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/xberg/literllm/liter-llm-android/3.0.6/liter-llm-android-3.0.6.jar returned status 404
 3.0.7		2026-12-26T07:50:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/xberg/literllm/liter-llm-android/3.0.7/liter-llm-android-3.0.7.jar returned status 404
 3.1.0		2026-12-26T07:50:58Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/xberg/literllm/liter-llm-android/3.1.0/liter-llm-android-3.1.0.jar returned status 404
+3.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/xberg/literllm/liter-llm-android/3.2.0/liter-llm-android-3.2.0.jar returned status 404
