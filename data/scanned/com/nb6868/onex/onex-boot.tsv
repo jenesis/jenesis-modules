@@ -820,6 +820,11 @@
 5.1.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/nb6868/onex/onex-boot/5.1.1/onex-boot-5.1.1.jar returned status 404
 5.1.11			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/nb6868/onex/onex-boot/5.1.11/onex-boot-5.1.11.jar returned status 404
 5.1.12			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/nb6868/onex/onex-boot/5.1.12/onex-boot-5.1.12.jar returned status 404
+5.1.14			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/nb6868/onex/onex-boot/5.1.14/onex-boot-5.1.14.jar returned status 404
+5.1.16			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/nb6868/onex/onex-boot/5.1.16/onex-boot-5.1.16.jar returned status 404
+5.1.17			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/nb6868/onex/onex-boot/5.1.17/onex-boot-5.1.17.jar returned status 404
+5.1.18			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/nb6868/onex/onex-boot/5.1.18/onex-boot-5.1.18.jar returned status 404
+5.1.19			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/nb6868/onex/onex-boot/5.1.19/onex-boot-5.1.19.jar returned status 404
 5.1.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/nb6868/onex/onex-boot/5.1.2/onex-boot-5.1.2.jar returned status 404
 5.1.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/nb6868/onex/onex-boot/5.1.5/onex-boot-5.1.5.jar returned status 404
 5.1.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/nb6868/onex/onex-boot/5.1.6/onex-boot-5.1.6.jar returned status 404

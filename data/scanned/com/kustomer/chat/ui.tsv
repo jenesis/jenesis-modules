@@ -48,6 +48,9 @@
 2.9.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/kustomer/chat/ui/2.9.7/ui-2.9.7.jar returned status 404
 2.9.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/kustomer/chat/ui/2.9.8/ui-2.9.8.jar returned status 404
 2.9.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/kustomer/chat/ui/2.9.9/ui-2.9.9.jar returned status 404
+27.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/kustomer/chat/ui/27.0.0/ui-27.0.0.jar returned status 404
+27.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/kustomer/chat/ui/27.0.1/ui-27.0.1.jar returned status 404
+27.0.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/kustomer/chat/ui/27.0.2/ui-27.0.2.jar returned status 404
 3.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/kustomer/chat/ui/3.0.0/ui-3.0.0.jar returned status 404
 3.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/kustomer/chat/ui/3.1.0/ui-3.1.0.jar returned status 404
 3.1.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/kustomer/chat/ui/3.1.1/ui-3.1.1.jar returned status 404

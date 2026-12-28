@@ -22,3 +22,4 @@
 2.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/japplis/applet-runner-netbeans/2.7/applet-runner-netbeans-2.7.jar returned status 404
 2.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/japplis/applet-runner-netbeans/2.8/applet-runner-netbeans-2.8.jar returned status 404
 2.9			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/japplis/applet-runner-netbeans/2.9/applet-runner-netbeans-2.9.jar returned status 404
+3.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/japplis/applet-runner-netbeans/3.0/applet-runner-netbeans-3.0.jar returned status 404

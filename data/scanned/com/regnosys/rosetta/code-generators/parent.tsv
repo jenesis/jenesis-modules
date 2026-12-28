@@ -108,10 +108,15 @@
 11.148.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/11.148.1/parent-11.148.1.jar returned status 404
 11.148.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/11.148.2/parent-11.148.2.jar returned status 404
 11.148.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/11.148.3/parent-11.148.3.jar returned status 404
+11.148.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/11.148.4/parent-11.148.4.jar returned status 404
+11.148.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/11.148.5/parent-11.148.5.jar returned status 404
+11.148.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/11.148.6/parent-11.148.6.jar returned status 404
+11.149.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/11.149.0/parent-11.149.0.jar returned status 404
 11.15.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/11.15.0/parent-11.15.0.jar returned status 404
 11.15.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/11.15.1/parent-11.15.1.jar returned status 404
 11.15.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/11.15.3/parent-11.15.3.jar returned status 404
 11.15.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/11.15.4/parent-11.15.4.jar returned status 404
+11.150.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/11.150.0/parent-11.150.0.jar returned status 404
 11.16.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/11.16.0/parent-11.16.0.jar returned status 404
 11.16.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/11.16.1/parent-11.16.1.jar returned status 404
 11.16.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/11.16.2/parent-11.16.2.jar returned status 404
@@ -367,6 +372,10 @@
 12.34.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/12.34.1/parent-12.34.1.jar returned status 404
 12.34.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/12.34.2/parent-12.34.2.jar returned status 404
 12.34.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/12.34.3/parent-12.34.3.jar returned status 404
+12.34.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/12.34.4/parent-12.34.4.jar returned status 404
+12.34.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/12.34.5/parent-12.34.5.jar returned status 404
+12.35.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/12.35.0/parent-12.35.0.jar returned status 404
+12.35.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/12.35.2/parent-12.35.2.jar returned status 404
 12.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/12.4.0/parent-12.4.0.jar returned status 404
 12.4.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/12.4.1/parent-12.4.1.jar returned status 404
 12.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/regnosys/rosetta/code-generators/parent/12.5.0/parent-12.5.0.jar returned status 404

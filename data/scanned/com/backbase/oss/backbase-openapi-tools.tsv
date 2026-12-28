@@ -133,6 +133,7 @@
 0.19.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/backbase/oss/backbase-openapi-tools/0.19.2/backbase-openapi-tools-0.19.2.jar returned status 404
 0.19.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/backbase/oss/backbase-openapi-tools/0.19.3/backbase-openapi-tools-0.19.3.jar returned status 404
 0.19.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/backbase/oss/backbase-openapi-tools/0.19.4/backbase-openapi-tools-0.19.4.jar returned status 404
+0.19.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/backbase/oss/backbase-openapi-tools/0.19.5/backbase-openapi-tools-0.19.5.jar returned status 404
 0.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/backbase/oss/backbase-openapi-tools/0.2.0/backbase-openapi-tools-0.2.0.jar returned status 404
 0.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/backbase/oss/backbase-openapi-tools/0.2.1/backbase-openapi-tools-0.2.1.jar returned status 404
 0.2.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/backbase/oss/backbase-openapi-tools/0.2.2/backbase-openapi-tools-0.2.2.jar returned status 404
@@ -141,6 +142,7 @@
 0.2.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/backbase/oss/backbase-openapi-tools/0.2.5/backbase-openapi-tools-0.2.5.jar returned status 404
 0.2.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/backbase/oss/backbase-openapi-tools/0.2.6/backbase-openapi-tools-0.2.6.jar returned status 404
 0.2.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/backbase/oss/backbase-openapi-tools/0.2.7/backbase-openapi-tools-0.2.7.jar returned status 404
+0.20.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/backbase/oss/backbase-openapi-tools/0.20.0/backbase-openapi-tools-0.20.0.jar returned status 404
 0.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/backbase/oss/backbase-openapi-tools/0.4.0/backbase-openapi-tools-0.4.0.jar returned status 404
 0.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/backbase/oss/backbase-openapi-tools/0.5.0/backbase-openapi-tools-0.5.0.jar returned status 404
 0.6.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/backbase/oss/backbase-openapi-tools/0.6.0/backbase-openapi-tools-0.6.0.jar returned status 404
