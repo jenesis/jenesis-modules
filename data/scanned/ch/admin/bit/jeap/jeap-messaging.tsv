@@ -184,6 +184,18 @@
 19.48.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-messaging/19.48.0/jeap-messaging-19.48.0.jar returned status 404
 19.49.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-messaging/19.49.0/jeap-messaging-19.49.0.jar returned status 404
 19.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-messaging/19.5.0/jeap-messaging-19.5.0.jar returned status 404
+19.50.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-messaging/19.50.0/jeap-messaging-19.50.0.jar returned status 404
+19.50.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-messaging/19.50.1/jeap-messaging-19.50.1.jar returned status 404
+19.51.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-messaging/19.51.0/jeap-messaging-19.51.0.jar returned status 404
+19.52.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-messaging/19.52.0/jeap-messaging-19.52.0.jar returned status 404
+19.53.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-messaging/19.53.0/jeap-messaging-19.53.0.jar returned status 404
+19.54.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-messaging/19.54.0/jeap-messaging-19.54.0.jar returned status 404
+19.55.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-messaging/19.55.0/jeap-messaging-19.55.0.jar returned status 404
+19.55.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-messaging/19.55.1/jeap-messaging-19.55.1.jar returned status 404
+19.56.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-messaging/19.56.0/jeap-messaging-19.56.0.jar returned status 404
+19.57.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-messaging/19.57.0/jeap-messaging-19.57.0.jar returned status 404
+19.58.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-messaging/19.58.0/jeap-messaging-19.58.0.jar returned status 404
+19.59.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-messaging/19.59.0/jeap-messaging-19.59.0.jar returned status 404
 19.6.0		2026-09-22T06:50:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-messaging/19.6.0/jeap-messaging-19.6.0.jar returned status 404
 19.7.0		2026-09-22T17:01:18Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-messaging/19.7.0/jeap-messaging-19.7.0.jar returned status 404
 19.8.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-messaging/19.8.0/jeap-messaging-19.8.0.jar returned status 404

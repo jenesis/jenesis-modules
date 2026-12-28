@@ -103,6 +103,13 @@
 0.19.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/databricks/databricks-sdk-parent/0.19.0/databricks-sdk-parent-0.19.0.jar returned status 404
 0.190.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/databricks/databricks-sdk-parent/0.190.0/databricks-sdk-parent-0.190.0.jar returned status 404
 0.191.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/databricks/databricks-sdk-parent/0.191.0/databricks-sdk-parent-0.191.0.jar returned status 404
+0.192.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/databricks/databricks-sdk-parent/0.192.0/databricks-sdk-parent-0.192.0.jar returned status 404
+0.193.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/databricks/databricks-sdk-parent/0.193.0/databricks-sdk-parent-0.193.0.jar returned status 404
+0.194.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/databricks/databricks-sdk-parent/0.194.0/databricks-sdk-parent-0.194.0.jar returned status 404
+0.195.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/databricks/databricks-sdk-parent/0.195.0/databricks-sdk-parent-0.195.0.jar returned status 404
+0.196.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/databricks/databricks-sdk-parent/0.196.0/databricks-sdk-parent-0.196.0.jar returned status 404
+0.197.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/databricks/databricks-sdk-parent/0.197.0/databricks-sdk-parent-0.197.0.jar returned status 404
+0.198.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/databricks/databricks-sdk-parent/0.198.0/databricks-sdk-parent-0.198.0.jar returned status 404
 0.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/databricks/databricks-sdk-parent/0.2.0/databricks-sdk-parent-0.2.0.jar returned status 404
 0.20.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/databricks/databricks-sdk-parent/0.20.0/databricks-sdk-parent-0.20.0.jar returned status 404
 0.21.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/databricks/databricks-sdk-parent/0.21.0/databricks-sdk-parent-0.21.0.jar returned status 404

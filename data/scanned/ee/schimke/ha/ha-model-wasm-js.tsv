@@ -12,6 +12,7 @@
 0.1.111		2026-12-26T07:05:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/ha/ha-model-wasm-js/0.1.111/ha-model-wasm-js-0.1.111.jar returned status 404
 0.1.99		2026-11-23T12:15:29Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/ha/ha-model-wasm-js/0.1.99/ha-model-wasm-js-0.1.99.jar returned status 404
 1.10.0		2026-12-26T07:05:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/ha/ha-model-wasm-js/1.10.0/ha-model-wasm-js-1.10.0.jar returned status 404
+1.11.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/ha/ha-model-wasm-js/1.11.0/ha-model-wasm-js-1.11.0.jar returned status 404
 1.5.0		2026-12-26T07:05:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/ha/ha-model-wasm-js/1.5.0/ha-model-wasm-js-1.5.0.jar returned status 404
 1.6.0		2026-12-26T07:05:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/ha/ha-model-wasm-js/1.6.0/ha-model-wasm-js-1.6.0.jar returned status 404
 1.7.0		2026-12-26T07:05:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/ha/ha-model-wasm-js/1.7.0/ha-model-wasm-js-1.7.0.jar returned status 404

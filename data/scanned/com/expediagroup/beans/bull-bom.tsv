@@ -11,6 +11,7 @@
 2.1.5-jdk11			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/expediagroup/beans/bull-bom/2.1.5-jdk11/bull-bom-2.1.5-jdk11.jar returned status 404
 2.1.6-jdk11			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/expediagroup/beans/bull-bom/2.1.6-jdk11/bull-bom-2.1.6-jdk11.jar returned status 404
 2.1.7-jdk11			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/expediagroup/beans/bull-bom/2.1.7-jdk11/bull-bom-2.1.7-jdk11.jar returned status 404
+2.1.8-jdk11			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/expediagroup/beans/bull-bom/2.1.8-jdk11/bull-bom-2.1.8-jdk11.jar returned status 404
 2.2.0		2022-01-10T09:47:04Z	
 2.2.1		2022-06-09T09:51:52Z	
 2.2.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/expediagroup/beans/bull-bom/2.2.2/bull-bom-2.2.2.jar returned status 404
@@ -22,3 +23,4 @@
 3.0.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/expediagroup/beans/bull-bom/3.0.3/bull-bom-3.0.3.jar returned status 404
 3.0.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/expediagroup/beans/bull-bom/3.0.4/bull-bom-3.0.4.jar returned status 404
 4.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/expediagroup/beans/bull-bom/4.0.0/bull-bom-4.0.0.jar returned status 404
+4.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/expediagroup/beans/bull-bom/4.0.1/bull-bom-4.0.1.jar returned status 404

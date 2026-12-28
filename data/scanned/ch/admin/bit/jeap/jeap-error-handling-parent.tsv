@@ -158,6 +158,11 @@
 26.1.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-error-handling-parent/26.1.1/jeap-error-handling-parent-26.1.1.jar returned status 404
 26.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-error-handling-parent/26.2.0/jeap-error-handling-parent-26.2.0.jar returned status 404
 26.3.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-error-handling-parent/26.3.0/jeap-error-handling-parent-26.3.0.jar returned status 404
+27.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-error-handling-parent/27.0.0/jeap-error-handling-parent-27.0.0.jar returned status 404
+27.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-error-handling-parent/27.1.0/jeap-error-handling-parent-27.1.0.jar returned status 404
+27.3.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-error-handling-parent/27.3.0/jeap-error-handling-parent-27.3.0.jar returned status 404
+28.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-error-handling-parent/28.0.0/jeap-error-handling-parent-28.0.0.jar returned status 404
+29.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-error-handling-parent/29.0.0/jeap-error-handling-parent-29.0.0.jar returned status 404
 9.10.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-error-handling-parent/9.10.0/jeap-error-handling-parent-9.10.0.jar returned status 404
 9.7.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-error-handling-parent/9.7.0/jeap-error-handling-parent-9.7.0.jar returned status 404
 9.8.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ch/admin/bit/jeap/jeap-error-handling-parent/9.8.0/jeap-error-handling-parent-9.8.0.jar returned status 404

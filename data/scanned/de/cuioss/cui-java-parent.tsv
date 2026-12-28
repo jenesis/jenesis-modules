@@ -140,3 +140,11 @@
 1.7.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/cuioss/cui-java-parent/1.7.5/cui-java-parent-1.7.5.jar returned status 404
 1.7.6		2026-10-06T10:11:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/cuioss/cui-java-parent/1.7.6/cui-java-parent-1.7.6.jar returned status 404
 1.7.7		2026-10-07T18:10:49Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/cuioss/cui-java-parent/1.7.7/cui-java-parent-1.7.7.jar returned status 404
+1.8.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/cuioss/cui-java-parent/1.8.0/cui-java-parent-1.8.0.jar returned status 404
+2.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/cuioss/cui-java-parent/2.0.0/cui-java-parent-2.0.0.jar returned status 404
+2.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/cuioss/cui-java-parent/2.0.1/cui-java-parent-2.0.1.jar returned status 404
+2.0.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/cuioss/cui-java-parent/2.0.2/cui-java-parent-2.0.2.jar returned status 404
+2.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/cuioss/cui-java-parent/2.1.0/cui-java-parent-2.1.0.jar returned status 404
+2.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/cuioss/cui-java-parent/2.2.0/cui-java-parent-2.2.0.jar returned status 404
+2.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/cuioss/cui-java-parent/2.2.1/cui-java-parent-2.2.1.jar returned status 404
+2.3.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/cuioss/cui-java-parent/2.3.0/cui-java-parent-2.3.0.jar returned status 404

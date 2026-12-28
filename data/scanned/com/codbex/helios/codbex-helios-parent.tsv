@@ -32,6 +32,13 @@
 15.29.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/codbex/helios/codbex-helios-parent/15.29.0/codbex-helios-parent-15.29.0.jar returned status 404
 15.34.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/codbex/helios/codbex-helios-parent/15.34.0/codbex-helios-parent-15.34.0.jar returned status 404
 15.4.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/codbex/helios/codbex-helios-parent/15.4.1/codbex-helios-parent-15.4.1.jar returned status 404
+15.50.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/codbex/helios/codbex-helios-parent/15.50.0/codbex-helios-parent-15.50.0.jar returned status 404
+15.50.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/codbex/helios/codbex-helios-parent/15.50.1/codbex-helios-parent-15.50.1.jar returned status 404
+15.50.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/codbex/helios/codbex-helios-parent/15.50.2/codbex-helios-parent-15.50.2.jar returned status 404
+15.51.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/codbex/helios/codbex-helios-parent/15.51.0/codbex-helios-parent-15.51.0.jar returned status 404
+15.55.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/codbex/helios/codbex-helios-parent/15.55.0/codbex-helios-parent-15.55.0.jar returned status 404
+15.55.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/codbex/helios/codbex-helios-parent/15.55.1/codbex-helios-parent-15.55.1.jar returned status 404
+15.60.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/codbex/helios/codbex-helios-parent/15.60.0/codbex-helios-parent-15.60.0.jar returned status 404
 2.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/codbex/helios/codbex-helios-parent/2.0.0/codbex-helios-parent-2.0.0.jar returned status 404
 2.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/codbex/helios/codbex-helios-parent/2.1.0/codbex-helios-parent-2.1.0.jar returned status 404
 2.1.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/codbex/helios/codbex-helios-parent/2.1.1/codbex-helios-parent-2.1.1.jar returned status 404

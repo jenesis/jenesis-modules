@@ -112,6 +112,7 @@
 4.21.2	metadata	2026-12-26T07:04:27Z	
 4.21.3		2026-12-26T07:04:27Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-3d-iosarm64/4.21.3/rc-player-3d-iosarm64-4.21.3.jar returned status 404
 4.21.3	metadata	2026-12-26T07:04:27Z	
+4.22.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-3d-iosarm64/4.22.0/rc-player-3d-iosarm64-4.22.0.jar returned status 404
 4.3.0		2026-12-05T07:54:32Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-3d-iosarm64/4.3.0/rc-player-3d-iosarm64-4.3.0.jar returned status 404
 4.3.0	metadata	2026-12-05T07:54:32Z	
 4.5.1		2026-12-05T07:54:33Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/ee/schimke/composeai/rc-player-3d-iosarm64/4.5.1/rc-player-3d-iosarm64-4.5.1.jar returned status 404

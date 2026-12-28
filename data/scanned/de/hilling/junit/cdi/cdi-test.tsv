@@ -1,6 +1,7 @@
 0.0.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/hilling/junit/cdi/cdi-test/0.0.7/cdi-test-0.0.7.jar returned status 404
 0.0.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/hilling/junit/cdi/cdi-test/0.0.8/cdi-test-0.0.8.jar returned status 404
 0.10.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/hilling/junit/cdi/cdi-test/0.10.0/cdi-test-0.10.0.jar returned status 404
+0.10.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/hilling/junit/cdi/cdi-test/0.10.1/cdi-test-0.10.1.jar returned status 404
 0.10.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/hilling/junit/cdi/cdi-test/0.10.2/cdi-test-0.10.2.jar returned status 404
 0.11.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/hilling/junit/cdi/cdi-test/0.11.1/cdi-test-0.11.1.jar returned status 404
 0.12.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/hilling/junit/cdi/cdi-test/0.12.0/cdi-test-0.12.0.jar returned status 404
@@ -51,3 +52,5 @@
 5.0.1	jakarta-ee-10	2024-09-27T17:13:49Z	
 5.0.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/hilling/junit/cdi/cdi-test/5.0.2/cdi-test-5.0.2.jar returned status 404
 5.0.2	jakarta-ee-10	2024-09-27T17:18:53Z	
+6.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/hilling/junit/cdi/cdi-test/6.0.0/cdi-test-6.0.0.jar returned status 404
+6.0.0-RC1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/de/hilling/junit/cdi/cdi-test/6.0.0-RC1/cdi-test-6.0.0-RC1.jar returned status 404

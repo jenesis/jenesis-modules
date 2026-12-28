@@ -1816,6 +1816,14 @@
 2.60.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/protocols/2.60.2/protocols-2.60.2.jar returned status 404
 2.60.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/protocols/2.60.3/protocols-2.60.3.jar returned status 404
 2.60.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/protocols/2.60.4/protocols-2.60.4.jar returned status 404
+2.61.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/protocols/2.61.0/protocols-2.61.0.jar returned status 404
+2.61.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/protocols/2.61.1/protocols-2.61.1.jar returned status 404
+2.61.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/protocols/2.61.2/protocols-2.61.2.jar returned status 404
+2.61.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/protocols/2.61.3/protocols-2.61.3.jar returned status 404
+2.61.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/protocols/2.61.4/protocols-2.61.4.jar returned status 404
+2.61.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/protocols/2.61.5/protocols-2.61.5.jar returned status 404
+2.61.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/protocols/2.61.6/protocols-2.61.6.jar returned status 404
+2.61.7			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/protocols/2.61.7/protocols-2.61.7.jar returned status 404
 2.7.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/protocols/2.7.0/protocols-2.7.0.jar returned status 404
 2.7.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/protocols/2.7.1/protocols-2.7.1.jar returned status 404
 2.7.10			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/software/amazon/awssdk/protocols/2.7.10/protocols-2.7.10.jar returned status 404

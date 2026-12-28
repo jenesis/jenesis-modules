@@ -145,3 +145,5 @@
 18.2.0-rc.1721			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/shakebugs/shake-staging/18.2.0-rc.1721/shake-staging-18.2.0-rc.1721.jar returned status 404
 18.2.0-rc.1722			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/shakebugs/shake-staging/18.2.0-rc.1722/shake-staging-18.2.0-rc.1722.jar returned status 404
 18.2.0-rc.1728			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/shakebugs/shake-staging/18.2.0-rc.1728/shake-staging-18.2.0-rc.1728.jar returned status 404
+18.2.0-rc.1729			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/shakebugs/shake-staging/18.2.0-rc.1729/shake-staging-18.2.0-rc.1729.jar returned status 404
+18.2.1-rc.1731			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/com/shakebugs/shake-staging/18.2.1-rc.1731/shake-staging-18.2.1-rc.1731.jar returned status 404
