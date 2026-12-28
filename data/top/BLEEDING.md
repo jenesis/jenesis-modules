@@ -702,7 +702,7 @@ Read every one of these as a **best case**. Central applies a limit to an organi
 | ~~655~~ | ~~org.springframework.cloud:spring-cloud-openfeign-dependencies~~ | ~~-~~ | ~~2026-08-20~~ | ~~0,5~~ | ~~-~~ | ~~5.0.3~~ | ~~-~~ | ~~3~~ | ~~0~~ | ~~3~~ | ~~0~~ | ~~239~~ | ~~744,9 🔺~~ | ~~85,5 🔺~~ | ~~2,6~~ | ~~🔺 files, size~~ |
 | 656 | com.github.docker-java:docker-java-transport | com.github.dockerjava.transport ⚙️ | 2026-03-18 | 6,5 | 4,1 | 3.7.1 | 3.7.1 | 30 | 18 | 1 | 1 | 9 | 270,0 | 10,0 | 0,1 | - |
 | ~~657~~ | ~~org.springframework.cloud:spring-cloud-consul-dependencies~~ | ~~-~~ | ~~2026-08-20~~ | ~~0,5~~ | ~~-~~ | ~~5.0.3~~ | ~~-~~ | ~~3~~ | ~~0~~ | ~~3~~ | ~~0~~ | ~~239~~ | ~~744,9 🔺~~ | ~~85,5 🔺~~ | ~~2,6~~ | ~~🔺 files, size~~ |
-| 658 | io.github.classgraph:classgraph | io.github.classgraph ✳️ | 2026-12-26 | 8,4 | 8,4 | 5.0.4 | 5.0.4 | 270 | 281 | 10 | 27 | 7 | 53,3 | 1,7 | 1,3 | - |
+| 658 | io.github.classgraph:classgraph | io.github.classgraph ✳️ | 2026-12-26 | 8,4 | 8,4 | 5.0.4 | 5.0.4 | 270 | 282 | 10 | 28 | 7 | 53,3 | 1,7 | 1,3 | - |
 | ~~659~~ | ~~org.springframework.cloud:spring-cloud-zookeeper-dependencies~~ | ~~-~~ | ~~2026-06-11~~ | ~~0,5~~ | ~~-~~ | ~~5.0.2~~ | ~~-~~ | ~~2~~ | ~~0~~ | ~~2~~ | ~~0~~ | ~~239~~ | ~~744,9 🔺~~ | ~~85,5 🔺~~ | ~~2,6~~ | ~~🔺 files, size~~ |
 | ~~660~~ | ~~com.google.auto:auto-parent 🚩~~ | ~~-~~ | ~~2017-11-30~~ | ~~11,7~~ | ~~-~~ | ~~5~~ | ~~-~~ | ~~3~~ | ~~0~~ | ~~0~~ | ~~0~~ | ~~-~~ | ~~-~~ | ~~-~~ | ~~-~~ | ~~-~~ |
 | ~~661~~ | ~~org.sonatype.buildsupport:buildsupport~~ | ~~-~~ | ~~-~~ | ~~-~~ | ~~-~~ | ~~-~~ | ~~-~~ | ~~0~~ | ~~0~~ | ~~0~~ | ~~0~~ | ~~1~~ | ~~24,0~~ | ~~0,1~~ | ~~0,2~~ | ~~-~~ |
@@ -846,7 +846,7 @@ Read every one of these as a **best case**. Central applies a limit to an organi
 | 799 | com.github.docker-java:docker-java-transport-zerodep | com.github.dockerjava.transport.zerodep ⚙️ | 2026-03-18 | 6,5 | 4,1 | 3.7.1 | 3.7.1 | 30 | 18 | 1 | 1 | 9 | 270,0 | 10,0 | 0,1 | - |
 | 800 | io.swagger.core.v3:swagger-core | io.swagger.v3.core ⚙️ | 2026-11-19 | 9,1 | 7,7 | 2.2.56 | 2.2.56 | 82 | 75 | 13 | 16 | 22 | 391,7 | 11,3 | 1,2 | - |
 | 801 | org.apache.hadoop:hadoop-client-api |  | 2026-03-24 | 9,9 |  | 3.5.0 |  | 30 | 0 | 2 | 0 | 85 | 2050,0 | 352,6 | 0,2 | - |
-| 802 | io.reactivex.rxjava3:rxjava | io.reactivex.rxjava3 ✳️ | 2026-12-05 | 7,5 | 7,5 | 3.1.13-RC2 | 3.1.13-RC2 | 49 | 49 | 1 | 1 | 1 | 50,0 | 5,5 | 0,1 | - |
+| 802 | io.reactivex.rxjava3:rxjava | io.reactivex.rxjava3 ✳️ | 2026-12-05 | 7,5 | 7,5 | 3.1.13-RC2 | 3.1.13-RC2 | 49 | 50 | 1 | 2 | 1 | 50,0 | 5,5 | 0,1 | - |
 | 803 | org.glassfish.jersey.core:jersey-client | org.glassfish.jersey.core.client ✳️ | 2026-12-26 | 14,9 | 1,3 | 5.0.0-M2 | 5.0.0-M2 | 156 | 8 | 7 | 6 | 3 | 82,3 | 10,0 | 0,6 | - |
 | 804 | io.swagger:swagger-models ⚠️ | io.swagger.models ⚙️ | 2025-05-15 | 11,6 | 3,8 | 1.6.16 | 1.6.16 | 45 | 8 | 0 | 1 | 8 | 54,6 | 14,7 | 0,8 | - |
 | 805 | com.google.auto.service:auto-service-annotations 🚩 | com.google.auto.service ⚙️ | 2023-06-12 | 7,8 | 6,6 | 1.1.1 | 1.1.1 | 8 | 6 | 0 | 0 |  |  |  |  |  |
