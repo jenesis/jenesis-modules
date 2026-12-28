@@ -1,2 +1,5 @@
 11		2026-10-23T15:37:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/zest-bom/11/zest-bom-11.jar returned status 404
 12			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/zest-bom/12/zest-bom-12.jar returned status 404
+13			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/zest-bom/13/zest-bom-13.jar returned status 404
+14			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/zest-bom/14/zest-bom-14.jar returned status 404
+15			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/zest-bom/15/zest-bom-15.jar returned status 404

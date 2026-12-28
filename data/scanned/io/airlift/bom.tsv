@@ -269,3 +269,5 @@
 463			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/bom/463/bom-463.jar returned status 404
 464			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/bom/464/bom-464.jar returned status 404
 465			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/bom/465/bom-465.jar returned status 404
+466			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/bom/466/bom-466.jar returned status 404
+467			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/bom/467/bom-467.jar returned status 404

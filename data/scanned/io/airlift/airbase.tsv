@@ -368,6 +368,11 @@
 43			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/airbase/43/airbase-43.jar returned status 404
 430			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/airbase/430/airbase-430.jar returned status 404
 431			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/airbase/431/airbase-431.jar returned status 404
+432			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/airbase/432/airbase-432.jar returned status 404
+433			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/airbase/433/airbase-433.jar returned status 404
+434			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/airbase/434/airbase-434.jar returned status 404
+435			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/airbase/435/airbase-435.jar returned status 404
+436			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/airbase/436/airbase-436.jar returned status 404
 44			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/airbase/44/airbase-44.jar returned status 404
 45			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/airbase/45/airbase-45.jar returned status 404
 46			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/airbase/46/airbase-46.jar returned status 404

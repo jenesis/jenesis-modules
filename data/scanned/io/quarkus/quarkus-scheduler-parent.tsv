@@ -430,6 +430,7 @@
 3.33.4.1		2026-10-19T08:37:06Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/quarkus-scheduler-parent/3.33.4.1/quarkus-scheduler-parent-3.33.4.1.jar returned status 404
 3.33.4.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/quarkus-scheduler-parent/3.33.4.2/quarkus-scheduler-parent-3.33.4.2.jar returned status 404
 3.33.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/quarkus-scheduler-parent/3.33.5/quarkus-scheduler-parent-3.33.5.jar returned status 404
+3.33.5.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/quarkus-scheduler-parent/3.33.5.1/quarkus-scheduler-parent-3.33.5.1.jar returned status 404
 3.34.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/quarkus-scheduler-parent/3.34.0/quarkus-scheduler-parent-3.34.0.jar returned status 404
 3.34.0.CR1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/quarkus-scheduler-parent/3.34.0.CR1/quarkus-scheduler-parent-3.34.0.CR1.jar returned status 404
 3.34.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/quarkus-scheduler-parent/3.34.1/quarkus-scheduler-parent-3.34.1.jar returned status 404
@@ -479,6 +480,7 @@
 3.40.1.1		2026-10-19T09:12:39Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/quarkus-scheduler-parent/3.40.1.1/quarkus-scheduler-parent-3.40.1.1.jar returned status 404
 3.40.1.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/quarkus-scheduler-parent/3.40.1.2/quarkus-scheduler-parent-3.40.1.2.jar returned status 404
 3.40.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/quarkus-scheduler-parent/3.40.2/quarkus-scheduler-parent-3.40.2.jar returned status 404
+3.40.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/quarkus-scheduler-parent/3.40.2.1/quarkus-scheduler-parent-3.40.2.1.jar returned status 404
 3.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/quarkus-scheduler-parent/3.5.0/quarkus-scheduler-parent-3.5.0.jar returned status 404
 3.5.0.CR1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/quarkus-scheduler-parent/3.5.0.CR1/quarkus-scheduler-parent-3.5.0.CR1.jar returned status 404
 3.5.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/quarkus-scheduler-parent/3.5.1/quarkus-scheduler-parent-3.5.1.jar returned status 404
@@ -525,3 +527,4 @@
 4.0.0.CR1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/quarkus-scheduler-parent/4.0.0.CR1/quarkus-scheduler-parent-4.0.0.CR1.jar returned status 404
 4.0.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/quarkus-scheduler-parent/4.0.1/quarkus-scheduler-parent-4.0.1.jar returned status 404
 4.0.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/quarkus-scheduler-parent/4.0.2/quarkus-scheduler-parent-4.0.2.jar returned status 404
+4.0.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/quarkus/quarkus-scheduler-parent/4.0.2.1/quarkus-scheduler-parent-4.0.2.1.jar returned status 404

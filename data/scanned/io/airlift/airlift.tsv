@@ -399,3 +399,5 @@
 463			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/airlift/463/airlift-463.jar returned status 404
 464			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/airlift/464/airlift-464.jar returned status 404
 465			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/airlift/465/airlift-465.jar returned status 404
+466			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/airlift/466/airlift-466.jar returned status 404
+467			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/airlift/airlift/467/airlift-467.jar returned status 404

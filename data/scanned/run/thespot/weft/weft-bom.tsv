@@ -13,6 +13,7 @@
 2026.12.18		2026-12-19T10:10:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/run/thespot/weft/weft-bom/2026.12.18/weft-bom-2026.12.18.jar returned status 404
 2026.12.19		2026-12-19T10:10:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/run/thespot/weft/weft-bom/2026.12.19/weft-bom-2026.12.19.jar returned status 404
 2026.12.2		2026-12-12T09:24:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/run/thespot/weft/weft-bom/2026.12.2/weft-bom-2026.12.2.jar returned status 404
+2026.12.27			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/run/thespot/weft/weft-bom/2026.12.27/weft-bom-2026.12.27.jar returned status 404
 2026.12.3		2026-12-12T09:24:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/run/thespot/weft/weft-bom/2026.12.3/weft-bom-2026.12.3.jar returned status 404
 2026.12.4		2026-12-12T09:24:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/run/thespot/weft/weft-bom/2026.12.4/weft-bom-2026.12.4.jar returned status 404
 2026.12.5		2026-12-12T09:24:07Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/run/thespot/weft/weft-bom/2026.12.5/weft-bom-2026.12.5.jar returned status 404
