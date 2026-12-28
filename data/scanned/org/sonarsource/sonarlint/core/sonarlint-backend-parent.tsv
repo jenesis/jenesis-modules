@@ -21,3 +21,4 @@
 12.3.0.87938			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/sonarsource/sonarlint/core/sonarlint-backend-parent/12.3.0.87938/sonarlint-backend-parent-12.3.0.87938.jar returned status 404
 12.4.0.88193			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/sonarsource/sonarlint/core/sonarlint-backend-parent/12.4.0.88193/sonarlint-backend-parent-12.4.0.88193.jar returned status 404
 12.5.0.88532			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/sonarsource/sonarlint/core/sonarlint-backend-parent/12.5.0.88532/sonarlint-backend-parent-12.5.0.88532.jar returned status 404
+12.6.0.88837			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/sonarsource/sonarlint/core/sonarlint-backend-parent/12.6.0.88837/sonarlint-backend-parent-12.6.0.88837.jar returned status 404

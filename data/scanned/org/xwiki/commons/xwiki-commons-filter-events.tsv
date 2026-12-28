@@ -269,6 +269,8 @@
 16.10.18		2026-06-29T13:58:15Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/16.10.18/xwiki-commons-filter-events-16.10.18.jar returned status 404
 16.10.19			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/16.10.19/xwiki-commons-filter-events-16.10.19.jar returned status 404
 16.10.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/16.10.2/xwiki-commons-filter-events-16.10.2.jar returned status 404
+16.10.20			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/16.10.20/xwiki-commons-filter-events-16.10.20.jar returned status 404
+16.10.21			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/16.10.21/xwiki-commons-filter-events-16.10.21.jar returned status 404
 16.10.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/16.10.3/xwiki-commons-filter-events-16.10.3.jar returned status 404
 16.10.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/16.10.4/xwiki-commons-filter-events-16.10.4.jar returned status 404
 16.10.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/16.10.5/xwiki-commons-filter-events-16.10.5.jar returned status 404
@@ -314,6 +316,7 @@
 17.10.13		2026-09-09T08:06:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/17.10.13/xwiki-commons-filter-events-17.10.13.jar returned status 404
 17.10.14			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/17.10.14/xwiki-commons-filter-events-17.10.14.jar returned status 404
 17.10.15			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/17.10.15/xwiki-commons-filter-events-17.10.15.jar returned status 404
+17.10.16			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/17.10.16/xwiki-commons-filter-events-17.10.16.jar returned status 404
 17.10.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/17.10.2/xwiki-commons-filter-events-17.10.2.jar returned status 404
 17.10.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/17.10.3/xwiki-commons-filter-events-17.10.3.jar returned status 404
 17.10.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/17.10.4/xwiki-commons-filter-events-17.10.4.jar returned status 404
@@ -356,6 +359,7 @@
 18.1.0-rc-1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/18.1.0-rc-1/xwiki-commons-filter-events-18.1.0-rc-1.jar returned status 404
 18.10.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/18.10.0/xwiki-commons-filter-events-18.10.0.jar returned status 404
 18.10.0-rc-1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/18.10.0-rc-1/xwiki-commons-filter-events-18.10.0-rc-1.jar returned status 404
+18.10.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/18.10.1/xwiki-commons-filter-events-18.10.1.jar returned status 404
 18.2.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/18.2.0/xwiki-commons-filter-events-18.2.0.jar returned status 404
 18.2.0-rc-1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/18.2.0-rc-1/xwiki-commons-filter-events-18.2.0-rc-1.jar returned status 404
 18.2.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/18.2.1/xwiki-commons-filter-events-18.2.1.jar returned status 404
@@ -364,6 +368,7 @@
 18.4.0		2026-05-26T13:01:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/18.4.0/xwiki-commons-filter-events-18.4.0.jar returned status 404
 18.4.0-rc-1		2026-05-18T12:07:16Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/18.4.0-rc-1/xwiki-commons-filter-events-18.4.0-rc-1.jar returned status 404
 18.4.1		2026-06-15T11:44:09Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/18.4.1/xwiki-commons-filter-events-18.4.1.jar returned status 404
+18.4.10			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/18.4.10/xwiki-commons-filter-events-18.4.10.jar returned status 404
 18.4.2		2026-06-30T09:24:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/18.4.2/xwiki-commons-filter-events-18.4.2.jar returned status 404
 18.4.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/18.4.3/xwiki-commons-filter-events-18.4.3.jar returned status 404
 18.4.4		2026-08-13T13:06:38Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/xwiki/commons/xwiki-commons-filter-events/18.4.4/xwiki-commons-filter-events-18.4.4.jar returned status 404
