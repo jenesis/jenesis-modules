@@ -5,3 +5,4 @@
 3.31.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ooni/libssl-ios/3.31.0/libssl-ios-3.31.0.jar returned status 404
 3.31.0-beta			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ooni/libssl-ios/3.31.0-beta/libssl-ios-3.31.0-beta.jar returned status 404
 3.31.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ooni/libssl-ios/3.31.1/libssl-ios-3.31.1.jar returned status 404
+3.32.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/ooni/libssl-ios/3.32.0/libssl-ios-3.32.0.jar returned status 404

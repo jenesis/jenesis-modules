@@ -62,6 +62,8 @@
 1.152.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/entur/schema2proto-parent/1.152.0/schema2proto-parent-1.152.0.jar returned status 404
 1.153.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/entur/schema2proto-parent/1.153.0/schema2proto-parent-1.153.0.jar returned status 404
 1.154.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/entur/schema2proto-parent/1.154.0/schema2proto-parent-1.154.0.jar returned status 404
+1.155.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/entur/schema2proto-parent/1.155.0/schema2proto-parent-1.155.0.jar returned status 404
+1.156.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/entur/schema2proto-parent/1.156.0/schema2proto-parent-1.156.0.jar returned status 404
 1.16			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/entur/schema2proto-parent/1.16/schema2proto-parent-1.16.jar returned status 404
 1.17			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/entur/schema2proto-parent/1.17/schema2proto-parent-1.17.jar returned status 404
 1.18			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/no/entur/schema2proto-parent/1.18/schema2proto-parent-1.18.jar returned status 404

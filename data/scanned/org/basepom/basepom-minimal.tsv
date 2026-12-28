@@ -58,3 +58,4 @@
 69			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/basepom/basepom-minimal/69/basepom-minimal-69.jar returned status 404
 70			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/basepom/basepom-minimal/70/basepom-minimal-70.jar returned status 404
 71			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/basepom/basepom-minimal/71/basepom-minimal-71.jar returned status 404
+72			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/basepom/basepom-minimal/72/basepom-minimal-72.jar returned status 404

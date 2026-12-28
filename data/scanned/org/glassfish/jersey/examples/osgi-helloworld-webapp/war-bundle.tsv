@@ -288,4 +288,5 @@
 4.0.0-M4	classes	2025-09-22T11:39:48Z	
 4.0.1-M1		2026-01-21T19:26:45Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/glassfish/jersey/examples/osgi-helloworld-webapp/war-bundle/4.0.1-M1/war-bundle-4.0.1-M1.jar returned status 404
 4.0.1-M1	classes	2026-01-21T19:26:48Z	
+5.0.0-M2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/glassfish/jersey/examples/osgi-helloworld-webapp/war-bundle/5.0.0-M2/war-bundle-5.0.0-M2.jar returned status 404
 5.0.0-M2	classes	2026-12-26T08:27:58Z	
