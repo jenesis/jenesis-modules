@@ -39,6 +39,10 @@
 1.0.4.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/opensabe-tech/mapstruct-bom/1.0.4.3/mapstruct-bom-1.0.4.3.jar returned status 404
 1.0.4.30			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/opensabe-tech/mapstruct-bom/1.0.4.30/mapstruct-bom-1.0.4.30.jar returned status 404
 1.0.4.31			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/opensabe-tech/mapstruct-bom/1.0.4.31/mapstruct-bom-1.0.4.31.jar returned status 404
+1.0.4.32			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/opensabe-tech/mapstruct-bom/1.0.4.32/mapstruct-bom-1.0.4.32.jar returned status 404
+1.0.4.33			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/opensabe-tech/mapstruct-bom/1.0.4.33/mapstruct-bom-1.0.4.33.jar returned status 404
+1.0.4.34			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/opensabe-tech/mapstruct-bom/1.0.4.34/mapstruct-bom-1.0.4.34.jar returned status 404
+1.0.4.35			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/opensabe-tech/mapstruct-bom/1.0.4.35/mapstruct-bom-1.0.4.35.jar returned status 404
 1.0.4.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/opensabe-tech/mapstruct-bom/1.0.4.4/mapstruct-bom-1.0.4.4.jar returned status 404
 1.0.4.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/opensabe-tech/mapstruct-bom/1.0.4.5/mapstruct-bom-1.0.4.5.jar returned status 404
 1.0.4.6			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/opensabe-tech/mapstruct-bom/1.0.4.6/mapstruct-bom-1.0.4.6.jar returned status 404
@@ -81,6 +85,8 @@
 1.0.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/opensabe-tech/mapstruct-bom/1.0.8/mapstruct-bom-1.0.8.jar returned status 404
 1.0.8.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/opensabe-tech/mapstruct-bom/1.0.8.1/mapstruct-bom-1.0.8.1.jar returned status 404
 1.0.8.11			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/opensabe-tech/mapstruct-bom/1.0.8.11/mapstruct-bom-1.0.8.11.jar returned status 404
+1.0.8.12			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/opensabe-tech/mapstruct-bom/1.0.8.12/mapstruct-bom-1.0.8.12.jar returned status 404
+1.0.8.13			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/opensabe-tech/mapstruct-bom/1.0.8.13/mapstruct-bom-1.0.8.13.jar returned status 404
 1.0.8.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/opensabe-tech/mapstruct-bom/1.0.8.2/mapstruct-bom-1.0.8.2.jar returned status 404
 1.0.8.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/opensabe-tech/mapstruct-bom/1.0.8.3/mapstruct-bom-1.0.8.3.jar returned status 404
 1.0.8.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/opensabe-tech/mapstruct-bom/1.0.8.4/mapstruct-bom-1.0.8.4.jar returned status 404

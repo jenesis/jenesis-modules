@@ -2,3 +2,6 @@
 2026.01.26			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/simbo1905/json/parent/2026.01.26/parent-2026.01.26.jar returned status 404
 2026.08.30			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/simbo1905/json/parent/2026.08.30/parent-2026.08.30.jar returned status 404
 2026.08.31			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/simbo1905/json/parent/2026.08.31/parent-2026.08.31.jar returned status 404
+2026.12.25			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/simbo1905/json/parent/2026.12.25/parent-2026.12.25.jar returned status 404
+2026.12.25-7fd3eb5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/simbo1905/json/parent/2026.12.25-7fd3eb5/parent-2026.12.25-7fd3eb5.jar returned status 404
+2026.12.26-2a6014e			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/simbo1905/json/parent/2026.12.26-2a6014e/parent-2026.12.26-2a6014e.jar returned status 404

@@ -182,4 +182,6 @@
 4.82.0		2026-12-19T08:22:21Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sceneview/arsceneview/4.82.0/arsceneview-4.82.0.jar returned status 404
 4.82.1		2026-12-26T07:36:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sceneview/arsceneview/4.82.1/arsceneview-4.82.1.jar returned status 404
 4.83.0		2026-12-26T07:36:19Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sceneview/arsceneview/4.83.0/arsceneview-4.83.0.jar returned status 404
+4.83.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sceneview/arsceneview/4.83.1/arsceneview-4.83.1.jar returned status 404
+4.84.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sceneview/arsceneview/4.84.0/arsceneview-4.84.0.jar returned status 404
 4.9.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/sceneview/arsceneview/4.9.0/arsceneview-4.9.0.jar returned status 404

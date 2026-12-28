@@ -113,9 +113,29 @@
 2.49.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.49.0/eventconductor-2.49.0.jar returned status 404
 2.5.0		2026-08-20T07:20:59Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.5.0/eventconductor-2.5.0.jar returned status 404
 2.5.1		2026-08-20T08:05:00Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.5.1/eventconductor-2.5.1.jar returned status 404
+2.50.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.50.0/eventconductor-2.50.0.jar returned status 404
+2.50.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.50.1/eventconductor-2.50.1.jar returned status 404
+2.51.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.51.0/eventconductor-2.51.0.jar returned status 404
+2.52.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.52.0/eventconductor-2.52.0.jar returned status 404
+2.53.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.53.0/eventconductor-2.53.0.jar returned status 404
+2.53.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.53.1/eventconductor-2.53.1.jar returned status 404
+2.54.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.54.0/eventconductor-2.54.0.jar returned status 404
+2.54.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.54.1/eventconductor-2.54.1.jar returned status 404
+2.55.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.55.0/eventconductor-2.55.0.jar returned status 404
+2.56.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.56.0/eventconductor-2.56.0.jar returned status 404
+2.56.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.56.1/eventconductor-2.56.1.jar returned status 404
+2.57.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.57.0/eventconductor-2.57.0.jar returned status 404
+2.58.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.58.0/eventconductor-2.58.0.jar returned status 404
+2.58.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.58.1/eventconductor-2.58.1.jar returned status 404
+2.58.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.58.2/eventconductor-2.58.2.jar returned status 404
+2.58.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.58.3/eventconductor-2.58.3.jar returned status 404
+2.58.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.58.4/eventconductor-2.58.4.jar returned status 404
+2.58.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.58.5/eventconductor-2.58.5.jar returned status 404
+2.59.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.59.0/eventconductor-2.59.0.jar returned status 404
 2.6.0		2026-08-20T13:05:23Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.6.0/eventconductor-2.6.0.jar returned status 404
 2.6.1		2026-08-20T14:50:35Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.6.1/eventconductor-2.6.1.jar returned status 404
 2.6.2		2026-08-21T05:42:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.6.2/eventconductor-2.6.2.jar returned status 404
+2.60.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.60.0/eventconductor-2.60.0.jar returned status 404
 2.7.0		2026-08-21T06:19:17Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.7.0/eventconductor-2.7.0.jar returned status 404
 2.8.0		2026-08-21T08:27:04Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.8.0/eventconductor-2.8.0.jar returned status 404
 2.9.0		2026-08-21T15:27:48Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/mateu/workflow/eventconductor/2.9.0/eventconductor-2.9.0.jar returned status 404

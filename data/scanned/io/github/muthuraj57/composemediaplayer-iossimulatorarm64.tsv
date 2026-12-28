@@ -12,3 +12,4 @@
 0.11.4.6	metadata	2026-12-26T07:31:40Z	
 0.11.4.7		2026-12-26T07:31:41Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/muthuraj57/composemediaplayer-iossimulatorarm64/0.11.4.7/composemediaplayer-iossimulatorarm64-0.11.4.7.jar returned status 404
 0.11.4.7	metadata	2026-12-26T07:31:41Z	
+0.11.4.8			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/muthuraj57/composemediaplayer-iossimulatorarm64/0.11.4.8/composemediaplayer-iossimulatorarm64-0.11.4.8.jar returned status 404

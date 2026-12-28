@@ -59,3 +59,5 @@
 10.4.20261127			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/shafthq/shaft-parent/10.4.20261127/shaft-parent-10.4.20261127.jar returned status 404
 10.4.20261211			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/shafthq/shaft-parent/10.4.20261211/shaft-parent-10.4.20261211.jar returned status 404
 10.4.20261213			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/shafthq/shaft-parent/10.4.20261213/shaft-parent-10.4.20261213.jar returned status 404
+10.4.20261217			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/shafthq/shaft-parent/10.4.20261217/shaft-parent-10.4.20261217.jar returned status 404
+10.4.20261227			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/shafthq/shaft-parent/10.4.20261227/shaft-parent-10.4.20261227.jar returned status 404

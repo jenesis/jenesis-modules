@@ -48,3 +48,5 @@
 5.3.6.22			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/trtc/uikit/atomicx-core/5.3.6.22/atomicx-core-5.3.6.22.jar returned status 404
 5.4.0.108			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/trtc/uikit/atomicx-core/5.4.0.108/atomicx-core-5.4.0.108.jar returned status 404
 5.4.1.131			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/trtc/uikit/atomicx-core/5.4.1.131/atomicx-core-5.4.1.131.jar returned status 404
+5.4.2.138			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/trtc/uikit/atomicx-core/5.4.2.138/atomicx-core-5.4.2.138.jar returned status 404
+5.4.3.145			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/trtc/uikit/atomicx-core/5.4.3.145/atomicx-core-5.4.3.145.jar returned status 404

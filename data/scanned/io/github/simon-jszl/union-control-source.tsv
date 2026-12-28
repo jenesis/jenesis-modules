@@ -18,3 +18,5 @@
 1.5.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/simon-jszl/union-control-source/1.5.1/union-control-source-1.5.1.jar returned status 404
 1.5.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/simon-jszl/union-control-source/1.5.2/union-control-source-1.5.2.jar returned status 404
 1.5.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/simon-jszl/union-control-source/1.5.3/union-control-source-1.5.3.jar returned status 404
+1.5.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/simon-jszl/union-control-source/1.5.4/union-control-source-1.5.4.jar returned status 404
+1.5.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/simon-jszl/union-control-source/1.5.5/union-control-source-1.5.5.jar returned status 404

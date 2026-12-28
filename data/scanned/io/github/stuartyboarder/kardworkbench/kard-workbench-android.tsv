@@ -9,3 +9,5 @@
 2.2.0		2026-12-26T07:36:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/stuartyboarder/kardworkbench/kard-workbench-android/2.2.0/kard-workbench-android-2.2.0.jar returned status 404
 2.2.1		2026-12-26T07:36:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/stuartyboarder/kardworkbench/kard-workbench-android/2.2.1/kard-workbench-android-2.2.1.jar returned status 404
 2.3.0		2026-12-26T07:36:51Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/stuartyboarder/kardworkbench/kard-workbench-android/2.3.0/kard-workbench-android-2.3.0.jar returned status 404
+3.0.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/stuartyboarder/kardworkbench/kard-workbench-android/3.0.0/kard-workbench-android-3.0.0.jar returned status 404
+3.1.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/io/github/stuartyboarder/kardworkbench/kard-workbench-android/3.1.0/kard-workbench-android-3.1.0.jar returned status 404
