@@ -5,3 +5,4 @@
 2.0.3.Final		2026-04-08T10:30:22Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/wildfly/wildfly-myfaces-feature-pack/2.0.3.Final/wildfly-myfaces-feature-pack-2.0.3.Final.jar returned status 404
 2.0.4.Final		2026-05-27T10:30:44Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/wildfly/wildfly-myfaces-feature-pack/2.0.4.Final/wildfly-myfaces-feature-pack-2.0.4.Final.jar returned status 404
 3.0.0.Final		2026-05-27T10:30:44Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/wildfly/wildfly-myfaces-feature-pack/3.0.0.Final/wildfly-myfaces-feature-pack-3.0.0.Final.jar returned status 404
+3.0.1.Final			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/wildfly/wildfly-myfaces-feature-pack/3.0.1.Final/wildfly-myfaces-feature-pack-3.0.1.Final.jar returned status 404

@@ -69,6 +69,11 @@
 12.34.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/finos/rune-common/parent/12.34.1/parent-12.34.1.jar returned status 404
 12.34.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/finos/rune-common/parent/12.34.2/parent-12.34.2.jar returned status 404
 12.34.3			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/finos/rune-common/parent/12.34.3/parent-12.34.3.jar returned status 404
+12.34.4			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/finos/rune-common/parent/12.34.4/parent-12.34.4.jar returned status 404
+12.34.5			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/finos/rune-common/parent/12.34.5/parent-12.34.5.jar returned status 404
+12.35.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/finos/rune-common/parent/12.35.0/parent-12.35.0.jar returned status 404
+12.35.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/finos/rune-common/parent/12.35.1/parent-12.35.1.jar returned status 404
+12.35.2			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/finos/rune-common/parent/12.35.2/parent-12.35.2.jar returned status 404
 12.4.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/finos/rune-common/parent/12.4.0/parent-12.4.0.jar returned status 404
 12.4.1			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/finos/rune-common/parent/12.4.1/parent-12.4.1.jar returned status 404
 12.5.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/finos/rune-common/parent/12.5.0/parent-12.5.0.jar returned status 404

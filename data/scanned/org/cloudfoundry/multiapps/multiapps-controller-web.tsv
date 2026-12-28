@@ -374,4 +374,5 @@
 2.58.0	classes	2026-10-27T12:42:26Z	
 2.59.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/cloudfoundry/multiapps/multiapps-controller-web/2.59.0/multiapps-controller-web-2.59.0.jar returned status 404
 2.59.0	classes	2026-11-10T14:40:28Z	
+2.60.0			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/cloudfoundry/multiapps/multiapps-controller-web/2.60.0/multiapps-controller-web-2.60.0.jar returned status 404
 2.60.0	classes	2026-12-26T08:18:27Z	

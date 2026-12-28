@@ -462,3 +462,7 @@ grace.views.pebble
 grace.views.groovy.templates
 grace.views.mustache
 org.omnifaces
+org.semispace
+io.questdb
+org.snmp4j
+org.snmp4j.agent

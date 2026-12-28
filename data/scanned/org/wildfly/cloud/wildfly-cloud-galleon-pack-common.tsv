@@ -51,3 +51,4 @@
 9.2.3.Final		2026-05-20T10:30:13Z	IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/wildfly/cloud/wildfly-cloud-galleon-pack-common/9.2.3.Final/wildfly-cloud-galleon-pack-common-9.2.3.Final.jar returned status 404
 9.2.4.Final			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/wildfly/cloud/wildfly-cloud-galleon-pack-common/9.2.4.Final/wildfly-cloud-galleon-pack-common-9.2.4.Final.jar returned status 404
 9.2.5.Final			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/wildfly/cloud/wildfly-cloud-galleon-pack-common/9.2.5.Final/wildfly-cloud-galleon-pack-common-9.2.5.Final.jar returned status 404
+9.3.0.Final			IOException: Tail request on https://maven-central.storage-download.googleapis.com/maven2/org/wildfly/cloud/wildfly-cloud-galleon-pack-common/9.3.0.Final/wildfly-cloud-galleon-pack-common-9.3.0.Final.jar returned status 404
