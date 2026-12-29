@@ -1,6 +1,6 @@
 # Module ownership drifters
 
-Generated 2026-12-28. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
+Generated 2026-12-29. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
 
 | Category | Unresolved | Resolved via owners.tsv |
 |---|---:|---:|
@@ -1025,20 +1025,20 @@ io.github.oshai.kotlinlogging  [renamed `io.github.oshai` -> `io.github.davidart
   ? * io.github.oshai                      2023-02..2026-11 8.0.7                |............========|
   ?   io.github.davidarthurcole.daetekt    2026-12..2026-12 2.1.2-dae.2.5.20     |...................=|
 atlantafx.base  [renamed `io.github.mkpaz` -> `io.github.aevorineon.atlantafxplus` (latest 3.0.1)]
-  ? * io.github.mkpaz                      2022-09..2026-09 3.0.0                |...........=========|
+  ? * io.github.mkpaz                      2022-09..2026-09 3.0.0                |...........========.|
   ?   io.github.aevorineon.atlantafxplus   2026-12..2026-12 3.0.1                |...................=|
   ?   io.github.aevorineon.atlantafxpuls   2026-12..2026-12 3.0.0                |...................=|
   ?   io.xpipe                             2026-07..2026-11 2.1.5                |..................==|
 atlantafx.decorations  [renamed `io.github.mkpaz` -> `io.github.aevorineon.atlantafxplus` (latest 3.0.1)]
-  ? * io.github.mkpaz                      2026-09..2026-09 3.0.0                |...................=|
+  ? * io.github.mkpaz                      2026-09..2026-09 3.0.0                |..................=.|
   ?   io.github.aevorineon.atlantafxplus   2026-12..2026-12 3.0.1                |...................=|
   ?   io.github.aevorineon.atlantafxpuls   2026-12..2026-12 3.0.0                |...................=|
 atlantafx.spins  [renamed `io.github.mkpaz` -> `io.github.aevorineon.atlantafxplus` (latest 3.0.1)]
-  ? * io.github.mkpaz                      2026-09..2026-09 3.0.0                |...................=|
+  ? * io.github.mkpaz                      2026-09..2026-09 3.0.0                |..................=.|
   ?   io.github.aevorineon.atlantafxplus   2026-12..2026-12 3.0.1                |...................=|
   ?   io.github.aevorineon.atlantafxpuls   2026-12..2026-12 3.0.0                |...................=|
 atlantafx.validation  [renamed `io.github.mkpaz` -> `io.github.aevorineon.atlantafxplus` (latest 3.0.1)]
-  ? * io.github.mkpaz                      2026-09..2026-09 3.0.0                |...................=|
+  ? * io.github.mkpaz                      2026-09..2026-09 3.0.0                |..................=.|
   ?   io.github.aevorineon.atlantafxplus   2026-12..2026-12 3.0.1                |...................=|
   ?   io.github.aevorineon.atlantafxpuls   2026-12..2026-12 3.0.0                |...................=|
 org.keycloak.api  [renamed `com.guicedee.modules.services` -> `com.guicedee.services` (latest 2.8.0)]
@@ -1190,19 +1190,19 @@ org.eclipse.osgi  [renamed `org.eclipse.tycho` -> `org.eclipse.platform` (latest
   ?   org.alfasoftware                     2021-05..2026-04 2.7.0                |........===========.|
     + 22 more: de.funfried.libraries, io.github.alien-tools, org.tango-controls, org.tango-controls.pogo, ch.reportingsoft.birt, com.liferay, net.revelc.code.formatter, org.kie.j2cl.tools.external, io.github.dogla, com.vertispan.j2cl.external, fr.inria.gforge.spirals, org.geneweaver, (+10 more)
 io.akki.core  [renamed `io.github.octofleet` -> `io.github.wordyarc` (latest 0.4.4)]
-  ? * io.github.octofleet                  2026-09..2026-09 0.1.0                |...................=|
+  ? * io.github.octofleet                  2026-09..2026-09 0.1.0                |..................=.|
   ?   io.github.wordyarc                   2026-09..2026-12 0.4.4                |...................=|
 io.akki.test  [renamed `io.github.octofleet` -> `io.github.wordyarc` (latest 0.4.4)]
-  ? * io.github.octofleet                  2026-09..2026-09 0.1.0                |...................=|
+  ? * io.github.octofleet                  2026-09..2026-09 0.1.0                |..................=.|
   ?   io.github.wordyarc                   2026-09..2026-12 0.4.4                |...................=|
 io.akki.coroutines  [renamed `io.github.octofleet` -> `io.github.wordyarc` (latest 0.4.4)]
-  ? * io.github.octofleet                  2026-09..2026-09 0.1.0                |...................=|
+  ? * io.github.octofleet                  2026-09..2026-09 0.1.0                |..................=.|
   ?   io.github.wordyarc                   2026-09..2026-12 0.4.4                |...................=|
 io.akki.slf4j  [renamed `io.github.octofleet` -> `io.github.wordyarc` (latest 0.4.4)]
-  ? * io.github.octofleet                  2026-09..2026-09 0.1.0                |...................=|
+  ? * io.github.octofleet                  2026-09..2026-09 0.1.0                |..................=.|
   ?   io.github.wordyarc                   2026-09..2026-12 0.4.4                |...................=|
 io.akki.test.coroutines  [renamed `io.github.octofleet` -> `io.github.wordyarc` (latest 0.4.4)]
-  ? * io.github.octofleet                  2026-09..2026-09 0.1.0                |...................=|
+  ? * io.github.octofleet                  2026-09..2026-09 0.1.0                |..................=.|
   ?   io.github.wordyarc                   2026-09..2026-12 0.4.4                |...................=|
 io.github.humbleui.skija.macos.arm64  [renamed `io.github.humbleui.skija` -> `io.github.humbleui` (latest 0.145.0)]
   A * io.github.humbleui.skija             2021-11..2021-11 0.96.0               |.........=..........|
@@ -1253,7 +1253,7 @@ cad.builder.cad.dsl.main  [renamed `org.taack.cad` -> `org.taack` (latest 0.7)]
   ? * org.taack.cad                        2026-04..2026-04 0.1                  |..................=.|
   ?   org.taack                            2026-10..2026-11 0.7                  |...................=|
 org.eclipse.paho.mqttv5.client  [renamed `org.geckoprojects.messaging` -> `org.geckoprojects.paho` (latest 1.3.0)]
-  A * org.geckoprojects.messaging          2024-08..2024-12 1.2.7                |...............=....|
+  A * org.geckoprojects.messaging          2024-08..2024-12 1.2.7                |..............==....|
   ?   org.geckoprojects.paho               2026-11..2026-11 1.3.0                |...................=|
   A   org.geckoprojects.libraries          2024-12..2024-12 1.2.6.202412111240   |...............=....|
 org.apache.commons.dbcp2  [renamed `org.apache.commons` -> `org.apache.tomee` (latest 10.3.0)]
@@ -1573,7 +1573,7 @@ io.vertx.core  [fork: keep `io.vertx`, `org.frankframework` still publishes the 
   ?   io.quarkus                           2026-11..2026-12 4.0.2.1              |...................=|
   ?   org.pipelineframework                2026-12..2026-12 26.12.4              |...................=|
   ?   io.dekorate                          2026-09..2026-09 5.0.0                |...................=|
-  ?   io.fabric8                           2026-09..2026-09 8.0.0                |...................=|
+  ?   io.fabric8                           2026-09..2026-09 8.0.0                |..................=.|
     + 4 more: io.etcd, io.sirix, io.github.crac.io.vertx, one.gfw
 org.bytedeco.opencv.platform  [fork: keep `org.bytedeco`, `io.github.extractpdf4j` still publishes the name]
   A * org.bytedeco                         2019-04..2026-08 4.14.0-1.5.14        |....===============.|
@@ -2004,7 +2004,7 @@ com.networknt.schema  [fork: keep `com.networknt`, `org.wiremock` still publishe
   R   dev.dokimos                          2026-05..2026-05 0.15.0               |..................=.|
     + 8 more: io.github.jdbcx, com.intuit.isl, org.sonarsource.text, org.wiremock.extensions, com.github.nagyesta.abort-mission.reports, org.wiremock.integrations, xyz.block, com.github.tomakehurst
 org.jboss.logging  [fork: keep `org.jboss.logging`, `io.appform.ranger` still publishes the name]
-  A * org.jboss.logging                    2018-02..2026-03 3.6.3.Final          |..=================.|
+  A * org.jboss.logging                    2018-02..2026-03 3.6.3.Final          |..================..|
   R   io.appform.ranger                    2025-11..2026-12 2.0.0-RC8            |.................===|
   ?   org.openldes.ldio                    2026-11..2026-11 3.2.2                |...................=|
   R   io.quarkus                           2024-09..2026-10 4.0.0.Beta2          |...............=====|
@@ -2215,7 +2215,7 @@ ch.randelshofer.fastdoubleparser  [fork: keep `ch.randelshofer`, `org.jruby` sti
     + 33 more: io.github.solven-eu.pepper, org.metafacture, org.jetbrains.kotlinx.dataframe, com.cjbooms, io.github.cmu-phil, io.github.hkarthik7, io.kestra.plugin, io.trino, org.apache.arrow, com.databricks, org.sonarsource.text, org.openrewrite, (+21 more)
 org.junit.jupiter.params  [fork: keep `org.junit.jupiter`, `org.uma.jmetal` still publishes the name]
   ? * org.junit.jupiter                    2017-07..2026-11 5.14.5               |.===================|
-  ?   org.uma.jmetal                       2026-09..2026-12 3.0                  |...................=|
+  ?   org.uma.jmetal                       2026-09..2026-12 3.0                  |..................==|
   ?   io.github.lightdataframe             2026-09..2026-11 2.0.0                |...................=|
 org.bouncycastle.pkix  [fork: keep `org.bouncycastle`, `com.github.toolarium` still publishes the name]
   A * org.bouncycastle                     2018-07..2026-11 1.87                 |...=================|
@@ -2257,7 +2257,7 @@ org.lwjgl  [fork: keep `org.lwjgl`, `org.eclipse.rdf4j` still publishes the name
   A * org.lwjgl                            2017-09..2026-08 3.4.3                |.==================.|
   ?   org.eclipse.rdf4j                    2026-11..2026-11 6.2.0-M4             |...................=|
   R   io.github.lego-eden                  2025-10..2026-10 0.2.5                |.................===|
-  R   com.io7m.jcoronado                   2024-12..2026-09 2.1.0                |...............=====|
+  R   com.io7m.jcoronado                   2024-12..2026-09 2.1.0                |...............====.|
   R   org.collebol                         2025-01..2025-11 0.2.8                |...............===..|
   R   io.github.ranchordo                  2022-02..2022-02 1.0.2                |..........=.........|
     + 1 more: org.lwjgl.osgi
@@ -2495,7 +2495,7 @@ org.springdoc.openapi.webflux.core  [owned by `org.springdoc`; 2 other group(s) 
   ?   io.github.vpelikh                    2026-06..2026-08 5.1.0                |..................=.|
   R   io.github.lisi9988                   2025-08..2025-12 2.8.14               |................==..|
 org.springdoc.openapi.webflux.scalar  [owned by `org.springdoc`; 2 other group(s) shade the name]
-  A * org.springdoc                        2025-09..2026-12 3.3.1                |.................===|
+  A * org.springdoc                        2025-09..2026-12 3.3.1                |................====|
   ?   io.github.vpelikh                    2026-06..2026-08 5.1.0                |..................=.|
   R   io.github.lisi9988                   2025-12..2025-12 2.8.14               |.................=..|
 org.springdoc.openapi.webflux.ui  [owned by `org.springdoc`; 2 other group(s) shade the name]
@@ -2510,7 +2510,7 @@ org.springdoc.openapi.webmvc.core  [owned by `org.springdoc`; 2 other group(s) s
   ?   io.github.vpelikh                    2026-06..2026-08 5.1.0                |..................=.|
   R   io.github.lisi9988                   2025-07..2025-12 2.8.14               |................==..|
 org.springdoc.openapi.webmvc.scalar  [owned by `org.springdoc`; 2 other group(s) shade the name]
-  A * org.springdoc                        2025-09..2026-12 3.3.1                |.................===|
+  A * org.springdoc                        2025-09..2026-12 3.3.1                |................====|
   ?   io.github.vpelikh                    2026-06..2026-08 5.1.0                |..................=.|
   R   io.github.lisi9988                   2025-12..2025-12 2.8.14               |.................=..|
 nl.basjes.parse.useragent  [owned by `nl.basjes.parse.useragent`; 1 other group(s) shade the name]
