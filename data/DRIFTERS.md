@@ -1,6 +1,6 @@
 # Module ownership drifters
 
-Generated 2026-12-30. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
+Generated 2026-12-31. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
 
 | Category | Unresolved | Resolved via owners.tsv |
 |---|---:|---:|
@@ -1880,7 +1880,7 @@ io.javalin  [fork: keep `io.javalin`, `org.kobol-lang` still publishes the name]
   R   ee.repl                              2023-08..2023-08 0.0.1                |.............=......|
 org.xerial.sqlitejdbc  [fork: keep `org.xerial`, `int.esa.nmf.sdk` still publishes the name]
   A * org.xerial                           2021-06..2026-12 3.55.0.0             |........============|
-  ?   int.esa.nmf                          2026-09..2026-12 6.0                  |...................=|
+  ?   int.esa.nmf                          2026-09..2026-12 6.0                  |..................==|
   ?   int.esa.nmf.sdk                      2026-07..2026-12 6.0                  |..................==|
   ?   io.github.slayyyyer                  2026-11..2026-11 0.2.0                |...................=|
   R   org.apache.tika                      2023-01..2026-11 3.4.0                |............========|
@@ -2028,7 +2028,7 @@ com.googlecode.javaewah  [fork: keep `com.googlecode.javaewah`, `io.github.carst
   R   org.liquibase.ext                    2024-02..2025-01 0.4.0                |.............===....|
     + 1 more: io.kestra.plugin
 jakarta.annotation  [fork: keep `jakarta.annotation`, `io.quarkus` still publishes the name]
-  A * jakarta.annotation                   2020-01..2024-02 3.0.0                |......=========.....|
+  A * jakarta.annotation                   2020-01..2024-02 3.0.0                |......========......|
   R   io.quarkus                           2024-08..2026-12 3.33.5.1             |..............======|
   ?   org.eclipse.hawkbit                  2026-11..2026-12 1.2.2                |...................=|
   R   com.intuit.quickbooks-online         2023-11..2026-12 6.6.4                |.............=======|
@@ -2886,7 +2886,7 @@ org.eclipse.jetty.server  [owned by `org.eclipse.jetty`; 11 other group(s) shade
   ?   org.robotframework                   2026-11..2026-11 4.1.3                |...................=|
   R   org.sonatype.nexus.common.components 2026-02..2026-08 3.90.5-01            |.................==.|
   R   com.yahoo.vespa                      2026-03..2026-05 8.683.24             |.................==.|
-  R   org.sonatype.nexus.jetty             2025-09..2026-01 3.87.2-01            |.................=..|
+  R   org.sonatype.nexus.jetty             2025-09..2026-01 3.87.2-01            |................==..|
   R   ch.exense.step                       2024-01..2025-10 3.28.4               |.............=====..|
     + 6 more: nl.goodbytes.xmpp.xep, io.github.nilwurtz, com.unblu.tools, io.nosqlbench, com.jnngl, de.acosix.alfresco.transform
 org.eclipse.jetty.xml  [owned by `org.eclipse.jetty`; 1 other group(s) shade the name]
@@ -2901,7 +2901,7 @@ org.eclipse.jetty.security  [owned by `org.eclipse.jetty`; 4 other group(s) shad
   ?   io.debezium                          2026-07..2026-11 3.7.1.Final          |..................==|
   R   org.sonatype.nexus.common.components 2026-02..2026-09 3.95.4-01            |.................==.|
   ?   ch.exense.step                       2026-06..2026-07 3.30.1               |..................=.|
-  R   org.sonatype.nexus.jetty             2025-09..2026-01 3.87.2-01            |.................=..|
+  R   org.sonatype.nexus.jetty             2025-09..2026-01 3.87.2-01            |................==..|
 org.eclipse.jetty.http2.common  [owned by `org.eclipse.jetty.http2`; 1 other group(s) shade the name]
   ? * org.eclipse.jetty.http2              2018-11..2026-12 12.1.16              |...=================|
   ?   com.yahoo.vespa                      2026-10..2026-10 8.763.13             |...................=|
@@ -3857,7 +3857,7 @@ org.apache.commons.beanutils  [no clear owner; `com.guicedee.services` is earlie
   ?   io.github.martinhickson              2026-12..2026-12 36.0.1.12-bravura-12 |...................=|
   ?   com.guicedee.modules.services        2026-04..2026-11 2.5.1                |..................==|
   ?   io.github.stoyank7                   2026-06..2026-06 1.0.2                |..................=.|
-  ?   org.jvnet.jaxb                       2025-09..2026-06 2.0.16               |.................==.|
+  ?   org.jvnet.jaxb                       2025-09..2026-06 2.0.16               |................===.|
     + 5 more: com.github.bld-commons, kg.apc, com.github.bordertech.wcomponents, commons-beanutils, org.onebusaway
 org.apache.commons.fileupload  [no clear owner; `com.jwebmp.jre11` is earliest and most recent]
   ? * com.jwebmp.jre11                     2018-12..2018-12 0.63.0.19            |....=...............|
