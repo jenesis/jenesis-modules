@@ -1,6 +1,6 @@
 # Module ownership drifters
 
-Generated 2026-12-31. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
+Generated 2027-01-01. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
 
 | Category | Unresolved | Resolved via owners.tsv |
 |---|---:|---:|
@@ -16,7 +16,7 @@ Generated 2026-12-31. A module *drifts* when more than one groupId publishes the
 
 The table covers all **4081** multi-owner modules (of **44550** modules scanned).
 
-Timeline axis spans 2017-01 .. 2026-12 (today). Per group: decision `A`=allowed `R`=rejected `?`=undecided, `*`=current owner, then the publication range, latest version, and a `=` activity bar across the axis.
+Timeline axis spans 2017-01 .. 2027-01 (today). Per group: decision `A`=allowed `R`=rejected `?`=undecided, `*`=current owner, then the publication range, latest version, and a `=` activity bar across the axis.
 
 ## explicit-rules (181)
 
@@ -809,7 +809,7 @@ javafx.controls  [explicit rule: owned by `org.openjfx`; 8 other group(s) reject
   ?   io.github.palexdev                   2026-11..2026-12 27.3                 |...................=|
   ?   org.jrebirth.af                      2026-11..2026-11 12.0.1               |...................=|
   R   org.glavo.hmcl.openjfx               2022-08..2026-08 25.0.4-linux-riscv64 |...........========.|
-  R   com.sta-soft                         2025-09..2026-06 1.2                  |.................==.|
+  R   com.sta-soft                         2025-09..2026-06 1.2                  |................===.|
   R   pro.verron.office-stamper            2026-03..2026-03 3.2                  |.................=..|
     + 3 more: org.jfxcore, org.jetbrains.lets-plot, io.github.martinheywang
 javafx.graphics  [explicit rule: owned by `org.openjfx`; 8 other group(s) rejected]
@@ -970,7 +970,7 @@ org.commonmark.ext.gfm.tables  [republished by `com.atlassian.commonmark` (still
   ?   org.apache.manifoldcf                2026-12..2026-12 2.32                 |...................=|
   A   org.commonmark                       2021-01..2026-11 0.33.0               |........============|
   R   se.alipsa.gi                         2025-04..2026-08 0.4.0                |................===.|
-  R   io.github.dfengwei                   2025-09..2026-05 2.0.5                |.................==.|
+  R   io.github.dfengwei                   2025-09..2026-05 2.0.5                |................===.|
   R   org.aya-prover                       2021-12..2022-12 0.21.1               |.........===........|
 jakarta.mail  [republished by `com.sun.mail` (still active); belongs to `jakarta.mail`]
   R * com.sun.mail                         2018-11..2025-07 2.0.2                |...==============...|
@@ -1223,7 +1223,7 @@ org.eclipse.yasson  [renamed `org.eclipse` -> `org.eclipse.yasson` (latest 1.0.1
 org.commonmark  [relocated `com.atlassian.commonmark` -> `org.commonmark` (latest 0.33.0)]
   R * com.atlassian.commonmark             2018-01..2021-01 0.17.0               |..=======...........|
   A   org.commonmark                       2021-01..2026-11 0.33.0               |........============|
-  ?   org.apache.tika                      2026-08..2026-09 4.1.0                |..................==|
+  ?   org.apache.tika                      2026-08..2026-09 4.1.0                |..................=.|
   R   com.qainsights                       2026-05..2026-05 0.0.1                |..................=.|
   R   se.alipsa.gmd                        2025-09..2025-09 3.0.1                |.................=..|
   R   org.lucee                            2024-05..2024-05 0.22.0               |..............=.....|
@@ -1826,7 +1826,7 @@ io.netty.buffer  [fork: keep `io.netty`, `org.apache.polaris` still publishes th
   R   org.apache.polaris                   2025-07..2026-12 1.10.0               |................====|
   ?   com.buralotech.oss.identifier        2026-10..2026-12 3.3.1                |...................=|
   R   org.opendaylight.controller          2025-07..2026-12 14.0.5               |................====|
-  ?   com.github.marks-yag                 2026-09..2026-12 0.34.0               |...................=|
+  ?   com.github.marks-yag                 2026-09..2026-12 0.34.0               |..................==|
   ?   org.apache.pinot                     2026-12..2026-12 1.6.1                |...................=|
     + 28 more: org.apache.kyuubi, com.datastrato, org.apache.flink, org.apache.tika, org.apache.arrow, cn.itsub, io.krabka, com.spiraldb, com.urbanairship, net.neoforged.jst, org.opendaylight.jsonrpc, org.apache.iceberg, (+16 more)
 com.formdev.flatlaf  [fork: keep `com.formdev`, `dev.robocode.tankroyale` still publishes the name]
@@ -2045,7 +2045,7 @@ com.fasterxml.jackson.jakarta.rs.json  [fork: keep `com.fasterxml.jackson.jakart
     + 16 more: ch.exense.step.library, com.inteligr8.activiti, com.phonepe.sentinel-ai, org.eclipse.tractusx.edc, org.ow2.petals.samples.rest.edm, dev.getelements.elements, org.eclipse.edc.huawei, org.eclipse.edc.aws, org.eclipse.edc, io.nflow, com.brightsparklabs, io.trino.gateway, (+4 more)
 io.netty.codec.unused  [fork: keep `io.netty`, `com.github.marks-yag` still publishes the name]
   A * io.netty                             2024-10..2026-12 4.2.22.Final         |...............=====|
-  ?   com.github.marks-yag                 2026-09..2026-12 0.34.0               |...................=|
+  ?   com.github.marks-yag                 2026-09..2026-12 0.34.0               |..................==|
   ?   io.github.oewntk                     2026-09..2026-09 3.0.2                |..................=.|
   R   io.acryl                             2026-05..2026-07 1.6.0.16rc7          |..................=.|
   R   com.arcadedb                         2025-07..2026-02 26.2.2               |................==..|
@@ -2154,7 +2154,7 @@ org.graalvm.truffle  [fork: keep `org.graalvm.truffle`, `org.lockss.laaws` still
 org.apache.lucene.core  [fork: keep `org.apache.lucene`, `com.nvidia.cuvs.lucene` still publishes the name]
   A * org.apache.lucene                    2021-12..2026-12 10.6.1               |.........===========|
   ?   com.nvidia.cuvs.lucene               2026-12..2026-12 26.12.0              |...................=|
-  R   com.infinilabs.easysearch            2026-03..2026-11 2.5.2                |..................==|
+  R   com.infinilabs.easysearch            2026-03..2026-11 2.5.2                |.................===|
   R   org.wso2.orbit.org.apache.solr       2024-03..2026-11 9.11.0.wso2v1        |..............======|
   A   org.apache.jackrabbit                2026-02..2026-08 2.6.0                |.................==.|
   R   org.geckoprojects.libraries          2024-12..2024-12 9.12.0               |...............=....|
