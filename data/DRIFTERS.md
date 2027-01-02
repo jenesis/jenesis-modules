@@ -1,6 +1,6 @@
 # Module ownership drifters
 
-Generated 2027-01-01. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
+Generated 2027-01-02. A module *drifts* when more than one groupId publishes the name and its `owners.tsv` does not yet name every publisher (no `owners.tsv`, or one that leaves some publishing groupId neither `allowed` nor `rejected`). Resolving a drift means deciding each groupId via `SetOwners` (which writes `allowed`/`rejected`); a fully-named module drops off this list.
 
 | Category | Unresolved | Resolved via owners.tsv |
 |---|---:|---:|
@@ -147,7 +147,7 @@ kotlinx.serialization.core  [explicit rule: owned by `org.jetbrains`; 29 other g
     + 25 more: io.github.oewntk, dev.sebastiano.spectre, io.github.wangbax, com.squareup.wire, org.ldemetrios, io.github.lumamontes, dev.zacsweers.metro, io.typst, io.availe, dev.oglass, io.github.lexa-diky, com.toasttab.expediter, (+13 more)
 kotlin.reflect  [explicit rule: owned by `org.jetbrains.kotlin`; 68 other group(s) rejected]
   A * org.jetbrains.kotlin                 2019-01..2026-12 2.5.20-Beta1         |....================|
-  R   org.apache.pinot                     2025-09..2026-12 1.6.1                |.................===|
+  R   org.apache.pinot                     2025-09..2026-12 1.6.1                |................====|
   ?   io.microservices.tools.canvas        2026-10..2026-10 0.15.0.RELEASE       |...................=|
   ?   com.utopia-rise                      2026-08..2026-10 1.0.0-rc3            |..................==|
   ?   org.octopusden.octopus.infrastructure 2026-07..2026-07 3.0.8                |..................=.|
@@ -1112,7 +1112,7 @@ com.guicedee.xmlrepresentation  [renamed `com.guicedee.modules.representations` 
   ?   com.guicedee.representations         2026-12..2026-12 2.8.0                |...................=|
 com.pambrose.jev4k  [renamed `com.pambrose` -> `com.pambrose.jev4k` (latest 0.5.1)]
   ? * com.pambrose                         2026-09..2026-09 0.1.0                |..................=.|
-  ?   com.pambrose.jev4k                   2026-09..2026-12 0.5.1                |...................=|
+  ?   com.pambrose.jev4k                   2026-09..2026-12 0.5.1                |..................==|
 io.ekbatan.graalvm  [renamed `io.github.zyraz-io` -> `io.github.ekbatan-io` (latest 1.3.0)]
   ? * io.github.zyraz-io                   2026-05..2026-08 1.0.0                |..................=.|
   ?   io.github.ekbatan-io                 2026-08..2026-12 1.3.0                |..................==|
@@ -1717,7 +1717,7 @@ io.vertx.client.kafka  [fork: keep `io.vertx`, `com.guicedee.services` still pub
   A * io.vertx                             2020-05..2026-12 4.5.38               |......==============|
   ?   com.guicedee.services                2026-12..2026-12 2.8.0                |...................=|
   R   com.guicedee.modules.services        2026-04..2026-11 2.5.1                |..................==|
-  R   io.arenadata.vertx                   2022-01..2024-04 4.2.3-arenadata2     |..........=====.....|
+  R   io.arenadata.vertx                   2022-01..2024-04 4.2.3-arenadata2     |.........======.....|
 io.vertx.clustermanager.hazelcast  [fork: keep `io.vertx`, `com.guicedee.services` still publishes the name]
   A * io.vertx                             2020-05..2026-12 5.2.5                |......==============|
   ?   com.guicedee.services                2026-12..2026-12 2.8.0                |...................=|
@@ -1752,7 +1752,7 @@ org.postgresql.jdbc  [fork: keep `org.postgresql`, `com.guicedee.services` still
   ?   cn.com.vastdata                      2026-12..2026-12 5.0.2p               |...................=|
   R   com.enterprisedb                     2024-05..2026-12 42.7.15.1            |..............======|
   R   com.guicedee.modules.services        2026-04..2026-11 2.5.1                |..................==|
-  R   com.yugabyte                         2021-10..2026-09 42.7.3-yb-7          |.........===========|
+  R   com.yugabyte                         2021-10..2026-09 42.7.3-yb-7          |.........==========.|
     + 4 more: cn.com.kingbase, com.alibaba.hologres, com.highgo, software.aws.rds
 org.reactivestreams  [fork: keep `org.reactivestreams`, `com.guicedee.services` still publishes the name]
   A * org.reactivestreams                  2017-12..2022-05 1.0.4                |..=========.........|
@@ -1849,7 +1849,7 @@ jakarta.json  [fork: keep `jakarta.json`, `uk.co.srfsoftware.blazegraph3` still 
   A * jakarta.json                         2020-01..2026-11 2.2.0-M1             |......==============|
   ?   uk.co.srfsoftware.blazegraph3        2026-12..2026-12 3.0.2                |...................=|
   R   io.github.qudtlib                    2026-02..2026-11 7.3.0                |.................===|
-  R   com.arangodb                         2025-08..2026-09 1.10.0               |................====|
+  R   com.arangodb                         2025-08..2026-09 1.10.0               |................===.|
   ?   com.vaimee                           2026-06..2026-06 4.3.2                |..................=.|
   R   org.eclipse.parsson                  2021-06..2026-05 1.1.9                |........===========.|
     + 10 more: io.quarkus, org.openpreservation.jhove, zone.cogni.semanticz, com.exasol, io.github.changebooks, com.atomgraph.etl.csv, org.avaje.experiment, org.spdx, org.glassfish, com.mparticle
@@ -1866,7 +1866,7 @@ com.fasterxml.jackson.dataformat.xml  [fork: keep `com.fasterxml.jackson.datafor
   R   org.pitest                           2024-05..2026-12 1.31.1               |..............======|
   R   ai.onehouse                          2026-01..2026-12 0.34.0               |.................===|
   ?   org.apache.pinot                     2026-12..2026-12 1.6.1                |...................=|
-  R   com.pawtograder.org.pitest           2026-05..2026-09 2.0.1                |..................==|
+  R   com.pawtograder.org.pitest           2026-05..2026-09 2.0.1                |..................=.|
   R   com.spectralogic.ds3                 2023-05..2026-06 6.0.0                |............=======.|
     + 26 more: com.aliyun, org.jetbrains.dokka, org.testingisdocumenting.znai, com.github.nagyesta.file-barj, io.kestra.plugin, it.unibo.alchemist, io.github.wangminan, com.marklogic, com.feylesoft, io.kestra.storage, com.atlan, org.projectnessie.nessie-integrations, (+14 more)
 org.eclipse.jetty.http2.hpack  [fork: keep `org.eclipse.jetty.http2`, `com.yahoo.vespa` still publishes the name]
@@ -2967,7 +2967,7 @@ org.apache.arrow.vector  [owned by `org.apache.arrow`; 3 other group(s) shade th
   A * org.apache.arrow                     2024-04..2026-11 20.0.0               |..............======|
   ?   io.mishmash.stacks.patches           2026-03..2026-11 19.0.0-mmio.1.4      |.................===|
   ?   io.indextables                       2026-07..2026-07 0.6.0-rc2_spark_4.1.2 |..................=.|
-  A   org.apache.pinot                     2025-09..2025-09 1.4.0                |.................=..|
+  A   org.apache.pinot                     2025-09..2025-09 1.4.0                |................=...|
   R   com.salesforce.datacloud             2025-05..2025-08 0.34.0               |................=...|
 org.apache.arrow.memory.unsafe  [owned by `org.apache.arrow`; 1 other group(s) shade the name]
   ? * org.apache.arrow                     2024-04..2026-11 20.0.0               |..............======|
